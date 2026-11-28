@@ -10337,5 +10337,23 @@
   "zh_oneliner": "一款 AI 知识整理工具在 24 小时内登顶效率榜，本文解析其产品逻辑与技术实现。",
   "en_oneliner": "An AI knowledge-organization tool topped the productivity chart within 24 hours; this article breaks down the product thinking and technical implementation behind it.",
   "en_title": "Meta Muse Tops Productivity Chart in 24 Hours: Product Logic and Technical Implementation of an AI Knowledge-Organization Tool"
+ },
+ "https://qiita.com/mirevo_ai/items/e0ef86566780248f9040": {
+  "zh_title": "换算比率为什么会变动——每周1亿Token的计量校准从9.5偏离到11.4的故事",
+  "zh_oneliner": "作者结合每周消耗上亿Token的实测，解释计量校准值为何会从9.5漂移到11.4，以及这对使用成本意味着什么。",
+  "en_oneliner": "Drawing on real usage of over 100 million tokens a week, the author explains why the meter calibration drifted from 9.5 to 11.4, and what that means for usage costs.",
+  "en_title": "Why Does the Conversion Rate Move? A Weekly 100M-Token Meter Calibration Drifting from 9.5 to 11.4"
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BTzg1bDBhYUdxV28yS1pORlh0MHpzQVFOMEJZUnd2TlZzRGFxQXhtSmRIV0JCVndFWEZpYlMwMWhlZGtpSkp0WnNOWXFiQ1hpM1pFMV9BU0lTWFBnUmtTbw?oc=5": {
+  "zh_title": "遭亚马逊“封杀”、6家银行预警……智能体Muse走红后遇三重质疑",
+  "zh_oneliner": "Muse走红之后，先后遭遇亚马逊封杀传闻与多家银行的风险预警，文章梳理了这三重质疑的来龙去脉。",
+  "en_oneliner": "After Muse's sudden rise, it faced reports of an Amazon ban and risk warnings from several banks; the article traces the three doubts behind the headlines.",
+  "en_title": "Banned by Amazon, Flagged by Six Banks: Agent Muse Faces Threefold Scrutiny After Going Viral"
+ },
+ "https://zenn.dev/soranote/articles/a5b30d0aeddd12": {
+  "zh_title": "用了一周Muse——方便之处与微妙之处",
+  "zh_oneliner": "作者用了一周Muse，总结了整理邮件、安排日程等实际用法中觉得方便和不太顺手的地方。",
+  "en_oneliner": "After a week with Muse, the author sums up what felt handy and what felt awkward in real uses like sorting email and planning schedules.",
+  "en_title": "I Tried Muse for a Week: What Was Handy and What Felt Awkward"
  }
 }
