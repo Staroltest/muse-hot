@@ -10299,5 +10299,22 @@
   "zh_title": "Muse AI 额度：为什么你的每周用量这么快就见底了",
   "zh_oneliner": "这条短视频解释了 Muse 每周额度消耗过快的原因，帮你弄清用量规则、少走弯路。",
   "en_oneliner": "This short video explains why your Muse weekly token allowance runs out so fast and helps you make sense of the usage rules."
+ },
+ "https://qiita.com/kaorun-8109/items/cf29d2774c6571ec1688": {
+  "zh_title": "试用 Meta Muse 的头像生成功能 01——原图构图、宽高比与服装如何影响生成结果",
+  "zh_oneliner": "作者通过反复试验，摸索原图构图、宽高比和服装选择对 Meta Muse 头像生成效果的影响。",
+  "en_oneliner": "The author experiments repeatedly to see how the source image's composition, aspect ratio, and outfit choices affect Meta Muse's avatar generation results.",
+  "en_title": "Trying Out Meta Muse's Avatar Generation 01 — How Source Image Composition, Aspect Ratio, and Outfit Change the Results"
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wMEZyTWI5UVpYWHJMeHJ6RTNtQU1nWUliVjVlbXJwM0xlNlA0NnJaZUxzSlFQcDZBTVdLbGFUS2Vtb3RZbGVwNEoyd1dURnk2MmxWUzFlYW1WUndIa0VqWHp3NWpmLXZ5UGVB?oc=5": {
+  "zh_title": "Meta 推出 Muse，一款可购物和预订旅行的 AI 智能体",
+  "zh_oneliner": "Meta 推出 AI 智能体 Muse，可帮用户购物并预订旅行。",
+  "en_oneliner": "Meta has launched Muse, an AI agent that helps users shop and book travel."
+ },
+ "https://qiita.com/satouyoshiaki/items/532a209cbf5c51e9cfa1": {
+  "zh_title": "在 129 个网站上对比 Environment 1 与 2 的 Muse 云端浏览器验证",
+  "zh_oneliner": "作者在 129 个网站上实测对比 Muse 云端浏览器的 Environment 1 与 Environment 2。",
+  "en_oneliner": "The author tests and compares Environment 1 and Environment 2 of Muse's cloud browser across 129 websites.",
+  "en_title": "Comparing Environment 1 and Environment 2 of the Muse Cloud Browser Across 129 Sites"
  }
 }
