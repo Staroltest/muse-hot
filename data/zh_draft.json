@@ -10316,5 +10316,15 @@
   "zh_oneliner": "作者在 129 个网站上实测对比 Muse 云端浏览器的 Environment 1 与 Environment 2。",
   "en_oneliner": "The author tests and compares Environment 1 and Environment 2 of Muse's cloud browser across 129 websites.",
   "en_title": "Comparing Environment 1 and Environment 2 of the Muse Cloud Browser Across 129 Sites"
+ },
+ "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhNWNDRlRkclo3WWtscHRxNkVwZ2lvakVVV0Q2WXNIR3ZSOXMzNzFIR2tCRFZrbnRPeGl6UGtxSFlUQQ?oc=5": {
+  "zh_title": "Jason Lemkin 为 Muse 的推介：让它直面办公室积压工作",
+  "zh_oneliner": "Jason Lemkin 提议让 Muse 直接接手办公室里积压的待办工作，把它当作清理积压任务的得力助手。",
+  "en_oneliner": "Jason Lemkin suggests letting Muse take on the backlog piling up in the office, using it as a handy helper for clearing overdue tasks."
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUDZibno5bktBSGlDeDVDVWlvM3VUVW1Tc0tCREkxY2ZXUEtvczM2akgtVEIwSWpUTUdlbVVhVS1mTE9IWXhEOFNMOG9KeTQwQllySXloTWtnTVhhZFhRQXVLbUlvckVDbW0xT2hXaXBoUHZOUnR0TGdQRTEtYnYzbFpGWjI3bnM?oc=5": {
+  "zh_title": "Meta Muse 电话实测：我们的 AI 智能体给 Nespresso 打了电话",
+  "zh_oneliner": "作者让 Meta Muse 实际拨打电话，记录它与 Nespresso 客服通话的表现。",
+  "en_oneliner": "The author has Meta Muse actually place a phone call, documenting how it performs while talking to Nespresso customer service."
  }
 }
