@@ -10430,5 +10430,20 @@
   "zh_title": "能真正干活的 Muse AI 提示词：20 条可直接照搬的提示词",
   "zh_oneliner": "视频分享了 20 条能直接复制使用的 Muse AI 提示词，帮你把实际工作交给 AI 完成。",
   "en_oneliner": "The video shares 20 Muse AI prompts you can copy as-is to get real work done."
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90aEwtUVZXOHVrbDAwMWJ6UzA4VFJ2NGd4UHh5OEZHV0xnR1V0MXM5Mmo0ajk2N3V1ejROY1ZkdzNEUFB2RkZHTklQQ3ZvYzE5Um9jWDYyZWc0LXZ2eEZxMEI4aEtHZw?oc=5": {
+  "zh_title": "Crouton Alpha 曾是早期 Meta Muse Ember，免费预览已经结束",
+  "zh_oneliner": "早期 Meta Muse Ember 产品 Crouton Alpha 的免费预览期已经结束。",
+  "en_oneliner": "The free preview of Crouton Alpha, an early Meta Muse Ember product, has ended."
+ },
+ "https://medium.com/inconvenience-institute/scope-first-identity-second-74019189058d?source=rss------muse-5": {
+  "zh_title": "先定范围，再定身份",
+  "zh_oneliner": "文章主张使用 Muse 时先明确任务范围，再确定智能体的身份设定。",
+  "en_oneliner": "The article argues that when using Muse, you should define the task scope before setting the agent's identity."
+ },
+ "https://www.youtube.com/shorts/m_lpFpRb1kM": {
+  "zh_title": "你的 Muse 不是懒，是你的提示词有问题",
+  "zh_oneliner": "短视频指出 Muse 表现不佳往往不是模型偷懒，而是提示词写得不够清楚。",
+  "en_oneliner": "The short video argues that poor results from Muse are usually not laziness, but unclear prompts."
  }
 }
