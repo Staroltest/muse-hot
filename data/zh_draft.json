@@ -10456,5 +10456,10 @@
   "zh_title": "一个仓库，一把密钥",
   "zh_oneliner": "主张每个仓库单独配一把密钥，把 API 密钥按项目隔离管理，避免一把密钥到处复用。",
   "en_oneliner": "It advocates giving each repository its own key, isolating API keys per project instead of reusing one key everywhere."
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUw4RmxhUFdIWXpZRmRzLTllRW90N0d5eUZ6RGJpNmJjMjBVMlRDWWVONEF6NndycHdPVXhUS3hzeC15dVYtTW5oUFVLM0Q4eTdmcDluU1YtZXNXN1BwcGx6clJycE1pXzByQUFiSTRaYzhZVGdDS2xCNnJkaWlyQS1EMkNDNWktbE1qTWZGMVNSNUxNRVdpUEN0c25wVDM5SHFQMEFINA?oc=5": {
+  "zh_title": "我加入了 Muse 黑手党：但 Meta 的新 AI 助手本质上就是个收保护费的",
+  "zh_oneliner": "作者调侃自己成了 Muse 的拥趸，却发现 Meta 的新 AI 助手像黑手党一样处处要价，用起来处处受制。",
+  "en_oneliner": "The author jokes about having joined the Muse mafia, only to find Meta's new AI assistant behaves like a protection racket, charging at every turn and leaving users constrained at every step."
  }
 }
