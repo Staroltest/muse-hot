@@ -10371,5 +10371,10 @@
   "zh_oneliner": "文章介绍如何组合使用 Muse 与 OpenCode，对源代码进行安全诊断。",
   "en_oneliner": "The article shows how to combine Muse and OpenCode to run security diagnostics on source code.",
   "en_title": "Source Code Security Diagnosis with Muse and OpenCode"
+ },
+ "https://medium.com/@joho.no.todai_59377/bot-bookings-bring-four-times-the-no-shows-uk-restaurants-are-turning-back-to-the-phone-3e4787d18c0c?source=rss------muse-5": {
+  "zh_title": "机器人订位爽约率翻四倍，英国餐厅重新拿起电话",
+  "zh_oneliner": "英国餐厅发现机器人代订的爽约率是人工订位的四倍，不少店家开始重新接受电话订位。",
+  "en_oneliner": "UK restaurants are finding bot-made bookings no-show four times as often as human ones, pushing many to take phone reservations again."
  }
 }
