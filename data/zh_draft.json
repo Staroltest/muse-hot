@@ -10530,5 +10530,10 @@
   "zh_title": "英国金融监管机构发出 AI 警告，Meta 同期推出改版 Muse",
   "zh_oneliner": "英国金融监管机构在 Meta 推出改版 Muse 之际，就 AI 风险发出了警告。",
   "en_oneliner": "The UK financial watchdog issued a warning about AI risks as Meta launched an adapted version of Muse."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/c85aff60bad76d9ec7decd3080ef61be79137ec1": {
+  "zh_title": "esp32：ESP-Mosaico 在重启期间保持扬声器功放关闭（#550）",
+  "zh_oneliner": "ESP-Mosaico 修了一个重启细节：重启过程中扬声器功放保持关闭，避免意外出声。",
+  "en_oneliner": "ESP-Mosaico fixed a restart detail: the speaker amp stays off through a restart, so it won't make unexpected noise."
  }
 }
