@@ -10509,5 +10509,10 @@
   "zh_title": "Meta 的 Muse 智能体登陆英国",
   "zh_oneliner": "Meta 的 Muse 智能体正式在英国上线，英国用户也能用上这款 AI 助手了。",
   "en_oneliner": "Meta's Muse agent has officially launched in the UK, bringing the AI assistant to British users."
+ },
+ "https://www.youtube.com/shorts/QcYhXygVY_E": {
+  "zh_title": "如何安全地把 Muse AI 接入我的应用？",
+  "zh_oneliner": "一段短视频，讲解怎样把 Muse AI 安全地接入自己的应用。",
+  "en_oneliner": "A short video explaining how to connect Muse AI to your apps safely."
  }
 }
