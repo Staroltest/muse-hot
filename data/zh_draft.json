@@ -10494,5 +10494,10 @@
   "zh_title": "亚马逊正洽谈解除对 Meta Muse 智能体的封禁",
   "zh_oneliner": "亚马逊正在与 Meta 洽谈，拟解除对 Muse 智能体的屏蔽，让这款 AI 编程助手重新接入亚马逊的服务。",
   "en_oneliner": "Amazon is reportedly in talks to lift its block on Meta's Muse agent, which would let the AI coding assistant work with Amazon's services again."
+ },
+ "https://www.youtube.com/watch?v=-pXattMrQP0": {
+  "zh_title": "如何把 Muse AI 安全接入你的应用：按正确顺序一步步操作",
+  "zh_oneliner": "一步步演示如何把 Muse AI 接进自己的应用，并提醒先把权限与安全顺序理顺再动手。",
+  "en_oneliner": "A step-by-step walkthrough of connecting Muse AI to your own apps, with a reminder to get permissions and safety in the right order first."
  }
 }
