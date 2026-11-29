@@ -10478,5 +10478,11 @@
   "zh_oneliner": "AI 智能代理正从实验走向商业落地，ChatGPT 与 Meta Muse 等产品开始深入车险、消费等具体场景。",
   "en_oneliner": "AI agents are moving from experiments into real business use, with products like ChatGPT and Meta Muse reaching concrete scenarios such as car insurance and consumer services.",
   "en_title": "AI Agents Are Moving Into Business in a Big Way"
+ },
+ "https://zenn.dev/mugipod/articles/amivoice-kikikurabe-no-hanashi": {
+  "zh_title": "把 AmiVoice 接入自家 AI 智能体后，就能用语音聊天了",
+  "zh_oneliner": "作者把语音识别服务 AmiVoice 接入自研的 AI 智能体，让它能听懂语音并开口回应。",
+  "en_oneliner": "The author connects the speech-recognition service AmiVoice to a home-built AI agent so it can understand spoken input and reply by voice.",
+  "en_title": "Connecting AmiVoice to My AI Agent Made Voice Chats Possible"
  }
 }
