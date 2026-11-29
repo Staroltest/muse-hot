@@ -10381,5 +10381,17 @@
   "zh_title": "Muse 驱动智能体网购周 70% 的流量，Meta 电商雄心面临考验",
   "zh_oneliner": "报道称，网购周期间七成智能体购物流量由 Muse 驱动，Meta 借 AI 助手发力电商的计划正接受市场检验。",
   "en_oneliner": "Reports say Muse drove 70% of agentic shopping traffic during Cyber Week, putting Meta's plan to push into e-commerce with its AI assistant to the test."
+ },
+ "https://zenn.dev/userisdev/articles/server-maintenance-muse": {
+  "zh_title": "让 AI 智能体 Muse 负责服务器定期维护的尝试",
+  "zh_oneliner": "作者把服务器的定期维护工作交给 Muse 智能体，记录了实际委托的过程与效果。",
+  "en_oneliner": "The author hands routine server maintenance over to the Muse agent and documents how the delegation worked in practice.",
+  "en_title": "Letting the AI Agent Muse Handle Regular Server Maintenance"
+ },
+ "https://zenn.dev/satofun/articles/4bc8fe6219cb3f": {
+  "zh_title": "培养 Muse 搭建插画生成工作流的方法：活用 MEMORY.md 与 PixAI API",
+  "zh_oneliner": "作者分享如何通过 MEMORY.md 与 PixAI API 调教 Muse，让它搭建出一套插画生成工作流。",
+  "en_oneliner": "The author shares how to train Muse with MEMORY.md and the PixAI API to build an illustration-generation workflow.",
+  "en_title": "How to Raise Muse to Build an Illustration Generation Workflow: Using MEMORY.md and the PixAI API"
  }
 }
