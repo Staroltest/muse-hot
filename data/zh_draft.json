@@ -10360,5 +10360,16 @@
   "zh_title": "Meta Muse FCA 测试：英国准入与据报的拒绝",
   "zh_oneliner": "一则关于 Muse 接受英国金融行为监管局测试的报道，提到了准入进展与被拒的消息。",
   "en_oneliner": "A report on Muse undergoing a UK Financial Conduct Authority test mentions access progress and a reported refusal."
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0x0S3hZZ004ckF1cXpCQ2k4SnYta1hNXzYtWU1ZbkNkNi1WLWJldDhjUVVsYllZd3dTaGpPbThKSWVqS3FYbDhxS0dDR3U4TFVrOEo1MFhRN3VPUjFqbnA2b0NYRktSOGlhRV8yTld0SnNmTmcwemQzT3FOYmtkbkh2R1AydkVyRXVLSGZwc2xXTzdoTUZ4dUJVZWdvc3VqS1VteVVFbEtkTHVqMnhxLXhaWkREM2c?oc=5": {
+  "zh_title": "Meta 一周大涨 12%，与亚马逊谈判或使其商店重新向 Muse 开放，值得买入吗？",
+  "zh_oneliner": "Meta 股价一周上涨 12%，与亚马逊的谈判可能让其商店重新向 Muse 开放，文章探讨现在是否值得买入。",
+  "en_oneliner": "Meta shares rose 12% in a week, and talks with Amazon could reopen its store to Muse; the article asks whether now is the time to buy."
+ },
+ "https://qiita.com/SH2/items/bec32d05bcf8a8e2ba30": {
+  "zh_title": "用 Muse 与 OpenCode 做源代码安全诊断",
+  "zh_oneliner": "文章介绍如何组合使用 Muse 与 OpenCode，对源代码进行安全诊断。",
+  "en_oneliner": "The article shows how to combine Muse and OpenCode to run security diagnostics on source code.",
+  "en_title": "Source Code Security Diagnosis with Muse and OpenCode"
  }
 }
