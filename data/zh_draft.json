@@ -10540,5 +10540,11 @@
   "zh_title": "ESP32：手机虚拟形象动画片段支持 ESP32-S31，动画包可直接内置进应用（#551）",
   "zh_oneliner": "Muse 小工具 SDK 让手机虚拟形象动画片段也能在 ESP32-S31 上运行，还新增了一个开发选项，可把动画包直接编进应用，方便没有文件分区可安装动画包的开发板使用。",
   "en_oneliner": "The Muse gadget SDK now runs phone-avatar animation clips on the ESP32-S31 and adds a development option to embed a clip pack directly in the app, for boards with no file partition to install one."
+ },
+ "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWdkS0ZWUlRUQ01PTTNTUk9iRVFCV3NEV0FYUjJrWmRuN1VVQ1o1Z2hmbXBYNEpCZFpMYWlsZ2RjZGI4SG9YY2tKT0wzMGlxQXlROWhUcW1GRDkycXp1X2RXWVVaM1hBWGFONzBGaS1EMTlqckthUnkycjZlemVsMVFsX3VSeFdqODF1bUNqTVBxNFpJM1ZYcW9RTzNDOExVbWF3YVZ3?oc=5": {
+  "zh_title": "亚马逊考虑开放 Meta Muse 购物，查找排序与广告分配成焦点",
+  "zh_oneliner": "亚马逊考虑让 Meta Muse 接入购物功能，搜索排序和广告位分配成为讨论焦点。",
+  "en_oneliner": "Amazon is considering letting Meta Muse handle shopping, with search ranking and ad placement becoming the focus of discussion.",
+  "en_title": "Amazon Considers Opening Shopping to Meta Muse, With Search Ranking and Ad Allocation in Focus"
  }
 }
