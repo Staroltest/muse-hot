@@ -10445,5 +10445,11 @@
   "zh_title": "你的 Muse 不是懒，是你的提示词有问题",
   "zh_oneliner": "短视频指出 Muse 表现不佳往往不是模型偷懒，而是提示词写得不够清楚。",
   "en_oneliner": "The short video argues that poor results from Muse are usually not laziness, but unclear prompts."
+ },
+ "https://qiita.com/hisashi-ito/items/099987cb7e549233eda8": {
+  "zh_title": "Muse 的云浏览器经两条线路出站——实测 Environment 1 与 2 的出口 IP",
+  "zh_oneliner": "作者实测了 Muse 云浏览器的两条出站线路，确认 Environment 1 与 Environment 2 各自的出口 IP。",
+  "en_oneliner": "The author measured the two outbound routes of Muse's cloud browser, confirming the exit IP of Environment 1 and Environment 2 respectively.",
+  "en_title": "Muse's Cloud Browser Exits via Two Routes — Measuring the Exit IPs of Environment 1 and 2"
  }
 }
