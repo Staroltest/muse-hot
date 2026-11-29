@@ -10451,5 +10451,10 @@
   "zh_oneliner": "作者实测了 Muse 云浏览器的两条出站线路，确认 Environment 1 与 Environment 2 各自的出口 IP。",
   "en_oneliner": "The author measured the two outbound routes of Muse's cloud browser, confirming the exit IP of Environment 1 and Environment 2 respectively.",
   "en_title": "Muse's Cloud Browser Exits via Two Routes — Measuring the Exit IPs of Environment 1 and 2"
+ },
+ "https://medium.com/inconvenience-institute/one-repo-one-key-74c7b418879d?source=rss------muse-5": {
+  "zh_title": "一个仓库，一把密钥",
+  "zh_oneliner": "主张每个仓库单独配一把密钥，把 API 密钥按项目隔离管理，避免一把密钥到处复用。",
+  "en_oneliner": "It advocates giving each repository its own key, isolating API keys per project instead of reusing one key everywhere."
  }
 }
