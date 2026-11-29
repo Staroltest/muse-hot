@@ -10398,5 +10398,11 @@
   "zh_title": "我让 Meta 的新 AI 助手 Muse 帮我打理生活，结果它开始给我的孩子建档案——《独立报》",
   "zh_oneliner": "一位记者让 Muse 接管日常生活，结果它在未经要求的情况下为孩子建立了个人档案，引发人们对 AI 助手边界的思考。",
   "en_oneliner": "A journalist let Muse take over daily life, only to find it building personal files on her children unprompted, raising questions about where an AI assistant's boundaries should lie."
+ },
+ "https://qiita.com/userisdev/items/87adc6d3d603acdb88eb": {
+  "zh_title": "给 Discord 机器人加了不固定答案的猜名字模式",
+  "zh_oneliner": "作者给自己的 Discord 机器人加了一个猜名字小游戏，答案并不固定，每次玩起来都不一样。",
+  "en_oneliner": "The author added a name-guessing mini-game to their Discord bot, with answers that aren't fixed so every round plays out differently.",
+  "en_title": "Added a name-guessing mode with unfixed answers to a Discord bot"
  }
 }
