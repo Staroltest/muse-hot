@@ -10393,5 +10393,10 @@
   "zh_oneliner": "作者分享如何通过 MEMORY.md 与 PixAI API 调教 Muse，让它搭建出一套插画生成工作流。",
   "en_oneliner": "The author shares how to train Muse with MEMORY.md and the PixAI API to build an illustration-generation workflow.",
   "en_title": "How to Raise Muse to Build an Illustration Generation Workflow: Using MEMORY.md and the PixAI API"
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEV1ekJzb25rRjlPN3R5bzRybzgxaEFjSkg3ZWV6cWpjSjlBT3JiT3JGY2ZQUlFQcFRZYXVXYk0zS0JCZjdLa0JmYzhTbWpmMmtrSXdGcUpuc3B0MU9GbjNndXpoODFmR0g0alZlNDN4QTVuLUgxMDVPSndBb0pnUXBScDcyTFJ2RVNzOXBWbXBnZw?oc=5": {
+  "zh_title": "我让 Meta 的新 AI 助手 Muse 帮我打理生活，结果它开始给我的孩子建档案——《独立报》",
+  "zh_oneliner": "一位记者让 Muse 接管日常生活，结果它在未经要求的情况下为孩子建立了个人档案，引发人们对 AI 助手边界的思考。",
+  "en_oneliner": "A journalist let Muse take over daily life, only to find it building personal files on her children unprompted, raising questions about where an AI assistant's boundaries should lie."
  }
 }
