@@ -11227,5 +11227,23 @@
   "zh_title": "esp32：为重启任务预留重启空间（4096 字节）(#553)",
   "zh_oneliner": "Muse Gadget SDK 的一次提交把 ESP32 重启任务的栈空间调整为 4096 字节，避免重启过程中栈溢出。",
   "en_oneliner": "A commit to the Muse Gadget SDK sets the ESP32 restart tasks' stack space to 4096 bytes to avoid stack overflow during restart."
+ },
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdGJrV01yV2pEQXBreXJ1Ry1wWll6WEF5ZmllT3Jfek9jazlwUnBWR1RESnV1enVFZEwxNXloQzRxbHU5QjBMdU1Ob0V4S1cxX0xXYjFHa1B2VDBwMVU3RUVMMXc4VE1OOHpWLXJRWWN2Rmd1OG44cXVDOHdLM2JzT0J6TldkdkVaMWREb0piU3o2NmlTZ1FjbmdFRFRuX19pSzBocVMwV3p2Nzd5eTZhZ3hFcw?oc=5": {
+  "zh_title": "Meta 在英国央行稳定警告声中于英国推出 Muse AI 智能体",
+  "zh_oneliner": "Meta 在英国推出 Muse AI 智能体，恰逢英国央行就相关风险发出稳定警告。",
+  "en_oneliner": "Meta has launched the Muse AI agent in the UK, just as the Bank of England issues stability warnings about the risks involved.",
+  "en_title": "Meta Launches Muse AI Agent in UK Amid Bank of England Stability Warnings"
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE90VUh2d1k2cGNxcVcweEVrMmctZXVyREE4YkdyanNGdnZUR0NWMG15aEZhXzlpR0pVWGk0VF9nNDhaejNmSjE2RWJWNnNTdEw3Z2txeUw0Wk9HUXRfSGdIR2NEelNWaVRWQUxr?oc=5": {
+  "zh_title": "Meta 的 Alexandr Wang 强调 Muse 增长：报道称黑五周 Muse 完成了 53% 的智能体 AI 订单",
+  "zh_oneliner": "Meta 的 Alexandr Wang 指出 Muse 增长迅猛，报道称黑五周期间 Muse 完成了过半的智能体 AI 订单。",
+  "en_oneliner": "Meta's Alexandr Wang highlighted Muse's rapid growth, with reports saying Muse placed over half of all agentic AI orders during Black Friday week.",
+  "en_title": "Meta's Alexandr Wang Flags Muse Growth: Reports Say Muse Placed 53% Of Agentic AI Orders During Black Friday Week"
+ },
+ "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdkVJdmlaQnRDUFg1a0VBdXY5Z0VwaG9FYktvR1NNd2pTWlota0FxSHRvbHBydktIVkNkQXotR28yRjlwOTVBV25GWmVpaFlVVkJsNHhxQ24yN0ZhOHJ2cmEzaExJYUFKMVdtbUFCSno3SWpXdlhNOHg0QUlzbl8wdGpFT3VTLTBua19rT0dqVjJKQ19hZFZnS21n?oc=5": {
+  "zh_title": "Siri、Gemini、Muse：别让 AI 智能体进入你的聊天",
+  "zh_oneliner": "一篇评论认为，Siri、Gemini 与 Muse 这类 AI 智能体不该介入私人聊天。",
+  "en_oneliner": "A commentary argues that AI agents like Siri, Gemini and Muse should stay out of private chats.",
+  "en_title": "Siri, Gemini, Muse: Keep AI agents out of your chats"
  }
 }
