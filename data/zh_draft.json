@@ -11431,5 +11431,25 @@
   "zh_title": "Meta AI 智能体 Muse 在 200 美元假日购物测试中 11 次碰壁，亚马逊将其完全屏蔽",
   "zh_oneliner": "在一场 200 美元的假日购物测试中，Meta 的 AI 智能体 Muse 11 次走进死胡同，而亚马逊直接把它挡在了门外。",
   "en_oneliner": "In a $200 holiday shopping test, Meta's AI agent Muse hit 11 dead ends, while Amazon blocked it outright."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/fba3bfc450211e3d5a1726379edff6d5b54c2c1c": {
+  "en_oneliner": "The Muse gadget SDK adds esp32 support for the OLIGHKER 4.2-inch four-color e-paper board.",
+  "zh_oneliner": "Muse 小工具 SDK 为 esp32 新增对 OLIGHKER 4.2 英寸四色电子墨水屏的支持。",
+  "zh_title": "esp32：支持 OLIGHKER 4.2 英寸四色电子墨水屏（#555）"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/bdd3233258b9390d6f1990fedcc83074cde85ae7": {
+  "en_oneliner": "This change lets a Muse session on the Cardputer ADV run within the esp32's internal RAM.",
+  "zh_oneliner": "这次改动让 Cardputer ADV 上的 Muse 会话能在 esp32 内部内存里运行。",
+  "zh_title": "esp32：让 Cardputer ADV 的 Muse 会话装进内部内存（#561）"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/f93b1654ed5d8f55e664bf30087ea447ad400477": {
+  "en_oneliner": "avatar.py can now locate the build for every board.sh option, making deployment across boards easier.",
+  "zh_oneliner": "avatar.py 现在能定位 board.sh 每个选项对应的构建产物，方便在不同开发板上部署。",
+  "zh_title": "esp32：avatar.py 能找到每个 board.sh 选项对应的构建产物（#559）"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/cb82b0d5cf2bd556073ad237b283f4994a3583ae": {
+  "en_oneliner": "The chat line buffer grown by a long reply is now released, keeping esp32 memory from being wasted.",
+  "zh_oneliner": "长回复用完后，聊天行缓冲区会被及时回收，避免 esp32 内存被白白占用。",
+  "zh_title": "esp32：回收长回复占用的聊天行缓冲区（#560）"
  }
 }
