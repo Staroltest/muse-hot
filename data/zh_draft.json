@@ -11451,5 +11451,22 @@
   "en_oneliner": "The chat line buffer grown by a long reply is now released, keeping esp32 memory from being wasted.",
   "zh_oneliner": "长回复用完后，聊天行缓冲区会被及时回收，避免 esp32 内存被白白占用。",
   "zh_title": "esp32：回收长回复占用的聊天行缓冲区（#560）"
+ },
+ "https://qiita.com/saitojo1106/items/264c16052fadb4fe9b51": {
+  "zh_title": "真心感谢 Muse 这家伙",
+  "zh_oneliner": "一位开发者发自内心地感谢 Muse，帮他把活儿干完了。",
+  "en_oneliner": "A developer shares heartfelt thanks to Muse for getting the job done.",
+  "en_title": "Seriously, I'm So Grateful for This Thing Called Muse"
+ },
+ "https://qiita.com/Ragazzo249/items/6e025471065101d4c41a": {
+  "zh_title": "用 Muse 和 Claude 把视频宣传完全自动化如何？",
+  "zh_oneliner": "文章介绍如何用 Muse 搭配 Claude 搭建流程，让视频宣传工作全自动运转。",
+  "en_oneliner": "The article shows how to combine Muse and Claude into a workflow that runs video promotion fully automatically.",
+  "en_title": "Why Not Fully Automate Video Promotion with Muse and Claude?"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkdyNnZuV0hMZUZEZkJVbVZXV0Zxa3Z3Q0ltTWxFendJVWRIR2ctemZZLTAxY2JudmtWb3N2UmVLRnJWdHgwb29icFU2bGh4N3hjdlVwdmdMalRKbVY0THRqcjFERWUyX2l5ekFqVGQtMEFJVHE1OENUUkRoeTIxekNPTXk2SVpxUUJpQXFvSlE5cUNBbXBJN3hiT3ZKWU1RWm9neFlRb1NPM2p5VDZrZUVZTGh6MGZMVUhj?oc=5": {
+  "zh_title": "Meta 的 Muse AI 智能体登陆澳大利亚，想帮你搞定待办事项",
+  "zh_oneliner": "Meta 的 Muse AI 智能体正式进入澳大利亚，主打帮用户处理日常待办事项。",
+  "en_oneliner": "Meta's Muse AI agent has officially arrived in Australia, aiming to help users take care of their everyday to-do lists."
  }
 }
