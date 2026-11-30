@@ -11250,5 +11250,11 @@
   "zh_title": "15 家零售商加入 Meta 的 Muse：AI 将如何改变时尚购物？",
   "zh_oneliner": "15 家零售商接入 Meta 的 Muse，探索 AI 如何重塑时尚购物体验。",
   "en_oneliner": "Fifteen retailers are joining Meta's Muse to explore how AI could reshape fashion shopping."
+ },
+ "https://qiita.com/kaorun-8109/items/5d800d06f5b0f752a857": {
+  "zh_title": "用 Meta 的 Muse 生成头像试错记 02——替换已生成的视频文件再试",
+  "zh_oneliner": "作者继续摸索 Meta Muse 的头像生成功能，这次尝试把已经生成的视频文件替换掉，看看生成效果会有什么变化。",
+  "en_oneliner": "The author keeps experimenting with Meta Muse's avatar generation, this time swapping in an already-generated video file to see how the result changes.",
+  "en_title": "Trial and Error with Meta Muse Avatar Generation 02 — Swapping In an Already-Generated Video File"
  }
 }
