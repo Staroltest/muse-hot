@@ -11324,5 +11324,26 @@
   "zh_oneliner": "雅虎财经报道称，Meta 的 Muse AI 智能体在今年假日购物季受到消费者欢迎，成为购物助手的新选择。",
   "en_oneliner": "Yahoo Finance reports that Meta's Muse AI agent is winning over consumers this holiday shopping season as a new shopping assistant choice.",
   "en_title": "Meta's Muse AI agent is winning over holiday shoppers this year"
+ },
+ "https://try.opencommerce.sh": {
+  "zh_title": "Show HN：把 opencommerce 接入 Muse，几秒钟找到网络星期一优惠",
+  "zh_oneliner": "opencommerce 插件让 Muse 直接帮你搜罗网络星期一折扣，几秒钟就能出结果。",
+  "en_oneliner": "The opencommerce plugin lets Muse hunt down Cyber Monday deals for you in seconds."
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUdMdjI0VHJ6cU1oSGNYMzlieXFwNEZXb19yVmpEM0diS2N3MXJyUkY0bDNlX3RQWi1fNlh2LXloNzdpQlRRZ3BPaDNNQ2NEOFY0Q1lUSzc4ZTBMNjFhNV9RZTRjQkFtWURpNGtjSlZNSmNkeThHNkt4RDNoZko4eVc3NTBraHNZTTZ0NVNoRndBS003dFZWTTJMNV9YZF9DeFpkUklzUmx6VEpGN1E?oc=5": {
+  "zh_title": "Evercore ISI 分析师 Mark Mahaney：Muse 是 Meta 的重大机遇",
+  "zh_oneliner": "Evercore ISI 分析师 Mark Mahaney 认为，Muse 有望成为 Meta 的重要增长机会。",
+  "en_oneliner": "Evercore ISI analyst Mark Mahaney sees Muse as a major growth opportunity for Meta."
+ },
+ "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySFZ1OC1CSFBLYnlxTXhiS2xVejJrclhYc3hfOTZ5Zm10NHphZ09Oa21qR2E1Ukx3eUl0WnVKWlVnMkZBTXVFTnJYMF9MZmVGSG1ZSE9GdXFDY1hic2hqR0owb3J4VERrbnh5Tg?oc=5": {
+  "zh_title": "Meta 的 Muse 占网络购物周 AI 智能体流量的 70%",
+  "zh_oneliner": "数据显示，Meta 的 Muse 占网络购物周 AI 智能体流量的 70%，成为购物助手的流量主力。",
+  "en_oneliner": "Meta's Muse accounts for 70% of AI agent traffic into Cyber Week, making it the dominant shopping assistant."
+ },
+ "https://zenn.dev/optimisuke/articles/caliper-muse-3dprint": {
+  "zh_title": "带着卡尺和 Muse 上街",
+  "zh_oneliner": "作者带着卡尺出门，用 Muse 把街头看到的东西变成 3D 打印模型。",
+  "en_oneliner": "The author heads out with a caliper, using Muse to turn things spotted on the street into 3D-printed models.",
+  "en_title": "Let's Go Out Into the Town with a Caliper and Muse"
  }
 }
