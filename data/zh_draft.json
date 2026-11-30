@@ -11222,5 +11222,10 @@
   "zh_oneliner": "黑五实测显示，Meta 的 Muse 购物代理能帮用户找到商品，但最终能否成交仍要看零售商是否放行。",
   "en_oneliner": "A Black Friday test found that Meta’s Muse shopping agent can locate products for users, but completing a purchase still depends on the retailer approving it.",
   "en_title": "Meta Muse Black Friday Test: The AI Shopping Agent Can Find Products, but Checkout Still Needs the Retailer’s Approval"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/11995aabfb415dd3818a0ab62234b8e0b6da4c46": {
+  "zh_title": "esp32：为重启任务预留重启空间（4096 字节）(#553)",
+  "zh_oneliner": "Muse Gadget SDK 的一次提交把 ESP32 重启任务的栈空间调整为 4096 字节，避免重启过程中栈溢出。",
+  "en_oneliner": "A commit to the Muse Gadget SDK sets the ESP32 restart tasks' stack space to 4096 bytes to avoid stack overflow during restart."
  }
 }
