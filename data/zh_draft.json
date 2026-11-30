@@ -11293,5 +11293,25 @@
   "zh_oneliner": "作者为自己的 Muse 拿到了专属 @muse.ai 邮箱，并搭了一座邮件桥，让外部系统也能发邮件向 Muse 交代任务。",
   "en_oneliner": "The author got a dedicated @muse.ai email address for their Muse and built an email bridge so other systems can assign it work by email.",
   "en_title": "I Built a System to Ask Muse for Work from Other Systems"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHBFQk5vbjVUVVFVc29RSVA0T2dmZk9TYkRRLVMteVJfTkQ1QkxoNGtmbnAzbC0xNEFvX3VSMFBUdmZlSlNmRG5jRFRHdHNJakhKQjR5aGdlaXNEdnpFNWs1dUNId2lLUHdreHdzVkFKTHdKQ1ZqT3dGWUYxOUpIQ2hyR3g?oc=5": {
+  "zh_title": "Meta Muse 新增沃尔玛购物功能，亚马逊则屏蔽购买",
+  "zh_oneliner": "Meta Muse 接入了沃尔玛购物，而亚马逊方面则阻止用户通过 Muse 下单。",
+  "en_oneliner": "Meta Muse has added Walmart shopping, while Amazon is blocking purchases made through Muse."
+ },
+ "https://www.youtube.com/shorts/3RzE14AW_Gs": {
+  "zh_title": "如何在 Chrome 里使用 Muse AI？",
+  "zh_oneliner": "一段短视频演示如何在 Chrome 浏览器中使用 Muse AI。",
+  "en_oneliner": "A short video showing how to use Muse AI in Chrome."
+ },
+ "https://www.youtube.com/watch?v=BS7gHvZNJr4": {
+  "zh_title": "如何在 Chrome 中使用 Muse AI：认准官方扩展，别装假的",
+  "zh_oneliner": "这期视频讲解 Muse AI 的 Chrome 官方扩展，并提醒用户不要安装山寨扩展。",
+  "en_oneliner": "This video explains Muse AI's official Chrome extension and warns users not to install fake ones."
+ },
+ "https://www.allthingsmuse.com/articles/muse-for-journalists-and-newsrooms": {
+  "zh_title": "面向记者与新闻编辑室的 Muse：信源监测、采访准备与转录清理，稿件与记录一一对应",
+  "zh_oneliner": "这篇文章介绍新闻编辑室如何用 Muse 做信源监测、采访准备和转录清理，让成稿与原始记录保持一致。",
+  "en_oneliner": "This article shows how newsrooms can use Muse for source monitoring, interview prep, and transcript cleanup, keeping stories aligned with the original record."
  }
 }
