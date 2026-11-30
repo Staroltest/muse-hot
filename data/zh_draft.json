@@ -11287,5 +11287,11 @@
   "zh_title": "路透社测试：Muse 买节日礼物，11 次购买被零售商拦截",
   "zh_oneliner": "在路透社的节日购物测试中，Muse 成功买下礼物，却有 11 次购买在结账时被零售商的拦截措施挡了下来。",
   "en_oneliner": "In Reuters' holiday shopping test, Muse managed to buy gifts, but 11 purchases were blocked by retailers at checkout."
+ },
+ "https://zenn.dev/freddiefujiwara/articles/email-bridge-to-ai": {
+  "zh_title": "我做了一个能让其他系统给 Muse 派活的机制",
+  "zh_oneliner": "作者为自己的 Muse 拿到了专属 @muse.ai 邮箱，并搭了一座邮件桥，让外部系统也能发邮件向 Muse 交代任务。",
+  "en_oneliner": "The author got a dedicated @muse.ai email address for their Muse and built an email bridge so other systems can assign it work by email.",
+  "en_title": "I Built a System to Ask Muse for Work from Other Systems"
  }
 }
