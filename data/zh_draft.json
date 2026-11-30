@@ -11210,5 +11210,17 @@
   "zh_oneliner": "黑五实测显示，Muse 购物代理能帮用户找到商品，但最后下单仍要零售商点头。",
   "en_oneliner": "A Black Friday field test found Muse's shopping agent can track down products for users, yet completing a purchase still requires the retailer's approval.",
   "en_title": "Meta (META.US) Muse Black Friday Field Test: AI Shopping Agents Can Locate Products, but Transactions Still Require Retailer Approval"
+ },
+ "https://zenn.dev/satofun/articles/7cbdc51ff4a3e7": {
+  "zh_title": "安全运营 Muse×PixAI API：执行前审批、额度上限与防重复提交实测",
+  "zh_oneliner": "作者实测了给 Muse 接入 PixAI API 时的三道安全措施：执行前审批、额度上限和防重复提交。",
+  "en_oneliner": "The author tested three safeguards for connecting Muse to the PixAI API: pre-execution approval, credit limits, and duplicate-submission prevention.",
+  "en_title": "Operating the Muse x PixAI API Safely: Pre-Execution Approval, Credit Limits, and Duplicate-Submission Countermeasures, Verified"
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNU5jTVlwN1JHWUxTRENsaGF3UGVBaDZRb2Q4ZXkwdFhvaldpVlRURktXQkdYRTYyMmtRSU1iV004VnBYUFpTRGFXakRHVjNqbWI2bFdzczh0aWJ5d3lKSFZfbzNKeV9IVk1mYmlJWE9ZRXlQbWR0T0ZMQzRlb1N1akI2ZW1oalI5WnpQTm5HTnpmdXNEbTZhZWczTElWVFIzVUsycVVLblVLVjNO?oc=5": {
+  "zh_title": "Meta Muse 黑五实测：AI 购物代理找得到货，成交仍须零售商放行",
+  "zh_oneliner": "黑五实测显示，Meta 的 Muse 购物代理能帮用户找到商品，但最终能否成交仍要看零售商是否放行。",
+  "en_oneliner": "A Black Friday test found that Meta’s Muse shopping agent can locate products for users, but completing a purchase still depends on the retailer approving it.",
+  "en_title": "Meta Muse Black Friday Test: The AI Shopping Agent Can Find Products, but Checkout Still Needs the Retailer’s Approval"
  }
 }
