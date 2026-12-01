@@ -11524,5 +11524,125 @@
   "zh_title": "AI 中的上下文是什么？",
   "zh_oneliner": "这篇入门课讲清了 AI 对话中的上下文概念，包括上下文窗口的含义与管理方法。",
   "en_oneliner": "This introductory lesson explains the idea of context in AI conversations, including what a context window is and how to manage it."
+ },
+ "https://www.allthingsmuse.com/articles/what-is-an-api-key": {
+  "zh_title": "什么是 API 密钥？",
+  "zh_oneliner": "讲清 API 密钥是什么、它能证明什么，以及 Muse Wonder 用户在哪里创建、怎样防止泄露。",
+  "en_oneliner": "Explains what an API key is, what it proves, where Muse Wonder users create one, and how to keep it from leaking."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-plan-the-holidays-with-muse": {
+  "zh_title": "用 Muse 规划假期：礼物、旅行与群聊",
+  "zh_oneliner": "用一个 Muse 计划统筹假期礼物、旅行预订和家人协调，预算、送达日期与审批都放在一处。",
+  "en_oneliner": "Use one Muse plan to coordinate holiday gifts, travel bookings, and family coordination, with budgets, delivery dates, and approvals in one place."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-shop-with-muse": {
+  "zh_title": "用 Muse 购物：先列清单、再比价、最后结账",
+  "zh_oneliner": "分三步用 Muse 购物：先定好标准再看商品，按标准比价并核对源站价格，结账前再做一轮检查。",
+  "en_oneliner": "Shop with Muse in three steps: set your criteria before looking at products, compare options against them with prices checked at the source, and run a final check before checkout."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-review-what-muse-did": {
+  "zh_title": "怎样复核 Muse 做过的事：一个简单的检查习惯",
+  "zh_oneliner": "每周花五分钟核对 Muse 完成了什么、你批准了什么、还有什么在跑，附可直接复制的提示词和发现异常时的简单处理办法。",
+  "en_oneliner": "A five-minute weekly habit for checking what Muse completed, what you approved, and what is still running, with copy-paste prompts and a simple fix when something looks off."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-negotiate-bills-with-muse": {
+  "zh_title": "用 Muse 谈判账单",
+  "zh_oneliner": "打电话谈价之前，先让 Muse 帮你读懂账单、准备一套带底线的谈判话术。",
+  "en_oneliner": "Before calling to negotiate a bill, have Muse read the bill you paste in and prepare a script with a walk-away point you set in advance."
+ },
+ "https://www.allthingsmuse.com/articles/muse-weekend-reset": {
+  "zh_title": "Muse 周末重置：30 分钟换来更从容的一周",
+  "zh_oneliner": "一套限时 30 分钟的周末流程，用 Muse 清掉积压邮件、回顾本周、预览日程并为下周做好准备。",
+  "en_oneliner": "A timed 30-minute weekend routine that uses Muse to clear your inbox backlog, review the week, preview your calendar, and set up the week ahead."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-organize-files-with-muse": {
+  "zh_title": "用 Muse 整理文件",
+  "zh_oneliner": "把杂乱文件夹的清理交给 Muse，按安全顺序进行：先盘点、再定命名与归档规则、分小批量处理，并记录每一步移动。",
+  "en_oneliner": "Delegate a messy folder cleanup to Muse in a safe order: inventory first, a naming and folder scheme you approve, small batches, and a written log of every move."
+ },
+ "https://www.allthingsmuse.com/articles/five-muse-habits": {
+  "zh_title": "每天省出一小时的 5 个 Muse 习惯",
+  "zh_oneliner": "五个日常小习惯，各自配有触发条件、提示词和回报，让 Muse 从你想起来才用的工具，变成悄悄帮你省时间的助手。",
+  "en_oneliner": "Five small daily habits, each built around a trigger, a prompt, and a payoff, that turn Muse from a tool you remember to use into one that quietly gives you time back."
+ },
+ "https://www.allthingsmuse.com/articles/muse-morning-briefing": {
+  "zh_title": "用 Muse 做 10 分钟晨间简报",
+  "zh_oneliner": "设定一个工作日简报，把夜间变化、紧急邮件和当天日程汇成一条十分钟能读完的短消息，太吵时再精简。",
+  "en_oneliner": "Set up a weekday briefing that pulls overnight changes, urgent inbox items, and today's calendar into one short message you can read in ten minutes, then trim when it gets noisy."
+ },
+ "https://www.allthingsmuse.com/articles/muse-for-parents": {
+  "zh_title": "家长用 Muse：学校、日程与家务一并搞定",
+  "zh_oneliner": "一套家长专用的 Muse 配置：学校邮件转成日历日期、全家日程标明接送负责人、餐单变成购物清单，另加一个表格与报名截止跟踪器。",
+  "en_oneliner": "A parent setup for Muse: school mail turned into calendar dates, a family schedule with named pickup owners, meal plans that become grocery orders, and one tracker for forms and signup deadlines."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-connect-muse-to-your-calendar": {
+  "zh_title": "怎样把 Muse 接入你的日历",
+  "zh_oneliner": "从只读权限开始把 Muse 接入日历，让它为你做简报、查冲突、准备会议，而不擅自发出邀请。",
+  "en_oneliner": "Connect Muse to your calendar, starting read-only, so it can brief you, check conflicts, and prep meetings without sending invites on its own."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-automate-a-weekly-report": {
+  "zh_title": "用 Muse 自动生成每周报告",
+  "zh_oneliner": "把定期周报变成 Muse 的定时任务，事先固定好来源、模板、核对步骤和发送去向。",
+  "en_oneliner": "Turn a recurring weekly report into a scheduled Muse routine by fixing the sources, the template, a check step, and the delivery destination in advance."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-share-muse-with-your-family": {
+  "zh_title": "怎样和家人一起用 Muse",
+  "zh_oneliner": "Muse 属于个人使用，家人可以围绕它分工协作：转发对话、共用购物与旅行流程、各自保留账号与审批权。",
+  "en_oneliner": "Muse belongs to one person, so families share the work around it and keep accounts personal: forward threads, set shared routines for groceries and travel, and keep approvals in your own hands."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-delegate-research-to-muse": {
+  "zh_title": "怎样把调研工作交给 Muse",
+  "zh_oneliner": "交给 Muse 一项可信的调研任务：讲清问题、定好来源规则、要求附来源的交付物并把发现与线索分开，关键结论再抽查核实。",
+  "en_oneliner": "Hand Muse a research job you can trust by framing the question, setting source rules, requiring a sourced deliverable with findings kept separate from leads, and spot-checking the claims that matter."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-use-muse-on-your-phone": {
+  "zh_title": "手机上用 Muse：以手机为先的智能体用法",
+  "zh_oneliner": "Muse 本就是为手机而生的：用语音或文字下达任务，在通知里审批操作，关掉应用后工作仍会继续。",
+  "en_oneliner": "Muse was built to run from your phone: start tasks by voice or text, approve actions from notifications, and let the work keep going after you close the app."
+ },
+ "https://www.allthingsmuse.com/articles/muse-standing-instructions-guide": {
+  "zh_title": "怎样给 Muse 立下管用的长期指令",
+  "zh_oneliner": "一份写长期指令的实用指南，附可直接复制的示例、复述核对法，以及定期更新或废弃过时规则的简单流程。",
+  "en_oneliner": "A practical guide to writing standing instructions for Muse, with copy-and-paste examples, a read-back check, and a simple routine for updating or retiring rules that no longer fit."
+ },
+ "https://www.allthingsmuse.com/articles/muse-wonder-vs-muse-app": {
+  "zh_title": "Muse Wonder 与 Muse 应用：你到底需要哪一个？",
+  "zh_oneliner": "其实只有一个 Muse 应用，真正的选择是免费版 Muse Spark 1.3 还是付费的 Muse Wonder 驱动方案，这篇帮你挑。",
+  "en_oneliner": "There is only one Muse app. The real choice is the free app on Muse Spark 1.3 or a paid plan powered by Muse Wonder, and this lesson helps you pick."
+ },
+ "https://www.allthingsmuse.com/articles/muse-glossary": {
+  "zh_title": "Muse 术语表：25 个 AI 智能体词汇讲明白",
+  "zh_oneliner": "用大白话解释 25 个 Muse 与 AI 智能体术语，涵盖提示词、Token、Sentinel、主动记忆与 Muse Wonder。",
+  "en_oneliner": "A plain-English glossary of 25 Muse and AI agent terms, covering prompt, token, Sentinel, Active Memory, and Muse Wonder."
+ },
+ "https://www.allthingsmuse.com/articles/is-muse-wonder-safe": {
+  "zh_title": "Muse Wonder 安全吗？安全与隐私讲明白",
+  "zh_oneliner": "Muse Wonder 是模型，Muse 是替你办事的智能体：各自保护什么、Muse 能看到和做什么、Sentinel 审批如何运作、哪些任务要留在自己手里。",
+  "en_oneliner": "Muse Wonder is the model, Muse is the agent that acts for you: what each one protects, what Muse can see and do, how Sentinel approvals work, and which tasks to keep in your own hands."
+ },
+ "https://www.allthingsmuse.com/articles/what-is-multimodal-ai": {
+  "zh_title": "什么是多模态 AI？",
+  "zh_oneliner": "多模态 AI 不只处理文字，还能处理图像、语音与文件：讲清每种输入在实际中改变了什么，以及 Muse 如何处理照片、截图、语音和文档。",
+  "en_oneliner": "Multimodal AI works across text, images, voice, and files instead of text alone: what each input type changes in practice, and how Muse handles photos, screenshots, voice, and documents."
+ },
+ "https://www.allthingsmuse.com/articles/muse-wonder-tips-and-tricks": {
+  "zh_title": "Muse Wonder 使用技巧：付费版多用 10 招",
+  "zh_oneliner": "十个让 Muse Wonder 付费版更值钱的实用办法，从长期指令与记忆检查，到定时任务，再到何时免费版 Spark 就够用。",
+  "en_oneliner": "Ten practical ways to get more out of Muse Wonder in the Muse app, from standing instructions and memory audits to scheduled routines and knowing when the free Spark tier is enough."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-copilot": {
+  "zh_title": "Muse 对比 Copilot：办公助手与个人智能体",
+  "zh_oneliner": "Copilot 在 Microsoft 365 与 Windows 办公场景中最强，Muse 则是处理办公软件之外的跑腿、预订与生活杂事的个人智能体。",
+  "en_oneliner": "Copilot is strongest inside Microsoft 365 and Windows at work. Muse is a personal agent for errands, bookings, and life admin outside the office apps."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-alexa": {
+  "zh_title": "Muse 对比 Alexa：家居助手还是个人智能体？",
+  "zh_oneliner": "Alexa+ 坐在 Echo 音箱上管你的家，Muse 在手机上替你跑腿：诚实对比各自的强项、价格与适用场景，帮你选择。",
+  "en_oneliner": "Alexa+ runs your home from an Echo speaker. Muse runs errands for you from your phone. An honest look at where each one wins, what each costs, and how to choose."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-siri": {
+  "zh_title": "Muse 对比 Siri：到底该依靠哪一个助手？",
+  "zh_oneliner": "Siri AI 内置于苹果设备、了解屏幕上的内容，Muse 则是独立的智能体，会上网替你把任务办完：这里教你如何选择。",
+  "en_oneliner": "Siri AI is built into your Apple devices and knows what is on your screen. Muse is a separate agent that goes out on the web and finishes tasks for you. Here is how to choose."
  }
 }
