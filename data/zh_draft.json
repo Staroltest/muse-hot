@@ -11747,5 +11747,16 @@
   "zh_title": "为何纳斯达克 META 盘前上涨：Muse AI 智能体的进展与欧盟合规推进延续了 Meta 的反弹",
   "zh_oneliner": "Meta 股价盘前走高，背后是 Muse AI 智能体的市场热度与欧盟合规方面的进展共同推动。",
   "en_oneliner": "Meta's shares rose in pre-market trading, driven by traction for its Muse AI agent and progress on EU compliance."
+ },
+ "https://qiita.com/pitaspot/items/6205fb3e86b6879aef81": {
+  "zh_title": "在 Meta Muse 上尝试 rm -rf / 的实验，回复是「还活着，你好。」",
+  "zh_oneliner": "作者在 Meta Muse 里试着执行了 rm -rf /，看看它会如何回应，结果它俏皮地答复自己还活着。",
+  "en_oneliner": "The author tried running rm -rf / inside Meta Muse to see how it would respond, and it playfully replied that it was still alive.",
+  "en_title": "Experiment Trying rm -rf / on Meta Muse, and Its Reply: 'I'm Alive, Hello.'"
+ },
+ "https://github.com/exrector/muse-gadget-ios": {
+  "zh_title": "Show HN：Pal Again——把旧 iPhone 或 iPad 变成 Muse 小工具",
+  "zh_oneliner": "Pal Again 能把闲置的旧 iPhone 或 iPad 变成一台常驻的 Muse 设备。",
+  "en_oneliner": "Pal Again turns a spare old iPhone or iPad into a dedicated always-on Muse gadget."
  }
 }
