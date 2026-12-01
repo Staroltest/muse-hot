@@ -11644,5 +11644,52 @@
   "zh_title": "Muse 对比 Siri：到底该依靠哪一个助手？",
   "zh_oneliner": "Siri AI 内置于苹果设备、了解屏幕上的内容，Muse 则是独立的智能体，会上网替你把任务办完：这里教你如何选择。",
   "en_oneliner": "Siri AI is built into your Apple devices and knows what is on your screen. Muse is a separate agent that goes out on the web and finishes tasks for you. Here is how to choose."
+ },
+ "https://www.allthingsmuse.com/articles/meta-tests-muse-instagram-ads-beta": {
+  "zh_title": "Meta 在美国和加拿大测试用 Muse 跟进 Instagram 广告",
+  "zh_oneliner": "Meta 正在美国和加拿大测试让 Muse 在用户看过 Instagram 广告后主动跟进，把广告从一次性曝光变成持续对话。",
+  "en_oneliner": "Meta is testing in the US and Canada letting Muse follow up after users see Instagram ads, turning ads from one-off exposure into an ongoing conversation."
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVpUWWFzTk5fdmFNMDVyMUE4c2FDMUNJa0VFdzJ3ZnNoc09zNURJV1g3RlBJcm1VWHc0QkJ4bFQ3by1oWldKeGlnWmtoZGJ1UDVjMnhIMXFySDVNWFc4VzVKdEt2UnFCeW9zTnhlQlBxQXlnbWg3OHpTUEJseERYMmNwZ01VYUt2?oc=5": {
+  "zh_title": "Meta 借 Instagram 让 Muse 个人 AI 代理推动广告业务",
+  "zh_oneliner": "Meta 尝试把 Instagram 变成 Muse 个人 AI 代理的获客入口，让广告业务搭上 AI 助手的新流量。",
+  "en_oneliner": "Meta is trying to turn Instagram into a user-acquisition channel for its Muse personal AI agent, letting its ads business ride on the AI assistant's new traffic.",
+  "en_title": "Meta Uses Instagram to Let Its Muse Personal AI Agent Drive Its Advertising Business"
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-chatgpt-agent": {
+  "zh_title": "Muse 对比 ChatGPT Agent：哪种智能体模式该替你干活？",
+  "zh_oneliner": "文章横向对比 Muse 与 ChatGPT Agent 两种智能体模式，帮读者判断哪一种更适合交给它处理自己的工作。",
+  "en_oneliner": "The article compares the Muse and ChatGPT Agent agent modes side by side, helping readers judge which one is better suited to handling their work."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-manus": {
+  "zh_title": "Muse 对比 Manus：哪款 AI 智能体更适合你的工作？",
+  "zh_oneliner": "文章对比 Muse 与 Manus 两款 AI 智能体，从适用场景出发帮读者选出更贴合自己工作方式的那一款。",
+  "en_oneliner": "The article compares the Muse and Manus AI agents, using their use cases to help readers pick the one that fits their own way of working."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-hark": {
+  "zh_title": "Muse 对比 Hark：Meta 的智能体，还是新晋主动型挑战者？",
+  "zh_oneliner": "文章把 Meta 的 Muse 与新晋挑战者 Hark 放在一起比较，看主动出击的新玩家能否撼动老牌智能体。",
+  "en_oneliner": "The article puts Meta's Muse next to newcomer challenger Hark to see whether the proactive new player can shake up the established agent."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-openai-dots": {
+  "zh_title": "Muse 对比 OpenAI Dots：两个常驻智能体，两扇不同的门",
+  "zh_oneliner": "文章对比 Muse 与 OpenAI Dots 这两个常驻型智能体，指出两者虽然都随时在线，入口与定位却截然不同。",
+  "en_oneliner": "The article compares Muse and OpenAI Dots, two always-on agents, noting that although both are online around the clock, their entry points and positioning are quite different."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-grok": {
+  "zh_title": "Muse 对比 Grok：Meta 的跑腿助手对阵 xAI 的实时快手",
+  "zh_oneliner": "文章拿 Meta 的 Muse 与 xAI 的 Grok 对比，一个像随叫随到的跑腿助手，一个以实时信息见长。",
+  "en_oneliner": "The article pits Meta's Muse against xAI's Grok: one works like an on-call errand runner, the other stands out for real-time information."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-hermes-agent": {
+  "zh_title": "Muse 对比 Hermes Agent：现成的智能体，还是自己搭建的智能体？",
+  "zh_oneliner": "文章对比 Muse 与 Hermes Agent，一个开箱即用的智能体，一个需要自己动手搭建的智能体，帮读者看清两条路线的取舍。",
+  "en_oneliner": "The article compares Muse with Hermes Agent — one ready-made agent, one you build yourself — to lay out the trade-offs between the two approaches."
+ },
+ "https://zenn.dev/ocha50107/articles/0eda912fe76fe6": {
+  "zh_title": "“连接 9,000 多个应用”是真的吗？这个数字其实是 Zapier 的全部目录",
+  "zh_oneliner": "文章质疑“连接 9,000 多个应用”的说法，指出这个数字其实是 Zapier 的整个应用目录，并非 Muse 真正打通的数量。",
+  "en_oneliner": "The article questions the claim of connecting to over 9,000 apps, pointing out that the figure is actually Zapier's entire app catalog, not the number Muse truly integrates with.",
+  "en_title": "Is 'Connects to Over 9,000 Apps' Really True? The Number Was Zapier's Entire Catalog"
  }
 }
