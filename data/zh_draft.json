@@ -11871,5 +11871,25 @@
   "zh_title": "Meta 推出 299 美元 Muse Charm 设备，挑战智能手机使用习惯",
   "zh_oneliner": "Crypto Briefing 报道，Meta 推出售价 299 美元的 Muse Charm 设备，意在改变人们对智能手机的依赖。",
   "en_oneliner": "Crypto Briefing reports that Meta has launched the $299 Muse Charm gadget, aiming to change people's reliance on smartphones."
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEg4NkdxSmpRWHdRTl90dWE3Tm9nQ3VGYUpGNmhzT29WNFVIWUtBZnFHWDBZby1Ydl9ZVWRscUlJWjliNE1GNVcxTDBzZHQ0eHpoRjY1WHFVVS0tbmg4X2dRVmhkYkpWdTRiSlJ5WVNaSWFKNGFBT0xwXzFUQjdLSWNRNFVBZ19XTEhiSkFfMDlJbHhxNGNGZTJfUGlXV1k?oc=5": {
+  "zh_title": "Meta 开售 299 美元 Muse Charm AI 钥匙扣，附赠一年 Verizon 5G",
+  "zh_oneliner": "Meta 的 Muse Charm AI 钥匙扣以 299 美元开售，购买即附赠一年 Verizon 5G 服务。",
+  "en_oneliner": "Meta's Muse Charm AI keychain is on sale for $299, bundled with a year of Verizon 5G service."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/fab62610fe7782cc115eda63b610ac6005c37475": {
+  "zh_title": "清理：受限聊天升级状态、私有构建日志与吞吐量",
+  "zh_oneliner": "这次提交清理了受限聊天升级状态、私有构建日志与吞吐量相关的代码。",
+  "en_oneliner": "This commit cleans up code related to bounded chat upgrade status, private build logs, and throughput."
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmRyQVAwc1NvV1N6NXVHVFNiQXNfTTdFYmlVcHVUaFNGejhBRnEwSG9zXzdBcmtOT25oNE5ZWmRKY0VlOU15aUJMUERzVzZ4ekZuZXFWNlJMQ3NBamtfbFBOYnJpdDB6NXRyenZ1YU5EY1dOU2dsUFhCWDQ0aFIyTWJSa1BTR2J4?oc=5": {
+  "zh_title": "Meta 为 Muse Charm 定价 299 美元，加速推进美国 AI 硬件布局",
+  "zh_oneliner": "Meta 给 Muse Charm 定价 299 美元，并借此扩大在美国的 AI 硬件布局。",
+  "en_oneliner": "Meta has priced the Muse Charm at $299 as it expands its AI hardware push in the U.S."
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT1JRN2pqU2p6TGJDQWJ0alVkOU1saHM1U192amxyY0NxN3l4NlFyTXptYnJjLWxEV3ZaQUh6QVVDV1Nlems3VFFtZ2FHbS1hX1l1VnlxTzY3Tkh4UUNWVVhUV3lwczF2bXhjTUN2OUgtZ2lYQy0tSHR1bHZwcjhkTFVjTXNZd1hRSndvX3lkcTEyYTVqZC1rd1VpR29ZN3ljeXllVEJ6YlJBQ3FtRzlqMmNLXy1Rdkk1VFNHdA?oc=5": {
+  "zh_title": "Meta 宣布 Charm AI 设备可通过 Muse 应用下单，售价 299 美元",
+  "zh_oneliner": "Meta 宣布 Charm AI 设备即日起可通过 Muse 应用订购，售价 299 美元。",
+  "en_oneliner": "Meta announced the Charm AI device is available to order through the Muse app for $299."
  }
 }
