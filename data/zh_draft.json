@@ -11773,5 +11773,11 @@
   "zh_title": "Muse AI 能整理我的 Instagram 收藏帖子吗？",
   "zh_oneliner": "实测用 Muse AI 整理 Instagram 收藏帖子，看看它能不能把收藏变成有用的清单。",
   "en_oneliner": "Tests whether Muse AI can organize Instagram saved posts into a useful list."
+ },
+ "https://qiita.com/naritomo08/items/ce93ecbf8799309b465d": {
+  "zh_title": "用 Muse 整合本地生成式 AI 集群，打造图像、音频、视频处理流水线与专用 GUI 的实践分享",
+  "zh_oneliner": "作者分享了如何用 Muse 把本地多个生成式 AI 模型串联起来，搭建起覆盖图像、音频与视频的处理流水线，并为其配上专用的图形界面。",
+  "en_oneliner": "The author shares how Muse was used to connect multiple local generative AI models into an image, audio, and video processing pipeline, complete with a dedicated graphical interface.",
+  "en_title": "Using Muse to Integrate Local Generative AI Models into an Image, Audio, and Video Pipeline with a Dedicated GUI"
  }
 }
