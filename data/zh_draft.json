@@ -11779,5 +11779,10 @@
   "zh_oneliner": "作者分享了如何用 Muse 把本地多个生成式 AI 模型串联起来，搭建起覆盖图像、音频与视频的处理流水线，并为其配上专用的图形界面。",
   "en_oneliner": "The author shares how Muse was used to connect multiple local generative AI models into an image, audio, and video processing pipeline, complete with a dedicated graphical interface.",
   "en_title": "Using Muse to Integrate Local Generative AI Models into an Image, Audio, and Video Pipeline with a Dedicated GUI"
+ },
+ "https://www.allthingsmuse.com/articles/muse-5-2-million-daily-active-users": {
+  "zh_title": "Muse 日活跃用户达 520 万，Evercore ISI 称",
+  "zh_oneliner": "Evercore ISI 的数据显示，Muse 的日活跃用户已达 520 万，反映出这款 AI 编程助手的用户规模仍在快速增长。",
+  "en_oneliner": "Evercore ISI data shows Muse has reached 5.2 million daily active users, reflecting the AI coding assistant's still rapidly growing user base."
  }
 }
