@@ -11716,5 +11716,10 @@
   "zh_title": "一个人、一个 AI 智能体、一整套生产技术栈",
   "zh_oneliner": "展示一个人如何借助一个 AI 智能体搭建起完整的应用生产技术栈。",
   "en_oneliner": "A look at how one person builds a complete production stack for an app with a single AI agent."
+ },
+ "https://hellopartner.com/this-is-why-we-werent-in-the-room": {
+  "zh_title": "这就是我们不在场的原因",
+  "zh_oneliner": "作者回顾了一次缺席关键场合的经历，并解释了背后的原因。",
+  "en_oneliner": "The author looks back on missing a key occasion and explains what lay behind the absence."
  }
 }
