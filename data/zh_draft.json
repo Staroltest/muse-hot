@@ -12777,5 +12777,16 @@
   "zh_title": "来自你真实一年的自评范例：写你述职报告的 Claude Skill，和写明年的目标追踪器",
   "zh_oneliner": "介绍一个能根据你一整年的真实工作写出自评的 Claude Skill，以及配套的来年目标追踪器。",
   "en_oneliner": "Introduces a Claude Skill that writes your self-evaluation from a full year of real work, plus a companion tracker for next year's goals."
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjB2SVhjUmE3NHdUSzB2QTVaWnhlcFRsRC1NVTdkVE5BSlVNOERacGFNMV9PV3RvZlJTSFJncThxVWZVbmJYRVBleW53bjR0TTNoUzZNTzlKRzh4UEtleUVTem1rWFYza1ZPV0NzR3p0MDF5UXVzUmozRVJwdkFxcTZIRVRUVGwxYm1VMHVkZUFGckJDc1JVRTFkTTVZU2V5VUdEOXlKYU5leEpSd3BIWkdJbHp4dmc?oc=5": {
+  "zh_title": "Dots 挑战 Meta 的 Muse，AI 智能体搅动在线购物",
+  "zh_oneliner": "澳大利亚购物智能体 Dots 正面迎战 Meta 的 Muse，AI 智能体正在改写人们在线购物的方式。",
+  "en_oneliner": "Australian shopping agent Dots takes on Meta's Muse head-to-head, as AI agents reshape how people shop online."
+ },
+ "https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759": {
+  "zh_title": "如何设计交给 AI 智能体的长时间任务的完成检测",
+  "zh_oneliner": "这篇实战笔记分享了把长时间任务交给常驻 AI 智能体后，如何可靠地感知任务完成并衔接后续处理的设计思路。",
+  "en_oneliner": "A hands-on note on how to reliably detect when a long-running job handed to a resident AI agent has finished, and how to hook up what comes next.",
+  "en_title": "How to Design Completion Detection for Long Jobs Delegated to AI Agents"
  }
 }
