@@ -12717,5 +12717,27 @@
   "zh_title": "OpenAI 加码与 Meta Muse 的竞争，向更多用户开放 Dots 智能体助手",
   "zh_oneliner": "OpenAI 把 Dots 智能体助手开放给更多用户，以此加码与 Meta Muse 的竞争。",
   "en_oneliner": "OpenAI is opening its Dots agentic assistant to more users as it steps up competition with Meta Muse."
+ },
+ "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html": {
+  "zh_title": "Meta 的 Muse Charm 定价 299 美元，公司试探消费者是否想要 AI 硬件",
+  "zh_oneliner": "Meta 为 AI 硬件设备 Muse Charm 定价 299 美元，试水消费者对这类产品的接受度。",
+  "en_oneliner": "Meta has priced its Muse Charm AI hardware device at $299, testing whether consumers want this kind of product."
+ },
+ "https://zenn.dev/mugen_web/articles/muse-chatgpt-image-imitation": {
+  "zh_title": "用 Muse 复现 ChatGPT 图片的验证：附上完成图要求“做成一样”，却被指出“只是模仿”",
+  "zh_oneliner": "作者尝试用 Muse 复现 ChatGPT 生成的图片，附上成品图要求照做，却被指出结果只是模仿。",
+  "en_oneliner": "The author tried recreating a ChatGPT-generated image with Muse, attaching the finished image and asking for an identical copy, only to be told the result was mere imitation.",
+  "en_title": "Recreating a ChatGPT Image with Muse: Attaching the Finished Image and Asking for \"the Same\" Was Called \"Mere Imitation\""
+ },
+ "https://zenn.dev/benlaier/articles/8e443317ea24fb": {
+  "zh_title": "给 ChatGPT、Claude Code 和 Muse 各配一台专属云电脑（合上电脑也能继续运行）",
+  "zh_oneliner": "作者为三款 AI 编程助手各配了一台专属云电脑，即使合上本地电脑也能持续工作。",
+  "en_oneliner": "The author gave each of the three AI coding assistants its own dedicated cloud PC, so they keep working even after the local computer is closed.",
+  "en_title": "Giving ChatGPT, Claude Code, and Muse Each a Dedicated Cloud PC (Keeps Running Even With the Laptop Closed)"
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjFieGxZT1Q3UmEtRzBBaUQzRHR2SFNyeXR0aU96bVFHN0V6R09tbEdMeFN5bkpfLWxtcFNlYXdOVTEzRjRzVGdzbHpObWJyMHB4T0E2RFBydDhQX212V2gyalU3bk9yT2REd0IzbEtUYXJDUEs0TEVxMUd6dEpTclVnRHlJZDg?oc=5": {
+  "zh_title": "Meta Muse Charm：一款 299 美元、带 5G 的 AI 小设备，但还替代不了手机",
+  "zh_oneliner": "Meta 的 Muse Charm 是一款售价 299 美元、支持 5G 的 AI 设备，但目前还无法取代手机。",
+  "en_oneliner": "Meta's Muse Charm is a $299 AI gadget with 5G, but it still cannot replace your phone."
  }
 }
