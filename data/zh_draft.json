@@ -12376,5 +12376,10 @@
   "zh_title": "Meta 发布 Muse Charm，一款支持独立 5G 的口袋 AI 伴侣",
   "zh_oneliner": "Meta 推出口袋大小的 AI 伴侣设备 Muse Charm，内置独立 5G 连接，可随时随地使用 AI 助手。",
   "en_oneliner": "Meta has launched Muse Charm, a pocket-sized AI companion with standalone 5G connectivity for using the AI assistant anywhere."
+ },
+ "https://shipwithmuse.live/builds/muse-studio-v": {
+  "zh_title": "Muse Studio V",
+  "zh_oneliner": "与 Muse 本身协作开发的独立开源桌面 IDE，集成编辑器、终端与数据库，配有自主智能体工作区、人工审核中心和时光机快照功能。",
+  "en_oneliner": "An independent open-source desktop IDE built in collaboration with Muse itself, combining an editor, terminal and database with an autonomous-agent workspace, a human review center and Time Machine snapshots."
  }
 }
