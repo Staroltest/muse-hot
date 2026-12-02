@@ -12671,5 +12671,10 @@
   "zh_title": "esp32：虚拟机失败时提示“无法连接 Muse”而非“就绪”",
   "zh_oneliner": "当虚拟机连接失败时，眼镜端改报“无法连接 Muse”，不再显示“就绪”。",
   "en_oneliner": "When the virtual machine connection fails, the glasses now report \"Can't reach Muse\" instead of showing \"Ready\"."
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEZtdTNVMkp0T0ExLVZLY3lNLXZCVDFJRWk0NTZkVVpZX0ZlbzdaT1hab01XNDdBd2Q1MUJHaVNuU1QwTWo0OTZlM05WZEFoRTlYYU94eGJqSVNuWXVPMzFtRjFmNlM2U1ItTlJHRWRkODIxXzZLVnN2MmZjYk1qQTAzSnpaa011a0JEQWRFaTR6YnZCdlp6bHhxMGNxLXhuWi1fQVQ2b1ZLQQ?oc=5": {
+  "zh_title": "Meta 推出 Muse Charm，AI 瞄准智能手机",
+  "zh_oneliner": "Meta 正式推出 Muse Charm，把 AI 助手带进手机形态，向智能手机发起挑战。",
+  "en_oneliner": "Meta officially launches Muse Charm, bringing its AI assistant into a phone form factor and taking aim at the smartphone."
  }
 }
