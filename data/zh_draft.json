@@ -12766,5 +12766,16 @@
   "zh_title": "Waymo 登顶 The Verge 2026 年度科技精选，无人驾驶出租车走向国际；MacBook Neo 与 Meta Muse 并列第二",
   "zh_oneliner": "The Verge 评出 2026 年度科技产品，Waymo 凭借走向国际的无人驾驶出租车拿下头名，Meta Muse 与 MacBook Neo 并列第二，AI 助手跻身年度最受关注的技术产品之列。",
   "en_oneliner": "The Verge's 2026 tech picks put Waymo's international robotaxis on top, with Meta Muse tied for second alongside the MacBook Neo — AI assistants now rank among the year's most notable tech products."
+ },
+ "https://qiita.com/Hiekichi/items/70e6502db4d08799b8ab": {
+  "zh_title": "只用 Muse 做游戏的故事",
+  "zh_oneliner": "一位开发者分享只用 Muse 从零做出一款游戏的完整经历。",
+  "en_oneliner": "A developer shares the full experience of building a game from scratch using only Muse.",
+  "en_title": "Making a Game Using Only Muse"
+ },
+ "https://sidsaladi.substack.com/p/self-evaluation-examples-from-your": {
+  "zh_title": "来自你真实一年的自评范例：写你述职报告的 Claude Skill，和写明年的目标追踪器",
+  "zh_oneliner": "介绍一个能根据你一整年的真实工作写出自评的 Claude Skill，以及配套的来年目标追踪器。",
+  "en_oneliner": "Introduces a Claude Skill that writes your self-evaluation from a full year of real work, plus a companion tracker for next year's goals."
  }
 }
