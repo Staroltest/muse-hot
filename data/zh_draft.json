@@ -12457,5 +12457,16 @@
   "zh_title": "Meta 推出 Muse Charm 设备，支持语音控制与任务管理",
   "zh_oneliner": "新款 Muse Charm 设备主打语音操控和任务管理，让 AI 助手随时跟在身边帮忙安排事务。",
   "en_oneliner": "The new Muse Charm device focuses on voice controls and task management, keeping the AI assistant close at hand to help organize things."
+ },
+ "https://qiita.com/hisashi-ito/items/d49c5acdfed38ed7c6fa": {
+  "zh_title": "AI 智能体原生的新型实验形式「JARVIS 形式」：AI 负责实验运营，人把握探索方向",
+  "zh_oneliner": "作者提出一种以 AI 智能体为原生的实验新形式「JARVIS 形式」，由 AI 承担实验的日常运营，人则专注于判断探索的方向。",
+  "en_title": "A New Agent-Native Experiment Format, the 'JARVIS Format': AI Handles Experiment Operations While People Judge the Direction of Exploration",
+  "en_oneliner": "The author proposes a new agent-native experiment format called the 'JARVIS format,' in which AI handles the day-to-day running of experiments while people focus on deciding the direction of exploration."
+ },
+ "https://medium.com/@tsh.media/meta-muse-ai-how-the-new-ai-agent-could-change-digital-marketing-69b8f0f51c43?source=rss------meta_muse-5": {
+  "zh_title": "Meta Muse AI：这款新 AI 智能体可能如何改变数字营销",
+  "zh_oneliner": "文章探讨 Meta 新推出的 AI 智能体 Muse 可能给数字营销带来的变化。",
+  "en_oneliner": "The article explores how Meta's newly launched AI agent, Muse, could change digital marketing."
  }
 }
