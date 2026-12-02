@@ -152,7 +152,11 @@
   "招待コード",
   "not mentioned",
   "off ends",
-  "100% free"
+  "100% free",
+  "sale:",
+  "% off",
+  "billion free",
+  "referral code"
  ],
  "scoring": {
   "base": 50,

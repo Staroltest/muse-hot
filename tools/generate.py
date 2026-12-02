@@ -2889,8 +2889,12 @@ def _same_topic(a, b):
 def _reject_hit(kw, text):
     """排除词命中：词边界匹配（可带复数 s），如 museum 拦住 "Meta Museum"，
     amusement 拦住 "Amusement Park"，rock band 拦住乐队 Muse；
-    但不拦 MuseAgent / musegadget / Museverse 等合法复合词。"""
-    pat = r"(?<![a-z0-9])" + re.escape(kw.lower()) + r"s?(?![a-z0-9])"
+    但不拦 MuseAgent / musegadget / Museverse 等合法复合词。
+    2026-12-02 把关：以非字母数字开头的排除词（如 "% off"）跳过左侧词边界，
+    否则 "25% off" 里 % 前是数字、左侧断言恒失败，折扣词永远拦不住。"""
+    kw = kw.lower()
+    head = r"(?<![a-z0-9])" if kw[:1].isalnum() else ""
+    pat = head + re.escape(kw) + r"s?(?![a-z0-9])"
     return re.search(pat, (text or "").lower()) is not None
 
 
