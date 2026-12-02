@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02",
+ "generated_at": "2026-12-03",
  "site": "https://muse-hot.pages.dev",
  "summary": {
   "total": 11,
@@ -18,7 +18,7 @@
    "key": "sitemap",
    "label": "sitemap.xml 条数与漏页",
    "status": "pass",
-   "detail": "共 4682 条 URL，磁盘 4681 个 HTML 页全部在列"
+   "detail": "共 4686 条 URL，磁盘 4685 个 HTML 页全部在列"
   },
   {
    "key": "llms",
