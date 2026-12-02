@@ -24,9 +24,9 @@
   "en_title": "Meta's Muse Launches Phone-Calling Feature, Reaching US Businesses"
  },
  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa294eXlDYlFXQ0IyYWtlNTJGXzcxRldvb2ZpMDVySDlHRzJsblkyU2FfUlFISFFzQnBfTVdaTHNuNEJoZV9VR0paanZjd1lUVVVnbUU2UU1OVjRSZ0tBQmZla0l0S1ZsMVl6dWY1Q0JyR0dndFBGRDhra0VIQmhJTA?oc=5": {
-  "zh_title": "我实测了 Meta Muse 和 ChatGPT Dots，最后留下了这一个",
-  "zh_oneliner": "作者同时试用了 Muse 和 ChatGPT Dots，对比之后做出了自己的选择。",
-  "en_oneliner": "The author tried Muse and ChatGPT Dots side by side and made their own choice after comparing them."
+  "zh_title": "OpenAI 加码与 Meta Muse 的竞争，向更多用户开放 Dots 智能体助手",
+  "zh_oneliner": "OpenAI 把 Dots 智能体助手开放给更多用户，以此加码与 Meta Muse 的竞争。",
+  "en_oneliner": "OpenAI is opening its Dots agentic assistant to more users as it steps up competition with Meta Muse."
  },
  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTy1PVVhrbE1IdG4tWmFjVHVVYkNHc3d6dnNxclNOVEkyRjZ1MUdyaHY5NWtlczgwWDFObVR1RmVpT0dmdUxZRmJCaFJJMXNxYWFST0JUbklsZm40NW5qRHlLTE1sR2FqR3VYUVdlNDFWN2J0bmhGZTdGVEo0RGFsLXgwOWswU0RJQmVlNlkzUQ?oc=5": {
   "zh_title": "一家安全公司看到的 AI 智能体请求，大多来自 Meta 的 Muse",
@@ -12707,5 +12707,15 @@
   "zh_title": "日历上一个约会，脑子里还有十几件事：@svenja.ostwald 用 Muse 来帮忙",
   "zh_oneliner": "这条短视频展示了一位用户如何用 Muse 协调日程约会与手头的十几件琐事。",
   "en_oneliner": "This short video shows a user relying on Muse to juggle a calendar appointment and a dozen other things on her mind."
+ },
+ "https://news.ycombinator.com/item?id=50733599": {
+  "zh_title": "Ask HN：如何让我的 GrokBot 与妻子的 Muse（Instict 等）聊天？",
+  "zh_oneliner": "一位网友请教如何让自己的 GrokBot 与妻子使用的 Muse 等 AI 助手互联对话。",
+  "en_oneliner": "A Hacker News user asks how to get their GrokBot talking with the Muse assistants their wife uses."
+ },
+ "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbjAxTUtEbXpTWmdKOTFZQ3p1QzRKc3Y4UGYtc2JKM2FmM3FnUG8xeUdrekJYX05DTEo4aE5Nb3NLREpmLTVPOEdmOTJHVlpTaGZXTTNfc3pPazRDRkh2WHREcExoUl9KRWU4aEFiaUVVd0c2T2hFZ2g1eVIxSU5Rc2I4WUUtcWl3YkhCRGNWdjVQdThWSl96V2pDcG5yNGcta25KUHdyaHdrUlJzWC1KRXNRVFdmMVJmS3ZoZ0ZIb2l2RUR2VzJR?oc=5": {
+  "zh_title": "OpenAI 加码与 Meta Muse 的竞争，向更多用户开放 Dots 智能体助手",
+  "zh_oneliner": "OpenAI 把 Dots 智能体助手开放给更多用户，以此加码与 Meta Muse 的竞争。",
+  "en_oneliner": "OpenAI is opening its Dots agentic assistant to more users as it steps up competition with Meta Muse."
  }
 }
