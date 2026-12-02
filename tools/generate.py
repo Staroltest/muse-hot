@@ -2540,9 +2540,9 @@ def group_similar(items):
     2026-11-25 把关：去掉“同一来源”限制——同一篇文章经不同订阅源
     （不同 Google 新闻查询、Google 新闻 vs 原站）入库时标题相同，
     之前因 source_id 不同各占时间线一格；跨来源合并后仍保留
-    “另有 N 篇报道”展开链接。时间线归组仍只认标题本身，不用
-    _same_topic（后者会把不同角度的同主题文章也并掉，时间线要的是
-    完整不是精选）。返回 [{main, extra:[...]}]，顺序不变。"""
+    “另有 N 篇报道”展开链接。2026-12-02 起时间线在数据层已先经
+    dedup_publish 按事件去重，本函数只作渲染层最后一道：同一天内
+    标题完全相同的残留对仍折叠展示。返回 [{main, extra:[...]}]，顺序不变。"""
     groups = []
     for it in items:
         pub = it["_pub"].astimezone(CST).date()
@@ -2799,7 +2799,8 @@ def _same_topic(a, b):
         路透/信号/泄露），3 天窗口防不同事件误并。
         注意：去重只影响精选/热点/日报取前 N，时间线不受影响，
         被并掉的条目仍在时间线与详情页里。
-    只用于精选/热点/日报的取前 N 去重，时间线不受影响。"""
+    2026-12-02 起：时间线/按天分块/全部动态页/主题页/RSS 也在推送前
+    用同一规则去重（见 dedup_publish），时间线不再是“完整不精选”。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -2906,6 +2907,17 @@ def dedup_topics(items):
             continue
         kept.append(it)
     return kept
+
+
+def dedup_publish(items):
+    """推送前去重（2026-12-02 新增）：同一事件只留分数最高的一条代表，
+    其余变体不进已发布的动态列表（时间线/按天分块/全部动态页/主题页/RSS）。
+    先按分数排好序去重，再按发布时间倒序恢复，供时间线渲染。
+    本地 30 天库 data/store.json 与详情页、sitemap 不受影响，
+    被并掉的条目仍在库里、详情页仍可访问。"""
+    ranked = dedup_topics(sorted(items, key=lambda x: x["score"], reverse=True))
+    ranked.sort(key=lambda x: x["_pub"], reverse=True)
+    return ranked
 
 
 def timeline_slot(it, sel_ids, base=""):
@@ -4395,7 +4407,10 @@ def main():
         age_days = (now - it["_pub"]).total_seconds() / 86400.0
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
     hot = cap_families(dedup_topics(sorted(last_7d, key=lambda x: x["hot_score"], reverse=True)))[:sc["hot_top"]]
-    timeline = sorted(last_7d, key=lambda x: x["_pub"], reverse=True)[:sc["timeline_max"]]
+    # 2026-12-02：全部动态推送前去重——时间线也按同事件去重（此前只去精选/热点），
+    # 同一事件只留分数最高的一条，变体不再各占时间线一格。
+    timeline_raw = len(last_7d)
+    timeline = dedup_publish(last_7d)[:sc["timeline_max"]]
 
     # 趋势：对照上一轮已发布的榜单名次与热度（读旧 data/hot.json，写新文件之前）
     prev_ranks = {}
@@ -4473,9 +4488,18 @@ def main():
     for it in live:
         d = it["_pub"].astimezone(CST).date().isoformat()
         by_day.setdefault(d, []).append(it)
+    # 2026-12-02：按天分块推送前去重——每天内同一事件只留分数最高的一条；
+    # 去重后的各天合起来也是全部动态页（all.html）的池子，跨天同一事件每天仍各留一条。
+    by_day_pub = {}
+    raw_day_total = 0
+    for d, items in by_day.items():
+        raw_day_total += len(items)
+        by_day_pub[d] = dedup_publish(items)
+    all_pub = sorted((it for items in by_day_pub.values() for it in items),
+                     key=lambda x: x["_pub"], reverse=True)
     day_index = []
-    for d in sorted(by_day, reverse=True):
-        items = sorted(by_day[d], key=lambda x: x["_pub"], reverse=True)
+    for d in sorted(by_day_pub, reverse=True):
+        items = by_day_pub[d]
         save_json(os.path.join(days_dir, d + ".json"),
                   {"date": d, "items": [chunk_item(it) for it in items]},
                   compact=True)
@@ -4506,7 +4530,7 @@ def main():
     # 全部动态页（对标 AIHOT /all）：30 天全量按时间倒序
     with open(os.path.join(root, "all.html"), "w", encoding="utf-8") as f:
         f.write(render_all(site, cats, cfg, src_by_id, selected, hot,
-                           sorted(live, key=lambda x: x["_pub"], reverse=True),
+                           all_pub,
                            gen_cst))
     with open(os.path.join(root, "hot.html"), "w", encoding="utf-8") as f:
         f.write(render_hot(site, hot, gen_cst, hot_data["counts"], cfg))
@@ -4544,7 +4568,7 @@ def main():
                              gen_cst, hot_data["counts"]))
     with open(os.path.join(en_root, "all.html"), "w", encoding="utf-8") as f:
         f.write(render_all(site, cats, cfg, src_by_id, selected, hot,
-                           sorted(live, key=lambda x: x["_pub"], reverse=True),
+                           all_pub,
                            gen_cst))
     with open(os.path.join(en_root, "hot.html"), "w", encoding="utf-8") as f:
         f.write(render_hot(site, hot, gen_cst, hot_data["counts"], cfg))
@@ -4572,7 +4596,7 @@ def main():
     en_topics_dir = os.path.join(en_root, "topics")
     os.makedirs(en_topics_dir, exist_ok=True)
     for label in sorted(tag_items, key=lambda l: -len(tag_items[l])):
-        items = sorted(tag_items[label], key=lambda x: x["_pub"], reverse=True)[:50]
+        items = dedup_publish(tag_items[label])[:50]
         slug = TAG_SLUGS.get(label, label)
         tag_counts.append((label, slug, len(tag_items[label])))
         set_lang("zh", 1)
@@ -4589,7 +4613,7 @@ def main():
         f.write(render_topics_index(site, tag_counts))
 
     # RSS / robots / sitemap / favicon（C5；每轮都写）
-    feed_items = sorted(recent_48h, key=lambda x: x["score"], reverse=True)[:20]
+    feed_items = dedup_topics(sorted(recent_48h, key=lambda x: x["score"], reverse=True))[:20]
     with open(os.path.join(root, "feed.xml"), "w", encoding="utf-8") as f:
         f.write(build_feed_xml(site, [pub_item(it) for it in feed_items]))
     # robots.txt（SEO/GEO：明确放行 AI 爬虫，禁高频低价值抓取；llms.txt 见下方）
@@ -4683,6 +4707,8 @@ def main():
     print(f"history: {len(history)} items; 7d: {len(last_7d)}; "
           f"selected: {len(selected)}; hot: {len(hot)}; timeline: {len(timeline)}; "
           f"topics: {len(tag_counts)}")
+    print(f"dedup: timeline {timeline_raw}->{len(timeline)}; "
+          f"days {raw_day_total}->{len(all_pub)}")
 
     if args.daily:
         def build_period(kind, pool, window_label):
