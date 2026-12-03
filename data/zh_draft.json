@@ -12861,5 +12861,21 @@
   "zh_title": "Linux：从通话准入中去掉 mcu-wearable 设备类别（#587）",
   "zh_oneliner": "muse-gadget-sdk 的一处提交调整了 Linux 通话准入逻辑，不再把 mcu-wearable 设备类别纳入其中。",
   "en_oneliner": "A commit to muse-gadget-sdk tweaks the Linux call-admission logic, no longer including the mcu-wearable device class."
+ },
+ "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRk5QMGphVkp2QnotbUppQzBCOTMtenVQU2J2cFFIT053bTYzTHd1QzdKVk41cEJSMURkaXhoZy1xRG1sZW8yd1FGT2ZnMFZlYW1hLVNOMDA5aDllbGdlS0p2dFNWRkNYcXFUWkhNSHVyd0c0eWJWTHp2dUt5SHJLeGpMV2VhWmZaa0JnQ3FVTkpLMERCOEx0dEdhMW02Y182SThIZFBTQmV2NjgwQ0taZnpBN0tjd21vU3pfT1F6TTlvakVac0JuTElvOUZQZVNI0gHXAUFVX3lxTE5NcUdaVms0N2VVM21HUDRuLUZGamVFcjZTZ0VEVVpUbktUNjBybzMwLVdONzlWRk15d3I5SjQ5TUx5SnNfNDRpZFJidHFtTk5qbU5wdGhPY0Uwem1LMWEtajhuWk1VVnU1d2tIazk4U0RSMnVac0tPd041TXdNbTdqQ2YwZXJnNGphWVduc3A1TTNMTXkyNHZhLWFuRUhLUUdFbklRWk9ZajZrb1Fyclg1NV9VZnhESnBNcU5RREswZnBWQi1JR0poMVR4cU5SQlZfSWNwclYw?oc=5": {
+  "zh_title": "Meta 以 299 美元 Muse Charm 吊坠试探消费者对 AI 饰品的接受度",
+  "zh_oneliner": "Meta 推出 299 美元的 Muse Charm 独立 AI 吊坠，试探消费者是否愿意为随身 AI 硬件买单。",
+  "en_oneliner": "Meta launched the $299 Muse Charm standalone AI pendant, testing whether consumers will pay for a wearable AI device."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05c3MwYkRsWjhzYmxXLW1TcG1sOVRzeDNYX1M0RVpTdld5c0RtQl9Cd3k4Qy16cUlxWFdFbXhOQThrNlRwUmFTMi0yMU53Y2Q5aVBrYmY3LXJMY3I3OEpVaA?oc=5": {
+  "zh_title": "Meta 推出 299 美元 Muse Charm：面向个人 AI 助手的独立 5G 吊坠",
+  "zh_oneliner": "Muse Charm 是一款支持 5G 的独立吊坠，让个人 AI 助手脱离手机、随身可用。",
+  "en_oneliner": "Muse Charm is a standalone 5G pendant that lets the personal AI assistant work on the go, without a phone."
+ },
+ "https://zenn.dev/ocha50107/articles/ee61a1cb4069f9": {
+  "zh_title": "「5,000台已发放、已开始发货」是真的吗？5,000台其实是「生产」数量",
+  "zh_oneliner": "作者核查了流传的「5,000台 Muse Home Link 已发放并开始发货」说法，结论是 5,000 台只是生产数量，并非已发放。",
+  "en_oneliner": "The author fact-checked the claim that 5,000 Muse Home Link units had been distributed and shipped, concluding that 5,000 was only the number manufactured, not distributed.",
+  "en_title": "Is It True That '5,000 Units Were Distributed and Shipping Began'? 5,000 Was the Number 'Manufactured'"
  }
 }
