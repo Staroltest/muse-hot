@@ -12856,5 +12856,10 @@
   "zh_title": "Meta Muse Charm 开放预订，售价 299 美元，附赠 12 个月 Verizon 5G，第二年价格未公布",
   "zh_oneliner": "Muse Charm 正式接受预订，299 美元包含一年 Verizon 5G 服务，但第二年起的资费尚未公布。",
   "en_oneliner": "Muse Charm is now available to order at $299 with 12 months of Verizon 5G included, though pricing from year two onward has not been announced."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/009d6a2f7b09d09735b7cf2c6deebfc3546d151d": {
+  "zh_title": "Linux：从通话准入中去掉 mcu-wearable 设备类别（#587）",
+  "zh_oneliner": "muse-gadget-sdk 的一处提交调整了 Linux 通话准入逻辑，不再把 mcu-wearable 设备类别纳入其中。",
+  "en_oneliner": "A commit to muse-gadget-sdk tweaks the Linux call-admission logic, no longer including the mcu-wearable device class."
  }
 }
