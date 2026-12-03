@@ -13171,5 +13171,31 @@
   "zh_title": "Meta Muse 证明马克·扎克伯格从未真正放弃元宇宙",
   "zh_oneliner": "从 Muse 的生动虚拟形象到 Meta 即将推出的百克级 VR 眼镜，种种迹象表明扎克伯格从未放弃元宇宙，只是换了一种方式把它卖回来。",
   "en_oneliner": "From Muse's expressive avatars to Meta's coming 100-gram VR glasses, the signs point one way: Zuckerberg never abandoned the metaverse — Meta is just selling it back in a new form."
+ },
+ "https://github.com/streambinder/limen": {
+  "zh_title": "Show HN：Limen——把 Muse 变成 OpenAI 兼容 API",
+  "zh_oneliner": "开源项目 Limen 让 Muse 以 OpenAI 兼容接口对外提供服务，方便接入现有工具链。",
+  "en_oneliner": "Open-source project Limen exposes Muse through an OpenAI-compatible API, making it easy to plug into existing toolchains."
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLTBONjBTNWtvV0NvajZTSkM3U0lYRDRjcWpYamZBMU1GMlp0Z29QX1ltdXRWaHp1anMzWl9mMV9YU0J1b01ZUE1jVm5rZHNZMTdhQmNiN01tNEZObEZXTmhEWUNnei03U0JqNHdDNFJlbDMzdC1nUThfSHl3cXpDdEtyNldjZ3ZYcGRR?oc=5": {
+  "zh_title": "Destination XL 入驻 Meta Muse，购物者正转向 AI",
+  "zh_oneliner": "男装零售商 Destination XL 加入 Muse，顺应消费者用 AI 助手购物的趋势。",
+  "en_oneliner": "Menswear retailer Destination XL joins Muse as shoppers increasingly turn to AI assistants."
+ },
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0VsTjFlMjl6NDczWUZRLVNmU1Z2TnM1S1pIZmRHdnl0eTNkYWxOTno2Mk1RYlpVYlk0cFZTaXFKbUxYdTcwUXJhSk81Sl90ZXc4WC1vZ2x5S2xzUkFNbFgweUxUd2RGdlpKeE9SanhEakR1MktoN09wX3JvQWNiRjgySnBkeDJXUXdOY2FEbmxyNWpRR1lyY0p3RnB3LUR5?oc=5": {
+  "zh_title": "Zocdoc 把实时预约与免赔额查询接入 Meta Muse",
+  "zh_oneliner": "医疗预约平台 Zocdoc 在 Muse 内提供实时预约和免赔额核查，让问诊安排更顺畅。",
+  "en_oneliner": "Healthcare booking platform Zocdoc brings real-time appointments and deductible checks into Muse for smoother scheduling."
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ydFlKb3puR3g0bmZHNjhUMFNfcTA0MVJPRVNMNDExdnp3Y0Vkc3ZKX1NWZHdJdFpMaUNmVFVlWm8wWjVzVEdOZ0tocDFEb3llZmctRXN1cVBjb3M?oc=5": {
+  "zh_title": "Muse AI 是什么？Meta 个人 AI Agent 功能、价格、应用与开放地区一次看",
+  "zh_oneliner": "一文梳理 Meta 个人 AI 助手 Muse 的功能、定价、应用场景与开放地区。",
+  "en_oneliner": "A rundown of Meta's personal AI assistant Muse — its features, pricing, use cases, and where it is available.",
+  "en_title": "What Is Muse AI? Meta's Personal AI Agent Features, Pricing, Uses, and Availability at a Glance"
+ },
+ "https://dev.to/ahu1734/i-use-metas-muse-as-my-sales-assistant-heres-what-it-actually-does-all-day-303g": {
+  "zh_title": "我把 Meta Muse 当销售助理用——它一整天到底在干什么",
+  "zh_oneliner": "作者记录了用 Muse 担任销售助理一整天的实际工作，看看它到底能帮上多少忙。",
+  "en_oneliner": "The author documents a full day of using Muse as a sales assistant to see how much it actually helps."
  }
 }
