@@ -12888,5 +12888,16 @@
   "zh_oneliner": "据电商晚报报道，Meta 旗下的 Muse 在代理订单中拿下约五成份额，大幅领先 Grok 与 ChatGPT。",
   "en_oneliner": "According to the e-commerce evening report, Meta's Muse took about half of agent orders, well ahead of Grok and ChatGPT.",
   "en_title": "E-commerce Evening News: Meta's Muse Takes Half of Agent Orders, Far Ahead of Grok and ChatGPT"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQmhDVEMtMThVQUpBTFhsRHI4Zm9WVGdIUWN6YmJDOTZ1SkdDMmxwdTk5cGVkUk95Q2dwQks3dVNfWWxTUDBYYmlGTElqS2IxTjR5SlE4QkhheGlMd2s5anM0WjBqTk9XLS1mUWtvRldKRm5DZTJUcHk3YkZLbi1CemxCZnFSVGZaTDg0SHJYREh5c3R6S1RJalU0UzZiZXVBUDN0MUZoNA?oc=5": {
+  "zh_title": "Meta Muse Charm 的 AI 笔记功能在伊利诺伊州和得克萨斯州无法使用",
+  "zh_oneliner": "Meta Muse Charm 的 AI 笔记功能在伊利诺伊州和得克萨斯州无法使用，两州用户暂时用不上这项功能。",
+  "en_oneliner": "Meta Muse Charm's AI Notes feature is unavailable in Illinois and Texas, so users in those two states cannot use it for now."
+ },
+ "https://qiita.com/immuse555/items/2cb6dfba220a9fa148c5": {
+  "zh_title": "从技术角度验证个人 AI 智能体「Muse」：它与「只会回答的 AI」有何不同",
+  "zh_oneliner": "作者从技术角度实测了个人 AI 智能体 Muse，解析它与只会回答问题的 AI 的本质区别。",
+  "en_oneliner": "The author puts the personal AI agent Muse to a technical test, explaining how it fundamentally differs from an AI that only answers questions.",
+  "en_title": "I Technically Verified the Personal AI Agent 'Muse': How Is It Different from an 'Answering AI'?"
  }
 }
