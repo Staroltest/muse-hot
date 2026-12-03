@@ -12788,5 +12788,20 @@
   "zh_oneliner": "这篇实战笔记分享了把长时间任务交给常驻 AI 智能体后，如何可靠地感知任务完成并衔接后续处理的设计思路。",
   "en_oneliner": "A hands-on note on how to reliably detect when a long-running job handed to a resident AI agent has finished, and how to hook up what comes next.",
   "en_title": "How to Design Completion Detection for Long Jobs Delegated to AI Agents"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/6ffb1023a14984fae7a4f1210186f95536dd5491": {
+  "zh_title": "esp32：实时通话准入中缺少设备类别（#580）",
+  "zh_oneliner": "Muse gadget SDK 提交了一处修复：esp32 设备在实时通话准入时缺少设备类别信息。",
+  "en_oneliner": "A Muse gadget SDK commit fixes a missing device class for esp32 in live call admissions."
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcGlLanhSM25NT1ZyVTRydFVHWU5zRVlnVlNhb01XOUdvbFRfQWtiY1VNaUxGQk1kYUQ2VDd2b2ZYQWFMZnRPajk1ZExTTTZ6b0stN2V1Z2hqYm1TOHZKbUMxRllkR3kyNlJxYjNKQjdlejVURXE1NnVwTzRBZEV2OHRPSkY1SFdwWXc?oc=5": {
+  "zh_title": "Meta 的 Muse Charm 是一款售价 299 美元、自带 5G 的口袋 AI 设备",
+  "zh_oneliner": "TechSpot 报道，Meta 的口袋 AI 设备 Muse Charm 售价 299 美元，内置 5G 连接。",
+  "en_oneliner": "TechSpot reports that Meta's pocket AI device Muse Charm costs $299 and comes with built-in 5G connectivity."
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdVVrZGFsZlBYNmVQWUE5SVVSaUdnX19ta2lNZUwwTmNXcUVlaUZUb082U2FWZnAyVEU1NW9YMWRjQU9DOFFUNm10Qks4Y3Zwb0JFai1VYWdUYXM5UmRONnk4djZjaU5ZSWozdFhZaWlaZk1OcFhfcngxZXV5VWMtY3dFXzFSSnpiZWxBMnl4YUZxTUhPaVItZmw5QUtwekk5M0xXY1dXYV9RRDZpZkg0b25LbzZZTFppdmJ4aA?oc=5": {
+  "zh_title": "Meta 的 Muse Charm 售价 300 美元，办公室里的隐私担忧却免费附赠",
+  "zh_oneliner": "Inc.com 指出，Muse Charm 售价 300 美元，但它可能给办公室带来的隐私担忧才是真正的代价。",
+  "en_oneliner": "Inc.com notes that while Muse Charm costs $300, the privacy concerns it could bring to the office are the real cost."
  }
 }
