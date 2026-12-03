@@ -13082,5 +13082,15 @@
   "zh_title": "Muse AI 与你的 Facebook 主页：发帖、规划与回复，全程由你审批",
   "zh_oneliner": "这期视频演示如何用 Muse AI 管理 Facebook 主页的发帖、规划与回复，每一步都由你亲自批准。",
   "en_oneliner": "This video shows how to use Muse AI to manage posting, planning and replies for a Facebook Page, with every step approved by you."
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzJxbDZZY212eS04QU1ZUGdJS0pzQk1WRmQ4bmxVNlZKZ2htWWhEOEtMRXk4MUVwaXk1T0d5MUZLNXRSd3NLakwxVG9haW1LdHFFR0NPRktPb0lEek4yLXdTY2Q2cmRyTlVLSlBxM2xGOVFmVDdNS3RGV09SNlZFY19qXzludTBhUnF3S3V4YWV5dw?oc=5": {
+  "zh_title": "Zocdoc 为 Meta Muse 接入医疗预约与免赔额查询",
+  "zh_oneliner": "Zocdoc 把医疗预约和免赔额核查接进了 Meta Muse，用户可以直接在 Muse 里约诊并确认保险自付部分。",
+  "en_oneliner": "Zocdoc has brought healthcare appointment booking and deductible checks into Meta Muse, so users can book visits and confirm their insurance out-of-pocket costs right inside Muse."
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2tsRzZwU0RBN0RMUnlScnpzcGhxaUlkbHR2ejVvdXVfV3dqdzNvMlFlT2s1M1BJbjBrOFdIR2xmOXBtaDN1N3dfdFczaVdzcFNpYVA2eG0zam9vanhob1lFRjNaLS1JZnh6VERvSkVoZF94U19lRk4ydzNieU1pTEpPWFlMbUMzaFRHWUxuS0FoU0FxaEJXbkFfREcwRGtRRTEzQjlBTFo2WEJi?oc=5": {
+  "zh_title": "Zocdoc 通过 Meta Muse 集成向 AI 智能体开放预约",
+  "zh_oneliner": "Zocdoc 把预约功能开放给 AI 智能体，借助与 Meta Muse 的集成，用户可以让智能体直接帮自己约诊。",
+  "en_oneliner": "Zocdoc has opened appointment booking to AI agents through its Meta Muse integration, letting users have an agent book their visits for them."
  }
 }
