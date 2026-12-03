@@ -12941,5 +12941,27 @@
   "zh_title": "瓶中 Muse",
   "zh_oneliner": "一件名为「瓶中 Muse」的创意作品，探索把 Muse 助手装进瓶子里的玩法。",
   "en_oneliner": "A creative project called \"Muse in a Bottle\" that explores putting the Muse assistant inside a bottle."
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV0Z4VndnSzY1czJ1QjVoZ3NYN2hKVTIwNlczYmx4Ukw2WWpVUF84UDhPSXQ0SVN4YmRzdVc5UGNHUVg2aDdIWVNxdHl4c3VSUlhBM0FiTFNRZ3BkU3BBeklReDI4UzlKbE1oZDNieWMzcVNzbHNzVzUySTRBeXlxZjJfWlh0Nm5X?oc=5": {
+  "zh_title": "Meta Muse 隐私担忧在员工聊天中浮现",
+  "zh_oneliner": "据报道，Meta 员工在内部聊天中表达了对 Muse 隐私问题的担忧。",
+  "en_oneliner": "Meta employees have reportedly raised privacy concerns about Muse in internal chats.",
+  "en_title": "Meta Muse Privacy Concerns Surface in Employee Chats"
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEJJMmJlaWZSWk9ncVFrWkVLc1BMX2VxdHphVWtwT0o3OFB4RmJyZ1RhcGZERW94X0xkRU9LZU9fN0F4eGF3R2lhaXQ0bDNPc2dfQjh4bkRncXFUeXhGU2lBYXlyZ1U2MTdMcWJlSHhwek1nbWFLSHgzN2NsQlNtTGstRUlOR0t1cUhOVW9YX2RTNGVlem9wT3F1clBlRGdweFI2eDhBdENsRTd3R2ZXeHNFSXFWMmc?oc=5": {
+  "zh_title": "AWS 首席执行官称 Meta 的 Muse 运行在数千万个 Graviton 核心上，亚马逊稳坐赢家",
+  "zh_oneliner": "AWS 首席执行官透露，Meta 的 Muse 运行在数千万个 AWS Graviton 核心上，这让亚马逊在 AI 算力竞争中稳占上风。",
+  "en_oneliner": "AWS's CEO revealed that Meta's Muse runs on tens of millions of AWS Graviton cores, leaving Amazon well positioned in the AI compute race."
+ },
+ "https://qiita.com/naritomo08/items/ca21389564033af47c80": {
+  "zh_title": "用 Muse 让静止画动起来：把 ComfyUI + LTX-2.3 图生视频接入已有动画生成流程",
+  "zh_oneliner": "作者分享了用 Muse 搭建动画生成流程的经验，把 ComfyUI 与 LTX-2.3 的图生视频能力接入已有管线，让静止画动起来。",
+  "en_oneliner": "The author shares how they built an animation pipeline with Muse, adding ComfyUI and LTX-2.3 image-to-video generation to their existing workflow to bring still images to life.",
+  "en_title": "Building an Animation Pipeline with Muse: Adding ComfyUI + LTX-2.3 I2V to an Existing Workflow"
+ },
+ "https://www.allthingsmuse.com/articles/muse-for-contractors-and-trades": {
+  "zh_title": "面向承包商与工匠的 Muse 用法：工地日志、估价与变更单草稿、贴合实际的班组排班",
+  "zh_oneliner": "这是一套为承包商和工匠准备的 Muse 用法：用当天现场记录生成工地日志，按自家费率起草估价与变更单，并核对与实际相符的班组排班。",
+  "en_oneliner": "A contractor and trades setup for Muse: daily site logs from same-day field notes, estimate and change-order drafts priced from your own rates, and crew schedules checked against the actual job."
  }
 }
