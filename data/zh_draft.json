@@ -13838,5 +13838,11 @@
   "zh_title": "拓麻歌子 30 周年：累计出货 1 亿台，比 Meta 的 Muse Charm 早了几十年",
   "zh_oneliner": "拓麻歌子迎来 30 周年，累计出货 1 亿台，这款虚拟宠物比 Meta 的 Muse Charm 早了几十年。",
   "en_oneliner": "Tamagotchi turns 30 with 100 million devices shipped — a virtual pet that predates Meta's Muse Charm by decades."
+ },
+ "https://zenn.dev/fuetas/articles/8b29eeb0eadc40": {
+  "zh_title": "用免费 AI 与 Oracle 免费套餐搭建 WordPress 的全记录——容量不足、Run Command 全灭、串行控制台恢复",
+  "zh_oneliner": "作者记录了只用免费 AI 和 Oracle 免费额度搭建 WordPress 的全过程，包括容量告罄、Run Command 失效后靠串行控制台抢救回来的经历。",
+  "en_oneliner": "The author documents building WordPress entirely with free AI and Oracle's free tier, including running out of capacity, losing Run Command, and recovering via the serial console.",
+  "en_title": "Complete Record of Building WordPress with Free AI and Oracle's Free Tier — Capacity Shortage, Run Command Failure, Serial Console Recovery"
  }
 }
