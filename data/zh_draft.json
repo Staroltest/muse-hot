@@ -13492,5 +13492,16 @@
   "zh_title": "Meta 推出 Muse Ember，迄今最小最高效的 AI 模型 - Foro3D",
   "zh_oneliner": "Meta 发布迄今体积最小、效率最高的 AI 模型 Muse Ember，主打轻量高效。",
   "en_oneliner": "Meta released Muse Ember, its smallest and most efficient AI model yet, built for lightweight, high-efficiency use."
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0RYZzJvcXZTNElHd1RwRmRxVUJKSERXczlERl82QVZCY09UajN6Ul8xMGZqd0U1MEdNb21Ha0syUklPZFMwcVNqTFQwaW1STWljOGlLVldHYkRxaU1RSFJWV2YySWQzWXpxdmUtTmhNbzRzM1Nwby13c1JWRnN6Rg?oc=5": {
+  "zh_title": "Muse Charm 在美国上线",
+  "zh_oneliner": "Muse 的新功能 Charm 正式登陆美国，用户可以开始体验了。",
+  "en_oneliner": "Muse's new Charm feature has officially launched in the US, and users there can now try it."
+ },
+ "https://zenn.dev/mana2p/articles/46425a1b497838": {
+  "zh_title": "用本地大模型给每天早上的 AI 新闻做核查",
+  "zh_oneliner": "每天早上推送 AI 新闻时，让本地大模型当核查员，帮忙验证新闻内容是否准确。",
+  "en_oneliner": "A local LLM acts as fact-checker for the daily morning AI news digest, verifying whether the news is accurate.",
+  "en_title": "Use a Local LLM as Fact-Checker for the Daily Morning AI News Digest"
  }
 }
