@@ -13379,5 +13379,31 @@
   "zh_oneliner": "Meta 首席技术官博斯沃思表示，公司正在考虑推出手机形态的 Muse AI 硬件，让用户以自己觉得方便的方式与 Muse 互动。",
   "en_oneliner": "Meta CTO Bosworth said the company is considering a phone-shaped Muse AI hardware device so users can interact with Muse in whatever way suits them.",
   "en_title": "13 Years After the 'Facebook Phone' Flop, Meta Considers a Phone-Shaped Muse AI Hardware Device"
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWk3WXFqWEpHT1RsRlBSaDF4Q1UxZ19HMVBIMmlpUkk3S0JsT0lXRVFJNzJWRHJEQzFfN0k1c2pzSU00Z0J6czdmMjVfOXhVN0JxOGlJanNUdktIQ1NpdnB2STFwMlJLdVNSZERPVWVxdTR3TEViN3NEOUNoRU9jY0VxTUd1SGpHbnk3R1Rpc093QQ?oc=5": {
+  "zh_title": "Meta Muse Charm 销量超出预期",
+  "zh_oneliner": "Meta 的 Muse Charm 眼镜销量超出预期，市场对这款 AI 眼镜的接受度高于预期。",
+  "en_oneliner": "Meta's Muse Charm glasses sold better than expected, with market reception for the AI glasses stronger than anticipated."
+ },
+ "https://qiita.com/iorin/items/72b61aa753c7f60671dc": {
+  "zh_title": "跟着 Muse，在 FPGA 上的 RISC-V 跑起了 Linux",
+  "zh_oneliner": "作者在 Muse 的引导下，在 FPGA 上的 RISC-V 处理器上成功运行了 Linux。",
+  "en_oneliner": "Guided by Muse, the author got Linux running on a RISC-V processor on an FPGA.",
+  "en_title": "Guided by Muse, I Got Linux Running on RISC-V on an FPGA"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/8b20ea3571e831c1087b31f771090a8bcc1bd081": {
+  "zh_title": "ESP32：新增 M5Stack Stack-Chan 开发板支持",
+  "zh_oneliner": "Muse gadget SDK 为 ESP32 加入了 M5Stack Stack-Chan 开发板的支持。",
+  "en_oneliner": "The Muse gadget SDK added support for the M5Stack Stack-Chan board on ESP32."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/a983a57892ddf85c5224afaa1ecd40a94eb1c44f": {
+  "zh_title": "ESP32：修复解绑与重置时残留的用户数据清除漏洞",
+  "zh_oneliner": "修复了解绑和重置时仍会残留用户数据的清除缺口。",
+  "en_oneliner": "Fixed remaining gaps in wiping owner data when unpairing or resetting."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvY2Fsc28xeHE4eVFuMWZNTkhnbTU1cnJ4cHJaUEhQNlBSNHg5VEN6VGN5Qm8zTUhyMGJURjFCZ0liTmZTQTVaMzVWMnpkTHZzRUZqY2lZOEUwUmRtaURfUE53NWZoX1R5QmJjMzJYazZZYjBtX1E?oc=5": {
+  "zh_title": "Meta 的 Bosworth 与 Alan Dye 描绘以 Muse 为核心的硬件未来",
+  "zh_oneliner": "Meta 高管描绘了围绕 Muse 构建的硬件未来图景。",
+  "en_oneliner": "Meta executives sketched a hardware future built around Muse."
  }
 }
