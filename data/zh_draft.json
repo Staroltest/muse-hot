@@ -13795,5 +13795,16 @@
   "zh_oneliner": "欧委会确认 Meta 的 Muse 将进入欧盟市场，欧洲用户很快就能用上这款 AI 助手。",
   "en_oneliner": "The European Commission has confirmed that Meta's Muse is coming to the EU, so European users will soon be able to use the AI assistant.",
   "en_title": "Meta's Muse Is Coming to the EU, European Commission Confirms"
+ },
+ "https://zenn.dev/fuetas/articles/32c88837c7ee4c": {
+  "zh_title": "让 AI 自己往 WordPress 发文：应用密码用不了，于是自写了一个认证插件",
+  "zh_oneliner": "作者分享了让 AI 自主向 WordPress 投稿的实践，因为应用密码无法使用，便自己开发了一个认证插件来实现。",
+  "en_oneliner": "The author shares how they enabled AI to post to WordPress on its own, building a custom authentication plugin after application passwords proved unusable.",
+  "en_title": "How I Let AI Post to WordPress on Its Own — Application Passwords Didn't Work, So I Built My Own Auth Plugin"
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pd05JYXZ1RkFyQjFQeUdvNGNyOE1jUFRZaTR0RXRNT19YRW1nbmlGNXJ4ellTUzBmNjhsTzZSVk9vVm1PLVd4SmllSk1CMVhLSzFwbEZ5WXNiNkJKNko3SGZod2JPVzF4bGlzYVdWNldpTk0?oc=5": {
+  "zh_title": "初体验：Meta Muse Charm，一款 299 美元、想帮你管手机的口袋宠物",
+  "zh_oneliner": "这篇初体验介绍了 Meta 售价 299 美元的 Muse Charm 口袋设备，它像个小宠物一样帮你打理手机。",
+  "en_oneliner": "This first look covers Meta's $299 Muse Charm pocket device, a pet-like companion designed to help manage your phone."
  }
 }
