@@ -13503,5 +13503,15 @@
   "zh_oneliner": "每天早上推送 AI 新闻时，让本地大模型当核查员，帮忙验证新闻内容是否准确。",
   "en_oneliner": "A local LLM acts as fact-checker for the daily morning AI news digest, verifying whether the news is accurate.",
   "en_title": "Use a Local LLM as Fact-Checker for the Daily Morning AI News Digest"
+ },
+ "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVnpMVkJzRkhfazkwU2d1UGY4RnlZWC01aGRhZmdIdEttRUZwSDd1dzh4UHdpRjJleV9qSWhJWnZpVUhDc3E4aFJuNTJvZWpURnE3bERwUGhXWFdjeGtKYXA3cVlWZjBHekFmRXktZXE2enk5OENLNnBLc0xUM0VRVTE0TkdYZHVqbzEwTkNBUVJRQ3NPSFBOZUp3cl81emV6VHJ1SFBaRkk5NFg2U3pMTk9zZ3gxak5vSlJtMW9iRktMTXBT?oc=5": {
+  "zh_title": "Meta 的 Muse AI 或将推出类似智能手机的设备，CTO 暗示更多硬件",
+  "zh_oneliner": "Meta 首席技术官透露，Muse AI 未来可能推出类似智能手机的硬件设备，Meta 的 AI 硬件布局正在向手机形态延伸。",
+  "en_oneliner": "Meta's CTO hinted that Muse AI could one day come in a smartphone-like device, extending Meta's AI hardware ambitions toward phone-style form factors."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSVWZMUFl0ZUVzaTFMdnU0a256VEt0MW1JeDlvMi1hSnA3eGxfaFA3SGxrcjZncmJiUGY5UnVQWWpESlJoWjBCYzIwbWZaelRVc3c3cllseS1TREdXX0l1ZjMycXlFS2N4T19GcjZiR0JkQnpwaVE?oc=5": {
+  "zh_title": "Meta 推出 299 美元 AI 可穿戴设备 Muse Charm，四大端侧 AI 硬件赛道进入上升周期",
+  "zh_oneliner": "Meta 以 299 美元推出 AI 可穿戴设备 Muse Charm，端侧 AI 硬件的四个细分赛道正迎来新一轮增长。",
+  "en_oneliner": "Meta launched the $299 AI wearable Muse Charm, as four end-side AI hardware segments enter a new growth cycle."
  }
 }
