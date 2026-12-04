@@ -13405,5 +13405,31 @@
   "zh_title": "Meta 的 Bosworth 与 Alan Dye 描绘以 Muse 为核心的硬件未来",
   "zh_oneliner": "Meta 高管描绘了围绕 Muse 构建的硬件未来图景。",
   "en_oneliner": "Meta executives sketched a hardware future built around Muse."
+ },
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVhmeG50bmxUWXZTUW9mNk1QaExHYVlya1RaN2lXZW5EWEI1eUtOazZtWUhKVzcxS1NWZWhhRVpYeFMtRExzaTJGVUNpOTN5SmdmTjBLYmQ3WWRnNG5waUlvUlI5dnN6ekJRZXMzeFlIb0M1aHFuWDNpNFk0SFRNRE5B?oc=5": {
+  "zh_title": "评论：Meta 的 Muse Charm 能否逃脱 Rabbit R1 与 Humane AI Pin 的命运？",
+  "zh_oneliner": "一篇评论文章把 Muse Charm 与 Rabbit R1、Humane AI Pin 这两款折戟的 AI 硬件对比，探讨它能否避免重蹈覆辙。",
+  "en_oneliner": "A commentary compares Muse Charm with the failed AI hardware Rabbit R1 and Humane AI Pin, asking whether it can avoid their fate."
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVQzVkdlVnZTUW5PQVdSZTJTVGhpTjd6UTZzWXNzVnFSUUdJWmFRLUtzR2w3NFRUcjM3SDgxZEllNGJBdVcweWtvTmo2R0huNVdueDVtRXVIdloyTDFwZEtibUloeWFTUm5vYW83c1J1dlgzaVJVQlFJVUhNVHFSZ3dGQmh1bXlMajNmTw?oc=5": {
+  "zh_title": "Meta正式推出Muse Charm AI随身设备 瑞芯微6天3板",
+  "zh_oneliner": "Meta 正式发布 Muse Charm AI 随身设备，相关芯片股瑞芯微六天内三次涨停，引发市场关注。",
+  "en_oneliner": "Meta has officially launched the Muse Charm AI wearable, and chipmaker Rockchip hit its daily price limit three times in six days, drawing market attention.",
+  "en_title": "Meta Officially Launches Muse Charm AI Wearable; Rockchip Hits Limit-Up Three Times in Six Days"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/cb770504fe1e6a4d9af074591b832cd27b5594c3": {
+  "zh_title": "ESP32：让设置流程加入开放 Wi-Fi 网络（#600）",
+  "zh_oneliner": "Muse 小工具 SDK 的一次提交让 ESP32 设备的初始设置可以接入无需密码的开放 Wi-Fi 网络。",
+  "en_oneliner": "A commit to the Muse gadget SDK lets ESP32 devices join an open Wi-Fi network during setup."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/e43d5a1875362917e431861dcb536e24fd28de80": {
+  "zh_title": "ESP32：新增 Seeed Wio Tracker L2 IPS 开发板支持（#534）",
+  "zh_oneliner": "Muse 小工具 SDK 新增对 Seeed Wio Tracker L2 IPS 开发板的支持，扩展了可用的 ESP32 硬件。",
+  "en_oneliner": "The Muse gadget SDK adds support for the Seeed Wio Tracker L2 IPS board, expanding the available ESP32 hardware."
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SQVlwRmdnSzBlTEREOEFXT0hKUmZVTHQyaUxBZVVxcXNaR2xZNkxZSm5PRW1rODRRaWNEdmxrelBQRUlsS21qVg?oc=5": {
+  "zh_title": "Muse Ember 新闻与动态",
+  "zh_oneliner": "Adgully 汇总了有关 Muse Ember 的最新新闻与动态。",
+  "en_oneliner": "Adgully rounds up the latest news and updates about Muse Ember."
  }
 }
