@@ -13620,5 +13620,11 @@
   "zh_title": "11 月科技动态：Publicis、Meta Muse、联合利华等",
   "zh_oneliner": "11 月科技行业动态盘点，涉及 Publicis、Meta 的 Muse、联合利华等公司的最新动向。",
   "en_oneliner": "A roundup of November tech industry updates, covering the latest from Publicis, Meta's Muse, Unilever and more."
+ },
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XYkhfdGduemdIN3czZ19BZUFib0pCd2oyVnltZkwxclRnbmZqRktOWnNmNlNHS2lnbEo1TS1sTFgzX3ctWTJmSXZxTThTNWRXOWRHV2x3QTJSS2J2a0piZE10Mkc?oc=5": {
+  "zh_title": "Meta（META.US）Muse黑五实测：AI购物代理找得到货，成交仍须零售商放行",
+  "zh_oneliner": "黑五实测显示，Muse 能帮用户找到商品，但最终成交仍须零售商放行，AI 购物代理尚未打通下单环节。",
+  "en_oneliner": "A Black Friday test found Muse can help shoppers find products, but completing a purchase still requires the retailer to approve it — the AI shopping agent has yet to close the loop on checkout.",
+  "en_title": "Meta (META.US) Muse Black Friday Hands-On: AI Shopping Agent Finds Stock, but Checkout Still Needs Retailer Approval"
  }
 }
