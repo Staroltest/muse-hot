@@ -13431,5 +13431,15 @@
   "zh_title": "Muse Ember 新闻与动态",
   "zh_oneliner": "Adgully 汇总了有关 Muse Ember 的最新新闻与动态。",
   "en_oneliner": "Adgully rounds up the latest news and updates about Muse Ember."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/4420b987bd4281ed007172ad328f53ffcd69f8a4": {
+  "zh_title": "esp32：新增实验性 ESP-VoCat v1.2 开发板支持（#590）",
+  "zh_oneliner": "Muse 小工具 SDK 为 ESP-VoCat v1.2 开发板加入实验性支持。",
+  "en_oneliner": "The Muse gadget SDK adds experimental support for the ESP-VoCat v1.2 board."
+ },
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtSGpmdWdfUEVTVW1YQ2hRMmVKM0hMX0RReFNtaFM1RFB2Q2NZRTZseGVuMFQzLVplVmpJaHp4bE1qZGtjVlFSeE0waHlFc0k0R1U1T0RmRFJ5X0lFaFJrX2x0c19EV0FVc2FQdDRBNXBSNjBiYnUxN2xQWTQ?oc=5": {
+  "zh_title": "Verizon 连接 Meta 全新 Muse Charm",
+  "zh_oneliner": "Verizon 宣布与 Meta 全新推出的 Muse Charm 对接，让 Muse 走进更多使用场景。",
+  "en_oneliner": "Verizon announces a connection with Meta's newly launched Muse Charm, bringing Muse to more everyday scenarios."
  }
 }
