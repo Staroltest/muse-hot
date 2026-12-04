@@ -13550,5 +13550,17 @@
   "zh_title": "Meta 首席技术官 Andrew Bosworth 称 Muse Charm 早期销量超出预期",
   "zh_oneliner": "Meta 首席技术官 Andrew Bosworth 表示，Muse Charm 眼镜的早期销量超出了他的预期。",
   "en_oneliner": "Meta CTO Andrew Bosworth said early sales of the Muse Charm glasses topped his expectations."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZTm5uWmY1d1dYOEprcUtpUTF6S0x6NW9pX1hsM2xvYlVUQlVGeXJsWktab04zNEZiOFhHQXd5a1h1UWNVeHMwLTlVNnVFdEJYY2doSE9vQUNZRXVRRHBIYw?oc=5": {
+  "zh_title": "Meta考虑开发类手机设备，以Muse AI助手为核心重构硬件产品布局",
+  "zh_oneliner": "Meta正考虑推出以Muse AI助手为核心的类手机设备，硬件布局或将围绕AI助手重新展开。",
+  "en_oneliner": "Meta is reportedly considering a phone-like device built around the Muse AI assistant, potentially reorienting its hardware lineup around the assistant.",
+  "en_title": "Meta Considers Developing a Phone-Like Device, Rebuilding Its Hardware Lineup Around the Muse AI Assistant"
+ },
+ "https://zenn.dev/handitian/articles/9f4a2c7d1e86": {
+  "zh_title": "Muse内存压缩弄丢的决定，再也不用翻找的办法",
+  "zh_oneliner": "这篇文章讲Muse的内存压缩如何悄悄改写已经定好的事项，并给出一套不再反复翻找丢失决定的办法。",
+  "en_oneliner": "This article explains how Muse's memory compression quietly rewrites decisions already made, and offers a system for never having to hunt down the lost decisions again.",
+  "en_title": "A System So You Never Have to Search Again for Decisions Lost to Muse's Memory Compression"
  }
 }
