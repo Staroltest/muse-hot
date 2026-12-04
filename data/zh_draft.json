@@ -13351,5 +13351,16 @@
   "zh_oneliner": "Muse Charm 是 Meta 为个人 AI 助手 Muse 量身打造的首款硬件，售价 299 美元。",
   "en_oneliner": "Muse Charm is Meta's first hardware device built specifically for its personal AI assistant Muse, priced at $299.",
   "en_title": "Meta Launches Muse Charm, the First Device Built for Personal AI Assistant Muse, for $299"
+ },
+ "https://cursivemuse.com/muse": {
+  "zh_title": "Cursive Muse 在导出 PNG 前以真实尺寸预览连笔签名样式",
+  "zh_oneliner": "Cursive Muse 让用户在导出 PNG 之前，先以真实尺寸预览连笔签名的呈现效果。",
+  "en_oneliner": "Cursive Muse lets users preview cursive signature styles at real size before exporting them as PNG."
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tMzFqOE05M2hGZTUtTTBLZ3ZNZUtRdU1BRnllcEhpbjQtWDExcF9MalRPT2hIYVJ2RndLcFREd2Vrb2xMbkJOVGIxYw?oc=5": {
+  "zh_title": "Meta 考虑在由 Muse 驱动的硬件业务重组中推出类手机设备",
+  "zh_oneliner": "Meta 正在考虑，在由 Muse 驱动的硬件业务重组中推出一款类似手机的设备。",
+  "en_oneliner": "Meta is considering launching a phone-like device as part of a restructuring of its Muse-powered hardware business.",
+  "en_title": "Meta Considers Launching Phone-Like Device in Restructuring of Muse-Powered Hardware Business"
  }
 }
