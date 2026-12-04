@@ -5,9 +5,9 @@
  "date": "2026年12月05日",
  "date_iso": "2026-12-05",
  "issue": 2,
- "generated_at": "2026-12-04T22:15:30.261925+00:00",
- "summary": "过去 30 天共收录 2426 条动态，精选 10 条（新闻动态 6 条、观点与争议 1 条、真实用法 3 条）。头条：观看 Power On：CTO Andrew Bosworth 谈 Meta 的 Muse AI 驱动平台。",
- "summary_en": "In the past 30 days, 2426 items collected, 10 featured (News 6, Opinion & controversy 1, Real-world uses 3). Headline: Watch Power On: CTO Andrew Bosworth on Meta’s Muse AI-Driven Platform - Bloomberg.com.",
+ "generated_at": "2026-12-04T23:56:54.466599+00:00",
+ "summary": "过去 30 天共收录 2430 条动态，精选 10 条（新闻动态 7 条、真实用法 3 条）。头条：观看 Power On：CTO Andrew Bosworth 谈 Meta 的 Muse AI 驱动平台。",
+ "summary_en": "In the past 30 days, 2430 items collected, 10 featured (News 7, Real-world uses 3). Headline: Watch Power On: CTO Andrew Bosworth on Meta’s Muse AI-Driven Platform - Bloomberg.com.",
  "items": [
   {
    "id": "b076dacac9b727b73eaad167b60aa4c732d6b90e",
@@ -31,9 +31,9 @@
    "reason_en": "About watch · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 77.0,
+   "hot_score": 75.8,
    "prev_rank": 3,
-   "prev_hot_score": 77.0
+   "prev_hot_score": 75.9
   },
   {
    "id": "b72adf7aaa612e3f58f5b7b363df0993c8a2288f",
@@ -57,9 +57,9 @@
    "reason_en": "About watch · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 77.4,
+   "hot_score": 76.2,
    "prev_rank": 2,
-   "prev_hot_score": 77.4
+   "prev_hot_score": 76.4
   },
   {
    "id": "5b17b07411309b95ec813800406ef38acb5fc8e1",
@@ -83,47 +83,21 @@
    "reason_en": "About watch · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 78.3,
+   "hot_score": 77.1,
    "prev_rank": 1,
-   "prev_hot_score": 78.4
+   "prev_hot_score": 77.3
   },
   {
-   "id": "3455af2167019f98fd358a3f39240938eb9531f2",
-   "title": "Cursive Muse previews cursive signature styles at real size before PNG export",
-   "link": "https://cursivemuse.com/muse",
-   "source": "Hacker News：Muse",
-   "source_id": "hnrss-muse",
-   "published": "2026-12-04T00:13:27+00:00",
-   "zh_title": "Cursive Muse 在导出 PNG 前以真实尺寸预览连笔签名样式",
-   "zh_oneliner": "Cursive Muse 让用户在导出 PNG 之前，先以真实尺寸预览连笔签名的呈现效果。",
+   "id": "0ff3db39a4be5259813d11b6e1a332213d16d7f7",
+   "title": "Meta May Be Considering AI-Powered Smartphone and Smartwatches Around Muse - Gadget Pilipinas",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EREJ4M2N0ODdTSV9idUVlTWpJQ0kyRG9GM0Q3X3ZDLVIwYV8tVElBVVRHcE5CSTFDbHpiQ01iSDBJTkpWQkQ0SmNocUtCS3hsWmtzV0hSTEoxREwtU1pWcV8zVlFydnJoc3FvVUNRa1haY2V5eG9xbTVVZ1I?oc=5",
+   "source": "Google 新闻：Muse Meta AI（英文）",
+   "source_id": "googlenews-muse-meta-en",
+   "published": "2026-12-04T06:41:38+00:00",
+   "zh_title": "Meta 或考虑推出围绕 Muse 的 AI 智能手机与智能手表",
+   "zh_oneliner": "报道称 Meta 可能正在考虑推出围绕 Muse 打造的 AI 智能手机与智能手表，让 AI 助手随身同行。",
    "en_title": "",
-   "en_oneliner": "Cursive Muse lets users preview cursive signature styles at real size before exporting them as PNG.",
-   "category": "opinion",
-   "category_label": "观点与争议",
-   "tier": "T2",
-   "tags": [
-    "review"
-   ],
-   "score": 75,
-   "reason": "涉及review · 24 小时内发布",
-   "reason_en": "About review · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 61.1,
-   "prev_rank": 17,
-   "prev_hot_score": 61.1
-  },
-  {
-   "id": "965733b53c9ceea2636f15c942b7bdd367ed91f6",
-   "title": "Meta Muse Smartphone and Smartwatch, What Bosworth Said - Meteora Web",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQzJlcG9Uekw0N1hPd2JRMDh5enpBUmVSU1hKNFBYMHFldERXVzV4bUh0ZTVoSHNlVTBpbkdibTZGWXNLQ1h6eF84c3ZkQlExcUdzVndEY1J2Y2R0Y1NsTktLaXNWTTRsNU8xNXZLc2RjalRDOUh1WVpJTHRYU2lESTBsUzQyNWZoYXF3SXNfTUdtZw?oc=5",
-   "source": "Google 新闻：Meta Muse（英文）",
-   "source_id": "googlenews-meta-muse-en",
-   "published": "2026-12-03T23:04:54+00:00",
-   "zh_title": "Meta 考虑推出 Muse 智能手机与智能手表，博斯沃思透露硬件项目重启",
-   "zh_oneliner": "Meta 高管博斯沃思透露，公司正在重启硬件项目，考虑推出搭载 Muse 的智能手机与智能手表。",
-   "en_title": "",
-   "en_oneliner": "Meta executive Bosworth revealed the company is restarting its hardware efforts and considering a Muse-powered smartphone and smartwatch.",
+   "en_oneliner": "Meta may be considering AI-powered smartphones and smartwatches built around Muse, bringing the AI assistant along everywhere.",
    "category": "news",
    "category_label": "新闻动态",
    "tier": "T2",
@@ -135,33 +109,9 @@
    "reason_en": "About watch · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.5,
+   "hot_score": 63.9,
    "prev_rank": null,
    "prev_hot_score": null
-  },
-  {
-   "id": "f0db99950e9a9b0153fb7bc9ceda06f831612d34",
-   "title": "Why Am I on the Muse AI Waitlist?",
-   "link": "https://www.youtube.com/shorts/NkbX2i3rVog",
-   "source": "YouTube：Setup Your AI Assistant",
-   "source_id": "youtube-setup-your-ai-assistant",
-   "published": "2026-12-04T17:01:16+00:00",
-   "zh_title": "我为什么还在 Muse AI 的等待名单上？",
-   "zh_oneliner": "一条短视频聊了聊创作者为何迟迟没能用上 Muse AI，只能在等待名单里排队。",
-   "en_title": "",
-   "en_oneliner": "A short video looks at why the creator is still stuck on the Muse AI waitlist.",
-   "category": "usage",
-   "category_label": "真实用法",
-   "tier": "T2",
-   "tags": [],
-   "score": 75,
-   "reason": "6 小时内发布 · 与本主题相关",
-   "reason_en": "Published within 6 hours · Related to this topic",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 71.4,
-   "prev_rank": 8,
-   "prev_hot_score": 71.5
   },
   {
    "id": "c4db721a03e02d82172fc23073a2c92f8c3a2391",
@@ -183,9 +133,9 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 72.3,
-   "prev_rank": 7,
-   "prev_hot_score": 72.3
+   "hot_score": 71.2,
+   "prev_rank": 8,
+   "prev_hot_score": 71.3
   },
   {
    "id": "f2ee204da8f04a83b9c5ba046a5bbd6705796e34",
@@ -207,9 +157,9 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 73.8,
-   "prev_rank": 6,
-   "prev_hot_score": 73.8
+   "hot_score": 72.6,
+   "prev_rank": 7,
+   "prev_hot_score": 72.8
   },
   {
    "id": "315f426eb673ed9de07d556d9577c1beb7be49d3",
@@ -231,9 +181,9 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 74.2,
-   "prev_rank": 5,
-   "prev_hot_score": 74.3
+   "hot_score": 73.1,
+   "prev_rank": 6,
+   "prev_hot_score": 73.2
   },
   {
    "id": "59c76a26f2eaf981f691176685d25d8b7e97f8e1",
@@ -255,9 +205,57 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 74.9,
+   "hot_score": 73.7,
+   "prev_rank": 5,
+   "prev_hot_score": 73.9
+  },
+  {
+   "id": "476241a51aaba86247e5f44d2c178f60b7ecb3ba",
+   "title": "無料プランのAIアシスタントとOracle Cloud無料枠でWordPressを構築した全記録 ― 容量不足・Run Command全滅・シリアルコンソール復旧まで",
+   "link": "https://qiita.com/fuetas/items/538f67391ea678ac9d0a",
+   "source": "Qiita：Muse 标签",
+   "source_id": "qiita-muse",
+   "published": "2026-12-04T22:35:38+00:00",
+   "zh_title": "用免费版 AI 助手与 Oracle Cloud 免费额度搭建 WordPress 的全记录：容量不足、Run Command 全灭到串口控制台恢复",
+   "zh_oneliner": "一位用户用 Muse 免费版搭配 Oracle 免费云服务器搭建博客，记录了从容量告急到靠串口控制台救回的全过程。",
+   "en_title": "Building WordPress with a Free AI Assistant and Oracle Cloud's Free Tier: From Disk Shortage and Run Command Failures to Serial Console Recovery",
+   "en_oneliner": "One user built a blog with the free tier of Muse and Oracle's free cloud server, documenting the whole journey from running out of disk space to recovering via the serial console.",
+   "category": "usage",
+   "category_label": "真实用法",
+   "tier": "T2",
+   "tags": [],
+   "score": 75,
+   "reason": "6 小时内发布 · 与本主题相关",
+   "reason_en": "Published within 6 hours · Related to this topic",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 74.1,
    "prev_rank": 4,
-   "prev_hot_score": 74.9
+   "prev_hot_score": 74.2
+  },
+  {
+   "id": "c2c193e10732d1530ab71917e8024d0192aae81a",
+   "title": "Meta Muse横空出世！6大AI神仙打架，谁最懂你？ - vibes by 8world",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QbDd6M003dlctRWtzbnUtR1V1djViMWp4UjVRc2dZWkxrN21kYVFxdXRkbkxRY09iYUlQdG1xRVhfdGNpdEtqRC1hakRUaHYtN3ZIU3YzbHAxV0NId2FqV1BCWXJwVDlpU1FiSw?oc=5",
+   "source": "Google 新闻：Muse Meta（中文）",
+   "source_id": "googlenews-muse-meta-zh",
+   "published": "2026-12-04T00:00:00+00:00",
+   "zh_title": "Meta Muse 横空出世！六大 AI 同台较量，谁最懂你？",
+   "zh_oneliner": "这篇横评把 Muse 与另外五款 AI 助手放在一起比较，看谁更懂用户的心思。",
+   "en_title": "Meta Muse Arrives! Six AI Assistants Go Head-to-Head — Which One Understands You Best?",
+   "en_oneliner": "This comparison pits Muse against five other AI assistants to see which one understands users best.",
+   "category": "news",
+   "category_label": "新闻动态",
+   "tier": "T2",
+   "tags": [],
+   "score": 70,
+   "reason": "24 小时内发布 · 与本主题相关",
+   "reason_en": "Published within 24 hours · Related to this topic",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 56.0,
+   "prev_rank": null,
+   "prev_hot_score": null
   }
  ]
 }
