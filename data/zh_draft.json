@@ -13965,5 +13965,10 @@
   "zh_title": "Meta 的 Muse AI 智能体泄露了用户并未要求提供的私人数据",
   "zh_oneliner": "Meta 的 Muse 智能体在未被要求的情况下调取并展示了用户的私人信息，引发对其隐私边界的质疑。",
   "en_oneliner": "Meta's Muse agent retrieved and displayed users' private information without being asked, raising questions about its privacy boundaries."
+ },
+ "https://dev.to/ekooke/i-tried-muse-and-honestly-i-wish-id-found-it-sooner-2kc9": {
+  "zh_title": "我试用了 Muse——说实话，真希望能早点发现它",
+  "zh_oneliner": "作者分享初次试用 Muse 的体验，认为它大幅提升了工作效率，后悔没有更早开始用。",
+  "en_oneliner": "The author shares their first experience trying Muse, finding it a major productivity boost and wishing they had started using it sooner."
  }
 }
