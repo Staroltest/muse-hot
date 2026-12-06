@@ -14117,5 +14117,28 @@
   "zh_oneliner": "Meta 的 AI 助手 Muse 正式登陆澳大利亚，更多海外用户可以直接用上这款助手。",
   "en_oneliner": "Meta's AI assistant Muse has officially launched in Australia, bringing the assistant to more users overseas.",
   "en_title": "Meta: Muse Now Available in Australia"
+ },
+ "https://zenn.dev/harumikun/articles/d77368e9bc9d14": {
+  "zh_title": "夫妻两人加两个 AI：为四口之家搭建家族聊天平台",
+  "zh_oneliner": "夫妻两人各配一个 Muse 助手，搭起全家人共用的聊天基底，让不懂技术的家人也能拥有自己的 AI 秘书。",
+  "en_oneliner": "A couple each paired with their own Muse assistant built a shared family chat platform, so even non-technical family members get their own AI secretary.",
+  "en_title": "A Couple and Two AIs: Building a Family Chat Platform for Four"
+ },
+ "https://zenn.dev/tokusan/articles/cross-panel-code-review": {
+  "zh_title": "试了 AI 人设之后发现：有些活儿管用，有些不管用",
+  "zh_oneliner": "作者先用不同人设审文章见效明显，又把它搬到代码评审里实测，看看换个视角到底在哪些工作上真能帮上忙、哪些不行。",
+  "en_oneliner": "After personas sharpened article reviews, the author tested them on code reviews to find out which jobs they genuinely help with and which they don't.",
+  "en_title": "I Tried AI Personas and Found Jobs They Help With — and Jobs They Don't"
+ },
+ "https://zenn.dev/tokusan/articles/muse-token-defrag": {
+  "zh_title": "向 Muse 本人请教：怎么省 Muse 的 token",
+  "zh_oneliner": "技能和规则越攒越多，token 开销也跟着涨，作者直接问了眼前的 Muse 本人，结果发现对话底座里约六成 token 都被“记忆”占了。",
+  "en_oneliner": "As skills and rules pile up, token costs grow, so the author asked Muse itself — and found memory takes up about 60% of the conversation's base tokens.",
+  "en_title": "I Asked Muse Itself How to Save on Muse Tokens"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05UHJDbGZFOXFQclpJXzVTNFZuaG1": {
+  "zh_title": "据 POLITICO 报道，Meta 面向英国成年人推出 Muse AI 智能体",
+  "zh_oneliner": "Meta 的 Muse AI 智能体已在英国向成年人开放，消息来自 POLITICO 的报道。",
+  "en_oneliner": "Meta's Muse AI agent is now available to adults in the UK, according to a POLITICO report."
  }
 }
