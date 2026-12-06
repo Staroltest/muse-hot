@@ -13991,5 +13991,10 @@
   "zh_title": "华侨银行禁止 Muse 等 AI 智能体代用户交易，其他银行也不建议使用",
   "zh_oneliner": "华侨银行已阻止 Muse 等 AI 智能体代表客户办理银行业务，其他银行也对这类代操作持保留态度，银行对 AI 代理交易划下红线。",
   "en_oneliner": "OCBC has blocked AI agents such as Muse from carrying out banking transactions on customers' behalf, and other banks are also cautious about such delegated use, drawing a line on agent-led transactions."
+ },
+ "https://www.youtube.com/watch?v=CF0tjC7lcMo": {
+  "zh_title": "如何用 Muse AI 自动完成工作：10 个能自己运转的任务",
+  "zh_oneliner": "演示用 Muse AI 把 10 类重复工作搭成自动流程，让任务自己跑起来。",
+  "en_oneliner": "Shows how to set up Muse AI to automate 10 kinds of repetitive jobs so they run on their own."
  }
 }
