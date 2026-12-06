@@ -14156,5 +14156,17 @@
   "zh_title": "Meta 或考虑推出类手机 Muse 设备",
   "zh_oneliner": "据报道，Meta 正在考虑推出一款类似手机的 Muse 设备，把 AI 助手做进随身硬件里。",
   "en_oneliner": "Meta is reportedly considering a phone-like Muse device, putting its AI assistant into a portable piece of hardware."
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHJmRWVxNW9GeVBodFVEaDdpY3FxWVhDWkprbWRhTlE3TjlzVmM3cHZaX09JYXktOEdlc3VRbkdfOERmSUQ5V3M1cnNwZGtGNWZJU3ZZWUd6VWVaaXdVMlVQNmRDT3NNNC1LSG1YWWpkMDVSVjdEeERRZG9PUHVFOGlZbkZuU3FHbnNJUy11WjlobDF4QVV4WQ?oc=5": {
+  "zh_title": "Meta Muse 将助力扎克伯格腾飞！",
+  "zh_oneliner": "这篇报道看好 Meta Muse，认为它将成为助推扎克伯格事业起飞的重要力量。",
+  "en_oneliner": "This report is bullish on Meta Muse, seeing it as a major force that will help propel Zuckerberg's rise.",
+  "en_title": "Meta Muse Will Help Zuckerberg Soar!"
+ },
+ "https://qiita.com/revsystem/items/c7c91290e4a973028112": {
+  "zh_title": "将 Backlog MCP 服务器接入 Muse 管理课题",
+  "zh_oneliner": "这篇教程介绍如何把 Backlog 的 MCP 服务器接到 Muse，用对话方式管理课题。",
+  "en_oneliner": "This tutorial shows how to connect Backlog's MCP server to Muse and manage issues through conversation.",
+  "en_title": "Connect the Backlog MCP Server to Muse to Manage Issues"
  }
 }
