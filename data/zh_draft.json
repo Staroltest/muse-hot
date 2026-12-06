@@ -14145,5 +14145,11 @@
   "zh_title": "Muse 摄影师与摄像师指南：拍摄准备、图库交付跟踪与匹配预订的询价跟进",
   "zh_oneliner": "这篇文章介绍摄影师和摄像师如何用 Muse 安排拍摄准备、跟踪图库交付进度并及时跟进客户询价，让每个订单都不掉链子。",
   "en_oneliner": "This article shows how photographers and videographers can use Muse to plan shoot prep, track gallery delivery, and follow up on client inquiries promptly so no booking slips through the cracks."
+ },
+ "https://qiita.com/daichira-gif/items/e8ad655a6e7311e97c34": {
+  "zh_title": "仅用一部手机，从开发到部署——让 Muse 亲手搭建「开发环境本身」的经历",
+  "zh_oneliner": "作者只用一部手机，就让 Muse 从零搭起开发环境并一路做到部署，手机成了完整的开发工作站。",
+  "en_oneliner": "Using only a smartphone, the author had Muse build a development environment from scratch and carry it all the way to deployment, turning the phone into a complete dev workstation.",
+  "en_title": "With Just a Smartphone, From Development to Deployment — Having Muse Build the \"Development Environment Itself\""
  }
 }
