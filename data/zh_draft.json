@@ -14193,5 +14193,29 @@
   "zh_title": "每周回顾：Zocdoc 将医疗预约接入 Meta 的 Muse；调查关注全科医生对 AI 的态度 - Fierce Healthcare",
   "zh_oneliner": "本周医疗 AI 动态回顾：Zocdoc 把预约挂号接进了 Muse，另有一项调查关注全科医生如何看待 AI。",
   "en_oneliner": "A weekly healthcare AI roundup: Zocdoc brought appointment booking into Muse, plus a survey on how primary care physicians view AI."
+ },
+ "https://qiita.com/fuetas/items/4c3e0f5b019f161d3661": {
+  "zh_title": "让Gemini分析自己的博客——用AI检查AI的工作",
+  "zh_oneliner": "作者让Gemini分析自己的博客，探索用AI来检查AI产出内容的工作方式。",
+  "en_oneliner": "The author had Gemini analyze their own blog, exploring a workflow where AI checks AI-generated work.",
+  "en_title": "I Had Gemini Analyze My Own Blog — Using AI to Check AI's Work"
+ },
+ "https://qiita.com/tana_p/items/e3c8203680deaa52db69": {
+  "zh_title": "用M5Stack StopWatch把Muse的响应缩短到4秒，让对话更流畅",
+  "zh_oneliner": "作者用M5Stack StopWatch硬件把Muse的响应时间压缩到4秒，让人机对话的节奏更顺畅。",
+  "en_oneliner": "The author used an M5Stack StopWatch device to cut Muse's response time to four seconds, making conversations flow more smoothly.",
+  "en_title": "Using M5Stack StopWatch to Cut Muse's Response Time to 4 Seconds for Snappier Conversations"
+ },
+ "https://qiita.com/R-4oyagi/items/461279f2ca3d70e67331": {
+  "zh_title": "把OpenAI Dots、Grok Bot和Muse当秘书用的体验",
+  "zh_oneliner": "作者尝试把OpenAI Dots、Grok Bot和Muse当作秘书使用，对比了几款AI助手处理日常事务的表现。",
+  "en_oneliner": "The author tried using OpenAI Dots, Grok Bot, and Muse as personal secretaries, comparing how the AI assistants handle everyday tasks.",
+  "en_title": "Trying OpenAI Dots, Grok Bot, and Muse as My Secretaries"
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0hOMEpPYy14NHdaM2E5OFh5ZlctblhJSmp4c2Q5X2Z4NDRhMlAtY3BzS2JzV1kyTE52RTRCXzFfOWc1YkxzR042bWE3cnVNMDlsMVdHZUVZQWRHSEE1MlF0aGlIQldRVURXelY4UnR6bVAwZlZLdTZITEEwaFFfUVdkVmhLS251dUNWRnZCVGV3cUVXd1dGX21SS2c?oc=5": {
+  "zh_title": "Meta为Muse智能体推出Spaces，可自动构建追踪器、规划器和项目看板",
+  "zh_oneliner": "Meta为Muse智能体推出Spaces功能，可以自动构建追踪器、规划器和项目看板。",
+  "en_oneliner": "Meta launched Spaces for Muse agents, which can automatically build trackers, planners, and project boards.",
+  "en_title": "Meta Launches Spaces for Muse Agents, Auto-Building Trackers, Planners, and Project Boards"
  }
 }
