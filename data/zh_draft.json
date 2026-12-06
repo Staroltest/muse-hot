@@ -14183,5 +14183,10 @@
   "zh_title": "Meta 或推出搭载 Muse AI 助手的类智能手机设备",
   "zh_oneliner": "据报道，Meta 正在筹备一款类似智能手机、内置 Muse AI 助手的设备。",
   "en_oneliner": "Meta is reportedly preparing a smartphone-like device with the Muse AI assistant built in."
+ },
+ "https://www.youtube.com/watch?v=FkLxLCe8U24": {
+  "zh_title": "Muse AI 能读懂截图吗？用一张图片给它提示词试试",
+  "zh_oneliner": "演示如何用一张图片作为提示词，让 Muse AI 读懂截图内容并作出回应。",
+  "en_oneliner": "A demo of using a picture as a prompt to get Muse AI to read a screenshot and respond to it."
  }
 }
