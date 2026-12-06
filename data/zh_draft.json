@@ -14067,5 +14067,17 @@
   "zh_title": "Meta Muse 的成功能否为“Facebook 手机”的回归铺路？",
   "zh_oneliner": "印度快报探讨了 Meta Muse 走红之后，Meta 是否会借势重启多年前夭折的 Facebook 手机计划。",
   "en_oneliner": "The Indian Express explores whether Meta, riding on Meta Muse's success, might revive its long-abandoned Facebook phone plan."
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHF0Y25VbVprNkVybWtIcGpmNWU5ZmhibWpXX0g3elp3Z19BdlVhNExLdFNISVNBN2ZPbmpQQjRiaHoyNjN5U1IzaFpIY3RNcUNrVGxfRjU3SFZlYnBKR3luSTNSRGl2UVlzRE5IWWM3anNrUm1xaHR5eVF2R2JKMVhtY0JyQVdoZEdnU05CNXJ0VE9JRHdNZTdiQUc?oc=5": {
+  "zh_title": "Meta 个人 AI 助理 Muse 登陆英国惹恼金融业：银行要求科技公司共担 AI 欺诈责任",
+  "zh_oneliner": "Muse 正式进入英国市场，银行业随即呼吁科技公司共同承担 AI 欺诈造成的损失。",
+  "en_oneliner": "As Muse officially enters the UK market, banks are calling on tech companies to share liability for losses caused by AI fraud.",
+  "en_title": "Meta's Personal AI Assistant Muse Launches in the UK, Angering the Finance Industry: Banks Demand Tech Companies Share AI Fraud Liability"
+ },
+ "https://zenn.dev/biscuit/articles/llm-wiki-muse-grokbot-trial": {
+  "zh_title": "从 LLM Wiki 新闻收集到手机浏览：试用 Grok Bot 与 Muse 的 Space 功能",
+  "zh_oneliner": "作者用 Grok Bot 和 Muse 的 Space 功能，试验了一条从 LLM Wiki 新闻收集到手机上阅读的完整流程。",
+  "en_oneliner": "The author tried Grok Bot and Muse's Space feature to test a full workflow from LLM Wiki news gathering to reading on a phone.",
+  "en_title": "From LLM Wiki News Gathering to Reading on a Phone: Trying Grok Bot and Muse's Space Feature"
  }
 }
