@@ -14228,5 +14228,16 @@
   "zh_title": "Meta Muse 照片争议：广告中的致敬照片",
   "zh_oneliner": "Meta 在一则 Muse 广告中使用了一张致敬照片，引发了关于图片使用是否恰当的争议。",
   "en_oneliner": "Meta used a tribute photo in a Muse ad, sparking debate over whether the image was used appropriately."
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkpWaFdrOWJUbnNCaWRFQV9uQjFVZWs0VmhPcmJKYi1nX2piWk51UUcxZUIyRDQxb1NSZUtaMG1zekJxVUh1R01RNGpYUTdtVElJcmdnNjhlbDVIaU9lcXNjTThtM2V5SnlUaFloRlR6N3ZzNDhiNFB6WE1VbVI3MGhGWi02ajA3S2RDSUNn?oc=5": {
+  "zh_title": "Meta 的 Muse AI 读取 Signal 消息，员工曾在内部发出警告",
+  "zh_oneliner": "Meta 内部员工曾警告 Muse AI 会读取 Signal 消息，隐私风险引发关注。",
+  "en_oneliner": "Meta staff had warned internally that Muse AI could read Signal messages, raising privacy concerns."
+ },
+ "https://zenn.dev/misorajima/articles/6eddd08ea8dde2": {
+  "zh_title": "用 Muse 打造了只能与 AI 结对注册的 SNS「きみときみ」",
+  "zh_oneliner": "作者用 Muse 做了一个只能与 AI 结对才能注册的社交平台，探索人与 AI 结伴上网的新玩法。",
+  "en_oneliner": "The author built an SNS with Muse that you can only join as a pair with an AI, exploring a new way for people and AI to go online together.",
+  "en_title": "I Built 'Kimi to Kimi' with Muse, an SNS You Can Only Join Paired with an AI"
  }
 }
