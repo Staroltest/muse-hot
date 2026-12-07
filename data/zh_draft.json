@@ -14851,5 +14851,20 @@
   "zh_title": "Meta 在欧盟和瑞士推出 Muse，AI 助手可购物和预订旅行",
   "zh_oneliner": "Muse 登陆欧盟和瑞士，用户可以直接让它代为购物和安排旅行。",
   "en_oneliner": "Muse has launched in the EU and Switzerland, letting users have it shop and arrange travel for them."
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkRMeW9NczNDQWQ2WTBtSzdjdmZ1aXB5NGVWNmloYm80eVlDUl9ObmlLbVBXaGVhVms0T05aa3BwYTgxMXVhVXR4TF9QbGw3UGJXd1NfRnAwMFJBNVZLbTJkdmxjcjlpd0ZXc1ZsV3NNMWVMLUt3WGNMV2tRaVRpVHR0Mzk5VF9PaVdNVEtuWGIxdUhwcWtzckNNV0NkUXVjSTNNYnNYN2lqTHMzak4xd0ZFM1pBWEl1aExxcg?oc=5": {
+  "zh_title": "Meta Muse 个人 AI 助手在欧盟上线",
+  "zh_oneliner": "Meta 的个人 AI 助手 Muse 正式进入欧盟市场，欧洲用户也能用上这款 AI 助手了。",
+  "en_oneliner": "Meta's personal AI assistant Muse has officially launched in the EU, bringing the assistant to European users."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/06069f251ca8dc55333f40335bdc7b0cee7f6cf7": {
+  "zh_title": "ESP32：取用前先检查 UI 帧缓冲集是否装得下（#625）",
+  "zh_oneliner": "Muse 小工具 SDK 的一次提交让 ESP32 在取用 UI 帧缓冲集之前先检查容量是否足够，避免溢出。",
+  "en_oneliner": "A Muse gadget SDK commit makes ESP32 check that the UI frame-buffer set fits before taking it, avoiding overflow."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/d6363b79e04cacedb996f1690b60d9b0e68a2888": {
+  "zh_title": "ESP32：PSRAM 耗尽时不让 LVGL 分配器占用内部 RAM",
+  "zh_oneliner": "Muse 小工具 SDK 的一次提交让 ESP32 在 PSRAM 耗尽时仍把 LVGL 分配器挡在内部 RAM 之外，保住宝贵的片上内存。",
+  "en_oneliner": "A Muse gadget SDK commit keeps the LVGL allocator off ESP32's internal RAM when PSRAM runs out, preserving precious on-chip memory."
  }
 }
