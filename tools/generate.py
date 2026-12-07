@@ -2771,6 +2771,75 @@ def _story_anchors(it):
     return anchors
 
 
+# 规则 (7) 用：地区上线事件——同地区组 + 双方都有上线标记 + 3 天内。
+# 背景见 _same_topic 规则 (7)。
+# 地区组不含美国：本土市场，地区词几乎每篇都有（v1 实测 30 天库 7895 对，
+# 语音/虚拟形象、Muse Mail、代打电话等不同事件全被并掉）；美国上线由规则 (2)(3)
+# 的共享主题词覆盖（如 charm/phone call）。爱尔兰归入欧盟组（成员国，
+# 其上线报道即欧盟推广的一部分）；瑞士单列（非欧盟成员，12-07 推广与欧盟同波，
+# 但标题同时含欧盟时仍经欧盟组并入）。
+_REGION_GROUPS = {
+    "eu": (("eu", "europe", "european", "european union"), ("欧盟", "欧洲", "爱尔兰")),
+    "uk": (("uk", "britain", "british", "england"), ("英国",)),
+    "india": (("india", "indian"), ("印度",)),
+    "japan": (("japan", "japanese"), ("日本",)),
+    "brazil": (("brazil", "brazilian"), ("巴西",)),
+    "australia": (("australia", "australian"), ("澳大利亚",)),
+    "canada": (("canada", "canadian"), ("加拿大",)),
+    "germany": (("germany", "german"), ("德国",)),
+    "france": (("france", "french"), ("法国",)),
+    "korea": (("korea", "korean", "south korea"), ("韩国",)),
+    "switzerland": (("switzerland", "swiss"), ("瑞士",)),
+    "singapore": (("singapore",), ("新加坡",)),
+    "mexico": (("mexico", "mexican"), ("墨西哥",)),
+}
+_LAUNCH_LAT = re.compile(r"\b(launch\w*|rollout|roll\s*out|expand\w*|expansion|debut\w*|arriv\w*|available|bring\w*|enter\w*|land\w*|introduc\w*|unveil\w*|reach\w*|open\w*)\b")
+_LAUNCH_CJK = ("推出", "上线", "登陆", "进入", "开放")
+# 否定守卫：“加拿大暂未上线”这类“某地尚未上线”的提及不算该地区上线。
+_NEG_CJK = ("暂未", "尚未", "还没", "没有", "不会", "并未", "仍未", "暂不")
+_NEG_LAT = ("not yet", "yet to", "n't ", "no plans", "still waiting", "not available")
+
+
+def _regions(it):
+    """标题（去 outlet 后缀）里提到的地区组；否定语境下的提及不算。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    out = set()
+    for g, (lat, cjk) in _REGION_GROUPS.items():
+        hit = False
+        for w in lat:
+            for m in re.finditer(r"\b" + re.escape(w) + r"\b", t):
+                win = t[max(0, m.start() - 20):m.end() + 20]
+                if any(n in win for n in _NEG_LAT):
+                    continue
+                hit = True
+                break
+            if hit:
+                break
+        if not hit:
+            for w in cjk:
+                idx = t.find(w)
+                while idx != -1:
+                    win = t[max(0, idx - 6):idx + len(w) + 6]
+                    if any(n in win for n in _NEG_CJK):
+                        idx = t.find(w, idx + 1)
+                        continue
+                    hit = True
+                    break
+                if hit:
+                    break
+        if hit:
+            out.add(g)
+    if "印度尼西亚" in t:
+        out.discard("india")
+    return out
+
+
+def _has_launch(it):
+    """标题（去 outlet 后缀）含上线/推广标记。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    return bool(_LAUNCH_LAT.search(t)) or any(w in t for w in _LAUNCH_CJK)
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增；2026-11-19 加强；2026-11-20 再加强）：
     (1) 原规则：归一化标题一短一长、短者是长者的前缀且至少 10 字；
@@ -2800,7 +2869,9 @@ def _same_topic(a, b):
         注意：去重只影响精选/热点/日报取前 N，时间线不受影响，
         被并掉的条目仍在时间线与详情页里。
     2026-12-02 起：时间线/按天分块/全部动态页/主题页/RSS 也在推送前
-    用同一规则去重（见 dedup_publish），时间线不再是“完整不精选”。"""
+    用同一规则去重（见 dedup_publish），时间线不再是“完整不精选”。
+    (7) 2026-12-08 新增：同地区上线事件（地区组 + 上线标记 + 3 天内），
+    详见 _REGION_GROUPS 与函数内注释；美国组不列。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -2881,6 +2952,24 @@ def _same_topic(a, b):
                 sa, ca6 = _surf_chat(a)
                 sb, cb6 = _surf_chat(b)
                 if (sa & sb) and ca6 and cb6:
+                    return True
+        except TypeError:
+            pass
+    # (7) 2026-12-08 把关新增：同地区上线事件——两标题都含同一地区组
+    # 且都含上线/推广标记，3 天内发布。只看标题（简介里的地区常是顺带提及），
+    # 先去 outlet 后缀（“India Today”这类后缀会谎报地区）。
+    # 背景：12-08 日报 10 条里 7 条同属欧盟上线（措辞各异：欧盟/欧洲/爱尔兰/
+    # 免费推出/向成年人开放/股价/竞争，规则 (2)(3) 全漏——launch 是通用词、
+    # EU 是两字母词、中文共享双字不足 3 个）；30 天库实测本规则只并出
+    # 11 个同事件簇（英国 11-08/11-24、欧盟 12-07、澳大利亚 11-17、
+    # 印度定价 11-09、Loblaw 加拿大 11-18、德国 12-08、韩国 12-02、
+    # 瑞士 12-08、欧盟待上线 11-30），误并 0——加拿大“暂未上线”与
+    # Ember/Charm 的 India Today 后缀分别由否定守卫与 outlet 去除拦下。
+    # 美国组刻意不列（见 _REGION_GROUPS 注释）。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                if _has_launch(a) and _has_launch(b) and (_regions(a) & _regions(b)):
                     return True
         except TypeError:
             pass
