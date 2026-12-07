@@ -14262,5 +14262,16 @@
   "zh_title": "Meta 在英国推出 Muse，银行正推动 AI 欺诈责任归属",
   "zh_oneliner": "Meta 在英国上线 Muse，与此同时银行正推动明确 AI 欺诈的责任归属。",
   "en_oneliner": "Meta has launched Muse in the UK as banks push to clarify who bears liability for AI-related fraud."
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEU2VHblRtd0l5R1dJRWVLcHFYWTdyQ2hDYTZEZ0RpR0ducUtoalBQNThYWUdXTUxEMzlPTnVSamRPOUhTdFEwelRGMG14RlFnekE2VmRuTmRManM1RzlvMlZRZ0tIVU8yVlJQZzMteWxEbUJNNHB3?oc=5": {
+  "zh_title": "华侨银行限制 AI 智能体访问数字银行服务，Meta Muse 也在其中",
+  "zh_oneliner": "华侨银行出于安全考虑，开始限制 AI 智能体代为操作数字银行服务，Meta Muse 等代理式 AI 工具首当其冲。",
+  "en_oneliner": "OCBC is restricting AI agents from accessing digital banking services over security concerns, with agentic AI tools such as Meta's Muse among those affected."
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sbHotVzNhX1NqN016Wmx4NGV3eU1JY2lUZ05IZGpHeHFYWDRKRGt6UXZkTEktZW1rcWRpSzhNQmZUM3VXOTdzdGZnY2ZZVll5LWZ6YUx3?oc=5": {
+  "zh_title": "沃尔玛市场平台净销售额增长 49%，代理购物网关接入 Meta Muse",
+  "zh_oneliner": "沃尔玛市场平台净销售额同比增长 49%，其代理购物网关已接入 Meta Muse，让 AI 智能体可以直接帮用户下单购物。",
+  "en_oneliner": "Walmart Marketplace's net sales grew 49%, and its agentic shopping gateway now connects to Meta Muse, letting AI agents shop on behalf of users.",
+  "en_title": "Walmart Marketplace Net Sales Up 49% as Agentic Shopping Gateway Connects to Meta Muse"
  }
 }
