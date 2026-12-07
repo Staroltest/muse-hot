@@ -14942,5 +14942,20 @@
   "zh_title": "Meta 在欧盟推出 Muse AI 智能体",
   "zh_oneliner": "Meta 的 Muse AI 智能体正式进入欧盟市场，欧洲用户也能用上这款 AI 助手了。",
   "en_oneliner": "Meta's Muse AI agent has officially entered the EU market, bringing the AI assistant to European users."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/d5e6b23a0fd89f1a5dced2c8a8e5e45b685835bc": {
+  "zh_title": "esp32：重置时处理 NVS 已满，并在重新设置失败时回滚（#607）",
+  "zh_oneliner": "Muse gadget SDK 的一次 ESP32 提交让设备在重置时妥善处理 NVS 存储已满的情况，并在重新设置失败时执行回滚。",
+  "en_oneliner": "An ESP32 commit in the Muse gadget SDK handles a full NVS store on device reset and rolls back a failed re-setup."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/72a40c2458f025461efa29bc1748ea3c0db6ba8e": {
+  "zh_title": "esp32：把触达 Muse 服务器的退避重试错峰展开（#602）",
+  "zh_oneliner": "Muse gadget SDK 的一次 ESP32 提交把发往 Muse 服务器的退避重试错峰展开，避免请求在同一时间扎堆。",
+  "en_oneliner": "An ESP32 commit in the Muse gadget SDK staggers backoff retries reaching Muse's servers so requests don't bunch up at the same time."
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3hEUFY5LU1yZkhab3htWjlPWWQtbTFuWjN2X0hzLXpvUXM0NUcxUzZsY0VHUGgwQTk4NVVWUzhYczVkVUtNYjUtdWdtQ0xxQVhFWjVuQ2ZqWEgzNEc2eUdvb24tcGRPNmRPMm1LZFhjT0xHa05XS3NoZmstY2MzTzJOZ0RuUDZReUwzZmR6dmkzdVZ4UUdWY0tHdFY?oc=5": {
+  "zh_title": "Meta 股价上涨 4%，分析师称 Muse Charm 早期已有起色",
+  "zh_oneliner": "分析师认为 Muse Charm 早期表现已有起色，Meta 股价随之上涨 4%。",
+  "en_oneliner": "Meta shares rose 4% as an analyst pointed to early traction for Muse Charm."
  }
 }
