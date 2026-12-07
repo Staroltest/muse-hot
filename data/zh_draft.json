@@ -14245,5 +14245,11 @@
   "zh_oneliner": "作者借助 Muse，在 FPGA 的 RISC-V 上把 Linux 跑了起来，这是继仿真篇之后的实机实践记录。",
   "en_oneliner": "Guided by Muse, the author got Linux running on RISC-V on an FPGA — a hands-on follow-up to the earlier simulation installment.",
   "en_title": "Running Linux on RISC-V on an FPGA, Guided by Muse (Part 2: On Real Hardware)"
+ },
+ "https://qiita.com/mineminemine/items/a56bb75dded6173429e8": {
+  "zh_title": "在家用迷你电脑上打造 LINE 机器人——本地大模型＋外部 API＋AI 智能体联动的实现笔记",
+  "zh_oneliner": "作者分享了如何在家用迷你电脑上跑起一个 LINE 机器人，把本地大模型、外部 API 与 AI 智能体串联起来的实战经验。",
+  "en_oneliner": "The author shares hands-on notes on running a LINE bot on a home mini PC, wiring together a local LLM, external APIs, and AI agents.",
+  "en_title": "Building a LINE Bot on a Home Mini PC — Implementation Notes on Local LLM, External APIs, and AI Agent Integration"
  }
 }
