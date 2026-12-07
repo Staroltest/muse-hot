@@ -14568,5 +14568,66 @@
   "zh_oneliner": "Meta 宣布，旗下 Muse AI 智能体应用正式在欧盟上线。",
   "en_oneliner": "Meta has announced that its Muse AI agent app is now officially live in the EU.",
   "en_title": "Meta's Muse AI Agent App Officially Launches in the EU"
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVTBXWDhfTk9NMnNfbG1fd053enpTOE1yUW5MXzJoWjZyTDJpcUFZYTNod0Q1Y00tSWFUcnRmakp5RGE4UzYxV1N0TkFzVzFjajBjYWtDdnlodmp0anJEeHc3VEJBZ2pnbWlPTTl5QzV4NlE0LUwwcmFOazdENmItQmJNbGk4SWxKMDhGZTNHMFBKbG51XzlPMHJuc1FzVU1rYWhXVkl2Rlphc3k0alE?oc=5": {
+  "zh_title": "Meta 在欧盟推出 Muse，覆盖 iOS、Android 与 muse.ai",
+  "zh_oneliner": "Muse 正式进入欧盟市场，iOS、Android 和网页端用户都能用上了。",
+  "en_oneliner": "Muse has officially launched in the EU, now available to iOS, Android, and web users."
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zWjM5bjZmMmU0eGZobUEzS2xZaTFZTEo2SXdQdW50ZmpITTZtdU1YMEJOc0pScTZOTjV5c3dyYk1fSzBhckt0OGo3WmFHamVOYTFRY3JlLWpNYU1oWGtqYU1iZjA0eTRodlg4?oc=5": {
+  "zh_title": "Meta 的 Muse 智能体登陆欧洲，附带 AI 训练内容",
+  "zh_oneliner": "Muse 智能体在欧洲上线，相关报道还提到了配套的 AI 训练安排。",
+  "en_oneliner": "The Muse agent has launched in Europe, with the coverage also mentioning accompanying AI training arrangements."
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE9URmdPanJnZ0JNM3lHdmZrWUFYbk1uWThxa1dSMUw0V2JsOGIySEVyWFFuMGgwSmdaTFljZFBEZTUyNUtaTTNlMDNYUU5adTJSMkJXYjZrdUg2ZTl0eGJwbXpwQmhuenl0dk4zY0RTLVg?oc=5": {
+  "zh_title": "美股异动：Meta 在欧盟推出个人 AI 智能体 Muse，股价逆势涨超 4%",
+  "zh_oneliner": "Meta 在欧盟推出个人 AI 智能体 Muse 的消息推动其股价逆势上涨超过 4%。",
+  "en_oneliner": "News of Meta launching its personal AI agent Muse in the EU pushed its stock up more than 4% against the market trend.",
+  "en_title": "US Stocks on the Move: Meta Launches Personal AI Agent Muse in the EU, Shares Rise Over 4% Against the Trend"
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE11Z1JFZVhCYlFQVExVVHNsVVhKTFlSSy1SbTJPUDFQYUNoR0tFWUFkSEVvYUtVM21rY3lkOHJwOGtaeVBYN0dJM3R5amMzYUtUYUktSXVqYzVlemlMa1c5YTVrYXZ0elpzdnc2a1AtSS0?oc=5": {
+  "zh_title": "Muse 下载量近乎翻倍、留存率追平 Facebook，大摩维持 Meta“增持”评级",
+  "zh_oneliner": "Muse 下载量接近翻倍、留存率已追平 Facebook，摩根士丹利维持对 Meta 的“增持”评级。",
+  "en_oneliner": "Muse downloads nearly doubled and retention caught up with Facebook, as Morgan Stanley maintained its Overweight rating on Meta.",
+  "en_title": "Muse Downloads Nearly Doubled and Retention Caught Up With Facebook; Morgan Stanley Maintains Overweight Rating on Meta"
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxPajlrX2lpYVhUVHJPR0IzcXZqUC16cWpmRXIyZjRkdnlwQzIyNFdxRGZjcVQ3Y1ZOSnBFa2F0ZXM0emVjZmdtV3lVbkZXNzNDcTVqTXRiWllPSmRxVzNFaVRrY2JEZDNHa1dMd2hJLVhWc0phZlVJRjZRZWs0a2pZZU9fZ21jT2hoSk1FOA?oc=5": {
+  "zh_title": "美股讯号：Meta 在欧盟推出个人 AI 智能体 Muse，助力用户日常管理",
+  "zh_oneliner": "Meta 把个人 AI 智能体 Muse 带到欧盟，主打帮用户打理日常事务。",
+  "en_oneliner": "Meta has brought its personal AI agent Muse to the EU, aiming to help users manage everyday tasks.",
+  "en_title": "US Stocks Signal: Meta Launches Personal AI Agent Muse in the EU to Help With Everyday Management"
+ },
+ "https://qiita.com/naritomo08/items/64674e755eda95db5251": {
+  "zh_title": "让 Muse 先检索自己的过往文章再作答：自宅 Elasticsearch × 个人 AI 智能体实践",
+  "zh_oneliner": "作者用自家 Elasticsearch 搭了一套机制，让 Muse 回答前先检索自己写过的文章。",
+  "en_oneliner": "The author built a setup with a home Elasticsearch instance so Muse searches their own past articles before answering.",
+  "en_title": "Building a Setup That Lets Muse Search My Past Articles Before Answering: Home Elasticsearch × Personal AI Agent"
+ },
+ "https://qiita.com/naritomo08/items/72a215ab94b39a71d538": {
+  "zh_title": "让 Muse 能检索自家日志基盘：Elasticsearch + Trino 联动实践",
+  "zh_oneliner": "作者把自宅日志基盘接进 Muse，让它能直接检索日志数据来回答问题。",
+  "en_oneliner": "The author connected a home log platform to Muse so it can search log data directly when answering.",
+  "en_title": "Enabling Muse to Search My Home Log Platform: Elasticsearch + Trino Integration"
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Wd2JqNE1HRG5GREx1TUJ2TGJjcTZZX3Zjai1WNnViVEV0U0RmMVNtRXpMeUdDcjZuNzdNLUpfVmpmZlB5czhmQmZ4NFF5VFRoZE43d1Y1ZHAyNndTOUVpTnVVS1d0WldkR3VPVHpnTG01QlFlX2Rn?oc=5": {
+  "zh_title": "Meta 在欧盟推出 Muse AI 智能助手",
+  "zh_oneliner": "Meta 在欧盟上线 Muse AI 智能助手，欧洲用户也能用上这款助手了。",
+  "en_oneliner": "Meta has launched the Muse AI assistant in the EU, bringing it to European users.",
+  "en_title": "Meta Launches Muse AI Assistant in the EU"
+ },
+ "https://www.allthingsmuse.com/articles/morgan-stanley-muse-downloads-retention": {
+  "zh_title": "摩根士丹利：Muse 日均下载量达 51 万次",
+  "zh_oneliner": "摩根士丹利的数据显示，Muse 日均下载量已达 51 万次。",
+  "en_oneliner": "Morgan Stanley data shows Muse is averaging 510,000 downloads a day."
+ },
+ "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaGpBQXdUcm5KV044RDB2Nzl2OUJNanYzT3U0WU1oUXFmZGxMaHcwWEdNdnBWd3FnSjU0YXVDQVJOdG5GbExqUDFndDI0c1dka3pCdFc3dXZ1RnAwRnVmNzRkZTd3ZlE3SVNwWEU0bW1ENjRGdFAyM3BSOVlkT0RCa08wTGgzX3dvVEE5MEhIdTMtQU5YRXp1LUlCMW84TllodWNFWjVTRmVTZ3kyNkZ0MEJaNkVPbXJFTEx1MENhRzdtVURfQjJST2dnaTZ2LV9qV2o5UUZFVDM3ekppYjdEVG5za3ZoQUdSbWhSTGMzNVU?oc=5": {
+  "zh_title": "Shopify 大涨 9%，Meta 将 Muse AI 智能体推向欧洲、推进“个人超级智能”",
+  "zh_oneliner": "Meta 把 Muse AI 智能体带到欧洲、推进“个人超级智能”愿景，Shopify 股价随之大涨 9%。",
+  "en_oneliner": "As Meta took the Muse AI agent to Europe in its push for \"personal superintelligence,\" Shopify shares soared 9%."
+ },
+ "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release": {
+  "zh_title": "继美国发布 Charm 硬件后，Meta 的 Muse AI 智能体扩展至欧盟",
+  "zh_oneliner": "Meta 在美国推出 Charm 硬件之后，把 Muse AI 智能体扩展到了欧盟市场。",
+  "en_oneliner": "After launching the Charm hardware in the US, Meta has expanded its Muse AI agent to the EU market."
  }
 }
