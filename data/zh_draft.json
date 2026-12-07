@@ -14866,5 +14866,33 @@
   "zh_title": "ESP32：PSRAM 耗尽时不让 LVGL 分配器占用内部 RAM",
   "zh_oneliner": "Muse 小工具 SDK 的一次提交让 ESP32 在 PSRAM 耗尽时仍把 LVGL 分配器挡在内部 RAM 之外，保住宝贵的片上内存。",
   "en_oneliner": "A Muse gadget SDK commit keeps the LVGL allocator off ESP32's internal RAM when PSRAM runs out, preserving precious on-chip memory."
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemRkWEhMNjJRUDMxS2lydmR3NEpsQlRzVzhKaTlNSGtpbG11TnNEenkyNXpMLXk4OGZQSkNESktwU0U4dl9hencwdUNoelB2MENSc2lKb3piMFJzVTNHM19YSG1XN1Rmdlh0MkZibFBXVDhUOU5ybHF5X1dWTGIzWW5ySXNFR093cTdWUzNjVThlRDliTUNFbWstWGwyNTY1Sm82TWljdw?oc=5": {
+  "zh_title": "Meta 将 Muse AI 智能体扩展至欧盟，并拓宽旅行合作",
+  "zh_oneliner": "Meta 把 Muse AI 智能体推向欧盟市场，同时扩大了与旅行行业的合作。",
+  "en_oneliner": "Meta is bringing its Muse AI agent to the EU while expanding its travel industry partnerships.",
+  "en_title": "Meta Expands Muse AI Agent to EU, Broadens Travel Partnerships"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/93308c67c931feba50267aeacb3a5b41190d6724": {
+  "zh_title": "ESP32：video_show 栈大小提升至 5120 字节（#628）",
+  "zh_oneliner": "Muse 小工具 SDK 的一次提交把 ESP32 上 video_show 的栈空间提高到 5120 字节。",
+  "en_oneliner": "A commit in the Muse gadget SDK raises the video_show stack on ESP32 to 5120 bytes."
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3lhVkZHbzljVzZaWXd0WDlQTjhGMVFfdEVwRnk1cV9fY1cxUVVfNl9WRzRRRDJfMnN0UUpMMnZjZVRQLVZlX1RRWXhQaVRrTG5fQzlNeGc2QzAyM3JkZXdUVjhwTEJ1SEF3bV9tMEd3VHlJOUFZTDRfNk1HZEFGQ0ZxcXpQSk0?oc=5": {
+  "zh_title": "CarPlay 的 AI 应用阵容不断扩大，如今加入了 Muse",
+  "zh_oneliner": "Muse 现已登陆 CarPlay，成为其日益壮大的 AI 应用阵容中的一员。",
+  "en_oneliner": "Muse is now available on CarPlay, joining its growing lineup of AI apps.",
+  "en_title": "CarPlay's Growing AI App Lineup Now Includes Muse"
+ },
+ "https://squeet.me/display/962c3e10-ba02ada0-c82453ffbfc04a5a": {
+  "zh_title": "Meta 集团已在德国推出 Muse AI 智能体",
+  "zh_oneliner": "Meta 已在德国上线 Muse，德国用户现在也能用上这款 AI 智能体了。",
+  "en_oneliner": "Meta has launched Muse in Germany, so users there can now use the AI agent.",
+  "en_title": "Meta Has Launched Muse in Germany"
+ },
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lVUxLTk5HWkRvMEVSNjJ5ZHlCd0g0QzlwTVBhUnJKYUdnM0ZHLU90VzZSeDBxdVVjcmY3Nml3U05laWRJeUx3UzY1a29zVXctTlZWT0RxQmpuRVcyQzhDZUFTNlNjQzh1eWpVYnVLbUp5MTRyRkFHVGhmXzlRUQ?oc=5": {
+  "zh_title": "AI 领域的跳出思维定式：Dario、OpenAI 与 Muse（《AI：归零重启》第 222 期）",
+  "zh_oneliner": "这期播客探讨 AI 领域的跳出思维定式，话题涉及 Dario、OpenAI 与 Muse。",
+  "en_oneliner": "This podcast episode explores thinking outside the box in AI, covering Dario, OpenAI, and Muse."
  }
 }
