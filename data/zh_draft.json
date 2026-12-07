@@ -14251,5 +14251,11 @@
   "zh_oneliner": "作者分享了如何在家用迷你电脑上跑起一个 LINE 机器人，把本地大模型、外部 API 与 AI 智能体串联起来的实战经验。",
   "en_oneliner": "The author shares hands-on notes on running a LINE bot on a home mini PC, wiring together a local LLM, external APIs, and AI agents.",
   "en_title": "Building a LINE Bot on a Home Mini PC — Implementation Notes on Local LLM, External APIs, and AI Agent Integration"
+ },
+ "https://qiita.com/immuse555/items/73d24650db6195786bf8": {
+  "zh_title": "用 Muse 一周的技术验证：交办的任务与返回的结果记录",
+  "zh_oneliner": "作者记录了连续使用 Muse 一周的实测过程，对比了交办的各项任务与实际返回的结果。",
+  "en_oneliner": "The author documents a week of hands-on testing with Muse, comparing the tasks assigned with the results actually returned.",
+  "en_title": "What I Technically Verified After Using Muse for a Week: A Record of Tasks Assigned and Results Returned"
  }
 }
