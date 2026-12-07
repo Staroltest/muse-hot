@@ -14239,5 +14239,11 @@
   "zh_oneliner": "作者用 Muse 做了一个只能与 AI 结对才能注册的社交平台，探索人与 AI 结伴上网的新玩法。",
   "en_oneliner": "The author built an SNS with Muse that you can only join as a pair with an AI, exploring a new way for people and AI to go online together.",
   "en_title": "I Built 'Kimi to Kimi' with Muse, an SNS You Can Only Join Paired with an AI"
+ },
+ "https://qiita.com/iorin/items/e410663d8fdfbf71f8a5": {
+  "zh_title": "用 Muse 在 FPGA 上的 RISC-V 跑起 Linux（其二：实机篇）",
+  "zh_oneliner": "作者借助 Muse，在 FPGA 的 RISC-V 上把 Linux 跑了起来，这是继仿真篇之后的实机实践记录。",
+  "en_oneliner": "Guided by Muse, the author got Linux running on RISC-V on an FPGA — a hands-on follow-up to the earlier simulation installment.",
+  "en_title": "Running Linux on RISC-V on an FPGA, Guided by Muse (Part 2: On Real Hardware)"
  }
 }
