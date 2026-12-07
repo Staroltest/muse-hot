@@ -14341,5 +14341,17 @@
   "zh_title": "英国监管审查之下，Meta 如何向投资者讲述 Muse 的故事",
   "zh_oneliner": "英国监管盯上 Muse 之际，外界关注 Meta 如何向投资者交代这一业务。",
   "en_oneliner": "With UK regulators scrutinizing Muse, attention turns to how Meta explains the business to investors."
+ },
+ "https://tutinicola.medium.com/25-como-usar-o-muse-o-agente-da-meta-melhor-que-99-das-pessoas-d888ba44f65a?source=rss------muse-5": {
+  "zh_title": "如何用好 Meta 的智能体 Muse，胜过 99% 的人",
+  "zh_oneliner": "一篇葡萄牙语教程分享用好 Muse 的实用技巧，帮读者把这位 Meta 智能体用得比绝大多数人更顺手。",
+  "en_oneliner": "A Portuguese tutorial shares practical tips for getting more out of Muse, helping readers use Meta's agent better than most people.",
+  "en_title": "How to Use Muse, Meta's Agent, Better Than 99% of People"
+ },
+ "https://zenn.dev/optimisuke/articles/parametric-pochi-muse": {
+  "zh_title": "用 Muse 做参数化红包袋",
+  "zh_oneliner": "作者用 Muse 生成可调参数的红包袋设计，把传统小红包做成了能随心改尺寸的数字模型。",
+  "en_oneliner": "The author used Muse to generate a parametric gift-money envelope design, turning a traditional small envelope into a digital model whose size can be freely adjusted.",
+  "en_title": "Parametric Pochi Envelope with Muse"
  }
 }
