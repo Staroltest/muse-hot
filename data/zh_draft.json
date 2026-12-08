@@ -15126,5 +15126,16 @@
   "zh_oneliner": "Meta 正在筹备以 AI 助手为核心的手机和智能手表，把 Muse 进一步推向随身设备。",
   "en_oneliner": "Meta is reportedly preparing phones and smartwatches built around its AI assistant, bringing Muse further onto devices people carry everywhere.",
   "en_title": "Meta Prepares AI Assistant-Based Phones and Smartwatches: Muse"
+ },
+ "https://zenn.dev/kongyokongyo/articles/a3de3bd99483ca": {
+  "zh_title": "把没有蓝牙的 VPS 变成 Muse 的小工具",
+  "zh_oneliner": "作者分享了如何把一台没有蓝牙的 VPS 改造成 Muse 的小工具，让服务器也能接入 Muse 的能力。",
+  "en_oneliner": "The author shares how to turn a Bluetooth-less VPS into a Muse gadget, bringing Muse's capabilities to a server.",
+  "en_title": "Turning a Bluetooth-less VPS into a Muse gadget"
+ },
+ "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3ZJcXVxMV91Q2llY1lxMm9qUXZ6UGdYSTZia2VFZUNjZGh2OVVBM09ZQ3ptRUhkYU5QQi1uNGlBbDlRT2xkZGtnV3JaVGVwWnhFZHpRekYwcTVmVjJ6cHFFR1dOX3ZLUHFrSl9ha1hEbzJnUU9PSkM3QzF4dWtjMF9ZTnZTN3g5QnZkS2FicVlCSzFlYW1n?oc=5": {
+  "zh_title": "Meta 在欧盟推出 Muse AI 智能体",
+  "zh_oneliner": "Meta 把 Muse AI 智能体带到欧盟市场，欧洲用户也能用上这款 AI 助手。",
+  "en_oneliner": "Meta is bringing its Muse AI agent to the European Union, giving users there access to the AI assistant."
  }
 }
