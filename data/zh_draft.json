@@ -15093,5 +15093,22 @@
   "zh_oneliner": "一位开发者把 Muse 当作开发搭档，一路把网站做到了 46 种语言公开上线。",
   "en_oneliner": "A developer treated Muse as a coding partner and took a website all the way to a launch in 46 languages.",
   "en_title": "I Developed With the Personal Agent Muse as My Partner, and Ended Up Publishing a Site in 46 Languages"
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EVkNmUEppQzZ6Rk1kNkpOZ2lXN1RDenFQdVdkc1lsbWdRMC1uelJ1SXlzTkRiWGJpUWVmWUxtZk00RGU0RXJHWlZmRjBlMXJ5SzdwVjVPRTNiY28?oc=5": {
+  "zh_title": "Meta旗下Muse接入苹果CarPlay",
+  "zh_oneliner": "Muse 正式接入苹果 CarPlay，车主开车时也能用语音和它对话。",
+  "en_oneliner": "Muse is now available on Apple CarPlay, so drivers can talk to it by voice while driving.",
+  "en_title": "Meta's Muse Comes to Apple CarPlay"
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZQnpZSkdaSFZqaGw0dTI1cktHaHJfZGZTUloxX0w2RUthbTdmdWlUMlQ5QjROd2Z0RFZHVWRUeVJ2U2RnZUdqT0FlSW11Yms0RmEtQXNqOXhxTzduaW9JaA?oc=5": {
+  "zh_title": "Meta Muse AI助手正式登陆CarPlay，车主可在车内免提对话",
+  "zh_oneliner": "Muse 登陆 CarPlay 后，车主不用动手就能在车里和 AI 助手对话。",
+  "en_oneliner": "With Muse on CarPlay, drivers can chat with the AI assistant in the car without taking their hands off the wheel.",
+  "en_title": "Meta's Muse AI Assistant Officially Arrives on CarPlay for Hands-Free Chats in the Car"
+ },
+ "https://www.allthingsmuse.com/articles/muse-carplay": {
+  "zh_title": "Muse 登陆苹果 CarPlay，车内也能语音聊天",
+  "zh_oneliner": "Muse 正式支持 CarPlay，车主可以在开车时通过语音和它聊天。",
+  "en_oneliner": "Muse now supports CarPlay, letting drivers chat with it by voice while driving."
  }
 }
