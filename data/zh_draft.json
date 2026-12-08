@@ -15796,5 +15796,15 @@
   "zh_title": "Meta 推出 Muse Ember 1.1，正值 META 股价低于其公允价值",
   "zh_oneliner": "Meta 推出 Muse Ember 1.1 之际，META 股价正低于 GuruFocus 测算的公允价值。",
   "en_oneliner": "Meta launched Muse Ember 1.1 while META shares were trading below the fair value estimated by GuruFocus."
+ },
+ "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYllZRFhCdTBvaEFVNUpjdU51QzhjMFJmTi1KUjVXd1FmM05yQmRLNUZua1ZFQWg2R2s4VF8tc2NQTGJtZml2bkpxNC01aThrY3JHcXVXUUJsMEJjcUxJSU1zYm9YM255NmNkRGVpOW1wRUN0bTMtLTNzeFlHMHB2akdOdG5pUVplOGtSamduS2JDVUNxbGpldjk3VGNkb1RYYkZqWXh6eS1GdzhMNDJpWlBMQjhRVlEwSTZ5QmVqTm5CWEt1RzNpaFplLXBWTUk?oc=5": {
+  "zh_title": "Meta 推出效率导向的 Muse Ember 1.1 模型，主攻企业工作流",
+  "zh_oneliner": "Meta 发布效率导向的 Muse Ember 1.1 模型，把企业日常工作流作为主攻场景。",
+  "en_oneliner": "Meta releases the efficiency-focused Muse Ember 1.1 model, targeting everyday business workflows."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/e0f8a5c1a57b0a36083353fb4df9e44b31cb6669": {
+  "zh_title": "StopWatch：无撕裂屏幕刷新，蓝牙图标随 BLE 构建显示",
+  "zh_oneliner": "StopWatch 带来无撕裂的屏幕刷新，并在蓝牙低功耗构建中显示蓝牙图标。",
+  "en_oneliner": "StopWatch brings tear-free screen updates and shows a Bluetooth icon on BLE builds."
  }
 }
