@@ -15032,5 +15032,10 @@
   "zh_oneliner": "作者把家里的 Prometheus / InfluxDB 监控系统接进 Muse，让 AI 智能体可以直接查询自宅基础设施的运行状态。",
   "en_oneliner": "The author connected a home Prometheus / InfluxDB monitoring setup to Muse, so the AI agent can directly query the home infrastructure's status.",
   "en_title": "How I Let Muse Access My Home Monitoring Setup: Prometheus / InfluxDB Integration"
+ },
+ "https://news.google.com/rss/articles/CBMiREFVX3lxTE81MWVpOUhEUzlxYnlZQUotdlFET0VjaTdoSGJqUHNqVms3dmpTdjFMWGhSTk81bXVhWGVXazExYmZfM2ZB?oc=5": {
+  "zh_title": "Meta 的 Muse 加入 CarPlay 车载聊天机器人行列，9to5Mac 报道",
+  "zh_oneliner": "Meta 的 Muse 登上苹果 CarPlay，驾驶途中也能随时调用这位 AI 助手，与车内已有的聊天机器人同台。",
+  "en_oneliner": "Meta's Muse is coming to Apple CarPlay, letting drivers call on the AI assistant on the road alongside the other chatbots already in the car."
  }
 }
