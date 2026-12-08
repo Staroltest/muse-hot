@@ -15328,5 +15328,38 @@
   "zh_oneliner": "数据显示 Meta Muse 的 14 日留存率升至 32.1%，超过 ChatGPT，月活跃用户估计在 3000 万至 4000 万之间。",
   "en_oneliner": "Data shows Meta Muse's 14-day retention has risen to 32.1%, surpassing ChatGPT, with monthly active users estimated at 30 to 40 million.",
   "en_title": "Meta Muse's 14-Day Retention Rises to 32.1%, Overtaking ChatGPT, with Monthly Active Users Estimated at 30–40 Million"
+ },
+ "https://pub.towardsai.net/muse-ai-video-is-back-after-2-hours-real-fix-with-vpn-and-gps-location-profiler-0b186ead329f?source=rss------meta_muse-5": {
+  "zh_title": "Muse AI 视频功能两小时后恢复：用 VPN 与 GPS 定位工具的真实修复方法",
+  "zh_oneliner": "作者发现位置与 IP 都在美国纽约时，Muse 的视频功能恢复了，并分享了用 VPN 和 GPS 定位工具绕过限制的实测方法。",
+  "en_oneliner": "The author found Muse's video feature came back once both location and IP were in New York, and shares a tested workaround using a VPN and a GPS location tool."
+ },
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xT2VQSkI3SW51YU53a3Q4N3RsTDVFSE81QU5WamNQVFktQUdGUENrQ0hJRmFpMTVvbGx3VWVWWk0tT094Y09OZ0hsX0t0TEhFSzVXVjJSX0RSMTY2SmdySVM3dnRSNlA2QjBTajU1ZjJBRXpVV2QxTmN6aw?oc=5": {
+  "zh_title": "抱歉，Meta，iPhone 仍是我的 Muse",
+  "zh_oneliner": "作者认为尽管 Meta 大力推广，iPhone 依然是自己心目中真正的 Muse。",
+  "en_oneliner": "The author argues that despite Meta's push, the iPhone remains their true Muse."
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTktYmdRcmhJV0p5NmgzUVM3M012RU8wZzZ4Q0hqRkJZM1pCNnZQa095ZVJ2Z1ZERE8xVUFCRGoxSHBrdExJNTlvb1FOdmpBUlkzbmQxY2tVYmphaHJ3R3BJbnNvcVRKRnRIcjhFa0JrUC1jTm9NTEFiVDZhTnEzNTg0REx0UFMzUmpnWDVWSlBUOXlqaW5IVDlKaGx3Q0F6UHpwNFMwUQ?oc=5": {
+  "zh_title": "Meta 把 Muse 带进 Apple CarPlay，可语音聊天但不能控制车辆",
+  "zh_oneliner": "Muse 现已登陆 Apple CarPlay，支持车内语音对话，但暂不支持车辆控制功能。",
+  "en_oneliner": "Muse has arrived on Apple CarPlay for in-car voice chats, though it cannot yet control vehicle functions."
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGpELUhTcTBWcjdvdXZDUll4bEdRbktpSlBkanhMTGNhMDNWb29vOVlneGFSWnNfUUM1bGFXN0lKLTduY01RNlpreDBlYXlnSlA3LXRic1liTU8xY3BBSm52SmNiRFdXZFdaZG94ZjA0RjJ1NWh0Vi1kejZTdGtmOE1BbDNMcUliWnc?oc=5": {
+  "zh_title": "大摩：维持 Meta“增持”评级，市场低估 Muse 增长潜力",
+  "zh_oneliner": "摩根士丹利维持对 Meta 的“增持”评级，认为市场低估了 Muse 的增长潜力。",
+  "en_oneliner": "Morgan Stanley maintains its Overweight rating on Meta, arguing the market underestimates Muse's growth potential.",
+  "en_title": "Morgan Stanley Keeps Meta at Overweight, Says Market Underestimates Muse's Growth Potential"
+ },
+ "https://zenn.dev/muka_u_kikaku/articles/03d7efa8e638be": {
+  "zh_title": "不便言说的 Muse 用法——第 0 部「前言」（免费试读）",
+  "zh_oneliner": "作者把用 Muse 搭配 Stable Diffusion 做插画抽卡的个人实践整理成教程，本篇是免费公开的前言部分。",
+  "en_oneliner": "The author turns personal experiments using Muse with Stable Diffusion to generate illustration gacha into a guide, with this free installment serving as its introduction.",
+  "en_title": "Muse Uses I Can't Tell Anyone About — Part 0: Introduction (Free Sample)"
+ },
+ "https://qiita.com/sinzy0925/items/1d2f3d6a8b85f93c5620": {
+  "zh_title": "搁置半年的管理应用，用 Muse × TimeTree-MCP × Tailscale 一周极速重做",
+  "zh_oneliner": "作者用 Muse 结合 TimeTree-MCP 与 Tailscale，仅用一周就把搁置半年、难以上手的管理应用改造成好用的版本。",
+  "en_oneliner": "The author used Muse with TimeTree-MCP and Tailscale to rebuild a shelved, hard-to-use management app into a working version in just one week.",
+  "en_title": "How I Supercharged a Shelved Management App in One Week with Muse × TimeTree-MCP × Tailscale"
  }
 }
