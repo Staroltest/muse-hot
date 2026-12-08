@@ -15473,5 +15473,41 @@
   "zh_title": "Meta 的 Muse Charm 考验专用 AI 硬件的合理性",
   "zh_oneliner": "Tech Monitor 探讨 Meta 专用 AI 硬件 Charm 能否成立。",
   "en_oneliner": "Tech Monitor examines whether Meta's dedicated AI hardware Charm makes sense."
+ },
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4eWY4SkdzX2c2eUpZdmRzQUhoMmpWeE1XdkN5SXNKR09sSTRwX1RoOXhvMzhLTWkzNnZFYTMtTVdfWlgzaWpXa1dIYXl6V1JDa2FMc0ZKMERKZm9nU2hkeXRRb2JzbU3SAWxBVV95cUxQcENucjNfdWJuS2o1U2JzY0FHRkJkUmEycGtUaFF1LUNvZDYwaFR6by1wVng4aW1SdGxNcF84MExpSGx5LTlCR1JYMEstQnFibVV4a0pub09FdDdqQkhVWG1rcHhUWDljdFNmS3E?oc=5": {
+  "zh_title": "Meta 把 Muse 带进 Apple CarPlay：可以对话，但还不能操控汽车",
+  "zh_oneliner": "Muse 现已登陆苹果车载系统，驾驶时可用语音与它交流，不过暂不支持控制车辆功能。",
+  "en_oneliner": "Muse is now available in Apple CarPlay, letting drivers chat with it by voice, though it can't yet control vehicle functions."
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSExtUkxjSGh0aGJFMDNxd1hYNUlsNGwxVVVZT0JINVN1WW0xdDg2R2NnVkdDNHo3T1hzT0VDYzBFX0lHa29YTEhPZ3J6TVZFTWdCMWdMWlZLd1NPU0hfR3k4dmRwUnlrLXh5d3h0ZmtTYXZpTXpYR3NLdUhReWUyLXVLZkRfeHd6bUtaYTFpY284aXRtRkFjZWdRNGZiLTEwV1Nic085d0pXeE5aVHc?oc=5": {
+  "zh_title": "Meta 称 Muse Ember 模型如今更擅长处理商业任务",
+  "zh_oneliner": "Meta 表示新版 Muse Ember 模型在商业任务上的表现有所提升，瞄准企业级应用场景。",
+  "en_oneliner": "Meta says the new Muse Ember model performs better on business tasks, targeting enterprise use cases."
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3ZJQ3UwR3BpMk9obDBZUGIxZk1LZVQxUG5wajBQeGNYdUc1VjdEc1E0M3IwZUc3eHgyTVFxVE9PVHFyVWJ1RE5aZ0F0TVlwdVVJd19lYnFURFI4aFBaM1dQaFd1bzliU3Aycl9CWlFvakMtcllCQVlUZ0NYQmxhS1FWRHNIb3RjaGUxTzl0bFNtZ0E?oc=5": {
+  "zh_title": "Meta Platforms（META.O）：Muse Ember 1.1 定价为每百万输入",
+  "zh_oneliner": "Muse Ember 1.1 公布了按每百万输入 tokens 计费的定价。",
+  "en_oneliner": "Muse Ember 1.1 has announced pricing charged per million input tokens.",
+  "en_title": "Meta Platforms (META.O): Muse Ember 1.1 Priced Per Million Input Tokens"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWUZaUHREejVIMXVqUnFGVDEtZlBHd0ItVm5yZnd5S2VsSFZRNFZXY2Q3bVZLUjNmei1ueTBkWktBYmJkaV9rdkxvb1djTkF5a3Y1RnVaUmU1b3NiSERzN2JvZ3VTMXI5emc0ZXFBTERMM2IwUWxPZ1NB?oc=5": {
+  "zh_title": "Meta 的 Muse Ember 1.1 瞄准商业任务，每百万输入 tokens 仅 0.07 美元",
+  "zh_oneliner": "Muse Ember 1.1 以每百万输入 tokens 0.07 美元的价格切入商业任务市场。",
+  "en_oneliner": "Muse Ember 1.1 targets business tasks at $0.07 per million input tokens."
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTk9qMVVQbVhhVWxWZ2dON3dPalVwSHpSUkN5Z1dJRnBIV2hhU3JtcDVjVzZyQWZnTUNQNDl6a21xa3JOZkVxX0c3UmwyNF9qMEpyXzFsMk9qRmk2OWJCRm5yMG9EV2Q3V2R0N0M3TExXVlBIQTlySTl1YkdjeFpLWmZTeHNRQ2RDMnNPNk5VdEZHRzVxWWptN2lvWGYzSGtBVVhuWk8zZlI3eHR0akxTaDFOcF8yUlE?oc=5": {
+  "zh_title": "Meta 推出 Muse Ember 1.1：token 价格降低 30%，长提示不再加价",
+  "zh_oneliner": "新版 Muse Ember 1.1 把 token 价格下调三成，并取消了长提示的额外收费。",
+  "en_oneliner": "The new Muse Ember 1.1 cuts token prices by 30% and drops the surcharge on long prompts."
+ },
+ "https://research.meta.ai/blog/muse-ember-1-1": {
+  "zh_title": "Muse Ember 1.1：推进智能与效率的前沿",
+  "zh_oneliner": "Meta 研究团队介绍 Muse Ember 1.1 如何在提升智能水平的同时兼顾效率。",
+  "en_oneliner": "Meta's research team explains how Muse Ember 1.1 advances intelligence while keeping efficiency in mind."
+ },
+ "https://www.allthingsmuse.com/articles/coached-by-muse-week-13": {
+  "zh_title": "在 Muse 指导下：杰斐逊拿下 40 分，无人能及",
+  "zh_oneliner": "在 Muse 的指导下，杰斐逊打出了 40 分的表现，其他人无人做到。",
+  "en_oneliner": "Coached by Muse, Jefferson scored 40 points — a feat nobody else managed."
  }
 }
