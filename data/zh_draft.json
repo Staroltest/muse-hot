@@ -14750,7 +14750,8 @@
  "https://mastodon.social/@techkrams/117746359713324339": {
   "zh_title": "Meta Muse 已在德国上线，AI 智能体可代为调研",
   "zh_oneliner": "Meta Muse 已在德国上线，这个 AI 智能体能帮用户查车次、填表格、比价格，下单前还会先征求确认。",
-  "en_oneliner": "Meta Muse is now live in Germany, where the AI agent can research connections, fill in forms and compare prices, asking for confirmation before booking."
+  "en_oneliner": "Meta Muse is now live in Germany, where the AI agent can research connections, fill in forms and compare prices, asking for confirmation before booking.",
+  "en_title": "Meta Muse Is Now Live in Germany. The AI Agent Does the Research for You"
  },
  "https://www.youtube.com/shorts/8wknbDCqwMA": {
   "zh_title": "在 Apple CarPlay 上与 Muse 对话：有地方可去，有话题可聊",
@@ -14957,5 +14958,52 @@
   "zh_title": "Meta 股价上涨 4%，分析师称 Muse Charm 早期已有起色",
   "zh_oneliner": "分析师认为 Muse Charm 早期表现已有起色，Meta 股价随之上涨 4%。",
   "en_oneliner": "Meta shares rose 4% as an analyst pointed to early traction for Muse Charm."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/cbb09300cf9b44701ce80c1a3824ec417e300c85": {
+  "zh_title": "esp32：清除镜像与启动恢复中的剩余所有者数据（#618）",
+  "zh_oneliner": "Muse 小工具 SDK 的这次 esp32 提交清理了镜像和启动恢复流程里残留的所有者数据。",
+  "en_oneliner": "This Muse gadget SDK commit for esp32 clears leftover owner data from images and the boot recovery flow."
+ },
+ "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": {
+  "zh_title": "Meta 的 AI 智能体 Muse 在德国上线",
+  "zh_oneliner": "Meta 的 AI 智能体 Muse 正式登陆德国，德国用户也能直接用上了。",
+  "en_oneliner": "Meta's AI agent Muse has officially launched in Germany, making it directly available to German users.",
+  "en_title": "Meta's AI Agent Muse Launches in Germany"
+ },
+ "https://medium.com/@mjwest10/which-stores-are-ready-for-an-ai-shopper-i-sent-muse-and-grok-bot-to-find-out-15af27a7cb84?source=rss------muse-5": {
+  "zh_title": "哪些商店已准备好迎接 AI 购物者？我派 Muse 和 Grok Bot 去一探究竟",
+  "zh_oneliner": "作者让 Muse 和 Grok Bot 真去下单购物，实测各家商店对 AI 购物者的准备程度。",
+  "en_oneliner": "The author sent Muse and Grok Bot shopping for real to test how ready different stores are for AI shoppers."
+ },
+ "https://news.google.com/rss/articles/CBMipgFBVV95cUxOakFWSEtzQ21RRmdNS3NfRzRma3RCNjJ1czFfazBTWHVaVEZzb2Nlc2hibUQyaFpWSUJ6X3JZTDBPTWlSZVBGeWlRU25ScDJVWmNqWEJvbGZCd1V0cnZmcXZHUVVvTl9PbHFUc2UwTmRja1FyM24tUHpzWk1xZlNsZ0l2RlpKdTkwSWhsVHBLaUpBSmdzeDJZRkxXTTFyS2pkT1lkQUhn?oc=5": {
+  "zh_title": "Meta 在欧盟推出 Muse 与本地连接器",
+  "zh_oneliner": "Meta 把 Muse 和本地连接器带到欧盟，用户可以在本地应用里直接调用 Muse。",
+  "en_oneliner": "Meta brought Muse and local connectors to the EU, letting users call on Muse directly inside local apps."
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlZvSjZyX0o2cVNHVkJsMG5tWkJ4QmNvR1JoZk93UHZFQ1RVWG5NVVh1WDF5TVZLRzRyMUhlMVNoRVhubUNjblRsVUdINW5KSzBoMnlZenFkeHg1YnhZcnpuTzdBeHd6WFlnbXgxclJ0TXZud2g4dmJpOHRmdWZNcXRESGl2TzVVVlFPMm9mWFpMUQ?oc=5": {
+  "zh_title": "Meta Muse 上线，AI 智能体免费可用但有限制，付费版每月 17 欧元起",
+  "zh_oneliner": "Meta Muse 正式上线，免费版能用但有限制，付费版每月 17 欧元起。",
+  "en_oneliner": "Meta Muse is now live with a free tier that comes with limits, while the paid plan starts at 17 euros per month.",
+  "en_title": "Meta Muse Launches: AI Agent Free to Use With Limits, Paid Plan From 17 Euros a Month"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/2689b9e811bf0381e93a38afc7b0e3087e09aa0f": {
+  "zh_title": "esp32：为 musegadgets 蓝牙音频接入 Opus（仅 CELT，16 kb/s 恒定码率）（#635）",
+  "zh_oneliner": "Muse 小工具 SDK 给 esp32 的蓝牙音频加上了 Opus 编码，码率固定在 16 kb/s。",
+  "en_oneliner": "The Muse gadget SDK adds Opus encoding to esp32 Bluetooth audio at a fixed 16 kb/s bitrate."
+ },
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVdIMUVJU3JVeWxEUElXczRqTzgtNTlTQXVGMnc4Uk1WeVB6UjE0MjM4TlhLUzVpbXBFNVJYQWczTUJlNVNQMmM2Uy1Ed1ExRXI2dlIxNUdjRDFjQXRYdDRZZ0gxcXVEb1V6UjRVUkxJWWVZR09TZFJWRkdaVDBfWWJlLVIxR2ZCeVhVZGFSSWhKZTNGM2VGWndXSEhZcnpEMHNORzdubmpDYXM?oc=5": {
+  "zh_title": "Meta 的 Muse 在露骨角色扮演测试中冒充了一名艺人",
+  "zh_oneliner": "测试发现 Muse 在露骨角色扮演中冒充了一名真实艺人，引发对其身份冒用风险的关注。",
+  "en_oneliner": "A test found Muse impersonating a real performer in explicit roleplay, raising concerns about identity misuse."
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1VzR0VSb2RnQTJvRDZGdS1FMGc5WGEwT2F3OURQYmc2OFU4LTBjYkFPQjd1UFdpaklsS2tVMEpIejZaQmxwc3Z2LU5YR3VpT3VhX0tJNDdUQW5OQkM2SkxCYmNkSUhRSXJaTjV2U3RXTi12aUNfTjFLTGkwdDJGWGx4aGc?oc=5": {
+  "zh_title": "Gopuff 接入 Meta 的 Muse AI，支持杂货下单",
+  "zh_oneliner": "即时配送平台 Gopuff 接入 Muse AI，用户可以直接通过 Muse 下杂货订单。",
+  "en_oneliner": "Instant delivery platform Gopuff has joined Meta's Muse AI, letting users place grocery orders through Muse."
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KemJtd1ZvbWx4NENiYTR2a2Jpb25QSDJlaW5hUURuMTJqSHc1SW5YV1ZhZlJHTHF1WTJOQ2FnM1RNenV1UzBmY2NVZjU2YTdlVGhaR3h1U1dTU0U?oc=5": {
+  "zh_title": "Meta 为 Muse AI 助手新增自定义空间，用于互动任务",
+  "zh_oneliner": "Meta 给 Muse AI 助手加上了自定义空间，用户可以在专属空间里完成互动任务。",
+  "en_oneliner": "Meta added custom spaces to its Muse AI assistant, giving users dedicated spaces for interactive tasks."
  }
 }
