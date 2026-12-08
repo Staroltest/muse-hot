@@ -15404,5 +15404,38 @@
   "zh_title": "Meta 或于 12 月将 Muse 带到印度",
   "zh_oneliner": "报道称，Meta 可能在 12 月把 Muse 推向印度市场。",
   "en_oneliner": "Meta may bring Muse to India in December, according to the report."
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXFFWHp1OVNCRGhWekpfT1NsTTdiU25TcXVuMi1xLVJaSXYwQ2lpM29Nc1lja3Z2RV9zYlVkM25NTlkwQlNFX1NFQ0ZGLUk3LTVfTGpscl9CNzRVTk5uSHV1aklGMVdsZk5felpsWmU5MHJ3YnQxai1TOG9yZkxreklJMU9qYlVZQzBtUlVGS25SRzVSdjZ1RFI1SDg?oc=5": {
+  "zh_title": "Meta 将 Muse AI 智能体带入 Apple CarPlay，手把手教你怎么用",
+  "zh_oneliner": "Meta 把 AI 智能体 Muse 接入了 Apple CarPlay，车主可以在车内直接用语音调用它。",
+  "en_oneliner": "Meta has brought its AI agent Muse to Apple CarPlay, letting drivers call on it by voice in the car."
+ },
+ "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaTRWcW5GVk0tQUt5bE9aRkxIYkoxaHVNcXh2b25GX1ZmRTYzTzJLR3pab3pIWGd6YVRsaDAxWUcwd3N1b3c0YkRRc2FVZElxTVY1bXhfSkYwRUdhUW80LUc5MjFib0p2aW94bEsyS3hGNHZsV1VKMHgzeTYxUnVncFM4dnNWQ3I0dTJia3I5V1BTTldyN2JpYzFoZlBLQ1oxVlhwckRFMzdZWng1YkpuTEtrS1JDNEQtN3YyS2F6U3FkeUJNT1E2S3hyaGotYUZnQVBLU3Z3?oc=5": {
+  "zh_title": "雅高 ALL 酒店接入 Muse：通过 Meta 的 AI 智能体订酒店",
+  "zh_oneliner": "雅高 ALL 酒店已接入 Muse，用户可以直接通过 Meta 的 AI 智能体预订酒店。",
+  "en_oneliner": "Accor's ALL hotels are now available in Muse, letting users book a stay directly through Meta's AI agent."
+ },
+ "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEJrRlhmSkhDMUhaakZCU2RMSkJaTlRHcFU1MWVBU2gyenNuU0cydXhmT0RuY3VzZGpDVlB2aGgzRC1IalVDbFRuOUZTbVBxLXFQakpzdUtjSUtqcU9lYkhPaGd4WFpnZzNzSmVCRW9QRWJGeEZRaVFTMmZubzgyZ0JwOHdxUVNaeGpDSjdCTXplNE9Bcm1RWDR2aXNiLXNUNXN1T1ZhYUdsMC1RX0g3SjRCUFdLRG54VW1kRnFYTEVPQQ?oc=5": {
+  "zh_title": "Meta 把 AI 智能体 Muse 接入 Apple CarPlay，与 ChatGPT、Gemini 和 Claude 同台竞争",
+  "zh_oneliner": "Meta 把 AI 智能体 Muse 带进了 Apple CarPlay，在车载场景与 ChatGPT、Gemini 和 Claude 展开竞争。",
+  "en_oneliner": "Meta has added its AI agent Muse to Apple CarPlay, competing with ChatGPT, Gemini and Claude in the car."
+ },
+ "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUFwU3Y1TWhwTS14YXJFQ1FqNE9yNFVRZDZ6WHo1eFFfOFpkUlpjZk1jMko3d2dvTVB6LXNvaTRFaERKLVpBa0JJRTdXelRIVXh6dklra0tSZU4zTm12OFo0Mk9POE1rMHBMVUdmb3RJcTFGMkpDM29BMFVoMmVTTk80eldfdDVhUEdRV01yUkY3MS0zRWRTd0FoQllJM2xxcDNuZ1JCX2g5TEU0Z21CUGp2Z2VCZ05DQW12WXAyckJ5UQ?oc=5": {
+  "zh_title": "Meta 将 AI 助手 Muse 接入 CarPlay",
+  "zh_oneliner": "Meta 把 AI 助手 Muse 接入了 CarPlay，车主能在车上直接使用它。",
+  "en_title": "Meta Brings AI Assistant Muse to CarPlay",
+  "en_oneliner": "Meta has brought its AI assistant Muse to CarPlay, so drivers can use it right in the car."
+ },
+ "https://qiita.com/hisashi-ito/items/471468696dd9da8812a9": {
+  "zh_title": "AI 作图用的“Okabe-Ito 色板”是什么：兼顾色觉的 8 色由来与用法",
+  "zh_oneliner": "这篇文章讲清了 AI 画图时常提到的 Okabe-Ito 色板的来历，以及兼顾色觉障碍读者的 8 种颜色该怎么用。",
+  "en_title": "What Is the \"Okabe-Ito Palette\" AI Uses for Charts: The Origins and Use of 8 Colorblind-Friendly Colors",
+  "en_oneliner": "This article explains the origins of the Okabe-Ito palette that AI often mentions when making charts, and how to use its eight colorblind-friendly colors."
+ },
+ "https://qiita.com/may999/items/405df8b57d828c1bb479": {
+  "zh_title": "“把 Muse 接上监测，到底图什么”：试试 New Relic Preflight",
+  "zh_oneliner": "作者把运行在 Muse 上的 AI 助手接进了 New Relic Preflight，试着用量化监测回答“测它到底有什么用”。",
+  "en_title": "\"Measuring Muse — But Why?\" Connecting It to New Relic Preflight",
+  "en_oneliner": "The author connected an AI assistant running on Muse to New Relic Preflight to see what measuring it is actually good for."
  }
 }
