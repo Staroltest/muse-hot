@@ -15016,5 +15016,21 @@
   "zh_oneliner": "Meta 的 Muse 登陆 CarPlay，加入了车载平台上日益壮大的 AI 应用阵容。",
   "en_oneliner": "Meta's Muse is coming to CarPlay, joining the growing lineup of AI apps on the in-car platform.",
   "en_title": "Meta's Muse Joins the Growing Lineup of AI Apps on CarPlay"
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OUY5RGdTZ1UwRHNhcDE5b0tMcDJPR0JMRldWMC1tZkp5NE5KVFZacF9TUFhnU0l3MFhyZ2ZtMmJmaS1aMFVtcndyR19Id0Z0aEVxMS0tejByWWV3NXFOcmJzajgtQQ?oc=5": {
+  "zh_title": "Meta 将 Muse AI 智能体引入 CarPlay",
+  "zh_oneliner": "Meta 把 Muse AI 智能体带进 CarPlay，车主在驾驶时也能直接调用 Muse 助手。",
+  "en_oneliner": "Meta is bringing its Muse AI agent to CarPlay, so drivers can call on the Muse assistant while driving."
+ },
+ "https://news.google.com/rss/articles/CBMingJBVV95cUxQcUNhVno4b1Fqa0J2Z2h1eTFWQlByY3dyWXdVWTlGZlZNNHZQZVVvTHg5cmg0dmU3TENSbzA0QV9hM0V3bEpxRHNFLWdoVTVqMHRYMDFTMTBCLVdQU1FmN2ZackZZcXNuWEVua1R1VFZUdkZBVkRGYTBrcXMzbkUtZmlkSFg5X0RMalo0M1hxM2ZaRHNNYzFIeTlpMUxrVUcyQVVwUFR6eFFuWk15RWVLUHlwTkdKYXFzM1hYcDNMYVQ2TmRnRGRPemJQQ2Y0aDBGQTJUMC1pTVNlcUxQTGpaWmxudDEzNndadlJndUoxaE9WZWY2T0RDcXJBcllrczU0N0FaZXhvYmdWNVNnMmlwUmpaWG82eEota3hXa0h3?oc=5": {
+  "zh_title": "Meta 的 Muse：智能体商务的商业、消费与竞争法新问题",
+  "zh_oneliner": "律所 Addleshaw Goddard 梳理了 Muse 推动的智能体商务在商业、消费者保护与竞争法层面带来的新兴法律影响。",
+  "en_oneliner": "Law firm Addleshaw Goddard maps the emerging commercial, consumer-protection and competition-law implications of agentic commerce driven by Muse."
+ },
+ "https://qiita.com/naritomo08/items/44bfdce1269ba49d3b07": {
+  "zh_title": "让 Muse 能查阅自家监控系统：Prometheus / InfluxDB 联动实战",
+  "zh_oneliner": "作者把家里的 Prometheus / InfluxDB 监控系统接进 Muse，让 AI 智能体可以直接查询自宅基础设施的运行状态。",
+  "en_oneliner": "The author connected a home Prometheus / InfluxDB monitoring setup to Muse, so the AI agent can directly query the home infrastructure's status.",
+  "en_title": "How I Let Muse Access My Home Monitoring Setup: Prometheus / InfluxDB Integration"
  }
 }
