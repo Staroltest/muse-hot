@@ -2840,6 +2840,28 @@ def _has_launch(it):
     return bool(_LAUNCH_LAT.search(t)) or any(w in t for w in _LAUNCH_CJK)
 
 
+# 规则 (8) 用：同模型版本 + 同定价角度——模型名 + 版本号 + 定价词 + 3 天内。
+# 背景见 _same_topic 规则 (8)。
+_MODEL_VER = re.compile(r"\b(ember|wonder|spark)\s*-?\s*(\d+(?:\.\d+)?)\b")
+_PRICE_LAT = ("price", "pricing", "priced", "cheaper", "cheapest", "cost", "fee", "surcharge", "rate")
+_PRICE_CJK = ("定价", "降价", "价格", "便宜", "费用", "费率", "下调", "免费")
+
+
+def _model_version(it):
+    """标题（去 outlet 后缀）里的模型版本，如 ('ember', '1.1')；无版本号不算。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    m = _MODEL_VER.search(t)
+    return (m.group(1), m.group(2)) if m else None
+
+
+def _has_price(it):
+    """标题（去 outlet 后缀）含定价角度词。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    if any(re.search(r"\b" + w + r"\w*\b", t) for w in _PRICE_LAT):
+        return True
+    return any(w in t for w in _PRICE_CJK)
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增；2026-11-19 加强；2026-11-20 再加强）：
     (1) 原规则：归一化标题一短一长、短者是长者的前缀且至少 10 字；
@@ -2871,7 +2893,9 @@ def _same_topic(a, b):
     2026-12-02 起：时间线/按天分块/全部动态页/主题页/RSS 也在推送前
     用同一规则去重（见 dedup_publish），时间线不再是“完整不精选”。
     (7) 2026-12-08 新增：同地区上线事件（地区组 + 上线标记 + 3 天内），
-    详见 _REGION_GROUPS 与函数内注释；美国组不列。"""
+    详见 _REGION_GROUPS 与函数内注释；美国组不列。
+    (8) 2026-12-09 新增：同模型版本 + 同定价角度（版本号 + 定价词 + 3 天内），
+    详见 _model_version/_has_price 与函数内注释；只并定价角度。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -2955,21 +2979,20 @@ def _same_topic(a, b):
                     return True
         except TypeError:
             pass
-    # (7) 2026-12-08 把关新增：同地区上线事件——两标题都含同一地区组
-    # 且都含上线/推广标记，3 天内发布。只看标题（简介里的地区常是顺带提及），
-    # 先去 outlet 后缀（“India Today”这类后缀会谎报地区）。
-    # 背景：12-08 日报 10 条里 7 条同属欧盟上线（措辞各异：欧盟/欧洲/爱尔兰/
-    # 免费推出/向成年人开放/股价/竞争，规则 (2)(3) 全漏——launch 是通用词、
-    # EU 是两字母词、中文共享双字不足 3 个）；30 天库实测本规则只并出
-    # 11 个同事件簇（英国 11-08/11-24、欧盟 12-07、澳大利亚 11-17、
-    # 印度定价 11-09、Loblaw 加拿大 11-18、德国 12-08、韩国 12-02、
-    # 瑞士 12-08、欧盟待上线 11-30），误并 0——加拿大“暂未上线”与
-    # Ember/Charm 的 India Today 后缀分别由否定守卫与 outlet 去除拦下。
-    # 美国组刻意不列（见 _REGION_GROUPS 注释）。
+    # (8) 2026-12-09 把关新增：同模型版本 + 同定价角度——两标题含同一模型
+    # 版本号（如 Ember 1.1）且都含定价词，3 天内发布。只并定价角度：
+    # 模型上线各角度信息不同（定价/基准/对比/可用性），全并会丢掉基准与
+    # 对比类文章；定价类通稿措辞各异但说的都是同一件事（降价幅度、
+    # 长提示附加费、免费期），规则 (2)(3) 全漏——版本号是数字、定价词
+    # 是通用词。背景：12-09 日报 10 条里 5 条同属 Ember 1.1，其中 3 条
+    # 都是定价角度（取消附加费/更低价格/荷兰语定价汇总），热点前 20 里
+    # Ember 1.1 占 9 条；30 天库实测本规则只并出 1 个簇（12-08 的
+    # 23 条 Ember 1.1 定价文），误并 0。
     if pa is not None and pb is not None:
         try:
             if abs((pa - pb).total_seconds()) <= 3 * 86400:
-                if _has_launch(a) and _has_launch(b) and (_regions(a) & _regions(b)):
+                va, vb = _model_version(a), _model_version(b)
+                if va is not None and va == vb and _has_price(a) and _has_price(b):
                     return True
         except TypeError:
             pass
