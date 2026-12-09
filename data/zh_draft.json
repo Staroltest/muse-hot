@@ -16155,5 +16155,16 @@
   "zh_oneliner": "Meta首席人工智能官Alexandr Wang介绍Muse Ember 1.1，称其处理速度可达每秒2000个词元。",
   "en_oneliner": "Meta Chief AI Officer Alexandr Wang introduces Muse Ember 1.1, saying it processes up to 2,000 tokens per second.",
   "en_title": "Meta Chief AI Officer Alexandr Wang: Experience 2,000 tokens per second with Muse Ember 1.1"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/9bbab2c35d9f22ffbd6d2afcb4f261291cc96c3c": {
+  "zh_title": "ESP32：闲置时屏幕显示 Muse 正在做什么（#661）",
+  "zh_oneliner": "这款 ESP32 小工具在空闲时会在屏幕上实时显示 Muse 当前的运行状态，让人一眼看到它正在忙什么。",
+  "en_oneliner": "This ESP32 gadget shows what Muse is currently doing on its screen while idle, so you can see at a glance what it is working on."
+ },
+ "https://zenn.dev/teraco/articles/4ced6b0c5fe490": {
+  "zh_title": "Muse 君的故事",
+  "zh_oneliner": "这篇文章以轻松的口吻，聊了聊作者与 Muse 相处的日常点滴。",
+  "en_title": "A Story About Muse",
+  "en_oneliner": "This article takes a lighthearted tone, sharing everyday moments from the author's time with Muse."
  }
 }
