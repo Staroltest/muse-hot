@@ -16505,5 +16505,33 @@
   "zh_title": "Muse 登陆 Messenger 与 Facebook 聊天",
   "zh_oneliner": "Muse 已接入 Messenger 与 Facebook 聊天，用户可直接在对话中使用这款 AI 助手。",
   "en_oneliner": "Muse is now available in Messenger and Facebook chats, letting users talk to the AI assistant right inside their conversations."
+ },
+ "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yWXZab1o3RXBhYnRFUWdWSklXd0FfLUVMVTloRGxlLVRCam43OU81UUMwUzJaNmU1ZWJGdERvWE9BakUxLUF3RE1NdGlzTGttNS02dHBkT1Fnb19YS2d6cnpYSDE2UUlpVXk5RQ?oc=5": {
+  "zh_title": "OpenAI dots 对决 Meta Muse：2026 年 AI 智能体之争",
+  "zh_oneliner": "对比 OpenAI dots 与 Meta Muse 这两款 AI 智能体，看谁在 2026 年的智能体竞赛中更胜一筹。",
+  "en_oneliner": "A comparison of OpenAI dots and Meta Muse, two AI agents, to see which one leads the 2026 agent race."
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sNEpkbm9nUzZvVVBPblNoR1NlSE5aZ2dhM1VkaEdBU3h3U0txbW5tOEhoeUlhM3dCSDgteHpldGJiX1VRaF94ZjVoaWZFSy1ydzZJdXFFSVBXMWFCdUtoam1QaEZYbnpZUTBkZjVqYnZDcEk?oc=5": {
+  "zh_title": "Meta 的 Muse AI 智能体现已接入 Messenger 和 Facebook",
+  "zh_oneliner": "Meta 把个人 AI 智能体 Muse 带进了 Messenger 和 Facebook，用户可以直接在聊天里使用它。",
+  "en_oneliner": "Meta has brought its personal AI agent Muse into Messenger and Facebook, so users can use it right inside chats."
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0I3QU9Ib0VqaGM0cy1pdU1hT25SV2xLcUxIYW13dGhEVzlUNGdtbzV6Ty12TUx3bE1jUFZFX3lxdTNkUkd0bXRYR3JKeHQzcUg3U3VzdnphQlhzdDNXNmFPUlgxc0hzRmpqQmRab3d5by1kNi1PWnJXY1Z2cHlfTWk1dVNXR3dwdXJSVHZMODZxdw?oc=5": {
+  "zh_title": "Meta 将 Muse 个人 AI 智能体引入 Messenger 和 Facebook",
+  "zh_oneliner": "Meta 宣布把个人 AI 智能体 Muse 引入 Messenger 和 Facebook，聊天场景里也能直接调用。",
+  "en_oneliner": "Meta announced it is bringing its personal AI agent Muse to Messenger and Facebook, making it available directly in chats.",
+  "en_title": "Meta Brings Its Muse Personal AI Agent to Messenger and Facebook"
+ },
+ "https://qiita.com/mirevo_ai/items/a1bf942f8c00194c694a": {
+  "zh_title": "免费的 Muse Ember 1.1 做一次任务要花多少钱？用 API 用量实测 Muse 词元消耗（第三期）",
+  "zh_oneliner": "作者用 API 的实际用量数据，测算免费公开的 Muse Ember 1.1 完成一次任务要消耗多少词元、折合多少钱。",
+  "en_oneliner": "Using real API usage data, the author measures how many tokens — and how much money — the free Muse Ember 1.1 consumes per task.",
+  "en_title": "How Much Does One Task Cost on the Free Muse Ember 1.1? Measuring Muse Token Usage via API (3rd Experiment)"
+ },
+ "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNUllsSnZIV2ZQd3g2c1M2NndqWWtQSGUyelRnclBPaU5wS2RTVV9SYkF5Q3NSdTlqOVhaZ1RZajdrWEdvYS1MS2VjWEVqclZ1WE9EVXBwS0RwYWlPUUI3N2ZkNGpJUF9kNmVwVlVvQXZqQV9QNDBMSE93Q01Cblp2aFB4VTZ2SURTNWZRZGhIcFh2RFFmMW1TcXpUT3pOeVhNQ0JfQmJnMXFtVFlENXJrQm9RZHlTNmUwMlQ4aHFHOVlNNW1iVVpNZjgzdFVfQ3h0TW13MkJDRDhBaE1wMnRmamdkNmdZQ2JhdDNERlloeUV6RmlYcmR3T1pQSGJKNjVaMHVBR2QtZDh6U3FIbVh1NHpQSTFyb3ZVNzF4MDFoX0xTbnZ2VEtCWlJiemdHbFozakVDQndmc3diNEg2VlZ6MlNEdmZJallhNmZzUC1OVjI1UQ?oc=5": {
+  "zh_title": "Meta 的助手 Muse 在斯洛文尼亚也可用，它能为您做什么？",
+  "zh_oneliner": "Meta 的 AI 助手 Muse 现已在斯洛文尼亚上线，本文介绍它能帮当地用户做些什么。",
+  "en_oneliner": "Meta's AI assistant Muse is now available in Slovenia; this article looks at what it can do for local users.",
+  "en_title": "Meta's Assistant Muse Is Now Available in Slovenia — What Can It Do for You?"
  }
 }
