@@ -16143,5 +16143,17 @@
   "zh_title": "Muse 刚在英国和欧盟上线——我的真实用法分享（附 10 亿 token 试用）",
   "zh_oneliner": "随着 Muse 在英国和欧盟上线，作者分享了自己日常真正用 Muse 做的事情，以及上手试用的方法。",
   "en_oneliner": "With Muse now available in the UK and EU, the author shares what they actually use Muse for day to day and how to try it out."
+ },
+ "https://www.youtube.com/watch?v=JiJ7cUIZpm4": {
+  "zh_title": "Muse Charm与「入口争夺战」：谁将站在人工智能与我们之间",
+  "zh_oneliner": "这期视频深入解析Muse Charm，探讨在人工智能与用户之间争夺入口主导权的是谁。",
+  "en_oneliner": "This video takes a deep dive into Muse Charm and explores who will stand between AI and us in the battle for the entry point.",
+  "en_title": "Muse Charm and the Battle for the Entry Point: Who Will Stand Between AI and Us"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkc2U3N3THl4QU0yRl9CYU42S2tkaGxHTUtiem5fcHNWRDN2dkdJcnRSbHBYQjZfbnBSTWxWaWVTbDNWZFcxbzFhX2tiaWRQUEI4R1J4SS1UOEIwUWx6eWQ5Wkc1UW9UbzViY0k5MWx4MUJESkNIMm5aOGthZ0Z0Sm1tUHc4Y2tfM2dUWWNNSXgwWHpvc3huQw?oc=5": {
+  "zh_title": "Meta首席人工智能官Alexandr Wang：使用Muse Ember 1.1，体验每秒2000个词元的处理速度",
+  "zh_oneliner": "Meta首席人工智能官Alexandr Wang介绍Muse Ember 1.1，称其处理速度可达每秒2000个词元。",
+  "en_oneliner": "Meta Chief AI Officer Alexandr Wang introduces Muse Ember 1.1, saying it processes up to 2,000 tokens per second.",
+  "en_title": "Meta Chief AI Officer Alexandr Wang: Experience 2,000 tokens per second with Muse Ember 1.1"
  }
 }
