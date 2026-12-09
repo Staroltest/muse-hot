@@ -16377,5 +16377,16 @@
   "zh_title": "Fotocasa 将房源接入 Meta 的 AI 智能体 Muse",
   "zh_oneliner": "房产平台 Fotocasa 已将其房源接入 Meta 的 AI 智能体 Muse。",
   "en_oneliner": "Property platform Fotocasa has integrated its housing listings into Muse, Meta's AI agent."
+ },
+ "https://qiita.com/iorin/items/29c43be1badb1c76edc6": {
+  "zh_title": "在 Muse 的引导下，让 FPGA 上的 RISC-V 跑起 Linux（其四：实机自动 netboot 篇）",
+  "zh_oneliner": "作者借助 Muse 的指引，在 FPGA 的 RISC-V 处理器上成功运行 Linux，并记录了实机自动网络启动的完整过程。",
+  "en_oneliner": "With Muse guiding the way, the author got Linux running on a RISC-V processor on an FPGA and documented the full process of automatic network booting on real hardware.",
+  "en_title": "Running Linux on RISC-V on an FPGA, Guided by Muse (Part 4: Automatic Netboot on Real Hardware)"
+ },
+ "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlAtY19TdmplLW1CU3ZhYXpta2Q2RmNRZ2dOTW9pRDg4VGozb0tHWTB0c29DRXBFd3dlQlBIYUJPUGlqWGVGcWVKY1g2NzdiYV9sODVYOUxJeDBybmNsYVpBYm1rTjd6TU9WeE50aC1BekZKWTBfZGxNU29ULUVHMUFjOGNOb1pLYS16cWJmZVh1Q0psNlJIaGtLQlpmVElvOHVCSHVTd19uMUZMMlNVZW9VRDJxYTUxZW9UXzA0RTQ5NVYy?oc=5": {
+  "zh_title": "谷歌推出 Gemini minis：像 Dots 和 Muse 一样的可爱助手，帮你处理工作",
+  "zh_oneliner": "谷歌推出企业版 Gemini 小助手 Minis，延续 Meta Muse 带起的可爱助手风潮，帮用户在 Workspace 里分担日常工作。",
+  "en_oneliner": "Google launched Gemini Minis, enterprise assistants that follow the cute-assistant trend started by Meta Muse, helping users handle everyday work inside Workspace."
  }
 }
