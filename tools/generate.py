@@ -2656,7 +2656,12 @@ _GENERIC_CJK = set("""智能 能体 报道 道称 用户 户的 助手 引发 �
 什么 怎么 如何 这样 那样 这些 那些 成为 已经 正在 还是 不过 但是 然而 此外
 同时 包括 例如 比如 关于 对于 由于 因此 然后 之后 之前 现在 今天 昨天 明天
 最近 目前 未来 过去 时候 方面 方式 方法 问题 情况 内容 相关 各种 那个 这里
-那里 这是 也是 都是 或者 如果 虽然 尽管 推出 发布 宣布 上线 带来 自己 手把 把手 手教 教你""".split())
+那里 这是 也是 都是 或者 如果 虽然 尽管 推出 发布 宣布 上线 带来 自己 手把 把手 手教 教你
+直接 接在 以直 现已 已登 登陆""".split())
+# 2026-12-10 增：直接 接在 以直 现已 已登 登陆——“Muse 登陆 Messenger/Facebook”
+# 被同日 CarPlay 上线条目误并（共享 现已/已登/登陆 + 可以直接在…句式），
+# 跨日还会被雅高预订条目误并（共享 以直/接在/直接）；均为通用上线套话，
+# 不是事件词。登陆与已在表里的 上线 同类，现已与 已经/正在 同类。
 
 _GENERIC_LAT = set("""spaces space wearable wearables glasses watch watches
 subscription subscriptions settings setup guide guides tutorial tutorials tips tip
