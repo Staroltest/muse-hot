@@ -15858,5 +15858,47 @@
   "zh_title": "Meta Muse AI 登陆西班牙：免费聊天助手，覆盖邮件、购物与旅行",
   "zh_oneliner": "Meta 的 Muse AI 聊天助手登陆西班牙，用户可免费在单一聊天窗口里处理邮件、购物和旅行安排。",
   "en_oneliner": "Meta's Muse AI chat assistant has arrived in Spain, letting users handle email, shopping, and travel arrangements for free from a single chat window."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/e89acb6c8dee591ef92154ae4b1e7d84de8dbfad": {
+  "zh_title": "ESP32 与 Linux：连接 Muse 应用安装时所在的虚拟机（#644）",
+  "zh_oneliner": "Muse 小工具 SDK 新增支持，让 ESP32 与 Linux 设备连上 Muse 应用安装期间所在的虚拟机。",
+  "en_oneliner": "The Muse gadget SDK adds support for ESP32 and Linux devices to connect to the VM the Muse app was on during setup.",
+  "en_title": ""
+ },
+ "https://www.ithome.com/1/038/970.htm": {
+  "zh_title": "OpenAI 为 Dots 智能体推出专属邮箱，用户可直接通过邮件派发任务",
+  "zh_oneliner": "OpenAI 给对标 Muse 的 Dots 智能体配了专属邮箱，用户发一封邮件就能派发任务。",
+  "en_oneliner": "OpenAI has given its Muse-rival Dots agent a dedicated email address, so users can assign tasks just by sending an email.",
+  "en_title": "OpenAI Gives Its Dots Agent a Dedicated Email Address for Assigning Tasks by Email"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmRThfbzRiVzdtZlkwNFVnMlVUWnNHejZvRU84OEhDTDg1bFVnVXBXMjk5Wm5nNDVwbWRfLVFDRGQxTjc2Nk5DZ2NFQk01MGdHZlMxMjd6aTdyUDBKSXBJ?oc=5": {
+  "zh_title": "Muse 能取代 iPhone 吗？谷歌强势回归，特斯拉与 SpaceX 闹掰",
+  "zh_oneliner": "本期节目讨论 Muse 有没有可能取代 iPhone，同时聊到谷歌的回归和特斯拉与 SpaceX 的裂痕。",
+  "en_oneliner": "This episode asks whether Muse could replace the iPhone, while also covering Google's comeback and the rift between Tesla and SpaceX.",
+  "en_title": ""
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90UUhZNkI3VmNpdWYzb3dTMFBRWnJITDl3bzlBaDV6b0dOREJIRlhnX09CbEk5T0p5S3RDcUs2SnFNdDBLeUpRNmtaU1dmMHkzTkxR?oc=5": {
+  "zh_title": "扎克伯格：新的 Muse 模型即将登陆 Microsoft Foundry",
+  "zh_oneliner": "扎克伯格透露，新的 Muse 模型即将登陆微软的 Microsoft Foundry 平台。",
+  "en_oneliner": "Zuckerberg says new Muse models are coming to Microsoft's Foundry platform.",
+  "en_title": "Zuckerberg: New Muse Models Are Coming to Microsoft Foundry"
+ },
+ "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sMmNjU0hLVnh4U1gxYURpaUUwWFFIenhnOXQta1lhRlBKaGZUQW9Wem5HZ0Fta0NqaHFiZVpPdENWdGh4M19wVHM0VXdXVjZmWkJIOHVDTVZ3YnJPeHRsVnJVOA?oc=5": {
+  "zh_title": "Flint 1.1 对比 Muse Code：免费权重还是订阅制",
+  "zh_oneliner": "文章对比免费的 Flint 1.1 与订阅制的 Muse Code，帮读者判断哪种方式更适合自己。",
+  "en_oneliner": "The article compares free Flint 1.1 with subscription-based Muse Code to help readers decide which approach suits them better.",
+  "en_title": ""
+ },
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wVTRMd1JFbEhXYzAzcmVfZFVmdDlLVE94VDB0N2hEQkF5TXNSanFWYUlsajVjYmt2VEpaTmVPNGFRdzk0MlNWOUhBSzNFM1c1bTBKQi12WkVxQnc5Wll1ZXZXVXM?oc=5": {
+  "zh_title": "MAI Code 2 对比 Muse Code：模型与终端的对决",
+  "zh_oneliner": "文章把 MAI Code 2 与 Muse Code 放在一起比较，看纯模型与终端式编码助手两种路线各有什么长短。",
+  "en_oneliner": "The article pits MAI Code 2 against Muse Code, comparing a standalone model with a terminal-based coding assistant.",
+  "en_title": ""
+ },
+ "https://medium.com/@BK.HAN/i-have-been-working-with-muse-for-42-days-here-is-what-actually-changed-eadbcf66d0e8?source=rss------meta_muse-5": {
+  "zh_title": "与 Muse AI 共事 42 天：真正改变了什么",
+  "zh_oneliner": "作者连续使用 Muse 42 天，记录了这段时间里工作方式真正发生的变化。",
+  "en_oneliner": "The author shares what actually changed after working with Muse every day for 42 days.",
+  "en_title": ""
  }
 }
