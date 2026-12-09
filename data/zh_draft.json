@@ -1446,11 +1446,6 @@
   "zh_oneliner": "报道称 Meta 的 Muse 取得了突破性成功，但仍存在一个明显的问题。",
   "zh_title": "Meta 的 Muse 大获成功，但有一个明显的问题"
  },
- "https://research.meta.ai/blog/muse-ember": {
-  "en_oneliner": "Meta introduces Muse Ember, describing it as its smallest, most efficient model.",
-  "zh_oneliner": "Meta 介绍了 Muse Ember，称其为最小、最高效的模型。",
-  "zh_title": "Muse Ember：我们最小、最高效的模型"
- },
  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbzh6WmhUSU5wU1hZSlFMUDliMXBJZXFGZmcxTGpLZnowMEI1RXluMmVBZUVvWFV4MGltR0J0VTQ3dEVGR3BOdjZDRFU2bUk2WEFhcjgyVmxaSEhvSzFSMTZFMHBkeU5tVWNwQUFnc19uWTdwMkF4OWN2bWdLY0dVM0FjTWhXZXVpaUJWNWgyUUE?oc=5": {
   "en_oneliner": "Reports say Meta's AI agent Muse has landed on Apple Watch and Android Wear OS.",
   "zh_oneliner": "报道称 Meta 的 AI 智能体 Muse 已登陆 Apple Watch 和 Android Wear OS。",
@@ -1724,11 +1719,6 @@
   "zh_title": "Meta Muse Ember 在 Artificial Analysis 得分 36，是达到这一分数最便宜的模型",
   "zh_oneliner": "一条动态介绍了 Meta Muse Ember 在 Artificial Analysis 得分 36，是达到这一分数最便宜的模型。",
   "en_oneliner": "A post covers Meta Muse Ember scoring 36 on Artificial Analysis, the cheapest model to reach that score."
- },
- "https://artificialanalysis.ai/models/muse-ember": {
-  "zh_title": "Muse Ember（Max）智能、性能与价格分析",
-  "zh_oneliner": "一条动态介绍了 Muse Ember（Max）的智能、性能与价格分析。",
-  "en_oneliner": "A post covers the intelligence, performance, and price analysis of Muse Ember (Max)."
  },
  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uY2p2RWM3ZGVuTjU2TEdOZWRCeGY4VW9YZFVJWkNoV3p4aVlSUGJSdUxlaldpUml2WDJLTXFQZWdCOHNQYWctUWtPMDBocGg3UlRXZmFkODdTWko1Y0FkbFl0RTV5Qncx?oc=5": {
   "zh_title": "Seedance 2.5 对比 Meta Muse Video：其中一个你无法调用",
@@ -10797,11 +10787,6 @@
   "zh_oneliner": "Muse Mail 给你的 Muse 一个专属 @muse.ai 地址，现已向美加付费用户开放，本文一步步教你完成设置。",
   "zh_title": "如何设置你的 Muse 邮箱"
  },
- "https://www.allthingsmuse.com/articles/meta-releases-muse-ember": {
-  "en_oneliner": "Muse Ember is built for the repetitive work AI agents do all day, matching Claude Haiku 5.5 on Artificial Analysis's index at about a third of the cost per token.",
-  "zh_oneliner": "Muse Ember 专为智能体每天重复执行的任务而生，在 Artificial Analysis 指数上追平 Claude Haiku 5.5，成本却只有约三分之一。",
-  "zh_title": "Meta 发布 Muse Ember，迄今最小也最便宜的模型"
- },
  "https://www.allthingsmuse.com/articles/muse-59-percent-agentic-traffic-human-october": {
   "en_oneliner": "HUMAN's October State of Agentic Traffic report puts Muse at 59% of the agentic requests it observed, up 19 percentage points from September.",
   "zh_oneliner": "HUMAN 的 10 月智能体流量报告显示，Muse 占其观测到的智能体请求量的 59%，比 9 月上升了 19 个百分点。",
@@ -16566,5 +16551,45 @@
   "zh_oneliner": "Meta 为 Muse AI 助手推出了专属硬件设备。",
   "en_oneliner": "Meta has launched dedicated hardware for its Muse AI assistant.",
   "en_title": "Meta Launches Dedicated Hardware for Its Muse AI Assistant"
+ },
+ "https://news.google.com/rss/articles/CBMiREFVX3lxTE5RNXRDNmJtRnE2b1U0dGlfQU5SeGNCVWt2cUxuUXFvbFh1NFEwWk1EeTFnaG96Z2dNVlBHbjMwa2ZFQnBt?oc=5": {
+  "zh_title": "乔安娜·斯特恩称她把 Meta Muse Charm 玩成了一个 299 美元的放屁垫",
+  "zh_oneliner": "专栏作家乔安娜·斯特恩调侃称，她把售价 299 美元的 Meta Muse Charm 用成了一个放屁垫。",
+  "en_oneliner": "Columnist Joanna Stern jokes that she turned her $299 Meta Muse Charm into a whoopee cushion."
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaHpVaXhMNWhobXFoeGZOSlpqWnJJX0IwQVJQWllabjduMkVsa3I2OXdKb2VLOU5JS1hpblltdWQyd1ZoOUt0Skh2QVVYUTRtVXRiWkZDRjhYTmxUWV9CUkNobFAzZVM1WFVYS3ZnUU1rdEdrc2hyWU1sWVdrUm4xNTE4bldpT2Z1b25pcU9sNFE?oc=5": {
+  "zh_title": "如何为你的 Muse 设置一个专属邮箱地址",
+  "zh_oneliner": "一篇实用指南，教你为 Muse 设置专属邮箱地址，让它能独立收发邮件。",
+  "en_oneliner": "A practical guide to setting up a dedicated email address for your Muse so it can send and receive mail on its own."
+ },
+ "https://research.meta.ai/blog/muse-ember": {
+  "en_oneliner": "Meta introduces Muse Ember, describing it as its smallest, most efficient model.",
+  "zh_oneliner": "Meta 介绍了 Muse Ember，称其为最小、最高效的模型。",
+  "zh_title": "Muse Ember：我们最小、最高效的模型"
+ },
+ "https://artificialanalysis.ai/models/muse-ember": {
+  "zh_title": "Muse Ember（Max）智能、性能与价格分析",
+  "zh_oneliner": "一条动态介绍了 Muse Ember（Max）的智能、性能与价格分析。",
+  "en_oneliner": "A post covers the intelligence, performance, and price analysis of Muse Ember (Max)."
+ },
+ "https://www.allthingsmuse.com/articles/meta-releases-muse-ember": {
+  "en_oneliner": "Muse Ember is built for the repetitive work AI agents do all day, matching Claude Haiku 5.5 on Artificial Analysis's index at about a third of the cost per token.",
+  "zh_oneliner": "Muse Ember 专为智能体每天重复执行的任务而生，在 Artificial Analysis 指数上追平 Claude Haiku 5.5，成本却只有约三分之一。",
+  "zh_title": "Meta 发布 Muse Ember，迄今最小也最便宜的模型"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2tQSnVZN3ZCM2MtanZTSndKRHdvWGFsTk5tQUVybTJ3WTdqZzV0cEJsQmF5QV9YREVvWGVoV1kweEZOYUI1VnVlMFhTVnlOdDV6TTdyRVMtb29JNEZwc2R2NzJaeHZheThPSzUzT0dYcndlYWVUbHBJa0NqclRIemFzUE9pSUtjN3F1QVU4SEdtQUJ2?oc=5": {
+  "zh_title": "谷歌推出 Minis，回应 Muse、Dots 与 Grok Bot",
+  "zh_oneliner": "谷歌推出名为 Minis 的新产品，被视为对 Muse、Dots 和 Grok Bot 的回应。",
+  "en_oneliner": "Google unveils Minis, a new offering seen as its answer to Muse, Dots, and Grok Bot."
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ3dPYnBCOEtONU0zMzY3UHQ2a3dUNnBfV0NNU2VMNG84UTJ1aXRrVDRYQWNvVzVRNmNDcGMwQjNQaDlOVVJwbWRxVFZpcFJIRjdLQnI3b1NNOVNZeW9kZnNKWXRUVGVaQ3RkVXZjaTNGX1ZERDdiLVdHZ3A4UGM0eTlDRkZCWE54YTUzaGRqa2hPaFU?oc=5": {
+  "zh_title": "Meta 将 Muse AI 智能体引入 Facebook 与 Messenger 聊天，已有超 1000 万人使用，主要用来购物",
+  "zh_oneliner": "Meta 把 Muse AI 智能体带进 Facebook 和 Messenger 聊天，已有超过 1000 万人使用，其中多数人用它来购物。",
+  "en_oneliner": "Meta has brought its Muse AI agent to Facebook and Messenger chats, where over 10 million people now use it, mostly to shop."
+ },
+ "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEVibWQ3TmNZVVYwOGg2M18zek1kQVN3SE1zX3dQc011UmV3cHlzNzRLQTh5cG1Fc21MZHpvLWJiNm1oTUNYSGltd3k0SEdybXFkMEdSc0RfNmZFcnNJUFZNSWFObU1ERkJWcjdCY1Rpcy1VWVNwU25leWJIVUdZOTltYkUtMTBYaVlINlpCY05WQ2ZNQ3hCMVgwU3RxMUlkeERV?oc=5": {
+  "zh_title": "Meta 测试 Muse 如何推动广告后行为（2026/11/24）",
+  "zh_oneliner": "Meta 正在测试 Muse 如何影响用户在看到广告后的后续行为。",
+  "en_oneliner": "Meta is testing how Muse drives users' actions after they see an ad."
  }
 }
