@@ -16121,5 +16121,27 @@
   "zh_title": "Meta 将 Muse AI 智能体落地欧洲",
   "zh_oneliner": "报道称，Meta 已把 Muse AI 智能体推向欧洲市场。",
   "en_oneliner": "Meta has brought the Muse AI agent to Europe, according to the report."
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnNEaUhfdmVOY3NxM1BvTng0azFOOVpsWlM1cGZ2RmpjVnFLSmlkc2pJSmlNVjloOVJJaFk3UG5SS0pfbVJXRWZETmw5MkxnRFQ5WkZTQ3FFb3JJRXdhTkJMV0JOcDJkMTlJZ0pQNDBvWHJaUTYyT2o3VVkyQmtnaXNpZVhGU1lfY2hhbUNuS2ducF9hNWc?oc=5": {
+  "zh_title": "Meta 发布 Muse Ember 1.1，API 价格下调 30%",
+  "zh_oneliner": "Meta 推出 Muse Ember 1.1 版本，API 调用价格比之前便宜三成，降低了用 Muse 做开发的成本。",
+  "en_oneliner": "Meta has released Muse Ember 1.1, cutting API pricing by 30% and lowering the cost of building with Muse."
+ },
+ "https://zenn.dev/muka_u_kikaku/books/a0514e31193ed2": {
+  "zh_title": "Muse × Stable Diffusion：从基础到动手做一个图像生成应用的实践记录",
+  "zh_oneliner": "作者记录了把 Muse 和 Stable Diffusion 结合起来、从入门到完成一个图像生成应用的完整实践过程。",
+  "en_oneliner": "The author documents the full hands-on process of combining Muse with Stable Diffusion, from the basics to a finished image-generation app.",
+  "en_title": "Muse x Stable Diffusion: A Hands-On Guide from Basics to Building an Image Generation App"
+ },
+ "https://qiita.com/kaorun-8109/items/dcf14520c82913fa571f": {
+  "zh_title": "试着折腾 Meta 的 Muse SOUL.md 03：全力投入角色扮演的一次尝试",
+  "zh_oneliner": "作者分享了反复试验 Meta 的 Muse SOUL.md 的经历，这次把角色扮演效果推到极致，看看能玩出什么花样。",
+  "en_oneliner": "The author shares their trial-and-error experiments with Meta's SOUL.md for Muse, this time pushing role-playing to the limit to see what it can do.",
+  "en_title": "Experimenting with Meta's SOUL.md for Muse 03: Going All-In on Role-Playing"
+ },
+ "https://dev.to/felixheo/muse-just-opened-in-the-uk-and-eu-heres-what-i-actually-use-it-for-and-1-billion-tokens-to-try-1nbb": {
+  "zh_title": "Muse 刚在英国和欧盟上线——我的真实用法分享（附 10 亿 token 试用）",
+  "zh_oneliner": "随着 Muse 在英国和欧盟上线，作者分享了自己日常真正用 Muse 做的事情，以及上手试用的方法。",
+  "en_oneliner": "With Muse now available in the UK and EU, the author shares what they actually use Muse for day to day and how to try it out."
  }
 }
