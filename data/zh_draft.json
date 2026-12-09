@@ -16061,5 +16061,10 @@
   "zh_title": "Muse Ember 1.1：41 指数，382 tokens/s，每项任务 $0.077",
   "zh_oneliner": "OrcaRouter 的测评显示，Muse Ember 1.1 跑出 41 指数、每秒 382 tokens，平均每项任务成本 0.077 美元。",
   "en_oneliner": "OrcaRouter's benchmark puts Muse Ember 1.1 at an index of 41 and 382 tokens per second, at an average cost of $0.077 per task."
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VeW8tS0Y4VnE5OVYxdDAwTzhoYm5lSFFPWFBfQjVmZGNWeW82SzlIbkVaM0o4cHRwd3B1SmVCTU55WFpEN043ZTRLNXNfN0F1UnRsNUJ6XzY2c0JsTWlhSWIxWjBtX0RaX0xRNzhSMFVwTnBy?oc=5": {
+  "zh_title": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro：一方数据缺失",
+  "zh_oneliner": "这篇对比把 Muse Ember 1.1 与 DeepSeek V4.1 Pro 放在一起，但其中一方的数据是空白的。",
+  "en_oneliner": "This comparison puts Muse Ember 1.1 and DeepSeek V4.1 Pro side by side, but one side's data is blank."
  }
 }
