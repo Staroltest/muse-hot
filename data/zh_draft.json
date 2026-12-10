@@ -16742,5 +16742,38 @@
   "zh_oneliner": "Muse 在香港上线，文章介绍了订餐、购票、比价旅行等面向长者的五种实用场景。",
   "en_oneliner": "Muse has launched in Hong Kong, with the article covering five practical scenarios for seniors, from booking tables and buying movie tickets to comparing travel prices.",
   "en_title": "Meta Muse Launches in Hong Kong! The Most Powerful Free AI Assistant: Booking Tables, Buying Movie Tickets, Comparing Travel Prices — Five Practical Uses for Seniors in One Guide"
+ },
+ "https://www.allthingsmuse.com/articles/grubhub-muse-connector": {
+  "zh_title": "Grubhub 现已成为 Muse 连接器",
+  "zh_oneliner": "Grubhub 接入 Muse，用户可以直接在对话里点外卖。",
+  "en_oneliner": "Grubhub now plugs into Muse, letting users order takeout right from the conversation."
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxOejhnQlp2X2JmN21FZFRocmYwU1Bibm91UkJpdVF4b0wwbzlaZFpveEd6bWo3OXdQNnhwZGZseXpDNm0weDVQUWljV2xaNWVnVmc4TE5ka2FESl9maXRBVXBmMXdULWN6T3JmN1h1d1ZxV1BDNkdhVW1kOUJWS3V6RGFTdnltZ3NJMU9naV9rSV9nZFZXMHhDNFBqSlBjZw?oc=5": {
+  "zh_title": "Meta 将 Muse AI 智能体扩展至 Facebook 与 Messenger 聊天",
+  "zh_oneliner": "Muse 走进 Facebook 和 Messenger 的聊天框，在用户日常对话里直接帮忙。",
+  "en_oneliner": "Muse is moving into Facebook and Messenger chats, helping users right inside their everyday conversations."
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkYnNZWS1zR2ZxVFlIdnNMZmNrTFJZNlVELXJfcjkwNW4xbkI3Y1JaRmZic3QtOTBCZEZ1Yy1OM2xjRkxWajlYVWRyN3dLS3dzSmRmVUpBM3EwUGZpTEU0bm1FX09JUzU2LVZEQm95Yk9VaTVvV0FIbjFpSFMwVXc?oc=5": {
+  "zh_title": "Agoda 在韩国与 Meta 的 Muse 实现无缝连接",
+  "zh_oneliner": "Agoda 接入 Muse，在韩国帮用户直接在对话里订住宿。",
+  "en_oneliner": "Agoda now plugs into Muse in Korea, letting users book stays right from the conversation."
+ },
+ "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQNEIxNjZScExWVGNUdnRsZlpOT1AwY29KNWt2NzlPMkpEeUZtS2hWX1AzTnl6bG81b0JBakRaNnM0VmN5ZGxFVVlaU29JTE9uQl9qUUkweFlfajItRVpkNUFuWmlvZVRoT1BBYVl0SEFFSHhrTTNEM2Y0R0pHZmlpRzlYSHF6U01MeG14MmlEWjRELU9HV0t3MjVZeDJxVjFKVHJvNk8yckZZTEhvN25sZklWS3k3dlZVY0hVNkdTZnVQRVpCeFFZdzNrUjIwMExBN2kxSUpkMGV5NDhhMWtEZjF0QXJXVTB1clNXTlZXS2oxaEhwNTVPV1M5YlV1RFBVaUtacENPc29KWmNGcll3SDRnWVJ2S1FkT3hydmZRNGR5WWtnT05kZngzNG1IUG5NcHJCM0E1ejNOalJDMmk5Nm5ibFZjZ1JrSm0zN1VpcHpKTWxscTNlYXhVMW95RE9sMlV5MTlHSW0zeDQ?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 登陆香港，专家教路如何主导授权守私隐",
+  "zh_oneliner": "Muse 登陆香港，专家提醒用户要自己掌控授权、守住隐私。",
+  "en_oneliner": "Muse has arrived in Hong Kong, and experts advise users to take charge of permissions and protect their privacy.",
+  "en_title": "Meta's Personal AI Agent Muse Launches in Hong Kong; Experts Advise Users to Take Charge of Permissions and Protect Their Privacy"
+ },
+ "https://zenn.dev/handitian/articles/1c2b279aaa30": {
+  "zh_title": "让 AI 审计 AI，速度与弱点都看清了：ai-relay 与相互审计的运行记录",
+  "zh_oneliner": "作者让 AI 互相审计，记录了 ai-relay 的速度表现与暴露出的弱点。",
+  "en_oneliner": "The author had AIs audit each other, logging ai-relay's speed and the weaknesses it exposed.",
+  "en_title": "Asking AI to Audit AI Revealed Both Its Speed and Its Weaknesses: An Operating Log of ai-relay and Mutual Audits"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ha1RBS2tXZGV4azZIZkVtcXFLVnA3OVh4cGNaMmRLVGNMd2phOF9yNHI1THZhZTBXbGZSeXFiM1FhQnl3dldRUS1QSmg1VTMyanlvaUlR?oc=5": {
+  "zh_title": "Meta Muse 登陆中国香港，同步开放中国台湾、韩国与新西兰",
+  "zh_oneliner": "Muse 在香港上线，同时向中国台湾、韩国与新西兰开放。",
+  "en_oneliner": "Muse launched in Hong Kong, opening at the same time in Taiwan, South Korea, and New Zealand.",
+  "en_title": "Meta Muse Launches in Hong Kong, Opening Simultaneously in Taiwan, South Korea, and New Zealand"
  }
 }
