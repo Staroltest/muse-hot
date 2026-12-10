@@ -17236,5 +17236,27 @@
   "zh_oneliner": "Meta 首席 AI 官透露，Muse Ember 1.1 模型上线仅两天就冲上 OpenRouter 模型排行榜第二位。",
   "en_oneliner": "Meta's chief AI officer said the Muse Ember 1.1 model climbed to second place on OpenRouter's model leaderboard just two days after launch.",
   "en_title": "Meta's Chief AI Officer: Muse Ember 1.1 Climbs to No. 2 on OpenRouter Model Leaderboard Just Two Days After Launch"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWEzTEJmemVfOW9aMk1oRlI3R0hhclZramdIUHJrVmg1V19raHgxX0EyUE1TOV9YS3BaZTJXMElQUWtGNW9HYmZSbFFDRXFXN21zQzdXdkl4UVRiVVpmRXE5VWdFelNxeV9CLU1UX2laMk4zTDNWTG9leWVFOEFhdFY1WlZzTU4zSm5GRUZ3?oc=5": {
+  "zh_title": "Adobe 为 Meta 的 Muse 带来一批实用新技能",
+  "zh_oneliner": "Muse 接入 Adobe 的新技能后，能直接帮用户完成更多创意类任务。",
+  "en_oneliner": "With Adobe's new skills, Muse can now help users complete more creative tasks directly."
+ },
+ "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNjVsNWtlU0RPcEFKN24xRDFBOTFEamxCZmhpMV9YRjJhSXhHUjVRN2JZWHJsaENWcGpsMWlHclBNb3JsNXd0djBBZGhlOGNnUk5WeEtoNkJUdFp6eWl2YlVlemZnQTBVUUdmOV9aTWducmZfcjlSU1A3YVlfTHZpT190MlNpc0V1YlFLcHFhUTFTRF9fMzR4TXVKZ3N1R0RmVFM1d0F3dU5wTmpfdFNKaw?oc=5": {
+  "zh_title": "Meta 把 Muse AI 智能体扩展到 Adobe、HubSpot 与 Zendesk",
+  "zh_oneliner": "Muse 走进 Adobe、HubSpot 和 Zendesk 的工作流，开始在更多企业软件里帮用户干活。",
+  "en_oneliner": "Muse is entering the workflows of Adobe, HubSpot and Zendesk, helping users inside more business software."
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16VGdqLUJBZ05lVXdfbnFNWTBBTEUtN3hHTHNKRElyaUdKb3JUSDBqdXJUX0hlWVRQdjkydjJQckU0Nnhud2tuOFpvQjU?oc=5": {
+  "zh_title": "Meta 旗下 AI 智能体 Muse 登陆中国香港市场",
+  "zh_oneliner": "Muse 正式进入香港市场，更多当地用户可以用上这款 AI 智能体。",
+  "en_oneliner": "Muse has officially launched in Hong Kong, bringing the AI agent to more local users.",
+  "en_title": "Meta's AI Agent Muse Launches in Hong Kong"
+ },
+ "https://zenn.dev/katanascreener/articles/af6aed5b608a02": {
+  "zh_title": "连不上 Meta Muse 的 MCP 服务器时：点不了「追加」、提示 No API key found 的原因与修复方法",
+  "zh_oneliner": "这篇指南帮你排查 Muse 连不上 MCP 服务器的问题，讲清「追加」按钮点不动和 No API key found 报错的原因与解决办法。",
+  "en_oneliner": "This guide walks through why Muse fails to connect to an MCP server, explaining the unclickable Add button and the No API key found error, and how to fix them.",
+  "en_title": "When Muse Can't Connect to an MCP Server: Why the Add Button Won't Work and How to Fix the No API key found Error"
  }
 }
