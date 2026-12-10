@@ -16625,5 +16625,33 @@
   "zh_title": "英国就 WhatsApp 上竞争对手 AI 智能体问题对 Meta 展开调查",
   "zh_oneliner": "英国监管机构对 Meta 展开调查，起因是 WhatsApp 被指限制竞争对手的 AI 智能体。",
   "en_oneliner": "The UK regulator has opened an investigation into Meta over claims that WhatsApp restricts rival AI agents."
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlZjVlg2d2NPY3J4ZnZSZ2lfT01fMmFnTm1La2NiSUN1VXFTYzJ0UnI5dWJ4QURiaUZ1eXFpT1d5SzFPR2RXb2N5YlBydjVPUmNISWdsbENReDRHUGd3VlFPSG1ibURoejAwNEhDSkl0c0ZxS092M2w4U2JObW9XdG11SGlkTlJOT0dFZ3U4a0ZSaTlwUXMwT0p5NHBvMlBWYWV5dUJmYVBvUQ?oc=5": {
+  "zh_title": "Meta 的 Muse 登陆韩国，AI 智能体竞争升温",
+  "zh_oneliner": "Meta 的 AI 智能体 Muse 正式进入韩国市场，在当地 AI 助手竞争日趋激烈的背景下加速布局。",
+  "en_oneliner": "Meta's AI agent Muse has officially entered the South Korean market, accelerating its expansion as competition among local AI assistants intensifies.",
+  "en_title": "Meta's Muse lands in South Korea as AI agent competition heats up"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WUHIzOUNFS0lHNVJCaXpHanoyUnVOeUNNQmVsbkxPMjlwYW9taWZoaVY3U2RLanM3bTRtcmJBTUN3YV93RGlKaGwwVXZkSlh3T0dPTFBB?oc=5": {
+  "zh_title": "Meta AI 的 Muse 登陆韩国：能找到 KTX 座位，却订不上票",
+  "zh_oneliner": "Muse 已能在韩国帮用户查到 KTX 车次座位，但实际订票环节仍未打通，落地体验还有短板。",
+  "en_oneliner": "Muse can now find KTX train seats for users in South Korea, but the actual booking step still doesn't work, leaving a gap in the real-world experience.",
+  "en_title": "Meta AI 'Muse' Lands in South Korea: It Finds KTX Seats but Fails to Book"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MdEZLTVJvcDV5UEpTeUpnblM4bVFnTEp2aFZubDBHNmhyVXpJWU9iUkplVUtHcDFjTzFWWThydWpLelVCbkpTbnpUZy1vR2d5al9oTVdrV3Bod08zTDBqRnBTb2lqQjNtZ0NHbHluRWRKeXAyMmJzTFZvSWI4WnPSAZMBQVVfeXFMUEVLUkEwaTE2X3dUcEJsbHhnMlgwSGRnbTNYS3daTFNVQTVLOVBIS0gxclp6TmMwOWRQTV8tTEhZRkZ0c2UtblctN0lzX1RBREQxQzk3YTZ0VmZ1YmZKZXRPeXFmSjVRX1dBY0R6bDgxWklKd2xGS2dRUmRlZjBhNjRrV2FGT21qOTgzbFJfNy02UFJ3?oc=5": {
+  "zh_title": "Gmarket 将把商品搜索与比价接入 Meta 的 Muse",
+  "zh_oneliner": "韩国电商 Gmarket 计划把商品搜索和比价功能接入 Muse，让用户在对话中直接完成购物决策。",
+  "en_oneliner": "South Korean e-commerce platform Gmarket plans to connect product search and price comparison to Muse, letting users make shopping decisions right inside a conversation."
+ },
+ "https://qiita.com/rino_yume/items/b9a635dc2a067e650829": {
+  "zh_title": "用 Python、Muse 与 Docker Compose 打造 AI 智能体入门（第 2 回）：CSV 分析与执行历史管理",
+  "zh_oneliner": "这篇入门教程用 Python、Muse 与 Docker Compose 搭建 AI 智能体，演示如何做 CSV 数据分析并记录每次执行的全过程。",
+  "en_oneliner": "This beginner tutorial builds an AI agent with Python, Muse and Docker Compose, showing how to analyze CSV data and keep a record of every execution.",
+  "en_title": "Getting Started with AI Agents Using Python, Muse and Docker Compose, Part 2: CSV Analysis and Execution History Management"
+ },
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSzNsUlNBYkxGOUNaenhZcHBrUWMxZ3BfWEt0WkVURXlZSnlXTDlhNDRBQlRyVlRaQ3dqMDJLdTIyMG1DTy1teUVmcG9FNjV1bmJPU05nYUx4LTd5SG04VVpZMVRWMTVaWU1fZ0cwT1Y3YlJKdU0zaW1tOXgwSzBLNWN3?oc=5": {
+  "zh_title": "Meta Muse 欧洲上线，恰逢 AI 监管讨论升温",
+  "zh_oneliner": "Meta 的 Muse 在欧洲上线之际，当地关于 AI 监管的讨论也在升温，上线节奏与合规话题交织在一起。",
+  "en_oneliner": "As Meta's Muse launches in Europe, local debate over AI regulation is heating up too, intertwining the rollout with compliance questions."
  }
 }
