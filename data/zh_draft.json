@@ -16976,5 +16976,22 @@
   "zh_title": "英国 CMA 调查 Meta：被指把竞争对手 AI 助手挡在 WhatsApp 之外",
   "zh_oneliner": "英国竞争监管机构 CMA 正在调查 Meta 是否利用 WhatsApp 偏袒自家助手 Muse，阻挡竞争对手的 AI 助手入驻。",
   "en_oneliner": "The UK's Competition and Markets Authority is investigating whether Meta used WhatsApp to favor its own assistant Muse and block rival AI agents."
+ },
+ "https://news.ycombinator.com/item?id=50836195": {
+  "zh_title": "Ask HN：大家都在怎么用 Muse？",
+  "zh_oneliner": "一位网友好奇身边没人用 Muse，想听听大家真实的使用方式。",
+  "en_oneliner": "A reader wonders why nobody around them uses Muse and asks how others actually use it."
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEk5VDh5aF9SVlBuWjVaSXF5am4tbGdINEQ1MEdVNjd4WWpMNW1KZW55VU1CWm9IU0NBdVpKb3BnZjNGZGlVcGhZc0dCd0hqUlBZd1ZuMnVPYWo2RXFCWXBiRm1lbW9ab25oS0pCOGNMV0V2T1pUWVBINVFVc2dXZU82YjUxRU91T1hadmplYU14d0Fuc1JLdnMwUi1kdW9qdWF2Q3NMOFc0ZUlHVHc?oc=5": {
+  "zh_title": "Meta 在阿联酋推出个人 AI 智能体 Muse",
+  "zh_oneliner": "Meta 把个人 AI 智能体 Muse 带到了阿联酋市场。",
+  "en_oneliner": "Meta is bringing its personal AI agent Muse to the UAE market.",
+  "en_title": "Meta Launches Muse Personal AI Agent in the UAE"
+ },
+ "https://www.heise.de/news/heiseshow-E-Mail-Verschluesselung-Internet-Zerreissprobe-Muse-und-dots-11555350.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": {
+  "zh_title": "#heiseshow：邮件加密、互联网承压测试、Muse 与 dots",
+  "zh_oneliner": "本期节目聊到法院对账单邮件加密的要求、美国封禁网络运营商 RETN，以及 Meta 推出 AI 智能体 Muse。",
+  "en_oneliner": "This episode covers a court ruling on encrypting invoice emails, the US blocking network operator RETN, and Meta launching the AI agent Muse.",
+  "en_title": "#heiseshow: Email Encryption, Internet Stress Test, Muse and dots"
  }
 }
