@@ -16909,5 +16909,38 @@
   "zh_oneliner": "AI 助手可以代用户拨打电话，并主动表明自己的 AI 身份，不爱打电话的人也能轻松处理通话事务。",
   "en_title": "Good news for people who hate phone calls: AI assistants can make calls on your behalf and identify themselves as AI",
   "en_oneliner": "AI assistants can place calls on users' behalf and proactively identify themselves as AI, making phone tasks easier for people who dislike calling."
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1abFV4aEdZdnQ2dFlrSnV0NXRRcVVESlJmMVBncWxrX3owRXdHNUZHZjBDN3lIdTZ0a3VQZk5BTS1QRTNWNmlTbTFoYlNvUmdGRElEUW9mRDYwRktjRUk2OGZ2R0ZqZw?oc=5": {
+  "zh_title": "[AI助手时代]⑥ Meta Muse登陆韩国：购物、预约、Instagram私信都能代办",
+  "zh_oneliner": "Meta的AI助手Muse登陆韩国，从购物下单、预约服务到收发Instagram私信都能代为办理。",
+  "en_oneliner": "Meta's AI assistant Muse has launched in South Korea, handling everything from shopping and bookings to Instagram direct messages on the user's behalf.",
+  "en_title": "[AI Assistant Era] 6: Meta's Muse Launches in South Korea, Handling Shopping, Bookings and Instagram DMs"
+ },
+ "https://medium.com/@freelancerkitlab/muse-vs-chatgpt-in-2026-which-ai-assistant-is-actually-worth-it-7e103b574f18?source=rss------muse-5": {
+  "zh_title": "2026年Muse对决ChatGPT：哪款AI助手真正值得用？",
+  "zh_oneliner": "作者以日常真实工作为尺度，从研究、写作等场景横向对比Muse与ChatGPT，帮读者判断哪款助手更值得选。",
+  "en_oneliner": "Using everyday real work as the yardstick, the author compares Muse and ChatGPT across research, writing and other tasks to help readers judge which assistant is worth choosing."
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNy1XMFF6NmtJeDN1YkYtOGlBeWNhWEc5RUszNDVmeDVfWEViM2NUNVNPYUJfV0JuNzhxYnI0OGFHZHdhUWhMSXZNb1ZEU3I5U1ZmeDJRV1Zab29ZbVE2QTdyRjNnd1pieUVWYTZkWjd2aXJ3RXg2eV80RS1Nb1FjaklOc3I0dTdQdVhLZ1JRTzg?oc=5": {
+  "zh_title": "Meta将AI智能体Muse带到韩国",
+  "zh_oneliner": "Meta的AI智能体Muse正式登陆韩国，用户可在当地使用这款个人AI助手。",
+  "en_oneliner": "Meta's AI agent Muse has officially launched in Korea, bringing the personal AI assistant to local users."
+ },
+ "https://news.google.com/rss/articles/CBMizwFBVV95cUxORXlaS3FWNTlkM3BMOWE4QVhwSXZYb0tROG1jNFlMZWtMUTNid3E0eDlJYXItcEM3TzJEVkpYeGdtREU0bjRVVUVqZldMUkl3cnZsMGUycF9CbWNLdTFyUVBreUVLck15R05UeW9JOVFfZ2FNRm9haEJwNy11U2NUVTRQQVhDN0lnM053c0tLM2hiZWpwV0hrZFktaE9yN2lYdU1GRTFtbHU5dUlPRnl4Vk1xSnlxWHI4ejZtV2ZOcWVKZjZjMUdBaV9vVkNTdHM?oc=5": {
+  "zh_title": "Meta在阿联酋推出个人AI智能体Muse，携手Careem、noon等本地品牌",
+  "zh_oneliner": "Muse登陆阿联酋，Meta与Careem、noon等本地品牌合作，让助手融入当地日常服务。",
+  "en_oneliner": "Muse has launched in the UAE, with Meta partnering with local brands such as Careem and noon to weave the assistant into everyday local services."
+ },
+ "https://www.ithome.com/1/039/921.htm": {
+  "zh_title": "Meta旗下AI智能体Muse登陆香港市场，首批合作伙伴包括Keeta、Klook等",
+  "zh_oneliner": "Muse正式进入香港，首批合作覆盖外卖、订座、订票与旅行规划等日常场景。",
+  "en_oneliner": "Muse has officially arrived in Hong Kong, with its first partners covering everyday scenarios such as food delivery, restaurant bookings, ticketing, and travel planning.",
+  "en_title": "Meta's AI Agent Muse Launches in Hong Kong, with Keeta and Klook Among First Partners"
+ },
+ "https://qiita.com/dorabee/items/255a09b279def545b137": {
+  "zh_title": "我试用了Muse",
+  "zh_oneliner": "作者经朋友推荐试用了Meta的个人AI智能体Muse，记录了用它购物、打电话等日常代办的初体验。",
+  "en_oneliner": "Recommended by a friend, the author tried Meta's personal AI agent Muse and recorded first impressions of using it for everyday errands such as shopping and phone calls.",
+  "en_title": "I Tried Using Muse"
  }
 }
