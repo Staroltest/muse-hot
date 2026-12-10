@@ -16823,5 +16823,27 @@
   "zh_oneliner": "Meta 的 Muse AI 智能体登陆韩国，用户提出需求即可让它代为处理任务。",
   "en_oneliner": "Meta's Muse AI agent lands in South Korea, handling tasks whenever users ask.",
   "en_title": "Meta's Muse AI Agent Lands in South Korea, Handling Tasks on Request"
+ },
+ "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeEpEU1ZMMTZkZ3Y4QmxtRUFOcHR6QmhQbXg2eV9hZ0tfZ25PUWd4OGw5cFBqcnYwaFVnUllUMFVjaHZJcU9BYThXLUlZOGtkU0IwVEpHWVdFVllvYW5Jc3NraXdGbTZ5T1lGWHM3V0JyblpaYmJzMkdjNFpvRWlXdk1taFhRYlM1ZmJJN242alU3am5Ea09sNEdiOGdFY0pKaGFVQmt6dXI5MHIzbXIza2pKM1ZDZ21kS3c?oc=5": {
+  "zh_title": "独家：Meta 在该地区推出 Muse，个人 AI 智能体热度上升",
+  "zh_oneliner": "Meta 在该地区正式推出 Muse，随着个人 AI 智能体日益受到关注，Muse 正加速走向更多用户。",
+  "en_oneliner": "Meta has rolled out Muse in the region as personal AI agents gain traction, bringing Muse to more users."
+ },
+ "https://zenn.dev/freddiefujiwara/articles/claude-dot-instinct-which": {
+  "zh_title": "Muse、Dot、Instinct，到底哪个更好？",
+  "zh_oneliner": "对比 Muse、Dot 与 Instinct 三款 AI 助手，帮你判断哪一款更适合自己。",
+  "en_title": "Muse vs Dot vs Instinct: Which One Is Best?",
+  "en_oneliner": "A comparison of the AI assistants Muse, Dot, and Instinct to help you decide which one suits you best."
+ },
+ "https://zenn.dev/freddiefujiwara/articles/ai-agents-ask-each-other": {
+  "zh_title": "Muse、Dot、Instinct：AI 之间已经可以互相委托工作了",
+  "zh_oneliner": "Muse、Dot 与 Instinct 实现了 AI 之间互相委托任务，AI 协作迈出新的一步。",
+  "en_title": "Muse, Dot, and Instinct: AIs Can Now Delegate Work to Each Other",
+  "en_oneliner": "Muse, Dot, and Instinct now let AIs delegate tasks to one another, a new step for AI collaboration."
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1Z0dUlCQ0RFQnhqU0VfVWwwT1RRTkFPQnoxbTVvbHRJdkpnWEI3WElOMTNVOHJzSjB6NjhHM1d5YmJENlp1UldNdWNCQ1JzUHZ1OUdVZDFVUUZYVHRFY3BwbXhHS0xiS2ozMjZ4MnAzN084UWpjZWJuQWNueWZmYVpuY2JFNzdFdEhmOXlGcm9sRXEySlhqcThqMDR5MUNVeGMxWGJTUTAyVFdxaTZ2R1V2djNvUzg?oc=5": {
+  "zh_title": "雅高与 Meta Muse：AI 直连酒店预订",
+  "zh_oneliner": "雅高携手 Meta Muse 推出 AI 直连酒店预订服务，让订房更省事。",
+  "en_oneliner": "Accor teams up with Meta Muse to offer direct AI-powered hotel bookings, making reservations easier."
  }
 }
