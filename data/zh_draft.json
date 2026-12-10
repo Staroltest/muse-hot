@@ -16614,5 +16614,16 @@
   "zh_oneliner": "Google 推出了迷你 AI 智能体，Meta 则把 Muse 接入了 Messenger，两家在 AI 助手上的布局又往前走了一步。",
   "en_oneliner": "Google has launched a mini AI agent while Meta brings Muse into Messenger, as both companies push further into AI assistants.",
   "en_title": "Google Launches Mini AI Agent as Meta Brings Muse to Messenger"
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xcmYzWnluWWRyRlpvWl9PbzdMeGR1V3lDWmM3bXdsbUxtdjNwMmJkM2RWXy1JMG52U2RBaXdDYURSMnF0NHlmcDlmUQ?oc=5": {
+  "zh_title": "“更像个性化大语言模型，而非简单助手”——体验 Meta 的 Muse",
+  "zh_oneliner": "韩媒记者上手体验 Meta 的 Muse 后认为，它更像一个懂你的个性化大语言模型，而不只是一个执行指令的简单助手。",
+  "en_oneliner": "After going hands-on with Meta's Muse, a reporter at a Korean business daily found it feels more like a personalized LLM that understands you than just a simple assistant that follows instructions.",
+  "en_title": "“Feels More Like a Personalized LLM Than a Simple Assistant” — Trying Meta's ‘Muse’"
+ },
+ "https://www.allthingsmuse.com/articles/uk-cma-whatsapp-rival-agents": {
+  "zh_title": "英国就 WhatsApp 上竞争对手 AI 智能体问题对 Meta 展开调查",
+  "zh_oneliner": "英国监管机构对 Meta 展开调查，起因是 WhatsApp 被指限制竞争对手的 AI 智能体。",
+  "en_oneliner": "The UK regulator has opened an investigation into Meta over claims that WhatsApp restricts rival AI agents."
  }
 }
