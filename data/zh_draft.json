@@ -17132,5 +17132,23 @@
   "zh_oneliner": "Muse AI 进入欧盟市场之际，专家提醒注意数据访问方面的风险。",
   "en_oneliner": "As Muse AI enters the EU market, experts are warning about data-access risks.",
   "en_title": "Meta Muse AI Lands in EU: Experts Warn of Data Access Risks"
+ },
+ "https://news.google.com/rss/articles/CBMikgNBVV95cUxPWkpvM0JQOWpMZGRjczJTdlFGaVRUYkc3OFJCakJEVGtmdTV0Z3hLNmNQR0RGT05VZk5TRWRsVy1wTUE4Ny1Udmlkc3I3bWRjZDIxS28tb0NUQkZzMFB0VnZGa1U1RjBLM3pqVjFkTHFMX3V5ZjJtR1FiUVBON0JXa01xX1N4MW9hVENJQUZoeGowRzUwNVZMTEpTcjdQYlZXOFNGMVIyRkpjc2RFZWpxRHFmSGU2N3psMGZqcEdoVVl5bnNJUC1sQjhrM29yMGVVODAtb25TRE9Gd3dKejRpYjNLenpPQjhVemF6Qzd1a3NwNFl4S0pSdTJuM0txb2kxVm5qU3UyU2RMRlJzUURpNmFzWmxpbUdHYWNmN3g1aFpMc1o3S1h1T3gtcmNmcXQtV2pKRGE4d3dNc1Q5eTZKQUY5bFZVSDdIMUY4ZFZjMkRabzJqaVlNZGpzQm5na25LMUFjRTRXWl81aDA1czdWRUQ4a1RvTHU1bXhXT2NsSkM1Wmc1Z0ViQ2VOdk1DWml5QkE?oc=5": {
+  "zh_title": "Meta 推 AI 代理 Muse 可跨平台订台购票，专家建议设信用卡限额",
+  "zh_oneliner": "Muse 已能接入多个平台帮用户订台、购票，专家提醒注意支付安全，建议设置信用卡限额。",
+  "en_title": "Meta's AI Agent Muse Books Tables and Tickets Across Platforms; Experts Urge Credit-Card Limits",
+  "en_oneliner": "Muse can now book tables and buy tickets across multiple platforms; experts advise setting credit-card limits to stay safe on payments."
+ },
+ "https://qiita.com/ryu-ki/items/862c0838d5f1163914d2": {
+  "zh_title": "在 AWS re:Invent 上把 Muse 用了个彻底",
+  "zh_oneliner": "作者在 AWS re:Invent 期间深度使用 Muse 的实录。",
+  "en_title": "Using Muse to the Fullest at AWS re:Invent",
+  "en_oneliner": "A hands-on account of using Muse extensively during AWS re:Invent."
+ },
+ "https://qiita.com/saitojo1106/items/752ec679219bd1d394bb": {
+  "zh_title": "从 GrokBot 转投 Muse，还入了 Orca、Antigravity 与 Opencode 的门",
+  "zh_oneliner": "作者从 GrokBot 迁移到 Muse，并开始尝试 Orca、Antigravity 与 Opencode。",
+  "en_title": "Switched from GrokBot to Muse, and Started with Orca, Antigravity and OpenCode",
+  "en_oneliner": "The author migrated from GrokBot to Muse and started trying Orca, Antigravity and OpenCode."
  }
 }
