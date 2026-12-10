@@ -16775,5 +16775,32 @@
   "zh_oneliner": "Muse 在香港上线，同时向中国台湾、韩国与新西兰开放。",
   "en_oneliner": "Muse launched in Hong Kong, opening at the same time in Taiwan, South Korea, and New Zealand.",
   "en_title": "Meta Muse Launches in Hong Kong, Opening Simultaneously in Taiwan, South Korea, and New Zealand"
+ },
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KWWxtaWR3WGZXcjNHR1pkOVphRExVSFNZTVFJek9ha2pJbnBCWlQ3WWxBYzNnTHN4T0VEcWtLNktNZXNMaUJiM1hXb2JzYVZ5QVpRa04zWQ?oc=5": {
+  "zh_title": "[产品评测] Meta 的 Muse 在韩国投入使用，但并非一帆风顺",
+  "zh_oneliner": "Meta 的个人 AI 助手 Muse 正式进入韩国市场，不过初期使用中仍遇到一些问题。",
+  "en_oneliner": "Meta's personal AI assistant Muse has officially launched in South Korea, though early use has still run into some issues."
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zTkU2LWFMZW0tdnZoUzVpUExvanlVNnJiTEpZakdJWFFyWEdPaUlNaGc1Zk8zMEg3NzloSXlKUWJBTEdUNWJnUkJ4R3F3RU9SVElSdk9kSlJTaDA?oc=5": {
+  "zh_title": "Meta 将 Muse AI 助手引入 Facebook 与 Messenger 聊天",
+  "zh_oneliner": "Meta 把 Muse AI 助手带进 Facebook 和 Messenger 的聊天中，用户可以直接在对话里使用它。",
+  "en_oneliner": "Meta has brought the Muse AI assistant into Facebook and Messenger chats, letting users access it right inside their conversations."
+ },
+ "https://qiita.com/hisashi-ito/items/58985c03aea70227cfe4": {
+  "zh_title": "在本地运行 Universal Brain Model——复现与比较技术报告（实验篇）",
+  "zh_oneliner": "作者在自己的电脑上实际运行了 Meta 发布的脑活动基底模型 Universal Brain Model，并记录了复现与对比的实验过程。",
+  "en_oneliner": "The author ran Meta's brain-activity foundation model, Universal Brain Model, on a local machine and documented the process of reproducing and comparing it.",
+  "en_title": "Running Universal Brain Model Locally: A Technical Report on Reproduction and Comparison (Experiments)"
+ },
+ "https://qiita.com/hisashi-ito/items/a5b8a9a5e33c40d2caa7": {
+  "zh_title": "脑活动基底模型 Universal Brain Model 调查——脑信号版 BERT 登场（介绍篇）",
+  "zh_oneliner": "本文介绍了 Meta FAIR 发布的脑活动基底模型 Universal Brain Model，它被看作脑信号领域的 BERT。",
+  "en_oneliner": "This article introduces Universal Brain Model, a brain-activity foundation model from Meta FAIR that is being described as a BERT for brain signals.",
+  "en_title": "A Survey of Universal Brain Model, a Foundation Model for Brain Activity: The Arrival of a BERT for Brain Signals (Introduction)"
+ },
+ "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": {
+  "zh_title": "[AI 新闻] 个人超级智能之争：Muse 月活约 3000 万，14 日留存率 32%，超越 ChatGPT，Muse Charm 获好评",
+  "zh_oneliner": "最新 AI 新闻指出，Muse 月活跃用户约 3000 万、14 日留存率达 32%，超过 ChatGPT，同时 Muse Charm 设备也收获了积极评价。",
+  "en_oneliner": "The latest AI news reports that Muse has around 30 million monthly active users and 32% day-14 retention, beating ChatGPT, while the Muse Charm device has also received positive reviews."
  }
 }
