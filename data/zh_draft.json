@@ -17424,5 +17424,37 @@
   "zh_title": "我实际使用 Muse Agent 的三种方式：投资、预算与医疗账单",
   "zh_oneliner": "作者分享自己用 Muse Agent 处理投资、做预算和应对医疗账单的真实经验。",
   "en_oneliner": "The author shares firsthand experience using Muse Agent for investing, budgeting, and handling medical bills."
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xcmFaUDNyNlJ4M3RNeGNOR2ttUXZta3g4Z0FkSlJYVDNldVhVSnRMRVVfWU1tbXZrNE9QTU0wTjl1aDNyMjFYOTZYcFEtdw?oc=5": {
+  "zh_title": "Muse Ember 1.1 对比 Haiku 5.5 与 GPT-6 Luna：按完成任务成本实测",
+  "zh_oneliner": "实测对比三款模型完成一项任务的实际花费，帮你算清哪款更划算。",
+  "en_oneliner": "A hands-on comparison of what it actually costs each of the three models to finish a task, showing which one is the better value."
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2w3UUEyZkxYeWU5bmZIcGdpYjBhREpPMFNHQXNvWExOR18yV24tTklkdVRnYV9ScVY5UHJrSWNqdkVHOGFaZmVQR2FTUFV2V3NVZ3IweEZ2TzRhSUpialJnd3R0NnB5eFlxOVdZeFl6WUhNZkZDV0VoaTVQeGV4VnAwVHp6aFNscDVpSUFn?oc=5": {
+  "zh_title": "Adobe 把创意与文档工具接入 Meta 的 Muse AI 智能体",
+  "zh_oneliner": "Adobe 的创意与文档工具进驻 Muse，智能体可以直接调用它们处理创作与文档工作。",
+  "en_oneliner": "Adobe's creative and document tools are now available inside Muse, letting the agent handle creative and document work directly."
+ },
+ "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjZUX1hNYVdXaXJzeXRjNWpndE1qQkczMjJiMzhHZHd6aUF4Y3pteEtPcGdpbDEzbFAwNWZiZ01rR0xtSFVqY0NfMnAxRERxbFBRQXJuVzl6Yy1yWkpDM0RxWnZWODNjSm1CTFItbHNZWGFLY1RCX2J1MFpxNktwbzQxSFJrQTRpVWZDbmZtYk1IUUtBM2QyV0dTM0hsbUhJOW1pRmwweG1TUjRPcDBQNHNnYkRSbTNfNE1ZRzRocVk5SXlvaktiN29LSQ?oc=5": {
+  "zh_title": "Meta 的 AI 智能体 Muse 引发新的隐私担忧，专家警告网络犯罪威胁正在变化",
+  "zh_oneliner": "专家提醒，随着 Muse 这类智能体普及，隐私风险与网络犯罪的形态也在随之改变。",
+  "en_oneliner": "Experts warn that as agents like Muse become widespread, privacy risks and the shape of cybercrime threats are changing with them."
+ },
+ "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUZxMmdBdUhxcUd2eVByMkJoNzZaU051NS04dDF2M0JBNzBiaFlBSGM5NjhxWldPelFXN0wzbGR0cjFlMDMtUXZTQjZDbHk1SUhtXy1TNS04OGJjZjBJSUI1RjQ5d1hJeFUyODFjNUs1TEFscXZlVjV4LW8zMXhNemVhRm9nOS1PT0owYWw4QVJtdjVTNU5CNmhneDZqbU1WZEww?oc=5": {
+  "zh_title": "Meta 的 Muse 接手小企业的社交内容与广告",
+  "zh_oneliner": "Muse 开始帮小企业打理社交内容和广告，把营销的活也接了过去。",
+  "en_oneliner": "Muse is starting to handle social content and ads for small businesses, taking over their marketing work too."
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlVxMHdvakswWkoxbW1GTUt6S0FRSjIxLU9LQy1vQzJOMGxzWDhDNkozUkE0ZU1obzJPVExYWTVqN3lPbXZVUmprZ2wxZkJSNEx4Tk1nU2t0Z21TOWFKVkNkWXJqTHR5MnhpeEdQZ0pTNklUcTVobjh4aEdCaU5zZUxjYi1TMVlvR2NTcXA5VDVaVU5lRnc?oc=5": {
+  "zh_title": "Adobe 将创意与文档工具引入 Meta 的 Muse AI 智能体",
+  "zh_oneliner": "Adobe 的创意与文档工具进驻 Muse，智能体可以直接调用它们处理创作与文档工作。",
+  "en_oneliner": "Adobe's creative and document tools are now available inside Muse, letting the agent handle creative and document work directly.",
+  "en_title": "Adobe Brings Creative and Document Tools to Meta's Muse AI Agent"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1F6RnlfRTRSMnQ2OXllUVl6X2UtTS1WU0VOR1hTUW43dmN5TG9lV0kxUHJzSHYyQmFNLWpQclgtNVBnZGk2U2dXZk9iaWQ5M0J3V3FKN2h3aExmdE85RVlZQUlUT2lmal82X2ZIY2NMN3ctVXZxSzBmNU03dGdQN0hYdnVLMDNr?oc=5": {
+  "zh_title": "面向小企业的 Muse 在澳大利亚上线",
+  "zh_oneliner": "Muse 面向小企业的版本在澳大利亚上线，小企业也能用上 Meta 的 AI 智能体了。",
+  "en_oneliner": "The small-business version of Muse has launched in Australia, bringing Meta's AI agent to small businesses there.",
+  "en_title": "Muse for Small Businesses Launches in Australia"
  }
 }
