@@ -16677,5 +16677,28 @@
   "zh_oneliner": "韩国外卖平台 Yogiyo 接入 Meta AI 助手 Muse，可参考用户在 Instagram 上的喜好推荐美食。",
   "en_oneliner": "South Korean food-delivery platform Yogiyo has integrated Meta's AI assistant Muse, which can recommend food based on users' preferences on Instagram.",
   "en_title": "Yogiyo Integrates Meta AI Assistant Muse to Recommend Food Based on Instagram Preferences"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUS1nUWNvRHMzNEtRYjJxb1V1SUxwUXpCM2dpMmRoY19ST09Ld3RweEVsNmxNTjIwcEN1VkFxcFN4b1V4TDN3akR6bmRrWC1ZV2oxcTBPZG5RYzI4QXhYemJpUllSZGdQQ0RhcThvSEJWM3NCMnc?oc=5": {
+  "zh_title": "美银维持 Alphabet 380 美元目标价，Meta Muse 下载量加速",
+  "zh_oneliner": "美银看好 Alphabet，目标价定在 380 美元，与此同时 Meta 的 Muse 下载量正在加速增长。",
+  "en_oneliner": "Bank of America backs Alphabet with a $380 price target as downloads of Meta's Muse keep accelerating."
+ },
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qYmxkZjdrbTZQeGJwcnR4dUpFRUh0TkJpQjFHSGFhSF9DSXpRSzNZQmlwWE5hQ2lyN25jYUNZaWdDc1JsUW5fQjVUcHJyUUd3TWxqcmFqZ2I5XzJIYnJMSWJBQlk?oc=5": {
+  "zh_title": "【AI助手时代】⑥体验登陆韩国的 Meta“Muse”：查看 Instagram 私信后代为回复",
+  "zh_oneliner": "记者实测登陆韩国的 Meta Muse，它能读取 Instagram 私信并代用户回复，展现 AI 助手处理日常沟通的能力。",
+  "en_oneliner": "A hands-on look at Meta's Muse after its launch in Korea, where it reads Instagram direct messages and drafts replies for the user.",
+  "en_title": "[AI Assistant Era] ⑥ Trying Meta's 'Muse' After Its Korea Launch: It Reads Instagram DMs and Replies on Your Behalf"
+ },
+ "https://qiita.com/syaka_00/items/0424d01b921d5d9805fd": {
+  "zh_title": "【解决】Muse 与 Instagram 无法关联：“已注册”提示源于 Meta 账号分裂",
+  "zh_oneliner": "作者排查 Muse 与 Instagram 关联失败的问题，发现“已注册”报错的根源是 Meta 账号出现了分裂。",
+  "en_oneliner": "The author traces a failed Muse–Instagram link to a split Meta account behind the \"already registered\" error.",
+  "en_title": "[Solved] Muse Won't Link to Instagram: 'Already Registered' Was Caused by a Split Meta Account"
+ },
+ "https://qiita.com/hisashi-ito/items/1621d6937ca9360c81e9": {
+  "zh_title": "解读学习神经网络“权重”的基础模型 Theta——验证 Weight Space Labs 的发布",
+  "zh_oneliner": "文章解读学习神经网络权重的基础模型 Theta，并对 Weight Space Labs 的发布内容逐一验证。",
+  "en_oneliner": "The article unpacks Theta, a foundation model that learns neural network weights, and checks Weight Space Labs' announcement claim by claim.",
+  "en_title": "Reading Theta, the Foundation Model That Learns Neural Network 'Weights' — Verifying Weight Space Labs' Announcement"
  }
 }
