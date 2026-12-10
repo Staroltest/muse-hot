@@ -16700,5 +16700,20 @@
   "zh_oneliner": "文章解读学习神经网络权重的基础模型 Theta，并对 Weight Space Labs 的发布内容逐一验证。",
   "en_oneliner": "The article unpacks Theta, a foundation model that learns neural network weights, and checks Weight Space Labs' announcement claim by claim.",
   "en_title": "Reading Theta, the Foundation Model That Learns Neural Network 'Weights' — Verifying Weight Space Labs' Announcement"
+ },
+ "https://medium.com/@a01041001637/metas-muse-lands-in-south-korea-a-personal-ai-agent-with-a-1b-token-invite-8bed6cbc6a1f?source=rss------meta_muse-5": {
+  "zh_title": "Meta 的 Muse 登陆韩国：个人 AI 智能体附赠 10 亿 Token 邀请",
+  "zh_oneliner": "Meta 的个人 AI 智能体 Muse 今日在韩国上线，覆盖 iOS、安卓与网页端，并为新用户提供 Token 奖励。",
+  "en_oneliner": "Meta's personal AI agent Muse launched in South Korea today on iOS, Android and the web, with token rewards for new users."
+ },
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckNZVU9vU0p0ZGpRY3k2SGptUGNBOTE2TUtrcDk0bEJpU2lTUy1RWWgxN0U3cDloZlo5QkFmSnlfYXlJOGtyUERmQzgyN28xMFFnSF9fNFRjdTh3UVFCQnNGOGM5NldRZ0hKcG03S1NIdWJPMWVLcHd4SGt5YW1LLWJndnRDdXMyVGs1anNFU2hiclotcVZod2V0cXEyS0Fk?oc=5": {
+  "zh_title": "Agoda 成为首家接入 Meta Muse 的韩国旅游平台",
+  "zh_oneliner": "Agoda 成为首个与 Meta 的 Muse 在韩国实现无缝连接的旅游平台，用户可以直接在 Muse 里规划行程。",
+  "en_oneliner": "Agoda became the first travel platform to connect seamlessly with Meta's Muse in Korea, letting users plan trips directly inside Muse."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/799c86f2ef4785d2f6da577400b65825ae059af3": {
+  "zh_title": "模拟器新增 WeatherXM WG1200 面板支持",
+  "zh_oneliner": "Muse 小工具 SDK 的模拟器新增了 WeatherXM WG1200 面板目标，方便开发者检查 480×480 布局。",
+  "en_oneliner": "The Muse gadget SDK simulator gained a WeatherXM WG1200 panel target so developers can check 480x480 layouts."
  }
 }
