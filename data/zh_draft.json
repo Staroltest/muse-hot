@@ -17092,5 +17092,11 @@
   "zh_title": "Meta 把 Muse AI 智能体带入 Messenger",
   "zh_oneliner": "Meta 把 Muse AI 智能体接入 Messenger，用户可以直接在聊天窗口里使用它。",
   "en_oneliner": "Meta has brought its Muse AI agent to Messenger, so users can use it right inside their chats."
+ },
+ "https://zenn.dev/mugipod/articles/mugi-uraguchi-no-hanashi": {
+  "zh_title": "给 Mugi 开后门的故事：从屋外连上家里的电脑",
+  "zh_oneliner": "作者给自家的语音助手 Mugi（基于 Muse）做了一扇带锁的「后门」，让身在屋外的自己也能连上家里的电脑。",
+  "en_oneliner": "The author built a locked 'back door' for Mugi, their voice assistant based on Muse, so they can reach the home PC even while outside the house.",
+  "en_title": "Building a Back Door for Mugi: Reaching the Home PC From Outside the House"
  }
 }
