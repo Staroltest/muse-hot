@@ -2849,7 +2849,10 @@ def _has_launch(it):
 # 背景见 _same_topic 规则 (8)。
 _MODEL_VER = re.compile(r"\b(ember|wonder|spark)\s*-?\s*(\d+(?:\.\d+)?)\b")
 _PRICE_LAT = ("price", "pricing", "priced", "cheaper", "cheapest", "cost", "fee", "surcharge", "rate")
-_PRICE_CJK = ("定价", "降价", "价格", "便宜", "费用", "费率", "下调", "免费")
+_PRICE_CJK = ("定价", "降价", "价格", "便宜", "费用", "费率", "下调", "免费", "成本")
+# 2026-12-10 把关补“成本”：DoNews/富途牛牛“成本降30%”与英文 Cheaper 定价对未并上，
+# 日报第 26 期留了 2 条 Ember 1.1 定价；30 天库实测新增并入 72 对全属 12-08/09
+# Ember 1.1 定价簇（含 Qiita 成本实测本就因“免费”在簇内），误并 0。
 
 
 def _model_version(it):
