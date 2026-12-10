@@ -17081,5 +17081,16 @@
   "zh_oneliner": "作者指出 Muse 的记忆其实就是一个 MEMORY.md 文件，记住的内容都可以直接作为文件读取。",
   "en_oneliner": "The author explains that Muse's memory is really a MEMORY.md file, and everything it remembers can be read as a file.",
   "en_title": "Muse's Memory Is Really 'MEMORY.md': Everything It Remembers Can Be Read as a File"
+ },
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UMFVPS3FpemtLekMzbklNMWw4TURSa250ZHZyVm05dl9aMDk3QnFtaU9LV2Zkb3RsSDJyS0tPSWY5T0JGODlYY25HZTlVclpGSHZUU2F0MA?oc=5": {
+  "zh_title": "Meta 智能体 Muse 接入苹果 CarPlay，但还不能语音唤醒",
+  "zh_oneliner": "Muse 已经可以在苹果 CarPlay 车机上使用，不过目前还不支持语音唤醒，需要手动操作。",
+  "en_oneliner": "Muse is now available on Apple CarPlay, but voice wake-up isn't supported yet, so it has to be operated manually.",
+  "en_title": "Meta's Muse AI Agent Comes to Apple CarPlay, but Voice Wake-Up Isn't Available Yet"
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWx3WldvMTZNXzU1VlRDeFlOY0ZaQ2J6QUdKQnJzZEt2WVhPMzhGd2RuQ2Jqakhod3B5UzRndEdxNUVDMHJ6Nkl4TzJlYWhvQmhwV3FlVHdndFF0Vk13b0lEZFVpSTN4UHFUcTAzNGx4MWptVUVVSlVjdHZqYjM1dW1Oei15Y3lXVlgwa0lQSks?oc=5": {
+  "zh_title": "Meta 把 Muse AI 智能体带入 Messenger",
+  "zh_oneliner": "Meta 把 Muse AI 智能体接入 Messenger，用户可以直接在聊天窗口里使用它。",
+  "en_oneliner": "Meta has brought its Muse AI agent to Messenger, so users can use it right inside their chats."
  }
 }
