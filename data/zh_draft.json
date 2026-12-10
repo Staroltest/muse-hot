@@ -17258,5 +17258,15 @@
   "zh_oneliner": "这篇指南帮你排查 Muse 连不上 MCP 服务器的问题，讲清「追加」按钮点不动和 No API key found 报错的原因与解决办法。",
   "en_oneliner": "This guide walks through why Muse fails to connect to an MCP server, explaining the unclickable Add button and the No API key found error, and how to fix them.",
   "en_title": "When Muse Can't Connect to an MCP Server: Why the Add Button Won't Work and How to Fix the No API key found Error"
+ },
+ "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenFuQU1EY2hFbGVwUVNoZlpqTHRONDB4bzJCLVlVQkhLaXVTMG5hSldEaXZ4MGEtdHhjejZQbjZLYVZ1MEFHc0M0RzNmWXFUS01jcldpRVRGYUVydWhxYVBjN0hvYzduS1ZEdE9ITXM3VENVelJoVU9UMEtXQUFxakpCNk5xOEhVSi1WWGVVX1R4dXk4bllOZTcwN08wb3lRYm8w?oc=5": {
+  "zh_title": "Meta 高管 Nicola Mendelsohn 谈广告定价、Muse 增长与智能体商务",
+  "zh_oneliner": "Meta 高管 Nicola Mendelsohn 介绍了广告定价的思路、Muse 的增长情况，以及智能体商务的布局。",
+  "en_oneliner": "Meta executive Nicola Mendelsohn discusses ad pricing, Muse's growth, and the company's agentic commerce plans."
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTE95T25pY1FleFhJRUFPRGhJZnV5QUhuVHVOSVRuRDRnbldoUS1lVnRmSS03Mkd0VmhFUzNfbHVjTm0xX1hsbFg0NmI2aTlBaERXZzZmN0RWZmdxc0lLdjM1VHQ0VkpJbXpteURjTUI0Tno1T0hHSTVZ?oc=5": {
+  "zh_title": "Adobe 加入 Muse，让 Meta 的智能体从「规划」走向「生产」",
+  "zh_oneliner": "Adobe 与 Muse 的结合，让 Meta 的智能体不只会出方案，还能直接把创意生产出来。",
+  "en_oneliner": "Adobe's integration with Muse lets Meta's agent move beyond planning and start producing creative work directly."
  }
 }
