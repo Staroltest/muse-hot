@@ -17920,5 +17920,15 @@
   "zh_title": "Eight Sleep 接入 Muse，联动 Pod 控温、闹钟与睡眠评分",
   "zh_oneliner": "Eight Sleep 成了 Muse 的新连接器，可以联动控温、闹钟和睡眠评分。",
   "en_oneliner": "Eight Sleep is now a Muse connector, linking pod cooling, alarms, and sleep scores."
+ },
+ "https://www.stet.sh/blog/muse-ember-1-1-vs-haiku-luna-deepseek": {
+  "zh_title": "在自己的任务上对 Muse Ember 1.1 做行为分析",
+  "zh_oneliner": "作者在自己的真实任务上测试 Muse Ember 1.1 的行为表现，看看它实际用起来怎么样。",
+  "en_oneliner": "The author tests Muse Ember 1.1's behavior on their own real tasks to see how it actually performs."
+ },
+ "https://news.google.com/rss/articles/CBMiugFBVV95cUxObE1zR0ZjclRuVVY1WWdVazlLeW1FRXJmM1N6SjhnMmZpMVI0NGw5QzA3aWNZY19XdGt4RFBFWG1iQ05FTFJGRnhSb3JLdFlta2gyNFE1anhXMnNNdUhueGljSE9jUXR0S0FRZDRwZzFqRFItN0VFUFhocUlkNDhOUmxFNTRYNkI3Q2hfX2VCR3dsX2YyWFVMNEFWeUFxQVhKUVM1WnVsRUplU2ZGSTAwQ3NCWXlMbGwtNEE?oc=5": {
+  "zh_title": "Meta 的 Muse AI 登陆 Apple CarPlay，并与汽车品牌合作帮你预约试驾",
+  "zh_oneliner": "Meta 的 Muse AI 进入 Apple CarPlay 车载系统，还联手汽车品牌，让你在车里就能预约下一次试驾。",
+  "en_oneliner": "Meta's Muse AI arrives in Apple CarPlay and partners with a car brand so you can book your next test drive from the car."
  }
 }
