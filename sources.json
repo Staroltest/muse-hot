@@ -65,6 +65,13 @@
       "url": "https://news.google.com/rss/search?q=Muse%20Meta&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
     },
     {
+      "category_hint": "news",
+      "id": "googlenews-muse-meta-fr",
+      "name": "Google 新闻：Muse Meta（法文）",
+      "tier": "T3",
+      "url": "https://news.google.com/rss/search?q=Muse%20Meta&hl=fr-FR&gl=FR&ceid=FR:fr"
+    },
+    {
       "category_hint": "usage",
       "id": "hn-show-muse",
       "name": "Hacker News：Show HN Muse",
@@ -343,13 +350,6 @@
       "name": "IT之家",
       "tier": "T3",
       "url": "https://www.ithome.com/rss/"
-    },
-    {
-      "category_hint": "news",
-      "id": "9to5google-muse",
-      "name": "9to5Google：Muse 标签",
-      "tier": "T3",
-      "url": "https://9to5google.com/tag/muse/feed/"
     },
     {
       "category_hint": "news",
