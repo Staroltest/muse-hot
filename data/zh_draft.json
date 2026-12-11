@@ -18049,5 +18049,10 @@
   "zh_title": "如何使用 Muse AI：完整新手教程（2026 年 12 月更新）",
   "zh_oneliner": "面向零基础用户的新手教程，系统讲解 Muse AI 的上手方法与核心用法。",
   "en_oneliner": "A beginner tutorial for newcomers that walks through how to get started with Muse AI and its core uses."
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zT2hGY3NCT0c1NkJMbDROVUg1N0Z5VmkyaWczUjFmNEdrSnZRYVVodmJJUXFPQXc3bDRDZHVOMkFGZUQtOWFyRUVjTEJLUWRnSlhZRXpyZGI4TzA?oc=5": {
+  "zh_title": "Meta 与英伟达报告 Muse Spark 的 PyTorch 吞吐量提升四倍",
+  "zh_oneliner": "Meta 与英伟达称，Muse Spark 在 PyTorch 上的吞吐量达到此前的四倍。",
+  "en_oneliner": "Meta and Nvidia say Muse Spark's throughput on PyTorch is four times higher than before."
  }
 }
