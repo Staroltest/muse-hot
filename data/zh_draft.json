@@ -17489,5 +17489,15 @@
   "zh_oneliner": "Meta 的 AI 智能体 Muse 开始接入 Adobe 等企业软件，走向办公场景。",
   "en_oneliner": "Meta's AI agent Muse is being integrated with enterprise software including Adobe, moving into workplace scenarios.",
   "en_title": "Meta's AI agent Muse integrates with enterprise software including Adobe"
+ },
+ "https://github.com/krewbot-organization/LocalMuse": {
+  "zh_title": "Show HN：Krewbot——可在 Mac 上运行的开源 Muse 替代品",
+  "zh_oneliner": "Krewbot 是一款开源的 Muse 替代工具，可以直接在 Mac 本地运行。",
+  "en_oneliner": "Krewbot is an open-source alternative to Muse that runs locally on your Mac."
+ },
+ "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSy1RZWFUOG8wdk1tSTYxUE9zXzdTdTdLM2V2YXc0SlFzQmdxSkszZXRfdU15N1RxQnJ3TG5waGQ1Yzg2QURucTVMYnBMRXQ2TzNhWF9qakxrNlpaNndJc0hSV18zRGpjRVI3cmpRbWpnMHpjMUI5dkxjblZpUFJjYm9jUEFvVVJkQ19ZUGpvc2ExZkRlY2lhcWtYZjBvNTk1NFdiRGhYenUyemYyQ2hfVtIBrAFBVV95cUxOWEtFOTQ1NTZnRUNqemtiVWo0SXlfZFZ5UkswMGZPb0NxWlhRQVFXNUFYLXhKYXpoekxUTS1FV0tyZkplYnA2WkRUZ1NBM1NRVFRNUjdZYXhlZXlLYkdFWHYwMTV5VWhfaC03QWplLWN3VUdFc2h2RHBkalZ3RHpwTUotbHpVYlhLQ3lLRTJkYVUtSkcyMV9JaTVnRmE1b2V5Y0I0OUxYX0x0Ykox?oc=5": {
+  "zh_title": "Meta 的 Muse AI 智能体很快就能替你发 WhatsApp 消息",
+  "zh_oneliner": "据报道，Meta 的 Muse AI 智能体即将支持代用户发送 WhatsApp 消息。",
+  "en_oneliner": "Meta's Muse AI agent will reportedly soon be able to send WhatsApp messages on your behalf."
  }
 }
