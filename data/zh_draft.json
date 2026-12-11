@@ -18007,5 +18007,37 @@
   "zh_title": "Meta 将 Muse AI 助手扩展至 Messenger",
   "zh_oneliner": "Meta 把 Muse AI 助手带进 Messenger，用户今后能在聊天里直接调用它帮忙处理各种事务。",
   "en_oneliner": "Meta is bringing its Muse AI assistant to Messenger, letting users call on it directly inside chats to help with everyday tasks."
+ },
+ "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtT2w3cUs4WHFYUU9aVC0tb2Fqc2g3WGlDZWQ5SlhnVFc5dGxkdmNQdmMyXzlDSk84VlNISjV2RGY4VXlNUGR4Q2lfUWp6bmVBTDNwNExGZVRqZjJubmhwSkRFeS01dk56a04tYmZPbGJFeFE2OWlHcw?oc=5": {
+  "zh_title": "Meta 与英伟达报告：Muse Spark Open 的 PyTorch 训练速度最高提升 4 倍 - Crypto Briefing",
+  "zh_oneliner": "Meta 与英伟达称，Muse Spark Open 让 PyTorch 训练速度最高提升 4 倍，AI 模型训练效率再上一个台阶。",
+  "en_oneliner": "Meta and Nvidia say Muse Spark Open delivers up to 4x faster PyTorch training, pushing AI model training efficiency a step further."
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1Vmb0t6cnRhUEIxcWVwUWo3Z1czaXpfS1pfa3lOY3NOWW9YeUprOTJKYkRLY1lFcnplUTMxZGVFOEdSS2hURFlUVWZnMXZpZHhYMHRhUWdBNW1RamVxNUptd1ZFMk5DeVlGUndtd3pvd1psbmZtejBjWEhhSE41SFY0LWdpbmo3MlRPb0R4OTV2Y2hreGdNOTZuck4ycHlpWUI3MGo2OTY?oc=5": {
+  "zh_title": "Shopify 因摩根大通列为 2027 年首选股大涨 10%，Meta 的 Muse 登顶欧盟应用榜 - TIKR.com",
+  "zh_oneliner": "Shopify 被摩根大通列为 2027 年首选股后大涨 10%，与此同时 Meta 的 Muse 登顶欧盟应用排行榜。",
+  "en_oneliner": "Shopify jumped 10% after JPMorgan named it a top 2027 pick, while Meta's Muse topped the EU app charts."
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDbW5YUDlId1ZxM2NaVWpwREV6NnBfOTdqLW9MTVZoZjMxZUEwcnNvVGVPUXZUVUluOTFHZE5vWDVIOHJ0ZXphMU91UmF1TEpqSUFJ?oc=5": {
+  "zh_title": "Meta 发布售价 299 美元的 Muse Charm：这款小巧可穿戴设备会是 AI 硬件的转折点吗？ - 36Kr",
+  "zh_oneliner": "Meta 发布了售价 299 美元的可穿戴设备 Muse Charm，小巧身形能否为 AI 硬件带来第二春引发关注。",
+  "en_oneliner": "Meta has unveiled Muse Charm, a $299 compact wearable, raising the question of whether it can give AI hardware a second life."
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTTZWYjhkYkVMRGRhRENTWnF3NW94U2pROWxEZ0RnX2ZQQmVKSjlwbTRRazZ4eGtkV2tTVmp4aFRsaF9qaWprQWdhUVg4NjFVM1EyVkxrdGJsSWZGaS15cW5BNllNLW55QVZnQnRNejJaT3hDeFZ3TkctZHhMZHUxMVlTN0JyTjROSmJIaXhXRV9Rb1d3?oc=5": {
+  "zh_title": "Meta Muse 在周一上线后成为欧盟各国排名第一的免费 iPhone 应用 - Android Headlines",
+  "zh_oneliner": "Meta Muse 在周一全面上线后，登顶欧盟所有国家的免费 iPhone 应用榜首。",
+  "en_oneliner": "Following its Monday rollout, Meta Muse became the top free iPhone app in every EU country."
+ },
+ "https://zenn.dev/minty1st/articles/41f60a2ec7b6a0": {
+  "zh_title": "试着让 Pots 和 Muse 住进 Discord",
+  "zh_oneliner": "作者尝试把 Pots 和 Muse 接入 Discord，让它们在服务器里安家，探索日常协作的新玩法。",
+  "en_oneliner": "The author tries hooking Pots and Muse into Discord, letting them live on the server and exploring new ways to collaborate day to day.",
+  "en_title": "I Tried Letting Pots and Muse Live in Discord"
+ },
+ "https://zenn.dev/fusic/articles/20261211-snowflake_muse": {
+  "zh_title": "总忘记用 Muse 查过什么，于是用 MCP 接入 Snowflake 把记录攒起来",
+  "zh_oneliner": "作者总忘记自己用 Muse 查过什么，于是通过 MCP 把记录接入 Snowflake，攒成可查的知识库。",
+  "en_oneliner": "The author kept forgetting what they had looked up with Muse, so they connected Snowflake via MCP to accumulate the records into a searchable store.",
+  "en_title": "I Kept Forgetting What I Looked Up With Muse, So I Connected Snowflake via MCP to Save It All"
  }
 }
