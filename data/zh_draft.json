@@ -18039,5 +18039,15 @@
   "zh_oneliner": "作者总忘记自己用 Muse 查过什么，于是通过 MCP 把记录接入 Snowflake，攒成可查的知识库。",
   "en_oneliner": "The author kept forgetting what they had looked up with Muse, so they connected Snowflake via MCP to accumulate the records into a searchable store.",
   "en_title": "I Kept Forgetting What I Looked Up With Muse, So I Connected Snowflake via MCP to Save It All"
+ },
+ "https://www.youtube.com/shorts/AC3_htXNWXI": {
+  "zh_title": "与 Paddy 共度一个别样圣诞节",
+  "zh_oneliner": "一段节日短片，记录 Paddy 与 Muse 一起迎接圣诞的轻松时刻。",
+  "en_oneliner": "A festive short clip showing Paddy welcoming Christmas together with Muse."
+ },
+ "https://www.youtube.com/watch?v=-hih_VXvHSQ": {
+  "zh_title": "如何使用 Muse AI：完整新手教程（2026 年 12 月更新）",
+  "zh_oneliner": "面向零基础用户的新手教程，系统讲解 Muse AI 的上手方法与核心用法。",
+  "en_oneliner": "A beginner tutorial for newcomers that walks through how to get started with Muse AI and its core uses."
  }
 }
