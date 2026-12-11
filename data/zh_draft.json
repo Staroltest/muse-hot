@@ -17748,5 +17748,26 @@
   "zh_title": "体验 Meta Muse 的一天：个人 AI 助手前景可期，但隐私代价不小",
   "zh_oneliner": "亲身体验一天后，Meta 的个人 AI 助手展现出潜力，但隐私方面的代价同样值得警惕。",
   "en_oneliner": "After a day of hands-on use, Meta's personal AI agent shows real promise, though its privacy cost is equally worth noting."
+ },
+ "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakV4aWZBZU5OMk55TnBhZTVZMDVONHFnZldBdnV3cG5SMGREbW8zcEZDSjhiQkdTeTZIYWY1Q1ZqS01OZWp3dmpWTkNrck93Z2U4WnVPd3JwX21lNHc5YnFBTlFGWXNtdlhRYkFnc3FzWFVIVFJ4TURCZVhSVFNmbC1aaGtteUVxNl9OOGRYRQ?oc=5": {
+  "zh_title": "Meta 的 Muse AI 或可代你发送 WhatsApp 消息",
+  "zh_oneliner": "报道称 Meta 的个人 AI 助手 Muse 未来可能帮用户代发 WhatsApp 消息，引发对其权限与隐私边界的关注。",
+  "en_oneliner": "Reports say Meta's personal AI assistant Muse may one day send WhatsApp messages on users' behalf, raising questions about its permissions and privacy boundaries."
+ },
+ "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUFlRbEMxMExuX2dwbTBnamkyd0tyaXp1QkxXWXFVOG5FLXhIS19GM2JWdVVnaXFqeVpTa21iaEdDa09PYkd6eXAxN0o5MEFYQWVvNHZEUVB3c0E2b0p3VFAwVWIwZGJvQjBKYUFSM1Vrd0FfZkxSUTlMU2t4VVpTTUx0Tjc5alFVaHd1aTE2cnpHM1E2LUU2OTRFWk1jcG9jWWZReDR1TFlvVWVtVmhsRktTQXkwaUppOTFLdnA4S1A2X0cweVk5Wg?oc=5": {
+  "zh_title": "Meta 新个人 AI 助手 Muse 看似亲切，但能放心把数据交给它吗？",
+  "zh_oneliner": "文章探讨 Muse 亲切外表之下的数据处理方式，提醒用户在使用前先弄清它会收集和使用哪些个人信息。",
+  "en_oneliner": "The article looks at how Muse handles data behind its friendly exterior, urging users to find out what personal information it collects and uses before relying on it."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fS1MzUTFISkFmMWtXYmxROEJQTG9XSVZNb1FRSXo0d2E5LWJfdkhNM0FFSUx6ZWtYaS1qV3pHN2sxVTBHWHVXM20wTGc5X0tUdTZYNDZaeldJRkl0N1FkNg?oc=5": {
+  "zh_title": "Polestar 成为首个在欧洲主要市场与 Meta Muse 合作的汽车品牌",
+  "zh_oneliner": "Polestar 宣布与 Meta 的 Muse 达成合作，成为首家在欧洲主要市场接入这款个人 AI 助手的汽车品牌。",
+  "en_oneliner": "Polestar announced a partnership with Meta's Muse, becoming the first car brand to bring the personal AI assistant to key European markets."
+ },
+ "https://zenn.dev/maruhana/articles/smartwatch-muse-gadget-sdk": {
+  "zh_title": "在 ESP32-S3-Touch-AMOLED-2.06 上接入 Meta Muse Gadget SDK，做出会说日语的动态头像",
+  "zh_oneliner": "作者把 Muse Gadget SDK 装进一块 ESP32 触控屏手表，实现了日语对话与动态头像显示。",
+  "en_oneliner": "The author installed the Muse Gadget SDK on an ESP32 touchscreen watch, enabling Japanese conversation and an animated avatar display.",
+  "en_title": "Running Meta's Muse Gadget SDK on the ESP32-S3-Touch-AMOLED-2.06, with a Japanese-speaking animated avatar"
  }
 }
