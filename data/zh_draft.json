@@ -17961,5 +17961,25 @@
   "zh_title": "未发布的 WhatsApp 代码中出现 Muse 消息发送功能",
   "zh_oneliner": "未发布的 WhatsApp 代码中出现了 Muse 发送消息的相关功能，显示该助手与 WhatsApp 的整合正在推进。",
   "en_oneliner": "Code in an unreleased WhatsApp build shows Muse message-sending features, suggesting integration between the assistant and WhatsApp is underway."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/ebca8b53e1f4c0a7479ac9be39444bf550dd89b9": {
+  "zh_title": "ESP32 StopWatch 后续跟进：提升 TE 稳定性，支持通话视频与 Muse 头像像素形态",
+  "zh_oneliner": "这次提交为 StopWatch 的蓝牙版本加固了时间同步与频段补全，并让通话视频与 Muse 头像的像素形态跑得更稳。",
+  "en_oneliner": "This commit hardens time sync and band completion for StopWatch's BLE builds and makes call video and Muse's pixel-form avatar run more reliably."
+ },
+ "https://www.allthingsmuse.com/articles/polestar-muse-test-drive-connector": {
+  "zh_title": "Polestar 成为首个与 Muse 合作的汽车品牌，四个欧洲市场可聊天预约试驾",
+  "zh_oneliner": "Polestar 成为首个接入 Muse 的汽车品牌，瑞典、挪威、丹麦和英国的用户可以直接在对话里看车并预约试驾。",
+  "en_oneliner": "Polestar is the first car brand to partner with Muse, letting people in Sweden, Norway, Denmark and the UK explore cars and book a test drive by chat."
+ },
+ "https://www.allthingsmuse.com/articles/meta-psival-muse-evaluation": {
+  "zh_title": "Meta 推出 PSIVal：历时数月的长程测试，最强 Muse 模型仅约四分之一通过",
+  "zh_oneliner": "Meta 推出 PSIVal 长程评测，用模拟数周乃至数月的生活场景考验 Muse 模型，最强的 Muse Wonder Full 首版通过率仅为 27.6%。",
+  "en_oneliner": "Meta's PSIVal tests Muse models against simulated weeks and months of real life, and the strongest Muse Wonder Full passes just 27.6% of runs in its first version."
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTM4eVBDa2ZTT0h0WWFTbVJVLVZGOFlmYUNXZWNVWGZvMVRUOF9NbjJkVUJuRFZKR3pVQzRMQm1FSHVmN1h5UkVQU2FtVktyWHpmbC1oR1FORDM4UUtsTlU5YVJPeVc5dHN2TkZ4NDZFcThuVWNlTGhEdExjMElGS1F0THF3a0FZVzhOSlJZOFFKdUE?oc=5": {
+  "zh_title": "Meta 为 Muse 中小企业服务引入新合作伙伴",
+  "zh_oneliner": "Meta 正在为面向中小企业的 Muse 服务引入新的合作伙伴。",
+  "en_oneliner": "Meta is bringing new partners on board for its Muse offering for small and medium-sized businesses."
  }
 }
