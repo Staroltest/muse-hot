@@ -17499,5 +17499,22 @@
   "zh_title": "Meta 的 Muse AI 智能体很快就能替你发 WhatsApp 消息",
   "zh_oneliner": "据报道，Meta 的 Muse AI 智能体即将支持代用户发送 WhatsApp 消息。",
   "en_oneliner": "Meta's Muse AI agent will reportedly soon be able to send WhatsApp messages on your behalf."
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBudTRMM29ZNkxMVVItYXBPQVhFTlcyNW05NGZERVFPY19oOWhrQzVIck5VTFZyZEJvRlpJbGVpem0wN3pSbkJWUHJ1UQ?oc=5": {
+  "zh_title": "Meta为面向中小企业的Muse产品新增7款接口",
+  "zh_oneliner": "Meta 面向中小企业的 Muse 产品新增 7 款接口，扩大小企业可用的 AI 功能。",
+  "en_oneliner": "Meta has added seven new interfaces to its Muse product for small and medium-sized businesses, expanding the AI features available to them.",
+  "en_title": "Meta Adds 7 New Interfaces to Its Muse Product for Small and Medium-Sized Businesses"
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVFg0clFhTEs3ZkxfOGRWSk9yTTN5TWpBYUNfMkVfeWRBbzljQzJqT0IyaU1FZWM2d2xaX05BcTVXZHltMmg4YVU0UURrcjA1anhWZG9NTVVNVzl5RjhWOVBDOXEwSW9kNWR0M25td1dycmNydUswdWl6VGp0MGdqUjk1NzBfV1FaaGRrMC16bjdiTndNQTVTNk91ZkZPRVZhMHNhTUhsUGxpbW9VTTVodDlzcVZudGFCSTFuWVpOYw?oc=5": {
+  "zh_title": "谷歌以 Gemini minis 迎战 Muse 和 Dots：团队的迷你 AI 协作者",
+  "zh_oneliner": "谷歌推出 Gemini minis，把迷你 AI 协作者带给团队，直接对标 Muse 和 Dots。",
+  "en_oneliner": "Google has launched Gemini minis, bringing little AI coworkers to teams in direct competition with Muse and Dots."
+ },
+ "https://zenn.dev/handitian/articles/baff138eda00": {
+  "zh_title": "自己写的规则，自己审计不了：把 Muse 的 MD 文件拿给另一个 AI 读的记录",
+  "zh_oneliner": "自己写的规则自己审计不了，于是作者把 Muse 的 MD 文件交给另一个 AI 来读、来审。",
+  "en_oneliner": "You cannot audit rules you wrote yourself, so the author had another AI read and review the MD files written for Muse.",
+  "en_title": "You Cannot Audit Rules You Wrote Yourself: A Record of Having Another AI Read Muse's MD Files"
  }
 }
