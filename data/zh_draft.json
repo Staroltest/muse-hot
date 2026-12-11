@@ -17418,7 +17418,8 @@
  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XNDhpOWt1dlBmdHducVU3enNvTmVIOUNZMExGZW53VjljejBwZDV1Q0lobG9QY2taMG8zWHFTUGwwRUVTeFVPVVlsSGlQZ283d21fYXRoSTkyZzFwUE15c2JqTC01WVVtTWh0RFNrOA?oc=5": {
   "zh_title": "MAI Code 2.1 对比 Muse Code：1 分差距背后藏着什么",
   "zh_oneliner": "这篇对比拆解了 MAI Code 2.1 与 Muse Code 仅 1 分之差背后的实际差异。",
-  "en_oneliner": "This comparison breaks down what the narrow one-point gap between MAI Code 2.1 and Muse Code actually means in practice."
+  "en_oneliner": "This comparison breaks down what the narrow one-point gap between MAI Code 2.1 and Muse Code actually means in practice.",
+  "en_title": "MAI Code 2.1 vs Muse Code: What the 1-Point Gap Hides"
  },
  "https://medium.com/@amzil.aboubakr/three-ways-i-actually-use-muse-agent-investing-budgeting-and-medical-bills-0f7e1e760f22?source=rss------muse-5": {
   "zh_title": "我实际使用 Muse Agent 的三种方式：投资、预算与医疗账单",
@@ -17461,5 +17462,15 @@
   "zh_title": "Meta 的 Muse AI 智能体进军中小企业广告与营销",
   "zh_oneliner": "Meta 把 Muse AI 智能体推向广告营销场景，帮中小企业打理广告投放与推广。",
   "en_oneliner": "Meta is bringing its Muse AI agent to advertising and marketing, helping small businesses handle their ad campaigns and promotion."
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcU5ibEx2OENGdEQ5QVdkQWVDZE1kUmhHaFBrZlViSlhhVWI1c01VVEE0b1BVN1UwX2RES0tCNGhGUlYwMm45cC1sVTA1RFRUeDdkY05OUUhVc05GYWtJc0FmbjUwalQwTXAxSW5LTktwaHVxQ0VFZ3R3Zy1Sazk0RlJvRXRZckhOdzNhNlFNZEhRNDIxMl9nNHF4UnhzOWFxa1pQUDF3MFV1YUEtckdGSFotN1RfZGpVSDdpdg?oc=5": {
+  "zh_title": "Meta 被曝在美国及多数国家封禁 WhatsApp 上的 Muse 竞品，创始人称",
+  "zh_oneliner": "据该产品创始人透露，Meta 已在美国及多数国家封禁 WhatsApp 上一款与 Muse 竞争的产品，引发关于平台竞争的讨论。",
+  "en_oneliner": "According to its founder, Meta has banned a Muse rival from WhatsApp in the US and most other countries, raising questions about platform competition."
+ },
+ "https://www.allthingsmuse.com/articles/muse-launches-iceland-liechtenstein": {
+  "zh_title": "Muse 在冰岛与列支敦士登上线，完成欧洲经济区全覆盖",
+  "zh_oneliner": "Muse 正式登陆冰岛和列支敦士登，至此覆盖整个欧洲经济区，更多地区的用户可以使用这款 AI 助手。",
+  "en_oneliner": "Muse has launched in Iceland and Liechtenstein, completing coverage across the European Economic Area and bringing the AI assistant to more users."
  }
 }
