@@ -17549,5 +17549,30 @@
   "zh_oneliner": "Muse 新增与 Adobe 和 Airtable 的集成，进一步打通企业软件工作流。",
   "en_oneliner": "Muse has added integrations with Adobe and Airtable, further connecting enterprise software workflows.",
   "en_title": "Meta AI agent Muse adds Adobe and Airtable integrations"
+ },
+ "https://medium.com/accredian/how-do-you-build-a-safe-personal-ai-agent-lessons-from-metas-muse-00fe99f3c1ee?source=rss------meta_muse-5": {
+  "zh_title": "如何打造安全的个人 AI 智能体？Meta Muse 的经验启示",
+  "zh_oneliner": "从沙盒虚拟机到看门狗智能体，拆解自主 AI 如何堵住系统权限漏洞、守住安全底线。",
+  "en_oneliner": "From sandboxed VMs to watchdog agents, a breakdown of how autonomous AI can close OS permission loopholes and hold the safety line."
+ },
+ "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1puZmdPMGNYc08zMEhyTTMtX1c2bDhndWpKRWtHWWlJWGdlQVdjWjVKM1E5TUJfQ2kwR0VGZTNKcHFNQ21aVTI1VU5LVTA4bEJ2MjNoZ2VkNE9FajhJNUpEMkFsaWV1cE1BaUZCM1EtbFdNQmFFdzQ3OVFGTDhIWTlYd3JYZzJrcHhFWjJkRlVDT2tyZGZpbTZnTnc3dUJWUF9RWTJLbDZVYVZCOUQ3aF8zVmdLRGRV?oc=5": {
+  "zh_title": "Meta 在韩国推出 Muse AI 智能体，接入本地服务",
+  "zh_oneliner": "Muse 正式登陆韩国市场，并与当地服务打通，让 AI 智能体更贴合韩国用户的使用场景。",
+  "en_oneliner": "Muse officially launches in South Korea with local service integrations, tailoring the AI agent to Korean users' everyday needs."
+ },
+ "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVjRKdkR5Wno5ZXZqekU5UENFb3JCVGdPckgwcG93ZUlDa042UXVEZzlLblRvT3R4SldRZGRJbkZjSmkwYmVXRmE5dG9mbnVxVnQyREcyQmdXQ2R4ZzZIQ2N3RE5idkozSVpnYU9vSUphT2hkLVE2dko5aGpETlQ0YkVuVWNqTk5ZeHFBWmI0VTdTYUhrTy1V?oc=5": {
+  "zh_title": "Muse Ember 1.1 会计 AI 评测达 81.2%，追平 GPT-6.1 Sol",
+  "zh_oneliner": "在会计 AI 基准测试中，Muse Ember 1.1 拿下 81.2% 的成绩，与 GPT-6.1 Sol 打成平手。",
+  "en_oneliner": "Muse Ember 1.1 scores 81.2% on an accounting AI benchmark, tying GPT-6.1 Sol."
+ },
+ "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0lnODM0LUN3VnlPQjVUS0VCZmlKQXdrdk9XeWRlNVZFYndIU1l5ZEZtYWRoMUFqTS14Um9wdTJlNmJLcTZwNllzYzFlQk9kTXU0TlpDQnNnZmhGM0tMWlpid01kZVhBV0ZPcTBVZDIzYmlFMHgwdkVpNGRZYkF2Qk1wS1liblpWSTlCRm1HNA?oc=5": {
+  "zh_title": "Meta 在韩国推出 Muse AI 智能体",
+  "zh_oneliner": "Meta 宣布 Muse AI 智能体登陆韩国，进一步扩大其在亚洲市场的落地。",
+  "en_oneliner": "Meta announces the Muse AI agent's launch in South Korea, expanding its footprint in Asian markets."
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblN2SVc5OVlYWlJvcWRobEwwbmVENy1TREhEYmVZZllVUi03R2RSWVBwUTBrVG4xcWFEWmpPU1k3elpCYXAxbkUwTTh0T3RrQk91QUNzRjVXR2cxcG53dk1hd3JiTVUxZVpOQ01PcjFIS2xtb05lUC1DdG52VW1ENmM5UGVyTWQ0b0hSdVd1SWxfR3lrbzNQZFA0RjVNdjBLbG1idnpYcGtCX1Uw?oc=5": {
+  "zh_title": "Meta 在阿联酋推出个人 AI 智能体 Muse，可订杂货、叫车",
+  "zh_oneliner": "Muse 登陆阿联酋，能帮用户订杂货、预约出行，把日常琐事交给 AI 智能体打理。",
+  "en_oneliner": "Muse launches in the UAE, where it can order groceries and book rides, handing everyday errands over to the AI agent."
  }
 }
