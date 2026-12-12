@@ -18747,5 +18747,34 @@
   "zh_oneliner": "Muse 现已支持 CarPlay，驾驶时也能通过车载系统使用这款 AI 助理。",
   "en_oneliner": "Muse now supports CarPlay, letting drivers use the AI assistant through their in-car system.",
   "en_title": "Meta Muse arrives on CarPlay"
+ },
+ "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5fVG9BTUZicGxPMlAzbWUtSjNMS19fYmVBY2Q2M0F1dkZyWGk1enVLbElvMzJmYXpvQzdNazZpa2V4QQ?oc=5": {
+  "zh_title": "Eugene Ng称Meta的Muse在第14天留存上领先",
+  "zh_oneliner": "有观点称Meta的Muse在用户使用两周后的留存表现领先，值得关注其真实使用粘性。",
+  "en_oneliner": "A commentator says Meta's Muse leads on day-14 user retention, pointing to notable stickiness in real use."
+ },
+ "https://zenn.dev/sam_akada/articles/aa92e9d91ad9e4": {
+  "zh_title": "把M5Stack Core2变成Meta Muse终端",
+  "zh_oneliner": "作者把M5Stack Core2改造成Meta Muse的专用终端，展示了硬件接入智能体的玩法。",
+  "en_oneliner": "The author turns an M5Stack Core2 into a dedicated Meta Muse terminal, showing a hardware route into the agent.",
+  "en_title": "Turning an M5Stack Core2 into a Meta Muse Terminal"
+ },
+ "https://zenn.dev/qwegat/articles/8bfe35ac4fed37": {
+  "zh_title": "在Muse的虚拟机上托管《我的世界》",
+  "zh_oneliner": "作者在Muse提供的虚拟机上托管《我的世界》服务器，验证了用智能体环境跑游戏服务的可行性。",
+  "en_oneliner": "The author hosts a Minecraft server on a Muse virtual machine, testing whether the agent environment can run a game service.",
+  "en_title": "Hosting Minecraft on a Muse VM"
+ },
+ "https://zenn.dev/mojamoja/articles/reverse-mcp-memory-ai": {
+  "zh_title": "用反向MCP连接没有CLI的“带记忆AI”，实现与开发AI直接结对编程",
+  "zh_oneliner": "作者用反向MCP把没有命令行的带记忆AI接上开发AI，实现了两者直接结对编程的协作方式。",
+  "en_oneliner": "The author connects a memory-equipped AI that has no CLI to a development AI via reverse MCP, enabling direct pair programming between them.",
+  "en_title": "Connecting a Memory-Equipped AI Without a CLI via Reverse MCP for Direct Pair Programming With a Development AI"
+ },
+ "https://www.ithome.com/1/040/991.htm": {
+  "zh_title": "Meta与英伟达合作优化TorchTitan：Muse Spark Open预训练在Vera Rubin上提速4倍，其中一半来自软件优化",
+  "zh_oneliner": "Meta与英伟达联合优化TorchTitan后，Muse Spark Open预训练在Vera Rubin平台上提速4倍，其中一半增益来自软件优化。",
+  "en_oneliner": "After Meta and NVIDIA jointly optimized TorchTitan, Muse Spark Open pretraining ran 4x faster on Vera Rubin, with half the gain from software.",
+  "en_title": "Meta and NVIDIA Optimize TorchTitan: Muse Spark Open Pretraining Runs 4x Faster on Vera Rubin, Half From Software"
  }
 }
