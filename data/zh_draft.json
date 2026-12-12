@@ -18931,5 +18931,28 @@
   "zh_oneliner": "作者介绍 Muse 目标标签的用法：设下目标后不必自己反复查看，Muse 会主动询问进展情况。",
   "en_oneliner": "The author describes Muse's Goals tab, where Muse proactively asks about progress on goals you set instead of waiting for you to check.",
   "en_title": "Goals placed in Muse's Goals tab proactively ask how you're progressing"
+ },
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1td29SbUFFZExYejBqaXowRDZVLUJ5U2htTV9BVmhCQWwyRkhNY1d1enhuR1NuRTZsSlRVakhxcHVHbXVVZG1TdFpacjY1Tm9OZFl1ZHQ4VUNOOUpyZ3c?oc=5": {
+  "zh_title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍",
+  "zh_oneliner": "Meta 与英伟达合作优化训练流程，使 Muse Spark Open 模型的预训练速度提升至原来的四倍。",
+  "en_oneliner": "Meta and Nvidia optimized the training pipeline to make pretraining the Muse Spark Open model four times faster.",
+  "en_title": "Meta and Nvidia speed up Muse Spark Open model pretraining by 4x"
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0p2MWdWS2FQalVzTm02b3c2TWdSSWNqYzQ2eG1iSVBtRkxhdWJWSndETFZVdVFFM0p5VTh6UE9uWDJueWNTUWNTUDh3b2VWNmV5Rm42amxzZDY2X2E5MHpnWWJtNnZidWV1VGpoS045c084WEZkNEFnZnhuak9DY0VQNjJEYnc?oc=5": {
+  "zh_title": "Meta 让其 Muse 助手在欧洲可用",
+  "zh_oneliner": "Meta 已在欧洲开放其 Muse 助手，让当地用户可以使用这一 AI 智能体。",
+  "en_oneliner": "Meta has made its Muse assistant available in Europe, opening the AI agent to users there.",
+  "en_title": "Meta makes its Muse assistant available in Europe"
+ },
+ "https://qiita.com/YUK_KND/items/23ae95bea471f4e57f7f": {
+  "zh_title": "从只用聊天开始用起个人 AI 智能体的「动态、目标与想法」功能",
+  "zh_oneliner": "作者此前只用 Muse 的聊天功能，如今开始尝试其动态、目标与想法等功能，并分享了上手体验。",
+  "en_oneliner": "The author, who had only used Muse's chat, shares their experience starting to use its Feed, Goals, and Ideas features.",
+  "en_title": "From chat-only to using a personal AI agent's Feed, Goals, and Ideas"
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2VXJDNGdMMklsR2RtUUhGOVY3eVgzSGNDaENpbGpLUGRndTV2SmFiQ2NBV1dZenlJYldhZ3FCbkZiNk53akp2bjlCZU5saUZxZ3JnX3pyYUNwSm4yd1J1M2s4OGx4NFdyVnZTWFdGdkJqeWs?oc=5": {
+  "zh_title": "Polestar 成为首家登陆 Meta Muse AI 智能体的汽车厂商",
+  "zh_oneliner": "Polestar 成为首家接入 Meta Muse AI 智能体的汽车厂商，把品牌服务带进这一智能体平台。",
+  "en_oneliner": "Polestar has become the first carmaker on Meta's Muse AI agent, bringing its brand services onto the agent platform."
  }
 }
