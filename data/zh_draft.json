@@ -18645,5 +18645,10 @@
   "zh_title": "每次取消配对时忘记已保存的 Wi-Fi 网络",
   "zh_oneliner": "Muse gadget SDK 现在会在每次取消配对时清除已保存的 Wi-Fi 网络。",
   "en_oneliner": "The Muse gadget SDK now forgets saved Wi-Fi networks on every unpair."
+ },
+ "https://bytebridge.medium.com/personal-ai-agents-a-complete-guide-to-muse-dots-claude-duet-openclaw-hermes-and-the-internet-01e1133f0f0c?source=rss------muse-5": {
+  "zh_title": "个人 AI 智能体完全指南：Muse、Dots、Claude Duet、OpenClaw、Hermes 与互联网",
+  "zh_oneliner": "一篇梳理 Muse、Dots、Claude Duet、OpenClaw 与 Hermes 等个人 AI 智能体的完整指南，帮助读者看清这类工具的格局与用法。",
+  "en_oneliner": "A complete guide to personal AI agents such as Muse, Dots, Claude Duet, OpenClaw, and Hermes, helping readers understand the landscape and how to use them."
  }
 }
