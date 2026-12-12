@@ -18689,5 +18689,10 @@
   "zh_oneliner": "Muse 已接入 Messenger 与 Facebook 聊天，用户无需单独下载应用即可直接使用。",
   "en_oneliner": "Muse is now available in Messenger and Facebook chats, so users can use it without downloading a separate app.",
   "en_title": "Meta AI assistant Muse arrives in Messenger and Facebook chats, no separate app download needed"
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZXg1WjFBVmd5TUp6NnNBX3FZR3pnUVpQN25TYWJmdW1HekNWWENEZE1ibjI1aXpTSjZxQXJjVk05eXFwY2FsWEJKR0hpVk1jYW9XNlpTVEZGdWRoQ0hHMXZaRllmM2dIaFpLRjBfTWJQSEFRdzhpNVdjcWpsMnJMNHJrejYyVVFwVnJfV3BsTzQ?oc=5": {
+  "zh_title": "Meta 与英伟达称 Vera Rubin 训练 816B Muse 模型速度快 4 倍",
+  "zh_oneliner": "Meta 与英伟达表示，Vera Rubin 平台训练 816B 参数 Muse 模型的速度提升了 4 倍。",
+  "en_oneliner": "Meta and Nvidia say the Vera Rubin platform trains an 816B-parameter Muse model four times faster."
  }
 }
