@@ -18608,5 +18608,27 @@
   "zh_oneliner": "Meta 在法国上线 Muse，这款免费 AI 智能体可在 iPhone 和安卓设备上使用。",
   "en_title": "Meta rolls out Muse in France, a free AI agent on iPhone and Android",
   "en_oneliner": "Meta has launched Muse in France, a free AI agent available on iPhone and Android."
+ },
+ "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVJmQ05pTXVocUdTbUVYdDdFUEphQ1pRWGFCdVVXTmR0NHZpQUdvWTZEZENoS2lKMmI3Wjlqd2pyYkhvcDhKcVNZeXdlYlVKQlZidjN2dk5ZZWxoY1NBS2s2eGJJUk1TSHVDNDdCbFA3RVlGYmh6N3RtYnZiaTJiN1YtaC12TGZwSzRETFlwVjdsS3hKOWdGNnc0amctLWxHelJIclUtamFHVjNaUUw40gGrAUFVX3lxTE9USWh6RHhVYmFkcVZPVGVtWjkwcnhuWVEzN2RBYXVVbXFxNzh6d3RyZzc5X3FIMlhheUpuX1BhM2twTV9pTWdEOUpndTI2QWhtWkR3d09iNzU5YUxBdjhlbjhjU19oVVZfUWhLYV9pRG8xYjFTZlVORzd0WkkweE0zejllanRNLS1SaG9tdzdmaXo3Nk1iVE9WdHBpTlVDQTVKM1ZiRHhVWGdKYw?oc=5": {
+  "zh_title": "Polestar 成为首个与 Meta 的 Muse AI 智能体合作的汽车品牌",
+  "zh_oneliner": "Polestar 与 Meta 的 Muse 合作，成为首个把该 AI 智能体带入汽车品牌体验的车企。",
+  "en_oneliner": "Polestar is partnering with Meta's Muse, becoming the first car brand to bring the AI agent into its brand experience."
+ },
+ "https://qiita.com/rino_yume/items/ea5c50e062bb980cde3a": {
+  "zh_title": "用 Muse + Claude + Codex 搭建智能体型数据分析平台：从通用分析到河流、气象与防灾应用",
+  "zh_oneliner": "作者介绍如何组合 Muse、Claude 与 Codex 搭建智能体型数据分析基盘，并将其拓展到河流、气象和防灾领域。",
+  "en_oneliner": "The author shows how to combine Muse, Claude and Codex into an agent-based data analysis platform and extend it to river, weather and disaster-prevention work.",
+  "en_title": "Building an Agent-Based Data Analysis Platform with Muse, Claude and Codex, from General Analytics to River, Weather and Disaster Prevention"
+ },
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZYmhEdi1qa2pCMUtIRHk2RTE4UnFfSnQ1OEw0b3hyeUNzQzhDYmlkZFdJeGNyWE9OcmhWSUxNNE11SzNCTVpOU1Z4SE1ha3R0WEpYQVNVTkM2T2xaYmc2SEg1bGNRV3d6NUFTRlJCUQ?oc=5": {
+  "zh_title": "“Pickle、Muse 让一让”：Naver AI 助手“Bird”最快下周登场",
+  "zh_oneliner": "报道称 Naver 的 AI 助手 Bird 最快下周推出，并将其与 Pickle、Muse 等现有助手作对比。",
+  "en_oneliner": "Naver's AI assistant Bird could launch as early as next week, with the report comparing it to existing assistants such as Pickle and Muse.",
+  "en_title": "\"Pickle and Muse, Step Aside\": Naver's AI Assistant Bird Could Launch as Early as Next Week"
+ },
+ "https://dev.to/madhavsharma99/meta-muse-review-instagrams-ai-video-generator-faces-deepfake-turmoil-5go5": {
+  "zh_title": "Meta Muse 评测：Instagram 的 AI 视频生成器面临深度伪造争议",
+  "zh_oneliner": "这篇评测称 Muse 在 Instagram 内生成视频速度很快，但对公众人物肖像的防护不足可能带来法律与声誉风险。",
+  "en_oneliner": "This review says Muse renders video quickly inside Instagram, but weak safeguards around public-figure likenesses could create legal and reputational risk."
  }
 }
