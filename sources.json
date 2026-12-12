@@ -357,6 +357,13 @@
       "name": "heise.de",
       "tier": "T3",
       "url": "https://www.heise.de/rss/heise-atom.xml"
+    },
+    {
+      "category_hint": "news",
+      "id": "googlenews-muse-meta-tw",
+      "name": "Google 新闻：Muse Meta（繁中）",
+      "tier": "T3",
+      "url": "https://news.google.com/rss/search?q=Muse%20Meta&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
   ]
 }
