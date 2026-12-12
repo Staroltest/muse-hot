@@ -18666,5 +18666,17 @@
   "zh_title": "Muse AI 智能体将能发送 WhatsApp 消息并创建投票",
   "zh_oneliner": "报道介绍 Muse 即将支持在 WhatsApp 中代发消息和发起投票，进一步把日常沟通事务交给智能体处理。",
   "en_oneliner": "Muse is reportedly set to send WhatsApp messages and create polls on users' behalf, taking on more everyday communication tasks."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kT3BIQ0oxNmwySEF2WEwwTUF6Q0VHQWpMM2hHX196TTJ6OTlxbHYySi1fQmtNX044dU84YnB0SnhmaWhHR3ROVTFXQ2pWYVZYb3lzTWJBWTc2VVBETG9ON9IBZkFVX3lxTE1aSllhSDZ4OVRXQnFYRXNROHJMcnJVWl95S1RsTWNKZkJITDl3RE5VcXZ3MVZkUnhvMkFZTWVGWlZSRjVNVDJDMGh0VTdXYi05aHFPYnBHRUhCSGRsVFVaVUZ2ajQ3UQ?oc=5": {
+  "zh_title": "Muse 正式登台，AI 智能体竞争升温并引发信息安全担忧",
+  "zh_oneliner": "新唐人电视台报道 Muse 正式推出，称 AI 智能体竞争随之升温，其信息安全风险也引发关注。",
+  "en_oneliner": "NTD reports that Muse has officially launched, heating up AI agent competition and raising information-security concerns.",
+  "en_title": "Muse Officially Launches as AI Agent Rivalry Heats Up and Security Concerns Grow"
+ },
+ "https://qiita.com/komemaru/items/85edde8847a03ceb7a53": {
+  "zh_title": "把 Muse 设为指挥塔，Codex 的对话式开发变得近乎无需对话——用家用 PC 搭建自主开发循环",
+  "zh_oneliner": "作者分享用 Muse 作为指挥中枢、借家用电脑运行自主开发循环，让 Codex 的开发过程几乎不再需要人工对话。",
+  "en_oneliner": "The author shares using Muse as a command hub and a home PC to run an autonomous development loop, making Codex development almost conversation-free.",
+  "en_title": "Putting Muse in the Command Seat Makes Codex Development Almost Conversation-Free: Building an Autonomous Loop on a Home PC"
  }
 }
