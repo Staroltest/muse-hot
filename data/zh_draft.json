@@ -18885,5 +18885,23 @@
   "zh_title": "Meta 个人 AI Muse 曾因爱尔兰数据监管推迟六个月，如今登顶应用榜单",
   "zh_oneliner": "爱尔兰数据监管曾让 Meta 的个人 AI Muse 推迟六个月，如今它已登上应用榜单榜首。",
   "en_oneliner": "Ireland's data regulator delayed Meta's personal AI Muse by six months, and it has now reached the top of the app charts."
+ },
+ "https://qiita.com/mimitabu/items/a740c1a7e95d1fa3396c": {
+  "zh_title": "让 AI 智能体“记住密钥、靠记忆凑合”的方式有何局限",
+  "zh_oneliner": "文章探讨让 AI 智能体靠记忆保存密钥来完成认证的局限，提醒这种做法在可靠性与安全性上都难以长久。",
+  "en_oneliner": "The article explores the limits of having an AI agent rely on memorized keys for authentication, noting that the approach is hard to sustain reliably and securely.",
+  "en_title": "The Limits of Making an AI Agent Memorize Keys and Get By on Memory"
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkFHNFpfRUxKcDMyUVpkX1VfX2wxczJiVUpyalZSaFhmVUd1RGtCTno5ZVp4WTVtUlBSRmNsOVAzNExsckxrVkpib1VCU09KUHAxcHV5RFJnX254eDJldENDRHV0eUVjWkpCYTNjNTRkWWIxQ051aHpncE1neVlMMG1TWmtfUQ?oc=5": {
+  "zh_title": "Meta 推出智能体 Muse：替你网购的 AI",
+  "zh_oneliner": "文章介绍 Meta 新推出的 Muse 智能体如何替用户完成线上购物，展现智能体代购正在走进日常消费。",
+  "en_oneliner": "The article introduces how Meta's newly launched Muse agent can complete online shopping for users, showing agent-led purchasing moving into everyday consumption.",
+  "en_title": "Meta Launches the Muse Agent: The AI That Does Your Online Shopping"
+ },
+ "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM3BjRzY4emJfdVZNVEtRWVVKcGlGZUdmSDBTM0l0cXBVel9vNHc3QUtoQjFkNVQ3RzB4Vzl1QTVNaWR4ME5QSjJSQVptaEtUWVRzYVBFM3RSSnVHYVlqdWtYNWFZRFliaEZhNEJGQ2c5S0FpWjJFZHI5X1IyVXFDaUpFckYwRGtQTHR0X2plWVFQTkI2cUdUdU95cFA1bnFGX3M3dTc1dkw4LTBvY0FyeTZNRlRSOG0tZ2RoOEg1VGlYVGdGZi1QUUU4b2xsZTRHblZRODZScVItZ3Y5cmt5T0xsUVRNVnhlUFZlN3RsZw?oc=5": {
+  "zh_title": "【IA Insider】Muse：为你着想的个人助手",
+  "zh_oneliner": "专栏文章以“为你着想”形容 Muse 个人助手，探讨这类贴身 AI 助手带来的便利与值得留意的另一面。",
+  "en_oneliner": "The column describes the Muse personal assistant as one that means you well, exploring both the convenience of such close-at-hand AI assistants and the other side worth watching.",
+  "en_title": "[IA Insider] Muse, the Personal Assistant That Means You Well"
  }
 }
