@@ -18054,5 +18054,518 @@
   "zh_title": "Meta 与英伟达报告 Muse Spark 的 PyTorch 吞吐量提升四倍",
   "zh_oneliner": "Meta 与英伟达称，Muse Spark 在 PyTorch 上的吞吐量达到此前的四倍。",
   "en_oneliner": "Meta and Nvidia say Muse Spark's throughput on PyTorch is four times higher than before."
+ },
+ "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRk1ILUVTXzB3ZE5oSDZuYTVVaWprOE5jV2RJVjFRc29tWG5iZGVuUElwTkw0RmlRdHNULTRva1hNdFpPUmMzMU5icUd1eHhDaE9LM0ZoeC02RTg0WDlOZFIxcVZQS1dRN1JxTUlPUnRiV1gtdXVYNVZjcXlrRGRNd3pjWWVpNlBOSHNHQVhKcHhxWEdzT2FLM3FTNklaRDkta28yaEZqTE1lMEZScmpic1BhN0ZzeW05b1NUa3FBS1U?oc=5": {
+  "en_oneliner": "Muse is taking off fast in France, and this piece urges users to weigh its data and privacy risks before using Meta's new AI assistant.",
+  "en_title": "Should We Be Wary of Muse, Meta's New AI That's Taking Off?",
+  "zh_oneliner": "Muse 在法国迅速走红，文章提醒用户在使用这款 Meta 新 AI 助手前先看清它的数据与隐私风险。",
+  "zh_title": "该不该警惕大火的 Meta 新 AI Muse？"
+ },
+ "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTVLNzl4R3VkRENmN3BXS2tvOW4xckx5NFFTNjQ1UXF0UmJjX1dZUnd0OGRzU19rZzJlNlJiS0hBYUV0eUhmdy1JS0U5cmxfMVJYb3hfMTdUYzVuckhyNlJtV0ZNeHh1ZEVlVVJ3Q2U0RkVOOUxOWjRUd21ubWVaTm0wcmdIX0FCajF0QUx6bGJYN05KTV9XUkQ1aXI2bnVwam5qZlE2VzVaOUtjLXMtQ25vbmpUOGlod0NuWUJKUXNSOGIzUUFJZi1MYXJDVWxwckE?oc=5": {
+  "en_oneliner": "A reporter tries Meta's AI personal assistant Muse hands-on to see how well it actually handles everyday tasks.",
+  "en_title": "Muse: We Tried Meta's AI-Powered Personal Assistant",
+  "zh_oneliner": "记者亲自上手体验了 Meta 的 AI 个人助手 Muse，看看它在日常任务中到底好不好用。",
+  "zh_title": "上手实测：Meta 的 AI 个人助手 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNODRkRnV3ekw0cjM2Y00xWGhIUDBqX2NnOWhVSlpLeXJBNy1peFFJU0RzYmtJbWtGQU9iS1JNM0M2OGxjRzNGcXRibmktSnN3d0djVm9pSnY3TzRJbXZSS2dOb2xqQ0RVb2o2Nk5jTWtRLTNiRzRmVUdTRFlPc3d3SDNJS29Ta2xHQ2ZEMlZqaDlTWGNRNDNxNGd1VWRUc2NGemJjdW5XZ2x1aXBNVlI0QzZOMGRjZnNrb3A5eG9oYWpUNWlYRC02MkZITFIxT1dyT0RKSUFDMTZkQU54dzZqU0RtcllCMmRLZTM1cW1BZVV2X3FPeV93OWdmMA?oc=5": {
+  "en_oneliner": "With Muse now live in France, this piece maps out the privacy and security risks of using Meta's AI assistant.",
+  "en_title": "Meta's AI Assistant Lands in France: What Are the Risks of Using Muse?",
+  "zh_oneliner": "Muse 正式进入法国，文章梳理了使用这款 Meta AI 助手可能带来的隐私与安全风险。",
+  "zh_title": "Meta AI 助手登陆法国：使用 Muse 有哪些风险？"
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNjhobDhjQ3hQSlF3WnBvVmVIY28wQ1FKYXJ4WDdSUC1vUlN1WktCZUM3UzM2aVpVT3ViWDd5R19IV0ZKNUhtb0ZHY3FTMEs4NzNLMmZ6ZTA5bDItQ0RLVktDTTBlekMzelFIYU8ya19sSU9Eb3BwNEMzM0NsekZjTHg0aE1aTUg0TGJab2pkWWxIN2NUYUlHNGRxbGE5UTM4RF9lUllCQ08?oc=5": {
+  "en_oneliner": "Meta has officially launched its AI agent Muse in France, bringing an assistant that handles everyday tasks to French users.",
+  "en_title": "Muse: Meta Launches Its AI Agent in France",
+  "zh_oneliner": "Meta 正式在法国上线 AI 智能体 Muse，把能代办日常事务的助手带给法国用户。",
+  "zh_title": "Muse：Meta 在法国推出 AI 智能体"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGh6YTR4RmU0ZXQxaEJZUGpjTTN3VElLcGVpWTl6SEpIWW1iWG4wT3UxenlWRmVXbmRXVVAzVE5pUmVwNnVDTF84UVJTaTZTWXZROGQ2elBJcnZ3d19wZ01BWU1RMzhwQUNjTmp6NGdxbHJNQ1pxem5tVF9Qd0VOd1dONE02N3VwempR?oc=5": {
+  "en_oneliner": "Meta's AI agent Muse is now available free in France, so users can try its task-handling abilities right away.",
+  "en_title": "Muse: Meta's AI Agent Is Now Free in France",
+  "zh_oneliner": "Meta 的 AI 智能体 Muse 已在法国免费提供，用户可以直接上手体验它的代办能力。",
+  "zh_title": "Muse：Meta 的 AI 智能体在法国免费上线"
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjZzM0xTdWFaN1Y5eVk4a2RFVWhmeXFNLTdIS1pyOG1CaWZRSnlSaEFGOW5XeEw1NW1mb3BldzV6T3hCNDJMMGJDNkF1SnRicm03WllSYVMyUmlBYkxNdjF0ZFl6MVlQTmhQZ0ZoMl9OcGlEa2pqZUgtY1dLTlBpdmp6NTRfbFZNcHRJX3h1WXVibGc?oc=5": {
+  "en_oneliner": "Muse does more than chat — it can book travel for users, and this piece looks at how it works in travel scenarios.",
+  "en_title": "Meta Muse: The AI That Wants to Book Your Trips",
+  "zh_oneliner": "Muse 不只会聊天，还能帮用户预订旅行，文章介绍了它在旅游场景里的具体用法。",
+  "zh_title": "Meta Muse：想帮你订旅行的 AI"
+ },
+ "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjl2Q2xLdDByakNLZXRHczhRTV94aHZjYy1lUW5oc1U3UWh4bWI3TzhaZlFrVHNSODFjX3E0MnpOLUphNHk5eEQyOEFOeDNNSkpSWENMcTJwX0dKRGYzUzk1aGxXMFRVUnJFWmpjamMyMlduZ0JXUGdGYXRfeDlob21YZ3RQcUsyLTk2N0RCOGFnYnVmd1lvclh6dE5IcmZ2eXYwOUFGek5vNkVDU2tma1ZYZktoZjRv?oc=5": {
+  "en_oneliner": "With Muse now in the EU, this piece runs through the booking and planning services Meta's AI assistant can offer travelers.",
+  "en_title": "Meta Launches Muse in the European Union: What Can Its AI Do for Travelers?",
+  "zh_oneliner": "Muse 登陆欧盟，文章盘点了这款 Meta AI 助手能为旅行者提供的订票、规划等具体服务。",
+  "zh_title": "Meta 在欧盟推出 Muse：它能为旅行者做什么？"
+ },
+ "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUEc2RjhuZ0M3X0tRaVlOUlNNOW8xaEFOVUJVQ2pjTmhjZEtHbGZqV0lnWnRMa3l2WjVyWW9Vay1kY3VuMWN5Vnd3YlJFWm84SGZlMjBkNzR2YjRBTWtwM3BiS05pWW51RzEzY0pDWVNidkFWZVVJZlQ1TlFwTWp6ZTlLUmNHSkxkNEh6VGF1bnB6bThPbGtQYTJ6OE9qUjdBcGJjY1lIZGpFckJSY1YzZHlONUxxb3Jwbm1QMHduODNOVmdLdERIdTFNUEdOb3RHZF82VVhkTXFGV1QtZVIyMFZyRTc5ZHFfT3dDR0l1ZkZxQ2tjd0V5aVREYnJGOVZldWpsaVRmS0dXM0dGVi1VdE9sOERJYzZieXRFR0NacXJTdWs?oc=5": {
+  "en_oneliner": "After OpenAI's Dots, Meta has brought its autonomous agent Muse to France, heating up the race for everyday AI assistants.",
+  "en_title": "After OpenAI's Dots, Muse Arrives in France: Meta Sends Its Autonomous Agents Into the Everyday AI Assistant Battle",
+  "zh_oneliner": "OpenAI 的 Dots 之后，Meta 也把自主智能体 Muse 带到法国，日常 AI 助手之争正式升温。",
+  "zh_title": "继 OpenAI Dots 之后，Muse 抵达法国：Meta 把自主智能体推向日常 AI 助手之战"
+ },
+ "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWhjTWZjQTFXUnFMSXVRamZhVV9xOGg3S3ozWlRCbWp3U1hYa2JwLUFUVHlnVVpjMzhhSlZxbmZVZXpLcVF0aDd3NUlwRWtlbDZkc1lRVTBMMlE3U0hhMnhUelJ1OV9CSER4ajlxSVIwdGdCR2dWaE5wMFdGS29PZTUzNjdkVmd1X2RzbGVYeWVjVTJMVGlKOE5IaXRUc1lUa19Yb05mQWttSmJ6ZkFBdWN1QXdkMG5hWVhwSHRGY0dMamxySkdNWE1VYkJuN0NHRHc?oc=5": {
+  "en_oneliner": "Now live in France, Muse can complete payments on users' behalf, and this piece introduces the Meta agent's abilities and limits.",
+  "en_title": "Meta's AI Agent Muse Arrives in France, and It Can Use Your Bank Card for You",
+  "zh_oneliner": "Muse 在法国上线后能替用户完成支付，文章介绍了这款 Meta 智能体的代办能力与使用边界。",
+  "zh_title": "Meta AI 智能体 Muse 抵达法国，还能代你刷银行卡"
+ },
+ "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFhkc21kMG1VMUJielVzcDZQWnByT1dDb1ZQc0MtVFpxcWRwS2drSjZNX1VpRHhNMGVhUXJHTC16Tm1fcVJfN1NsUTdTNk93dEtFeVRsWjF4RG9HYVFIRDY1U0g4a0otREtyTXdMVWZ6ZlNSYTFBbWdBWHVueHJFNkJscVBzMVlXZFdyeGpKdWtxZ2lyY2NjUmJiNWM2bnlnMFI2Y0dyM2Y5blNNLUY3ZXFESDdlVkEyZUE?oc=5": {
+  "en_oneliner": "The Muse app has topped the App Store in all 27 EU countries, showing Meta's AI assistant is off to a strong start in Europe.",
+  "en_title": "Meta Muse Is a Hit in Europe: The AI App Tops the App Store in All 27 EU Countries",
+  "zh_oneliner": "Muse 应用登上欧盟 27 个国家 App Store 榜首，显示 Meta 的 AI 助手在欧洲开局势头强劲。",
+  "zh_title": "Meta Muse 在欧洲大获成功：AI 应用登顶欧盟 27 国 App Store"
+ },
+ "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONVJDT25kaEpJNWdwWm1HRUZDaXNuR2draVpVZm9EdU1UbjRPY1pyckd4NDVPQjlOenFZTDBNaWFXS0NzM0ltb2pMRXFVdzdNc2c0Q3dWbWhvVVV3ZVBwV2Y3XzJDWU1Ua2owSmdRWHhuVkU1bnBzLVZINUhhaXZlb0ZQTHl2RHBBVzRLcEswZGpEWDlZUHVvV2JKc0dIZFB1a3QzX3Iya0VYMUVwb0RTYzlqVlFablU1bFNrdmgxbHhmc2FtY3FwNE1MZGFxZXI0WUNyNkN3?oc=5": {
+  "en_oneliner": "Muse is now free in France, an autonomous AI agent that can handle users' email, payments, and other everyday tasks.",
+  "en_title": "Meta Launches Muse in France: A Free, Autonomous AI Agent That Manages Your Email and Finances",
+  "zh_oneliner": "Muse 在法国免费上线，这款自主 AI 智能体可以帮用户处理邮件、代办支付等日常事务。",
+  "zh_title": "Meta 在法国推出 Muse：免费自主的 AI 智能体，帮你管邮件和财务"
+ },
+ "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWTREX2JLSlpmTHFMQlMxU3Vpbk5fRkZ5QnItWTI3bWNoa1ZIMUxPbnlrN053ajRsU0wzWDUxb2NoMVB3SU5fQ0xIZzZwaWRlZjNqOFd3WUs4VVFQSlV6UjFDbldhMTZJWmxZWFM4TUhUaDlPazkwejlDOXV5S21wdkdqR0YyR2k1aFBtcmNNWjRvcFlyZnE0cjdVLTVLVUJ5M3FtMzBoWEI5Um52LUczXy1BbHpZVVhiS19TUi1PNEZRN0tyTGF1WTExRzNNNFUzYTdhb1FHMnRyTkVaZWN5TUV5eWZCTURFNjZsSC1UaWNJaWx5MUI5VHV6b3NiNXM4NHhlTg?oc=5": {
+  "en_oneliner": "In a head-to-head test, Meta's Muse is free and handles shopping for you, while OpenAI's Dots costs €22.99 a month.",
+  "en_title": "We Compared Muse and Dots: Meta's AI Is Free and Handles Your Shopping, OpenAI's Costs €22.99 a Month",
+  "zh_oneliner": "实测对比发现 Meta 的 Muse 免费且能代办购物，而 OpenAI 的 Dots 每月收费 22.99 欧元。",
+  "zh_title": "对比 Muse 与 Dots：Meta 的 AI 免费还能代购，OpenAI 的每月 22.99 欧元"
+ },
+ "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY2ZsM1AzWVBMRC1YcU9XZWM0MS1vYU1jZjA1bno0UHJBYjNYZUZSc2RtX1BwZDdPTE1JQzc5dVlqdWJwb20tMnJYWWdSUjBMVXcwdkc0bUhQRlBQdzA4Y3hjR2NwR21kTGJ4ZFU3YTY1VVRObV8yRWFoYlJyemJlM0ZFelRKN0RJbFlDOVV4VndkMDdRemFoQU5FRnRkTTJUbWxXcVNPQ1pHMjRXS29IOUpyVGxHbDJYY2lNa05FU0tpQTUzb1JMOHRzYjlfRGE2UVE?oc=5": {
+  "en_oneliner": "Days before Muse landed in France, Meta ordered French AI startup Twin off WhatsApp, raising questions about platform competition.",
+  "en_title": "Just Before Muse's Launch, Meta Ordered French Startup Twin Off WhatsApp",
+  "zh_oneliner": "就在 Muse 登陆法国前几天，Meta 要求法国 AI 初创 Twin 撤出 WhatsApp，引发对平台竞争的关注。",
+  "zh_title": "Muse 上线前夕，Meta 要求法国初创 Twin 离开 WhatsApp"
+ },
+ "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNW5UaW0zN1pEallTVU9GWXh5eDZVeld2QkUzNzR1eE1IOW5iLUxwcVdPRE1WMjJzcWxEeWZEbkw4TnR1VVp0NHpYYjlZVm9wT0N0aVF6dUExc3Q2YnpjdmdVYVN5UW1NTFNwSVdWbGxUUjI5T3JPMi05YThndXpuZFdBclpJMTFLRnVwMTgycW9ScE5uVXN1dnZ4MzZ5c3VMcHRkUUtJSmNlVlI4c2xfQ1hTS1E?oc=5": {
+  "en_oneliner": "Meta's AI agent Muse is now available in France, built to carry out everyday tasks on users' behalf.",
+  "en_title": "Muse, Meta's AI Agent That Acts on Your Behalf, Is Available in France",
+  "zh_oneliner": "Meta 的 AI 智能体 Muse 已在法国可用，它主打替用户完成各类日常任务。",
+  "zh_title": "能替你办事的 Meta AI 智能体 Muse 在法国上线"
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHZSR3dKRTFuVWkwdUVIbUFlUXphRmFyeGplZ0R6cVhva0NwTGtUYVp1bGNJNHk4SjQyaGlPQkxNc0t2dUk5d2QyOTM1VjBjenZpMzloSGFtMnA0VkJaeDRreFJ1YzJsLTJIeHZtOUFITXRhb0Vib29mM240d25laUJNSGx4ZWd5bWY2Q25zc0wtalR5LVhOUEtFdlV1azhyMGNjbHFqNHBWWmw3dUlvNk43WTV0c0U4Q3BGRVVn?oc=5": {
+  "en_oneliner": "A reporter tests Muse in France to see how Meta's AI agent, already making waves in the US, performs in practice.",
+  "en_title": "Meta Launches Muse in France: We Tested the AI Agent Impressing the US",
+  "zh_oneliner": "记者在法国实测了在美国反响热烈的 Muse，看看 Meta 这款 AI 智能体实际表现如何。",
+  "zh_title": "Meta 在法国推出 Muse：我们实测了这款在美国令人印象深刻的 AI 智能体"
+ },
+ "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS0JIbHhGT2dWbE5VWGt6ZnA5Z3BuaWVjZFVxNW9vZTRYcEY1eS1YMFJ6TzhlZlRnOV9tYW5yOWN2NllEdll2X3BJeWhxbkNaYmlvdDkyeWlIZDFTWDUtdVNudXRQVFRzUUVIaUQwVmt1ZDJRak1BNjg0UjNoMHJ0d2IwLVpvbkp3R20wRkNLTjYyaHlRbElkSnp2eDJnX3BTdUk4eEtZUGVKaEJJLWNjZy1MNHBvVEJQQzVvWlhsOXJFUXExLVRkSXJYczdXUQ?oc=5": {
+  "en_oneliner": "This piece breaks down Muse's subscription prices, usage quotas, and the Muse Wonder model, clarifying free versus paid tiers.",
+  "en_title": "Meta's Muse: Prices, Quotas, and the Muse Wonder Model — What to Know About Subscriptions",
+  "zh_oneliner": "文章梳理了 Muse 的订阅价格、使用额度与 Muse Wonder 模型，帮用户弄清免费与付费的区别。",
+  "zh_title": "Meta Muse：价格、额度与 Muse Wonder 模型，订阅须知"
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRnlvU043bUFBUUt2dDJGVUxMbmxvVzdPTGRzaFBTNklpRDhoODNDYkZWcVVtZTlta29Jd1E5NDNxX0tKdTFzUFRvZjNONXAzVXJtMU1YbHk0RVprYUdoWDRGT0xPVzg1YmlFMWVaSEFQeERFTjZReEJfUi1LMkFvR2ZyRUtzcDQ3T0x5SNIBkgFBVV95cUxNZTBUSHhKR3otR2Z0SXRmckxicXl6WXpzY184X3Z4Q3JWckRDZVpadnhoY0VNUlZOUTFWSFM3Yk82RTJXdkllSjA3eGRieGRFczFjQTBpMXdwRjhXY1BPRVg0MWlnUVF4Nm5VWDBrUUZtbkxjaEw5LW5EUElIYjZyXy1ZOGVnLXV2NmdjYU15emZoUQ?oc=5": {
+  "en_oneliner": "Muse has added integrations with Adobe, HubSpot, and other tools, letting the AI assistant work inside the apps users already use.",
+  "en_title": "Meta's Muse Integrates With Adobe, HubSpot, and More",
+  "zh_oneliner": "Muse 新增与 Adobe、HubSpot 等工具的集成，让 AI 助手能直接在用户常用的工作软件里办事。",
+  "zh_title": "Meta Muse 接入 Adobe、HubSpot 等服务"
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDZjU3p5c1dRTXZOUEE5UmE1OFBQREp0MnRDWHg4c3lLT3lzMHFtN1IzQThpNi1EZjlHRk5WTmdWNTVOckszd2N5Sm1sal9KWkJiNXhSeVFfSVpYS1kzMmVnT1ppMHp3a0o4bWI5M3h6TnRtdnJvVmxuN2dZeUZBaldTaWZudUpGRFdpRnUtZUF5V3NxUnBudHhFODlfaDlYZWhhSVQ4QnJIR2YtdGtOTmdHX1RaTDg?oc=5": {
+  "en_oneliner": "With Muse now in Europe, this piece lists the everyday tasks users can hand off to Meta's new AI agent.",
+  "en_title": "Muse Arrives in Europe: What Tasks Can You Hand to Meta's New AI Agent?",
+  "zh_oneliner": "Muse 登陆欧洲，文章列举了可以放心交给这款 Meta 新 AI 智能体的各类日常任务。",
+  "zh_title": "Muse 来到欧洲：能把哪些任务交给 Meta 的新 AI 智能体？"
+ },
+ "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeW9pVEhhVllNNTlfUFZwbkZKTUVLdXZKbHpicmZabHBYdlJ0blhwQUx5SEpnZEt0ZGV2MnhtYy1wOXBqTS1weEJhU3NoR2xCSEZiVm9ZV1QteWg3MWxnTHVzX0MzLVA3d0RNa3JWbDgtVFFOVEpaU3NlR29IWk1URDJ0NDVUa2pCT3lia09OdHltYnJhX1ZVVGxVamhrNGZCbFJCZUw4Z3U3NVlBUWpIN3hSb3ctRVdNa0dHdVRFT1VYdw?oc=5": {
+  "en_oneliner": "Muse is now available in Europe, and this piece introduces the specific tasks Meta's new AI assistant can handle for users.",
+  "en_title": "Meta Muse Is Available in Europe: Here's What This New AI Can Do for You",
+  "zh_oneliner": "Muse 已在欧洲可用，文章介绍了这款 Meta 新 AI 助手能替用户完成的各项具体任务。",
+  "zh_title": "Meta Muse 在欧洲上线：这款新 AI 能为你做什么"
+ },
+ "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd3VTR2Q4a3lEa0xZRHo4ZnJkN1FhMXJaMFhaQjFuVHEycV9uTzhSNlNCUWEyajljT1ZOTmJpUXRva1dHemFjbVBGeWhJSVE2eDEwN1ZYNm5JWjRWN3hFdzNkRGhxa2c0QVU2c2NMbW55U01GZmNDcUZzVEt5YzZKakMtTHpIcW5XUl9wQjNvdjNLOWNLV09rWHpzdWlrV3pEVjBKdmNFbUZHTW1Ea0k0Q3otUFl2QmpINTNkWUUyLUxfbVVyRDdFT3hjNUo4bV9NeEJF?oc=5": {
+  "en_oneliner": "According to 9to5Mac's figures, Muse has topped the App Store across the EU, showing strong momentum since launch.",
+  "en_title": "Meta's AI Agent Muse Tops the App Store Across the EU, According to 9to5Mac Data",
+  "zh_oneliner": "据 9to5Mac 的统计，Muse 已登上整个欧盟的 App Store 榜首，显示其上线后热度极高。",
+  "zh_title": "Meta AI 智能体 Muse 登顶全欧盟 App Store，数据来自 9to5Mac"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSXF0MlZrejNZbWFHd2hHeENXaG5feUMydUVJOHVUZExUWnBoR2Q3Z1hPMkxrbi0wTFg1Y3NjdzhuVkRjMnVJNWQ1TVp4ZDlCbXdVdHBveXViMWVHTmotX202QkpqT1lxMHFlMjIwTHdfMDRYMDR6UkJmUDRLNkVVR0c0VVZkZ0EzWVZIbFJsenZsX19pSXc1LUVTcjh1Z09xY1BTOHktbzRzMVg5Mk5Wb2ZPSU9acDNnYjdv?oc=5": {
+  "en_oneliner": "Muse's arrival in France marks Meta stepping up its push into agentic AI.",
+  "en_title": "Meta Launches Muse in France and Speeds Up in Agentic AI",
+  "zh_oneliner": "Muse 登陆法国，标志着 Meta 在智能体 AI 赛道上进一步提速。",
+  "zh_title": "Meta 在法国推出 Muse，加速布局智能体 AI"
+ },
+ "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWkx0dTBRX0c4VkZvb3dHS2tRcHVOeFRfOHBmWU00RHlORnN3dzhwOFVXOHF2SktMaUs4dUlHSWx2ZXY2VTVPNHRDUWJya3k0b05yRFI1R1IwRDNOaUZlQ0FGcVRLNVFySzk3ZnBQTUwtQ01zZVlaLUZNdWdyeWdyTVdXNm1raUVZRGpiNV81RFpkWEFqWkYyc0VUSk1wLWxZSm1nd244cy1BVW9YV3liM3hFNXJzOGptV0xxVXdkMzBTZDF1TUVjUVlTY3o5N3k4ZVJhVzZHMUNJNUlxaV9LRkJWQnpIdFE?oc=5": {
+  "en_oneliner": "A reporter spends 24 hours with the Muse Charm to see whether Meta's Tamagotchi-like AI companion can cut phone time.",
+  "en_title": "24 Hours With the Muse Charm: How Meta's Tamagotchi-Like AI Agent Wants to Free Us From Our Phones",
+  "zh_oneliner": "记者花 24 小时体验 Muse Charm，看看 Meta 这款像电子宠物的 AI 随身设备能否让人少看手机。",
+  "zh_title": "与 Muse Charm 相处 24 小时：Meta 的“电子宠物”AI 智能体如何让我们摆脱手机"
+ },
+ "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONlhicWFUMldvampmQm1PaGQ2OV9oRWZ2ZkhkTUFIaVZ0WV9NelRlNU1LOHRIdTBrSlRweWdPdDR4M0F1T2FzTkwtN09sM2lMTERnVXd3X2lJbzl1YWowR2I1eDhBZFJtaHo4aWxZY2lfZTRuamd1ODRLTEpCN3M2clFCR2JSeElXOXJIcTZoUXJTVzA5U0hZSS1YN19RWWVncm9OU1ZwMnE0X1hIMDY1OWdUZFdkSGRYRl9aRlJQenI?oc=5": {
+  "en_oneliner": "At $299, the Muse Charm offers a worse Muse app experience than a phone, and this piece weighs the wearable's practical value.",
+  "en_title": "Meta's $299 Muse Charm Falls Short of the Phone for the Muse App",
+  "zh_oneliner": "299 美元的 Muse Charm 在使用 Muse 应用时体验不如手机，文章探讨了这款随身设备的实用价值。",
+  "zh_title": "售价 299 美元的 Meta Muse Charm，用 Muse 应用还不如手机好用"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVGJ4NW9MakhMWGtfNDdGVWZzRU9laWlnSzIxdkliSWJuTW5mRzFIRXBUMkRkbmZNN0NaZThpQW9WdUhQV0U3dV9mUEdZbnYxYmRUUFZ6UkNJSEN1VmROS0pOVDIycEJ2SHZENUhhTlh6WFk1Q1JldUlsM2FfLU9SLXhGU1g4UkFkd2owbEk4UTMwZ3JK?oc=5": {
+  "en_oneliner": "Muse has added integrations with Adobe, HubSpot, and more, and this piece looks at the new ways to use them.",
+  "en_title": "Meta's Muse: Adobe, HubSpot, and 5 Integrations",
+  "zh_oneliner": "Muse 一口气接入 Adobe、HubSpot 等多个服务，文章介绍了这些集成带来的新用法。",
+  "zh_title": "Meta Muse：Adobe、HubSpot 等 5 项集成"
+ },
+ "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOTN4NWFVYzI1QlpxM20wWnRWMGZMX1lkVndkN0FSS1JwZ1YyMk1Mam1SY0s0SXdUZ3UzY1daT0VpZldIOVJtV3FocmQ1c01uODJoNlMwNkZjVmhIaEFSV0dtcWVwNUkzRVE0d2Y4RGJPNVR5bktnZE12Nl95WnlOaDNBQnhES0VsNTd4VkNLSy0zNnFSemR5YmZFejlvbHA1Nk9rMjRNeVJmc0JHM1lxVFdoY29zTXcxb182ZnJPQUYwUXE3eTFtTTFaSGkxZkRpZjhOWA?oc=5": {
+  "en_oneliner": "Muse has gained seven integrations, including Adobe and Zendesk, while Meta prepares a paid subscription option.",
+  "en_title": "Meta Adds Seven Integrations to Its Muse Agent, Including Adobe and Zendesk, and Readies a Paid Plan",
+  "zh_oneliner": "Muse 新增七项集成，覆盖 Adobe 与 Zendesk 等工具，同时 Meta 正在筹备付费订阅方案。",
+  "zh_title": "Meta 为 Muse 增加七项集成，包括 Adobe 与 Zendesk，并筹备付费套餐"
+ },
+ "https://news.google.com/rss/articles/CBMieEFVX3lxTE05VThocnZTYWNqNUVrdVdzR0dWREVEaVpXN2hQc0RmbGNuUWFnM0VneFdfS0M2RjVNNXFVUk51a1NFMnQ0bFlOSTdxaGVHRzQ5Qk80X0lfNC1kWXJlclZFQWk5ZEVJOE13YWxkMmlZQzJlUXpEMWhFTQ?oc=5": {
+  "en_oneliner": "Meta has officially brought its Muse AI assistant to France, where users can now use the agent in everyday scenarios.",
+  "en_title": "Meta Launches Its Muse AI Assistant in France",
+  "zh_oneliner": "Meta 正式把 AI 助手 Muse 带到法国，用户可以在日常场景中使用这款智能体。",
+  "zh_title": "Meta 在法国推出 AI 助手 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaWhEb19RbUotODdsb2V0WWhjdEtGYlpTV1VVUzB2SW1RNDJmWWc5WGMtX2IwVVQzYlVwcG5MMmtSQ1RWS1pYb0hkLW9idG5nNjhnTU9makpRclQ3dm9ueE9rSlV6UFV5bmZQVmtZeExGUTB0RjBIZHAxTm5qNWw4N2l0T1Nab2tUQUEwOEgwNERyZk1oM0VibktST0Y2WUpoNTNKR1VKY0U0azdzbEd3OG1HcE5hYy1SMllvY3gyZE9BY204ZUdqRU55Ym9QaDFwUThTcFE2YUVvOUxMUFhPZHY5cjJNY3hnMjdHWlpxV19FZFZhLTY4WmJZSnBRcUlRUmo4?oc=5": {
+  "en_oneliner": "Meta gave French AI assistant Twin 30 days to leave WhatsApp, just three days before launching its own Muse agent in France — timing that has drawn scrutiny.",
+  "en_title": "Meta Gives French AI Assistant Twin 30 Days to Leave WhatsApp — Three Days Before Launching Its Own Muse Agent in France",
+  "zh_oneliner": "Meta 要求法国 AI 助手 Twin 在 30 天内撤出 WhatsApp，而三天后 Meta 自己的 Muse 就在法国上线，时间点引发争议。",
+  "zh_title": "Meta 给法国 AI 助手 Twin 30 天限期离开 WhatsApp，三天后自家 Muse 在法国上线"
+ },
+ "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWjBBRTFrdWRFdE9EWWxKaTl5NF9USnVna1F4c1VfYVAzcUtqc19Fb3J6dTRnNVVLU0pHU0RJUzVVN2JhMDJxVThoczQ1QUMxZmJ1SnE2RkZRa2tBQld6bFFiQXc0RERKWVlqWXFPUVBSYnRtS0hZMnZ0NzhPTHg4dzRlMlNJc0w3Y1ZUalM2bFpCRmJKanRGQjIxamRvYU80QWZVdzktdU9EOW1yNkpKWGhuZWZiWXQxZ3E0Tmx5alFnZ3BXa24ybU9zT08?oc=5": {
+  "en_oneliner": "Muse has added integrations with Adobe, HubSpot, and five other professional tools, further connecting users' work routines.",
+  "en_title": "Meta's Muse Integrates With Adobe, HubSpot, and Five Other Professional Tools",
+  "zh_oneliner": "Muse 新增与 Adobe、HubSpot 等五款专业工具的集成，进一步打通用户的日常工作流。",
+  "zh_title": "Meta Muse 接入 Adobe、HubSpot 等五款专业工具"
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN09DUVVPQVE1S1hONlhKZzYyUm1RRENIVFlBYS0ySmR6Qm56REQtTHMxLWhRTmprVmJ4anVzMlpRNG9iTnVrUG5kVWxaUUdvRVllUURySDlsUmxkdENMQ2hXcjZrRDVnS2pvTHJYTFc5Q2tHaFNRSGtwWjlXVXcza0k3MjhVY1VsS1NPc3phWUlVQUZWc2N0czJic3VRT1F5VWc?oc=5": {
+  "en_oneliner": "Meta is promoting Muse across Messenger and Instagram, pushing its AI assistant to more everyday users.",
+  "en_title": "Meta Pushes Muse Hard on Messenger and Instagram",
+  "zh_oneliner": "Meta 开始在 Messenger 与 Instagram 上为 Muse 造势，把 AI 助手推向更多日常用户。",
+  "zh_title": "Meta 在 Messenger 与 Instagram 上为 Muse 大力推广"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHRVeWlrcWRwX0tXLXdQZUJRWDBjWjRZZV9XMGZYeWt6UFpNUDIzU1lubjZ2VXFGd0lzU2FmeEM0VjFEN2RQNVFOSnNCeFp5NEZYSEVHNjRMU2V0anl6WDBZZFNJN1lfcTRWcjRsRnlROTRwZW1CODhMR1FFN3FHTHl1TVByU2tWbVNCZ0Vzb05IQzNwOFRURQ?oc=5": {
+  "en_oneliner": "Muse is billed as an AI that can do it all, and this piece explains in plain terms what Meta's new assistant actually does.",
+  "en_title": "Meta Launches Muse: What Is This New AI That Can Do Everything?",
+  "zh_oneliner": "Muse 号称什么都能办，文章用通俗语言解释了 Meta 这款新 AI 助手到底能做什么。",
+  "zh_title": "Meta 推出 Muse：这个什么都会的新 AI 到底是什么？"
+ },
+ "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqU3ZJeF9BWnp6a2NJOVRhNFlaMmd3QVJRNEE0YnF0Q0htQWRQUGVENFQ4SkVDbElhNjRZWTdUc2lIYXlZZVc5dTVjZHBtdWlVeGF6dUdMejRtTXkwaC1HZnRR?oc=5": {
+  "en_oneliner": "Meta's AI agent Muse is now free in France, so users can try its task-handling service right away.",
+  "en_title": "Muse, Meta's AI Agent, Arrives Free in France",
+  "zh_oneliner": "Meta 的 AI 智能体 Muse 已免费在法国上线，用户可以直接体验它的代办服务。",
+  "zh_title": "Meta 的 AI 智能体 Muse 免费登陆法国"
+ },
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU5LY1VQNXlyUHhMWFd3YjRyZ3JxS2JBRnM2RUpzWXJscE94UEdnR2hFRjFBRGt6bzVkVmc2VFNWQXJLQmRZc1J0VzBna0ZPejlxcGk1cjRaVmFGTTVHUWJPQmIxWml5dmJvSVNvWkpscXpaZF93TzdUaGxvSWM4WThB?oc=5": {
+  "en_oneliner": "Muse has been available in France since December 7, and this piece examines its features and GDPR compliance risks from a data-protection angle.",
+  "en_title": "Meta Muse in France: AI Agent Features and GDPR Risks Since December 7, 2026",
+  "zh_oneliner": "Muse 自 12 月 7 日起在法国可用，文章从数据保护角度分析了它的功能与 GDPR 合规风险。",
+  "zh_title": "Muse 在法国上线：自 2026 年 12 月 7 日起的智能体功能与 GDPR 风险"
+ },
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnZNQ3Y5a2xzcjVwb01fd3JNTk1LNl9EOTV5N0JvTjdObWZRMG9BdXRvSE0yaGZwTUxneTF5RDdWWDVybkduVTJJNWZWaEFSR1RZLUhZWVVZZkN5aWxkR0dMVWRaOTljMjVpb1I1aTQydFI0Nmp6b1NPSmM2VVNybFhVcFdGZkZrZzJZVERJdVpmaTFBazBILWM3blM2MXJ3V0hoeVFWcHZod3RoVjVrTG44MA?oc=5": {
+  "en_oneliner": "Muse's launch has Meta accelerating in the AI agent race, and this piece looks at what it means for the market.",
+  "en_title": "With Muse, Meta Speeds Up in the AI Agent Race",
+  "zh_oneliner": "Muse 的推出让 Meta 在 AI 智能体竞赛中进一步加速，文章分析了它的市场意义。",
+  "zh_title": "凭借 Muse，Meta 在 AI 智能体竞赛中加速"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVDh4dUZ5VzZHSTdxRWxoTkZRRS1xelk4eUdSZFBBeDdBZ214RFJWQkZ1VnktUDBuMjE2V0JXdlRkWE92Qlh5M1hQOTE1NVREelA3UjVWQmhlUHpaYndGakNLZFVZU2x2Wm1SRC12SDRpV1I2R0VOMk9wWGRLMUJ6bDBNNA?oc=5": {
+  "en_oneliner": "Muse is launching in Belgium as well as France, bringing Meta's AI assistant to more European users.",
+  "en_title": "Meta Launches Muse, Its AI Agent, in Belgium",
+  "zh_oneliner": "Muse 不只登陆法国，也同步在比利时上线，把 Meta 的 AI 助手带给更多欧洲用户。",
+  "zh_title": "Meta 在比利时推出 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJMMDdDQVBhbzM5LXZ6dGhNdG1FWHZHcS1KMHZtVlh1M1A2ekxXSkNIWEhNdVRKSGROejR2bTVfWWVhZUNONXR0MXI5ZjhiWElaWkRaQm1SZlcxR01TbmVMRVVQVUxZb1pMV3BhMGI0VHBUbG1ReG02MGhGSlJxdTRDcV9PaEJKSWpXTjFNdEJrVkltdlJ1R0FSTQ?oc=5": {
+  "en_oneliner": "Muse has added Adobe and HubSpot integrations, letting the AI assistant call on those tools directly to get things done.",
+  "en_title": "Meta Expands Muse AI With Adobe and HubSpot Integrations",
+  "zh_oneliner": "Muse 新增 Adobe 与 HubSpot 集成，AI 助手可以直接调用这些工具为用户办事。",
+  "zh_title": "Meta 为 Muse AI 增加 Adobe 与 HubSpot 集成"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVmdzQ2paQXVTZldMb2lrQW1ZZlpDeTJpOV9Bb3VpZ01OWTRqRWJvQ2xXeV8xUXQxa0hlaXMyTmdqUWdLNDRMb1VsTWZlY19EZTlZMnBSZ25INzB1b25fcV9UM0p5YWZ2WHlWV2xPRk1uSTcwMXBxNnQ5elB2NzNGdzZFcXQzcW9aQU0tbDlfWGFDRlVIUlM0TQ?oc=5": {
+  "en_oneliner": "Muse's traffic in France has grown 4.6-fold since launch, showing strong French interest in Meta's AI agent.",
+  "en_title": "Traffic for Muse, Meta's AI Agent, Multiplied by 4.6 in France",
+  "zh_oneliner": "Muse 上线后在法国的流量增长了 4.6 倍，显示法国用户对这款 Meta AI 助手兴趣浓厚。",
+  "zh_title": "Meta AI 智能体 Muse 在法国的流量增长 4.6 倍"
+ },
+ "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RM1I1S3hpUy1fOEZXc1E4RWJUc0ktS1U2ejFTelJMSjFLNjAyZVU3Z2RoeWQzMU9VUUFmTmZrTHd3amJqRmRWdjd5QllhZWtVZFFteGlpTjNYa0tBclBCV3N5SQ?oc=5": {
+  "en_oneliner": "Accor has joined Muse, letting users book hotels through Meta's AI assistant, and this piece covers the travel-industry tie-up.",
+  "en_title": "Accor, Meta's New Muse Partner",
+  "zh_oneliner": "雅高集团接入 Muse，用户可以直接通过 Meta 的 AI 助手预订酒店，文章介绍了这次旅游业合作。",
+  "zh_title": "雅高成为 Meta Muse 的新伙伴"
+ },
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjFUTDZKNmpyc3gxT3JKVkR0aGhYRThKRDFscmxDaGFuMnNqeVNhMU5iUE1VdlBkM0NwcFRqdGFQQThER1VoSjI3TDJiRW5XXzNlU0dieXE3VlRxajFVV1JHemU5TnlkSUctOVZja09oRlRCZFhkdDRMUkkzdTZmWkdDOGNrdmE3U0Q1RmpWQUVXeFE3bllSWDV2V05obVY1emFTeFliRGNKUEFQMW5FcjBab9IBuAFBVV95cUxPRktlMk1yUFdtbmZwbTBISHpOLVdpRjU3ai1oV0VhS3BTNDA0VHBFQldONGt6ckNkTkNiSlVUOUpTczFoa2x4Ukd1bDNwMGZ6MEVNNUhoUTZQNG9qVTJ1aDhWc1k0MUdVMURMSEdJWGNUcU1Nd0EyV0VMY1FsTjNDMlRBMVY0bU9ieWRlWWFacEI3T21Jbi1EaXhSd1h5OUhyUi13R3BpbXZCV2FtMVo5X0dlOF93dnNY?oc=5": {
+  "en_oneliner": "Meta officially announced Muse's launch in France, presenting it as a personalized AI assistant users stay in control of.",
+  "en_title": "Muse Launches in France: A Personalized AI Assistant You Control",
+  "zh_oneliner": "Meta 官方宣布 Muse 在法国上线，强调这是一款用户可以自主掌控的个性化 AI 助手。",
+  "zh_title": "Muse 在法国上线：一款由你掌控的个性化 AI 助手"
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1eU12WUs3eTJFOVBFWnNUVXhHNWFyVGZmdjR0YVJPTkNkVzdnODl0U3pqM24zRjJfNVI5MjRBRmtrVnVUdHRWMXlzSUpTVGM4SEs1eEpsc0tlckw4OWZVVHJaRGNScjNNM0ZZVUsyNDY?oc=5": {
+  "en_oneliner": "Muse has officially arrived in Europe, bringing Meta's AI assistant to users across the EU market.",
+  "en_title": "Meta Launches Its Muse AI Agent in Europe",
+  "zh_oneliner": "Muse 正式登陆欧洲，Meta 的 AI 助手开始服务整个欧盟市场的用户。",
+  "zh_title": "Meta 在欧洲推出 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVGxWcnQ1d0tGM0JDb1BnakUtNFNWVjNuQW9ENGpRZUt5bW5CcE8xYW9tTDlsVlVRQVhqcXRJdkNiUWxUT19UTlE1d3NlNWJmZ0pYRXdNY1hVejZPWGJpT2tBY1V5WHI2OG5CNnFQcEJnbGUyRFBoaEcxN2Z6dkxCWEJqUTVIaUx1M3U2b3F6OVdqWmk5QkpOZ3dob1RiSHRVcFBpb3M2TE9OY1l4cDB2Q092djdWWU5kN3RhaWlqek8?oc=5": {
+  "en_oneliner": "Muse has landed in France, and this piece looks at how Meta plans to use the new AI agent to run users' daily lives.",
+  "en_title": "Muse Lands in France: How Meta Wants to Manage Your Daily Life With Its New AI Agent",
+  "zh_oneliner": "Muse 抵达法国，文章介绍了 Meta 打算如何用这款新 AI 智能体帮用户打理日常事务。",
+  "zh_title": "Muse 登陆法国：Meta 想用新 AI 智能体打理你的日常生活"
+ },
+ "https://news.google.com/rss/articles/CBMiygJBVV95cUxNUTdXS2djMmMtZXFoczhCblNadmtYVTIwdFZjTHRObHlaYmFrRXJtbTRkcXlVVDRBZURNUmhPeXk1YWdLR2lob29kNE1tN3ctQTRFN2RaOW5UaXNkcXFqQVNVa1QxZldWZzNZRFZaNVZEcjBMUzEzTGNvMm4xa1pHRkUteG5xNkJvQkFLTFdyeHRIdXBRRHl2QXFjYVQwbGgwdHl4YUJYR2gyR1JLSlFLQ0s5TGZ2LWRkazlCeFdrTElaLVZETmpwMlJ4aUcwbVZQOTBmQU1pOVlpMnRKVXhxMlFmd0R2bVRFQkZwWXFSZlZVU3FXdjRCN3NDQUw4Q19rcWE0M1V4RjN4ZERXUUpFb3BZMHhZNkk1Q01xWXYzQUFaNWZoZFlIZzA4QWFxaXBhWVVGQW8yaHFnWjJqLXloMWVLVnZWbFliNXc?oc=5": {
+  "en_oneliner": "With Muse now in Belgium, this piece asks how Meta's first AI agent will shape daily life and how users can protect themselves.",
+  "en_title": "Muse, Meta's First AI Agent, Is Available in Belgium: What Place Will This Innovation Take in Your Life, and How to Protect Yourself",
+  "zh_oneliner": "Muse 在比利时上线，文章探讨了这款 Meta 首款 AI 智能体将如何影响日常生活，以及用户该如何保护自己。",
+  "zh_title": "Meta 首款 AI 智能体 Muse 在比利时上线：它将如何走进你的生活，又该如何自我保护"
+ },
+ "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2NBMGdtakR3ay05cS0wV1RIelBNT1AyNndnN0ZacWc0MmhpcjBHZHItMTVQeGNpMFZUSF9OWWpXQmhoRG5nVFVVMnlOb2RHTUJwRjVHVGFqWjRLRjVkd3h2OGt6QVplY19BZjhzNUpzazk3N2thM05VaXpoZS1GUko4ZDF0cHY0UkpXaGw1R3JMRTBNNlN3V2t3RTdrUG1qeVBzWFhsQlFnZHAyanhxSHVkVmh3SDZ4?oc=5": {
+  "en_oneliner": "Muse has expanded across the EU, and Meta says companion AI glasses are due in the coming months.",
+  "en_title": "Meta Extends Muse to the EU, With AI Glasses Expected in the Coming Months",
+  "zh_oneliner": "Muse 已扩展到整个欧盟，Meta 还透露配套的 AI 眼镜将在未来几个月内推出。",
+  "zh_title": "Meta 把 Muse 扩展到欧盟，AI 眼镜预计未来几个月推出"
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rQjVPQXl2Vk1QLVJXLWhEOTduUmVFa1NhTUtMVFpCTzNLRmlkUE1WREUzTWloY3J6enBUVzItNlpPZHFEbFVlZ2U4VUJCaEo0ZG9NQ1dhbmZnS2hkRUlPUjNBeEc0dEs3Zzlv?oc=5": {
+  "en_oneliner": "Now live in France, Muse can book, fill in forms, and even shop for users, and this piece details what it can do.",
+  "en_title": "Muse Arrives in France: Meta's Agent Can Book, Fill Out Forms, and Shop for You",
+  "zh_oneliner": "Muse 在法国上线，能帮用户订票、填表甚至代购，文章介绍了它的具体代办能力。",
+  "zh_title": "Muse 来到法国：Meta 的智能体能订票、填表、代你购物"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdnNKZUltRzRnM1pRNnZ0WmpnNnpuZU1oN1FaRk5tWWpYSnlCeUNLVHppTV9SVmM5VkNickVxRTRySm1ZYXNxNEtMTHQ0T00xSk5ETUVPb0xQTlpuLVptOUVjbkZFcWd3NUFna045UHRMeWs3VEI5U3VGLUR5VElPMzNJN2c0c0MwOGhhSkhuaXBwMl96MWhUUw?oc=5": {
+  "en_oneliner": "Meta has restricted a Muse competitor's access on WhatsApp, and this piece maps out who is affected.",
+  "en_title": "Meta Shuts the Door on a Muse Rival on WhatsApp: Who Is Affected?",
+  "zh_oneliner": "Meta 限制了一款 Muse 竞品在 WhatsApp 上的接入，文章梳理了受影响的各方。",
+  "zh_title": "Meta 在 WhatsApp 上封杀 Muse 的竞争对手：谁受影响？"
+ },
+ "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVEVJRnBtdFFZWTBOY3J3U0g5bWptV0JaMGctV01ZS1RmcWlod2pHZ0s4ZEZhQ0haZ3BTMXMtdDlidVJ5OVd4RHRNUHNLTHZLUVFMUURBczdjZnI0ZkdMdkRrNXNHREpPenlvYlU0bWxYRXdTVGNsYmVXRFFmWUlwX2NVVnU3ZlhFMVcwRE5QMUttX3BMd1BTTm8zVkQ2QjBVQXc3YkcyYkg5a1ZyWEVibGdBVXBUNlFoYjN5amhlWDROcFhGbXhPLWF0V2VwcUtXLWhxUUIwbkowRWxxTnFubUQ4amEyU20yWEdOeFoyVWI5OHBtX1c4QWtTcDJ1UQ?oc=5": {
+  "en_oneliner": "Muse has officially entered the EU market, extending Meta's AI assistant to users across Europe.",
+  "en_title": "Muse, Meta's AI Assistant, Arrives in the European Union",
+  "zh_oneliner": "Muse 正式进入欧盟市场，Meta 的 AI 助手开始覆盖整个欧洲的用户。",
+  "zh_title": "Meta 的 AI 助手 Muse 进入欧盟"
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWpqbHo5WjNBTzZIRUEtNklNNmIxX3BzbHhlb0JSUUJkcjl1MlpCOTRydUQycTAxRHY1Y1R1Rjczb0RJcld2WUd3V2JFaENCOEU0M1YtV2twLVFvNi1LbFdBdjNMRFdoMXFuNlVXbzZPUVVLUkRPNGZHeGE4ZGtMOVlqOHRsOGNfRUFBQTlNVmMtZnI1VUIybGhMd1RSXzFOM3dyVHF0UDdFWVlybW94NTdTQ05UTFJZWnNKVVltYw?oc=5": {
+  "en_oneliner": "A reporter tests booking an Accor hotel through Muse to see how reliable Meta's agentic AI is for travel reservations.",
+  "en_title": "Agentic AI: We Tested Booking an Accor Hotel Inside Meta's Muse",
+  "zh_oneliner": "记者实测通过 Muse 预订雅高酒店，看看 Meta 的智能体 AI 在旅行预订上是否靠谱。",
+  "zh_title": "智能体 AI 实测：在 Meta Muse 里预订雅高酒店"
+ },
+ "https://news.google.com/rss/articles/CBMimgJBVV95cUxNN25vSUd5UWN3WnJUWWM4LWVQN2VGd2lVNWxSSVhrWnE0MEZuU2MtM19lWGNaejZ5SnduMkZndHVPRVZHRVdpLVlxY2R1c09TRTAxRDk0OGdDOVMyNHFWSDBLYUM3eWQ5TmNwTDJwWFJkb0NXejdfQ0ZsdGJWdkxqSmZ2WUFWWGV6VG9mUFhVeE5PeVVLcENDLTg3MWkweDUxbEU3YlFiUXpHSHlBY3c0LU9LdVhaT0pzeDlhZjA0dXA3Rk01MmhCazJoUVUzQk5ZVDJYTl84a0otMm1iSlVUem1VTmV0OTY3RU1PeXlodHFzZmlISEpLbTlvci1RcmRNbVNsdEpndDBwRE5FeGVEMmRhR0s5WWIzWmc?oc=5": {
+  "en_oneliner": "Muse's autonomous abilities are reviving concerns about how Meta uses personal data, and this piece examines the debate.",
+  "en_title": "Why Muse, Meta's Near-Autonomous AI Agent, Is Reviving Worries About Its Use of Personal Data",
+  "zh_oneliner": "Muse 的自主代办能力再次引发人们对 Meta 如何使用个人数据的担忧，文章分析了争议焦点。",
+  "zh_title": "为什么近乎自主的 Meta AI 智能体 Muse 再次引发个人数据使用担忧"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT1RMMG8yNGo0UktlYng4SVNPVGJZSmJvR0NnamFVOWdUR3V5eGJmeWNrZkhvRDZ3ZkNZWUZTeTFYMFF1SjRYQ1NiZzdtQV96UGdHUkRYUEVsVzlEWWpFNDVnV3VCNVhvWm5Yd0wzYjREc3BYVWlDVVptTXhGSUxXWXpGOUVIQXJq?oc=5": {
+  "en_oneliner": "Meta has begun rolling out its Muse AI agent across the EU, with European users gaining access in turn.",
+  "en_title": "Meta Deploys Its Muse AI Agent Across the EU",
+  "zh_oneliner": "Meta 开始在欧盟部署 AI 智能体 Muse，欧洲用户陆续可以用上这款助手。",
+  "zh_title": "Meta 在欧盟内部署 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV2luWGFLUlpYcnFLSDAycHFZNzRWZEc1UHpwNlE2REdqQVhrMDBILVRDRENTTFNxUDRxRC1VVzN1ZEpiYnQzQXBpSGJMejFXMzQwYlhkcnYzVm5lWmVxTjRxUFZNYWhfU2lJVnNtV3ZFcnluczRVUnFMY1pKek0yMDhFRlRXRHQ3Ny1BTXBQRFA4VkNFdmFKY1V1MXI1N0cxVFE?oc=5": {
+  "en_oneliner": "Accor's ALL loyalty program has joined Muse, letting users book hotels directly through Meta's AI assistant.",
+  "en_title": "ALL Accor Joins Meta's Muse AI to Book Hotels",
+  "zh_oneliner": "雅高 ALL 会员计划接入 Muse，用户可以直接通过 Meta 的 AI 助手预订酒店。",
+  "zh_title": "ALL Accor 登陆 Meta 的 AI Muse，可直接订酒店"
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcDA5TDRId0xwRWcwMTlpbF9BVWFVLVZlMkdHckxGVm1SWTZRSVhoQmZ4X0p4V2I2R1dic0xFeEVwNUk5enFkbFZfdGlJNkhJWTRqSW1tTDV5UDlaTkhPZ0VOZHJTWFc5VlpibUtLT3FtQ1hIMW5fc1RjWDFsRDl5RW9yRGJTZkRYeTk4R2ZFMm0?oc=5": {
+  "en_oneliner": "With Muse now live in France, this piece explains how it pays on users' behalf and what it knows about them.",
+  "en_title": "Meta's Muse AI Agent Is Available in France: How It Pays for You and What It Knows About You",
+  "zh_oneliner": "Muse 在法国上线，文章解释了它如何替用户付款，以及它掌握了用户哪些信息。",
+  "zh_title": "Meta 的 AI 智能体 Muse 在法国上线：它如何代你付款，又了解你多少"
+ },
+ "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQbklaeVROZmZwNDZhRVpuMXJDV2U0c0htbE1zU2lYdWY4RDZuamhEdmd3NG11QWxFWVdzaDRHeWt1NVgzajdoeWVyb3NPeVFWZ21UOHJkb3g0ZTUtdmZhRDlSVHEtQjhhZ0FzS2hfQjcxeGZJdzMyR2FOYlJNck1FaDZyRU0tQ2ZIc3lOckZ5OUJEUWtoWkxVemJhUE9kc3V4RVdYOWR5YU9xVFJ6Wk41RHc0VGNPNXQxMEpGQUFTanBLQXdTVGN2dTB5dHFYYkpscTNVNVJGQWVaUEJZdjNkcmFLVktWcUhITmI3S0preFJqOFBGSnJnem5SUkFPaTdzaThRTmVTSzNUOHNLZzAxZVh4MnRFajVWQWt1cDVQUi1JckZYem9RMXZXTXNKRkNzbHRrVUhSWWtVX0UyLUNqWkNkN2xPRnZZ0gHOAkFVX3lxTFBBcS12QktxM1hTbWphQUZuSHBfM19XQmZGSl93V1FDNjgxVGFlall5NVRDcUlkRmQxRHBXcGRORXZyUjlmRzhLc1NVOFVIc1Y2LW9qamdUc1lIMmJQcFJpZTJPMEl0MHQ3bDdKOWZvQm5hcXN1MGU5YjJmZzRSZERMNVhITmdGbzdwVFBQSGhiQk9KeDF5VTZ2T3djNzJqRmJEVWktMDRsdFllZ3d4cnJSOGNRdFlIQm5TSHdPajdhSjdhM3hWLTZlM0lzb3N4S1FHN0RmMTItaUxoWnp4YmFSLXBKa2JmTUZhbk1EdlVfcWctSDhkS01jb3c3OTJ2NHZkbkIzQTVfS3dZMi0zRTJwdTl5OHgyMVZ3d1hjM2tGcWIteTd4M3BhZkJ6UDcwa3djQnJvUEt1VVR5YUM1SFFKb0RlWUJISlVKRVA2eEE?oc=5": {
+  "en_oneliner": "Muse is now available across the EU, Meta's personal AI agent designed to handle concrete everyday tasks for users.",
+  "en_title": "Muse, Meta's Personal AI Agent Built to Handle Concrete Everyday Tasks for Users, Is Now Available Across the EU",
+  "zh_oneliner": "Muse 现已覆盖整个欧盟，这款 Meta 个人 AI 智能体主打替用户完成各种日常实际任务。",
+  "zh_title": "Meta 的个人 AI 智能体 Muse 现已在整个欧盟上线，专为替用户完成日常实际任务而设计"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZDOUtRNG9VamxWTkRXc1dhVFktbG5Dc1h6WEtselJaV2FZem9wNVlMQkR6SFNOeTlSYkFPejBpU1E2WVRJNzc4ci1mUjl0LXNQWXpoVXZUMU1fNy1sVWtQNjhaYU5iODE5UUUzemI0Wm1PcFo1TmtaenVVUExsaFpDdHY4R0Z6?oc=5": {
+  "en_oneliner": "French property platforms SeLoger and Leboncoin have plugged into Muse, letting users search for homes with Meta's AI assistant.",
+  "en_title": "Property Search: SeLoger and Leboncoin Have Found Their Muse, Meta's AI",
+  "zh_oneliner": "法国房产平台 SeLoger 与 leboncoin 接入 Muse，用户可以用 Meta 的 AI 助手找房子。",
+  "zh_title": "房产搜索：SeLoger 与 leboncoin 找到了它们的 Muse——Meta 的 AI"
+ },
+ "https://news.google.com/rss/articles/CBMimgFBVV95cUxNelZENkJaUzRVSmZlYXB5V2ZFNUx5dGxqbVhhck1WMkt3NGdhVU9BRFR3am5iUDVQNzdNZHQ3VFUwNXliRUV2a3FvWnliV0VzRkVWeGdhX0FoT3NILWpCaXZpNERtR1BQRjhOZ096N3duMmhieVRpMG1NaFd6S1J0RWgtT0VPMFFzUzNsc0tpVTR3dUpsR0N3TTZn?oc=5": {
+  "en_oneliner": "Muse has added seven connections aimed at small businesses, bringing Meta's AI assistant into their daily operations.",
+  "en_title": "Meta Adds Seven Connections to Muse for Small Businesses",
+  "zh_oneliner": "Muse 新增七项面向小企业的连接，让小商家也能用上 Meta 的 AI 助手处理业务。",
+  "zh_title": "Meta 为 Muse 增加七项连接，面向小企业"
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN2NlU1NTNG0wQ3BIczh2WHBIV3NFNmdMR0ozWURRcHF1aHpJMWRWN2NmTGFRLWNFWGJwUlZKczBYck8xVlU1Y2NfZDc0UGJxRHUtZ0lxSHFyUlljZEtMRHgtQW5lUzV0dGg0NjVWTS1sR1NrX1hiQlpza3V2elpMa2t5YURCV3FpcmI0eDZkZE1Ndw?oc=5": {
+  "en_oneliner": "Muse now spans iPhone, Android, WhatsApp, CarPlay, and more, and this piece maps out everywhere it is available.",
+  "en_title": "Meta's Muse: iPhone, Android, WhatsApp, CarPlay, Glasses… Where Is It Available?",
+  "zh_oneliner": "Muse 已覆盖 iPhone、安卓、WhatsApp 与 CarPlay 等多个入口，文章盘点了它的全平台可用情况。",
+  "zh_title": "Meta Muse：iPhone、安卓、WhatsApp、CarPlay、眼镜……它在哪里可用？"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnVIUEpoMTAtOVRmUDVYRW82V3lueENQQTh6TTlTdkNLM0JfTGkzU3pqOFNFMmNiZGpwVmc2UE9HcWlydFltczBSSHNSS0NxaExiel83eDlEV1djT1JvdlloMWl4dnMtUTFYZXBQOW9ldzBzQWVXSFdTTEVVdDZ5ZzRZcmFETlp1MVd2VGZzdW96Q3hoQlHSAZsBQVVfeXFMT3VMcTZtVE56Uld6d0R5NW1ERjdQUkpuRnNZX2lFUGQ3cGxTUlRYeWpMRFdWYzlCQ1FkU2VBdVkyOTdRV3hHRTB6UEJ2MzB0T2h3Zmplby0zd0JQdTJweUthcExQRVJNUzJjZVo0ZmNCUjFrYjJWY2Q0T1dYYkpTRlppb2NaWFMtbGx6OU5pLUtqUjhqcTc2OWRaRW8?oc=5": {
+  "en_oneliner": "Muse has launched in Europe and France, bringing Meta's AI assistant officially into the European market.",
+  "en_title": "Meta Launches the Muse Agent in Europe and France",
+  "zh_oneliner": "Muse 同步登陆欧洲与法国，Meta 的 AI 助手正式进入欧洲市场。",
+  "zh_title": "Meta 在欧洲与法国推出智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVVJrcHFZSXBfcXF1bmxVRlR5bWVVZEwwenFoR1RTalBHdFJtZ3dFMVdjMTBSQlhYbXpWRjlXLVNXejc0SXhkVkx2eVU1ZXlGeWVWRmRrZFRZMC1KYVZOejhtQWVLZm5aZE8tLXc2S19RVlhWSUV0a0JtUmpJSUZVa1F6ZjlYcW9aMTRaclpHM1dreVU0ZVEyVy11NHlvRnZNYnNqUnI1MWJEZFRSekdZTHBNM1hfZ3N5NzU5bXRR?oc=5": {
+  "en_oneliner": "After Instagram and WhatsApp, Muse is now on Messenger and Facebook too, covering Meta's full social lineup.",
+  "en_title": "Meta Extends Its Muse AI Agent to Messenger and Facebook, After Instagram and WhatsApp",
+  "zh_oneliner": "继 Instagram 与 WhatsApp 之后，Muse 又进入 Messenger 与 Facebook，覆盖 Meta 全系社交应用。",
+  "zh_title": "Meta 把 AI 智能体 Muse 扩展到 Messenger 与 Facebook，此前已覆盖 Instagram 与 WhatsApp"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoNHdWNEVFN2xkV0hpUGRBNFRrY0FPOGZlNjVkUlR3a3FFQmUzd3huM3J3UGozSXdIemhYc2dvNzljdjJzbjd4NUx6b1RMNTdxZVpudEpaNlpJSERpcG9TLWZyZnp2cjVLNGVJX0hFVkVpRzdTanBpRWRn?oc=5": {
+  "en_oneliner": "Muse has expanded from Instagram and WhatsApp to Messenger and Facebook, putting Meta's AI assistant everywhere.",
+  "en_title": "Meta Extends Muse to Messenger and Facebook",
+  "zh_oneliner": "Muse 的覆盖范围从 Instagram 与 WhatsApp 扩大到 Messenger 与 Facebook，Meta 的 AI 助手无处不在。",
+  "zh_title": "Meta 把 Muse 扩展到 Messenger 与 Facebook"
+ },
+ "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GMkdENG1FRVI0Z29iT2tGcGwtMVY1QjlDc3g4d0lPVUhVOTkyWHZoMHQ2b2tRUjYxSEJFYXVUM0hkV3ZZXzZyREhNcDZPdnkwNld4VVV6SGo4UTRvTGdDeF95bEJlc1hERE1lczc0WEpwa0lJYlpxcNIBgwFBVV95cUxOS0Q2dms0MFRtbDEzYzhoMzZsZjhDOEd0TW9TbnU0WXpXZ3JfNG95R0V0VF9QOXBZVHBhOHB4c29NV1FOal9wTURhd1NiYkNvb2ZCNDI1S2hLcjlPMFRoWFpEZ3AwNXFWZ1VsY2pHZTZDQTJZaDlBbTVuR1dYVnE0MnVpcw?oc=5": {
+  "en_oneliner": "Muse has topped the French App Store, and this piece introduces what Meta's AI agent can actually do.",
+  "en_title": "Meta's Muse Tops the App Store in France: What the AI Agent Can Do",
+  "zh_oneliner": "Muse 登上法国 App Store 榜首，文章介绍了这款 Meta AI 智能体的具体能力。",
+  "zh_title": "Meta Muse 登顶法国 App Store：这款 AI 智能体能做什么"
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtdzhuX0VxdUpwemd3V0VYMEpfLV94ZGpUZmtQXzJZZmE3eWw4WjVldEdwUjhLdlB1TnZqd05xYktJekZNU290WEl4blNDbURlcHZESjgzRUJPUUFNUVoyVFV0dGZCTFk5WVFPejF4UVpGb3NUQXYw?oc=5": {
+  "en_oneliner": "Muse is now on Apple CarPlay, so drivers can use Meta's AI assistant by voice in the car.",
+  "en_title": "Meta's Muse AI Arrives on Apple CarPlay",
+  "zh_oneliner": "Muse 正式登陆苹果 CarPlay，用户可以在车里用语音使用 Meta 的 AI 助手。",
+  "zh_title": "Meta AI Muse 登陆苹果 CarPlay"
+ },
+ "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQV9BRGQ0aV9mTWFMalF4ekdWQzJNUXFJZ3c5dHhKS1VRV3dzQlIwMm9hZmNOaGhjUTc1c0M1Ujd6dExsZUNaYTNJU2UtTWJBMVNuNVlsc0hDb0JZUVB2QkdaVTYtX2RfNUJPQmhxVEFYUkZLZFpkYndWVzVwNWthSFNpQ2pwUjBHeU5kMTNtbm9QQWttY1BGMmowOGVkekZiaGxrTkJwNjRyYnNqanRLak0xcFJadXFYR0QwQVd0dkQxR3BqdnR0TXZ3LXZwZlpIQUcydkppRFpidWc?oc=5": {
+  "en_oneliner": "BFM's AI Culture segment covers Meta's Muse AI agent launch in France and its key features.",
+  "en_title": "AI Culture: Meta Launches Its Muse AI Agent in France",
+  "zh_oneliner": "BFM 的 AI 文化栏目介绍了 Meta 在法国推出的 AI 智能体 Muse 及其主要功能。",
+  "zh_title": "AI 文化：Meta 在法国推出 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS3I2YVJrVXVlQWZRMXRYaFI1ZmhveDRleU5tVXpKZ0J0cG9zLWdWeFBJTmlmMWhITFgxNjRFUWlHQlFPWUJ6NTBEUGlaXzlpald0M0JhVE9xbnFKcVB0OUpoVmd4Sjd2SlhEcVlqZEI5Yzl6M09URnQzTldsVzlXNHVnZzFKQmtldjJpNHpRN3ZrRUlibTg0MkZDdlVkRmJTODE0alp3ZEwyNHpPMURlR2FBUkl1M2xhYm5URkJpWQ?oc=5": {
+  "en_oneliner": "This piece details what the Adobe-Muse integration does and how the AI assistant helps with design and document work.",
+  "en_title": "Adobe and Meta Muse: What This AI Integration Does",
+  "zh_oneliner": "文章介绍了 Adobe 与 Muse 集成的具体功能，看看 AI 助手如何帮用户处理设计与文档工作。",
+  "zh_title": "Adobe 与 Meta Muse：这次 AI 集成的功能"
+ },
+ "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZGJadWlCejFfa3NyejN1WWRlRDZDR0pfRXpDckNEc3Q0UW9va1UtWlRhOVNLQ3BBSDVBa2VURjBpYnhMeHl2eHZfUzh0c010QUJ2NXR5dkFfcWVvX1c0bl9SRER1SDAzVVRQSURLMWFiVHI1VmJOXzJ2b1lUSHR3aEZycE85cG83WEFpNGc3MVlhT2dNellLdlk2V3lheTk1M2d5UjRELXZJM25wV0s2MmdjaXdfWng2dC1oY0J4UFN4TzNwTXc?oc=5": {
+  "en_oneliner": "Following its France launch, Muse now works by voice on CarPlay, letting drivers talk to Meta's AI assistant on the road.",
+  "en_title": "Meta Makes Its Muse AI Agent Voice-Usable on CarPlay, After Its France Launch",
+  "zh_oneliner": "Muse 登陆法国后又支持 CarPlay 语音使用，用户开车时也能直接与 Meta 的 AI 助手对话。",
+  "zh_title": "在法国上线后，Meta 让 AI 智能体 Muse 可在 CarPlay 上语音使用"
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTHhSampXWnk5a3pLVWpBQ0FoaEJYRERPMHN2TlE3Wk5SVmZ5Uk5La1ptaDFfaE9IZlBYRWUyLUtPc2gtMTE3eW5fUkhlelJKZ21ySlZCWXlGQkI4M2dLUTJvdmFUWHZiaVhZRmtIZVdLT0k?oc=5": {
+  "en_oneliner": "Muse is now live on iPhone in France, so Apple users can use Meta's AI assistant right from their phones.",
+  "en_title": "Meta Launches Its Muse AI Agent in France on iPhone",
+  "zh_oneliner": "Muse 已在法国 iPhone 上线，苹果用户可以直接在手机上使用 Meta 的 AI 助手。",
+  "zh_title": "Meta 在法国 iPhone 上推出 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNWlWVl9hSUM5LWpqcUJDM2hRYzVUbS1PWW5fNTRFUzlQNVl1czVFaVA5cG5sUHZ3cl9wTWhhVVFiSHAxYWR2b2NzTnJPZ0dtTUVZQlpSYWxuVTdGbHRxOUdvM09kQVRfU3hFRGt5bW1XN2xzRlE0TXlSMEEtZGExWl9ldENicjAtSVNRRUxNQ3RYNHpPX3htZkp2cFA2bnA2Z3VfbkpKVzdUdWI4anhfNW1ocmhsYlFJWVR1T2prd2l5SzBRcFdyejYwMGxVeWFaakJkWHBTOHNnWGtTV2NFM3FzUFY4UQ?oc=5": {
+  "en_oneliner": "Sensor Tower data puts Muse at about 26 million monthly users with 32% 14-day retention, a snapshot of its user stickiness.",
+  "en_title": "Meta's Muse Has About 26 Million Monthly Users and 32% 14-Day Retention, According to Sensor Tower",
+  "zh_oneliner": "Sensor Tower 的数据显示 Muse 月活用户约 2600 万，14 天留存率 32%，反映其用户黏性。",
+  "zh_title": "据 Sensor Tower 数据，Meta Muse 月活用户约 2600 万，14 天留存率 32%"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3JCSFpUZXBkTjFNYnA1RzFlNU90VHE1elE5MVVnTzE3TVNXcUlQNmNvbHFPSk5KNGpEUUpJMHByQ1IyYWVHZVlhQk1ONEFKR1JmS2N2WDJ0dVN4M3NtR0l4NlFpUkI0MkhMMC1NTVoydE1EWENBRzU3Y21VMG1lb2NjSGJnTUk0ZXliMlN3?oc=5": {
+  "en_oneliner": "Meta has released the Muse Ember 1.1 model, with tokens 30% cheaper than before, lowering the cost of use.",
+  "en_title": "Meta Introduces Muse Ember 1.1, With Tokens 30% Cheaper",
+  "zh_oneliner": "Meta 发布 Muse Ember 1.1 模型，token 价格比上一代便宜 30%，进一步降低使用成本。",
+  "zh_title": "Meta 发布 Muse Ember 1.1，token 价格便宜 30%"
+ },
+ "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZmprRXRveDRYbE1VNVJEaGpoa3phWDhCT0IxeW93WTltQkRUb01NeW5pZUllMzJna3ZqVVJ4ZFBOLThlbXRYREN6U2poMGdYdXZQZThkdHlDLUxoWFNNTzNVWEIwLXVZcVdwaVNBbVhaZldKeENuOXdkWDVvUTBQRDFCVzJPU3JJc05SMm9nc1pMeEcwN2gzcF8zSFdfRlVNTGFxNENkcXFsSGY4U1ZoNV82Z01XcGptWnRTMmRRdUlfZ3lUeTZjNV9yUE9HZTdUd05USFF2MU1LUHBIZGswbWhxQUdtOVE0OGc?oc=5": {
+  "en_oneliner": "Muse's arrival in France is Meta's bid to bring agent-driven shopping to the mainstream, and this piece looks at its impact on e-commerce.",
+  "en_title": "After OpenAI's Dots, Meta's Muse Arrives in France to Popularize Agentic Commerce",
+  "zh_oneliner": "Muse 在法国上线，Meta 希望借此让智能体代购走向大众，文章分析了它对电商格局的影响。",
+  "zh_title": "继 OpenAI Dots 之后，Meta Muse 抵达法国，意在普及智能体电商"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3F6SzJBNTgzck1yQjdfaC1KeDhUQTdFMGdtN3pJbDliMmRUc0Z6TkVfX3l2ZTJBd1ZDWVJxZjNMcF9zS0xPSWZmZGlsUFVMbTRWaWQtQ1M5N3hvY3d2S2xIVmlmLV9FMzlrUGR0bHZSZmdvVFlPWThZNkhzUmZlX1R2dXhWSk9yamlPR1o5bWNzX21oU3lXY3RkbTZKLVZqQkEwaERlbVNrR3dvOS1EOW5wZkJ3ckFrbmxr?oc=5": {
+  "en_oneliner": "Muse has launched for small businesses in Australia, helping local merchants use Meta's AI assistant in their work.",
+  "zh_oneliner": "Muse 在澳大利亚面向小企业推出，帮助当地商家用 Meta 的 AI 助手处理业务。",
+  "zh_title": "Meta 在澳大利亚为小企业推出 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHdtLWZEYTVnWS03TXVhQWlzeXN1dnoxdVgxOXpRR1pMTXBXWVhlM19KUTlITml2SE1YTXN3YW51c1gzSWQ2UXB1alVmelIxT0VEbzkxTnJOSTJNeHVuakRLS1FzR3F2dXJEMHB2RFpPWFpTQ3p4cVlSVk42UDdsVEFTUmFtcmdQSUVhcXc3QVFQbV9PZzl5S0dTbGJRTVFDMHgxZl9xRHN0TVBNblo0ZWlwcjY5Uzd3b0NWT2RFS3o4R09IaVFIUmdJbm8?oc=5": {
+  "en_oneliner": "Meta has confirmed Muse will come to Apple CarPlay as an app, so drivers will soon be able to use the AI assistant in their cars.",
+  "en_title": "Meta Confirms Its Muse AI Assistant Will Come to Apple CarPlay via an App",
+  "zh_oneliner": "Meta 确认 Muse 将以应用形式登陆苹果 CarPlay，车主很快就能在车里使用这款 AI 助手。",
+  "zh_title": "Meta 确认 AI 助手 Muse 将通过应用登陆苹果 CarPlay"
+ },
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EcVZDSXVjV3ltOWFrNDR3LTFOdmIzTy1NQUJFTmlrN2pXZC1MSnVmc1ZYbzRGdDZyWm0wNkNxSFhIZXhrd2pOSDNrWmp2WWNIb1FTazIwVWlubFhoTEdWUUFVaW1uSVNlb1BvSkZfb0tjOTFVelVmbkFnZHPSAYQBQVVfeXFMTVMxOFJQM3hsQVNkbGJpR25TVmpabmZkbWlFcXE1VTd3OFJiaVFYMWpQNHN6ZFBHQ1FjLUtDTzdlOUVPR0hlZXNjSFhiZXZlOUgyQWl4dlRzbVNGNUtDRU5nM2JLazBNSDRwYjJKaG1jMWtpbE9fQ19URnBaT0VLWWkyN3lf?oc=5": {
+  "en_oneliner": "The Muse Charm costs $299 and is a pocket-sized AI assistant; this piece covers what it is for and how it works.",
+  "en_title": "Meta Muse Charm: A $299 AI Assistant That Fits in a Pocket",
+  "zh_oneliner": "Muse Charm 售价 299 美元，是可以随身携带的口袋 AI 助手，文章介绍了它的定位与用法。",
+  "zh_title": "Meta Muse Charm：一款 299 美元、能装进口袋的 AI 助手"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeDBHTm5JbTd4NHZIYVZYY01naFZCVklMajVMTlFIR0huRU0tUkNkUi1RS2ptcW5INUdyb1M3Rzk0c3hIVTN0aFpFWVQzRUlQSEp0QW81bU5HUkpaUGFQbkZhbDVpd3NkbHBLbGpfMTNRZjRFb25RR045VXMtVWR2ei1fMm4?oc=5": {
+  "en_oneliner": "Muse leads the App Store across the EU, showing Meta's AI assistant has strong momentum in the European market.",
+  "en_title": "App Store: Meta's Muse Leads Across the European Union",
+  "zh_oneliner": "Muse 登顶整个欧盟的 App Store，显示 Meta 的 AI 助手在欧洲市场势头强劲。",
+  "zh_title": "App Store：Meta Muse 领跑整个欧盟"
+ },
+ "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmVuNDRUNnI0aERaX1RjdzdHbEFnTnFZNGo5RmdiMUo5TkpDWUwzZHlhX2ZSenJPWmJ4NV9Qa2lqYXhiMmxsRGpQYVVkaGVpaU1SeDQwYWVKZC1QUnEwUk54NV83V2g2SWJMMjlsR1R5VUpzSjB6c0tUTWtWcHA3Mm9MVnA2Z01WUjNRNHc0ckhIaEN5cW5ONFZIQUtlSm4tU3lLNElGT2NFZnphQ2IyUEpvU0fSAboBQVVfeXFMTktJQUNuSWo0S3Y0eUxCbW1EQUhMWnZzSU15Rmw5VnFGMmFHbzJkMlhhQmJTU3pNYkRZSkROVWtGZXdkMzUtaFNUVGhQM0Rqdzd2RFFCTmJDQlpDRko3eW5QeDJyNVA2WnowS3AzSDRzZVhtdS1peE1JdFJhUXRsSkJuR0MzbnFuQzVGYWlWMEdYVEFjSFdRdm9PblY2dHZNX2RRVXpCME9uQ3J1VldmTTJ2UFd5VFJSakx3?oc=5": {
+  "en_oneliner": "Muse has officially launched in the EU, bringing Meta's AI assistant to European users.",
+  "en_title": "Meta Launches the Muse AI Agent in the EU",
+  "zh_oneliner": "Muse 正式在欧盟上线，Meta 的 AI 助手开始服务欧洲用户。",
+  "zh_title": "Meta 在欧盟推出 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1FibkNzTHF0V3Z5ZmR6Wkl3dTMwdVpFQzZmSnpVd2lfaTdkaU9jZ2dsSU5ya1NzbDROYVpxRjkzOS1oeWlrMVEtYTQxU09PNzZuRFZLYm5BN255VGx3TVRMa0JEdUJ5TjU2aEItZUd2OFVlUENvQ3NvbExJa2l0UzFKc25tMF9iREk5UzdlTWQ0ZVRYMGw2RDFlWkVKVVVUc0Z0S29MYzNtVzZ6ZUVZd09mN3NUZw?oc=5": {
+  "en_oneliner": "Muse is now on Apple CarPlay, bringing Meta's AI assistant into the car.",
+  "en_title": "Meta Muse Arrives on Apple CarPlay: AI Takes the Wheel",
+  "zh_oneliner": "Muse 登陆苹果 CarPlay，Meta 的 AI 助手正式进入车载场景。",
+  "zh_title": "Meta Muse 登陆苹果 CarPlay：AI 坐上驾驶座"
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZVZwYm9id3NyRll1cFMwZEw2SGNLVkFXYXQtLXVqb0ptZkVBYjZVVVY3Q1lzN3FwNHVEQzJUazlZS0dxNVRuRnUyQUtCX1JYYUE2NnNHVUVTcGlpYzdSVjZCSlc1VnNNa3lkVVgtcGV0MUw5VWpILTg2b1huZER0R1dVVDFTUQ?oc=5": {
+  "en_oneliner": "Muse has launched in Europe, extending Meta's AI assistant to more users.",
+  "en_title": "Meta Launches Its Muse AI Agent in Europe",
+  "zh_oneliner": "Muse 在欧洲上线，Meta 的 AI 助手进一步扩大覆盖范围。",
+  "zh_title": "Meta 在欧洲推出 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm9MZ0Q0Vy11U3l6X0ZqTDZkd3ctZDcxYUFBTnpxTWVDZUJpUnFIdXhBdmxCMHVRTkdfeldQSXMxNllHUVRKUDlnOG9VanZhbFVSaVR5S3JoV1VHdGhXa1dDV2xsX2RBcFRoN2VjMFN0dzZ1Z3JmVEx2cnVaMUdpOURyS0lVV3hzMzZoWWlhNElXdTRpOEdJZkFpazhRY0Y1bmF1Sg?oc=5": {
+  "en_oneliner": "Now live in France, Muse can handle shopping and other everyday tasks for users, and this piece introduces what it can do.",
+  "en_title": "Muse, Meta's AI Agent, Arrives in France: It Can Shop for You",
+  "zh_oneliner": "Muse 在法国上线，能替用户完成购物等日常任务，文章介绍了它的代办能力。",
+  "zh_title": "Meta 的 AI 智能体 Muse 来到法国：能替你购物"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxPelpEUUV3MGo2TmVUWGtTWVN1NHNHbnpqbTNSWmFib0tZeGxuU2ZUaUNnUU1EazFKam5DUUkwQTZjUU1taURuaU9rMXpFSnJzcHJEb21oeTlwYXhMSEg5blJQQ25IRFJMTUhhdkZ4SHdyWlBvNkZ4Rzd2SFhycXpEdzJNRjk?oc=5": {
+  "en_oneliner": "Muse has arrived in the EU and France, officially bringing Meta's AI assistant to Europe.",
+  "en_title": "Meta's Muse: The AI Agent Arrives in the EU and France",
+  "zh_oneliner": "Muse 同步进入欧盟与法国，Meta 的 AI 助手正式登陆欧洲。",
+  "zh_title": "Meta Muse：AI 智能体抵达欧盟与法国"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QLTNFdEwteDNrZG9RcWh3bFFNaDBTWGhPSlR5TTBJdDk3V2Q3WmNsYnROcW82TDZ4M3JhR2VCUE5zaHBqSy1vRzRRQ2ctY2t0R0xObU9rYmloS0g5U0k5aU9BWjc4c2FJanhfLWdpdzd5RVc1QW1sdDF0NUQtM1U?oc=5": {
+  "en_oneliner": "Accor has connected its ALL loyalty program to Muse, letting users book hotels through Meta's AI assistant.",
+  "en_title": "World | Agentic AI: Accor Connects ALL Accor to Muse, Meta's New Agent",
+  "zh_oneliner": "雅高把 ALL 会员计划接入 Muse，用户可以通过 Meta 的 AI 助手预订酒店。",
+  "zh_title": "全球：智能体 AI 领域，雅高将 ALL Accor 接入 Meta 的新智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX3BxbVk5Yi03dXRZMlpRR05tamJxUGdEUGxNRjBpc3RsQzJUbVZjcEdJNTM1cnZCamdaUVBCd0dEVTJzaHJtQUJ5Q0JFQnZva3BHUTgxa1VkRXk1TW9lVmJCWUhaRS1YLUR6WU9JTGQ4QjV5Rk5Ea25rbTZTOVlyalE5ODJNcHB5NGVYdzZkcVYzdFY2M2FrX2ZJZjJzY0pjQnEtNkN4ME03Zm9TSHBtRA?oc=5": {
+  "en_oneliner": "Muse has arrived in Europe, bringing Meta's do-it-for-you AI agent to both iPhone and Android users.",
+  "en_title": "Meta Muse Arrives in Europe: The AI Agent That Acts on Your Behalf Lands on iPhone and Android",
+  "zh_oneliner": "Muse 登陆欧洲，iPhone 与安卓用户都可以用上这款能替人办事的 Meta AI 智能体。",
+  "zh_title": "Meta Muse 来到欧洲：能替你办事的 AI 智能体登陆 iPhone 与安卓"
+ },
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakpYaFNGak5nVS1uT2RpMU00Q01qTmxEcDV4RU9MT1hrZWlLeExfQTF6ODMweXY2ZElkb2NYci1kVjFpblFwMXlNXzItdUJBYWRkV0p5ZnBUcXUxNmNtM1dmZTB1UG5Xbkg0NkQ4YXhyWF9sVnlEUjQ3aEdQc0RYLVlmWE5BMHBqR2lUbW1oUWZpRmVmX0pTYzIxcmFsdmZ4NmlqYy1LMWE5NV9TZ0hJcTJXVQ?oc=5": {
+  "en_oneliner": "Muse is now open to adult users across the EU, widening Meta's AI assistant coverage in Europe.",
+  "en_title": "Meta Opens Its Muse AI Agent to Adult Europeans in the European Union",
+  "zh_oneliner": "Muse 开始面向欧盟成年用户开放，Meta 的 AI 助手在欧洲的覆盖进一步扩大。",
+  "zh_title": "Meta 向欧盟成年用户开放 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczdFbjJfaFpvVUhzamRFdDhpNS1EMGx2RGtSQm1CSlMyUjN3YWg5MmpoV1hDdjhnOGI0X0YyelNXN2RpMlJiVzdPWHpkVDFWSHU3bW12TGkzV01mQmQ1Z244MFRzQmNSRmlaZTBiTHc0bm5meThyMnRyVnhmWVR1aTdnR2c?oc=5": {
+  "en_oneliner": "Muse is now available on CarPlay, so users can use Meta's AI assistant in the car.",
+  "en_title": "Meta Makes Its Muse Agent Available on CarPlay",
+  "zh_oneliner": "Muse 现已支持 CarPlay，用户可以在车里使用 Meta 的 AI 助手。",
+  "zh_title": "Meta 让智能体 Muse 可在 CarPlay 上使用"
+ },
+ "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2w0cUwwQnR1NEFQYTJ5S3B4WjhqdGQ0b3dDTS1nMU5uUVpMNngxa09ZamZkUldqS2Q4SjhzUUdTM0JjOWJWcXN2TjM0MjA4UHBrMlpXQnBOZVlkRkp3akVUeVNuZEstaDNtNkY0OFFvQjZOZUhwaWI3c2xhNVd2NGVvVUNLandDVTJwdEIyYXI5c0RRRGFuRFIySEF6R3JmaEM2QlY5Qldub3drUjVYR2EtTlA2NFBJblM3cGd4Y0g0aXdKOUNRQnIxdw?oc=5": {
+  "en_oneliner": "Meta is stepping up its expansion of Muse as it aims for a bigger role in consumer AI.",
+  "zh_oneliner": "Meta 正在加速扩展 Muse，目标是在消费级 AI 领域占据更重要的位置。",
+  "zh_title": "Meta 加速扩展 Muse，谋求在消费级 AI 中扮演更重要角色"
+ },
+ "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaEhrSFBKMVNtZklsTmtiajJwZ19DdUt4QmdDYzExVloxcnBSbHc0c0Y2ZkJsamJ2NmRyS0w3Yk5NclJ6SXVrSHBldlNVTFBkOF8xLVRIUlFpcEtyVWZMbnVPTU91MzRjeHM3N1hDLTVRU1RaWC12TDlZSHdXQnNSb25kWnRUSXZCWWE4dUtzU2M5TGlGMTd4M09pR25IZzBCM3BEUGh4Ti1wbVFKcDBjRTh5YWVOZHU2Q1BiSHU0TmdseERQa0lIRzRjVU0?oc=5": {
+  "en_oneliner": "With Muse sorting offers for users, retailers must win them over at the AI recommendation stage, and this piece looks at the impact on retail.",
+  "en_title": "With Muse, Meta's AI Agent, Retailers Must Now Convince From the Moment Offers Are Sorted",
+  "zh_oneliner": "Muse 帮用户筛选商品，商家需要在 AI 推荐环节就赢得用户，文章分析了它对零售的影响。",
+  "zh_title": "有了 Meta 的 AI 智能体 Muse，商家必须在商品筛选阶段就打动用户"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMklyb0dpOHVxbGVVd2xxOHFDUXJTdjZibjZPVFJGX2F1RkQzaW1DNm43M2ZMNTR2QVQ5RnJJTjNJaUdnR253MlBHWmVhdm5XTTFYaDdHMTJqWUVlemFZWk9uVFo4b2Z5Tno4dUFPUzlOdENwZHFuQWFFQk9odGVfR1V4djZGMFVkT20zNnZrdzFHYUlwNW1FQVFtVl92c2c?oc=5": {
+  "en_oneliner": "Accor has joined Muse, letting users book hotels and trips through Meta's AI assistant.",
+  "en_title": "Accor Joins Muse, Meta Group's AI Assistant",
+  "zh_oneliner": "雅高集团接入 Muse，用户可以通过 Meta 的 AI 助手预订酒店与行程。",
+  "zh_title": "雅高入驻 Muse，Meta 的 AI 助手"
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEpnZ1loekUtbG4yS1FKN1BabEhTa2pyNlNBSHdDbWEycDNReXdYazA5R2wxc2V2SXQ0bDJjem9tSGhBX1hPX3hfQXBsQWxfTmZWREh0b1dKT2VIU1VhblZuU2Mxc3liQm5TbDNqa2M3WV9aR3NZNlYxNDJieG44NkVHVjAyZjlPRVE?oc=5": {
+  "en_oneliner": "Muse is now open to adults in the EU, as Meta's AI assistant rolls out further across Europe.",
+  "en_title": "Meta Opens Muse to Adults in the European Union",
+  "zh_oneliner": "Muse 开始面向欧盟成年用户开放，Meta 的 AI 助手在欧洲进一步铺开。",
+  "zh_title": "Meta 向欧盟成年人开放 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZU8wQkdCTE1pRlhfeFVjaGFic1d1T2NUem5NT3Z0TlF4bWxtdVZKbG81ejlyYkc4aktGS18zUHpORF9vdGV5dnR2SzRiWVRjSWpjYUNhYWZPSldydWNTTkY2R256Ty00cTNxbURLZXB4TGpWZlQyX0RfMGJoWFdxYnVOWlFERDFsT0cwMmwyNzdLUFNudU8ya0VFVzNxaDRfOEVVY0kzQXlJMFVsZzZuV09LOVBtOFJnWThtS09McEFhcFVMUk8zNHZYSFJZc3hudTU1OHJfdHdEOTl0bEp0OA?oc=5": {
+  "en_oneliner": "DataDome data shows Muse's traffic in France surged on launch day, December 7, reflecting its first-day buzz.",
+  "en_title": "Muse, Meta's AI Agent, Saw Its Traffic in France Surge on DataDome-Protected Sites on December 7",
+  "zh_oneliner": "DataDome 的数据显示 Muse 在法国上线当天流量激增，反映其上线首日的热度。",
+  "zh_title": "Meta 的 AI 智能体 Muse 在法国的流量于 12 月 7 日在 DataDome 保护的网站上激增"
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFU0d1gwRlU2TVd4MjdNeFFGejJaN1dncWJLTlR0VDU0Ri1RQ0FlT0R1REZHVE1pMzk1QllXWHZydHdCY0Z6TFZ0WnVDRkFyTHYwZHRCSnBvMVE0UUxha085TGZ0THBjVWtHeDZsaTFwWDVVMGRvX0tGTjJIczRlMWxyaXd5VUhEVHVJRmQwSy1iX3JTVFNQeEJaajYtX216Y2c?oc=5": {
+  "en_oneliner": "Now live in France, Muse can shop and send emails on users' behalf, and this piece introduces the Meta AI agent's everyday abilities.",
+  "en_title": "It Shops for You and Sends Your Emails: Meta Launches Its Muse AI Agent in France",
+  "zh_oneliner": "Muse 在法国上线，能替用户购物、发邮件，文章介绍了这款 Meta AI 智能体的日常代办能力。",
+  "zh_title": "替你购物、替你发邮件：Meta 在法国推出 AI 智能体 Muse"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CMWN6UFJxaW8tcTVSMFhNZE50TXVuQVdiU2F3RWJZSFQwRThGM2pSU0FKZ2pYanM1TVZOOFAyeXdWS2QxMVBCTjh5a2h3LTZEVzVhUThsY0xoQ19nWFhz?oc=5": {
+  "en_oneliner": "The Verge's podcast argues the Muse Charm wearable AI device is more useful than it looks and deserves a serious look.",
+  "zh_oneliner": "The Verge 的播客认为 Muse Charm 这款随身 AI 设备比看上去更有用，值得认真对待。",
+  "zh_title": "Muse Charm 并没有看起来那么傻"
  }
 }
