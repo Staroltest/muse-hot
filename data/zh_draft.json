@@ -18630,5 +18630,20 @@
   "zh_title": "Meta Muse 评测：Instagram 的 AI 视频生成器面临深度伪造争议",
   "zh_oneliner": "这篇评测称 Muse 在 Instagram 内生成视频速度很快，但对公众人物肖像的防护不足可能带来法律与声誉风险。",
   "en_oneliner": "This review says Muse renders video quickly inside Instagram, but weak safeguards around public-figure likenesses could create legal and reputational risk."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/6a1630e38ee1444b648beea70b02a2ef10bc9ac1": {
+  "zh_title": "esp32：去掉截断后 Muse 名称末尾留下的空格（#697）",
+  "zh_oneliner": "Muse gadget SDK 修复了 esp32 上名称截断后末尾多出空格的问题。",
+  "en_oneliner": "The Muse gadget SDK fixes a trailing space left after name truncation on esp32."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/dea9392a73eea68724119ac7c4afd447f909ac60": {
+  "zh_title": "Link 设置：Wi-Fi 步骤",
+  "zh_oneliner": "Muse gadget SDK 为 Link 设置流程加入了 Wi-Fi 配置步骤。",
+  "en_oneliner": "The Muse gadget SDK adds a Wi-Fi configuration step to the Link setup flow."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/e0c94c3bce944fb69f2005cdfef9108d20ac1dd6": {
+  "zh_title": "每次取消配对时忘记已保存的 Wi-Fi 网络",
+  "zh_oneliner": "Muse gadget SDK 现在会在每次取消配对时清除已保存的 Wi-Fi 网络。",
+  "en_oneliner": "The Muse gadget SDK now forgets saved Wi-Fi networks on every unpair."
  }
 }
