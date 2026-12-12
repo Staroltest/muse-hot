@@ -18694,5 +18694,16 @@
   "zh_title": "Meta 与英伟达称 Vera Rubin 训练 816B Muse 模型速度快 4 倍",
   "zh_oneliner": "Meta 与英伟达表示，Vera Rubin 平台训练 816B 参数 Muse 模型的速度提升了 4 倍。",
   "en_oneliner": "Meta and Nvidia say the Vera Rubin platform trains an 816B-parameter Muse model four times faster."
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTExscTYtQjV3MkQwNHJKSTllMmlvX2ZweEliOV9tZkVoRUpCQ1puZTRsYU1OUjkwVTlkRnZIX184aHpMclJpMzhVNk4zOUlLd2dBNWpIeVpORWpBSnNpcXhNakE3b1FiamFTOGRwWlhtNUltMm9GNFl3THdLQmlMZEw2aktrMUpNVm05V3VybjVnRzVlOGRjQW15Y0RqeVBDN0R0a1dKY1JlclNrMTdBX0F0VnNSNFNudHc0SjZn?oc=5": {
+  "zh_title": "Meta 与 Nvidia 联手提升 Muse 的 PyTorch 训练性能",
+  "zh_oneliner": "Meta 与 Nvidia 合作优化 PyTorch 训练性能，为 Muse 模型训练提速。",
+  "en_oneliner": "Meta and Nvidia are working together to optimize PyTorch training performance and speed up training for the Muse model."
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTg5bTJsWUx3RUtUdHIyejM0R3hrMTlwYXdhcnYybnVvSHJ3NkdCNGRFbWpPR2NVelo1ZUNDT3VLeDJ1dXVkb3RyTGYtbVA5dW1TdXl1X3NCeHFHUnNGb2doNVRKeTZxRnl3bFI2NGJFWElYdXFobFhVbUEzb1MzZjdEbmdISE5YWllNZkxlNmo1ZU9aWXlfRUlFTS1CVk9qU250U1M0aE0?oc=5": {
+  "zh_title": "Meta 想借 Muse 改变消费者与广告主的使用习惯",
+  "zh_oneliner": "Meta 希望通过 Muse 改变消费者和广告主的使用方式。",
+  "en_oneliner": "Meta hopes Muse will change how consumers and advertisers use its services.",
+  "en_title": "With Muse, Meta Wants to Change How Consumers and Advertisers Behave"
  }
 }
