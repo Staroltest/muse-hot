@@ -18776,5 +18776,17 @@
   "zh_oneliner": "Meta与英伟达联合优化TorchTitan后，Muse Spark Open预训练在Vera Rubin平台上提速4倍，其中一半增益来自软件优化。",
   "en_oneliner": "After Meta and NVIDIA jointly optimized TorchTitan, Muse Spark Open pretraining ran 4x faster on Vera Rubin, with half the gain from software.",
   "en_title": "Meta and NVIDIA Optimize TorchTitan: Muse Spark Open Pretraining Runs 4x Faster on Vera Rubin, Half From Software"
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcG5rcnJQOGUtWnRWbjk3bVUxcENtYUdrbExNVUpvYjVEQlRrdGtQQXVfSGtMcHZOT2tVZHpxV2lWMFNsWVBJN3VweFNhNVFzTDFhdU15aEJ6ZHRvNVJ3djRMajFoODcxQjEwNy1uQkFGSFYtQjNpQUdpVkZyM0pOOUk2RG1kczc3YVhvMw?oc=5": {
+  "zh_title": "Meta与英伟达把Muse Spark Open模型预训练提速4倍，其中一半来自软件优化",
+  "zh_oneliner": "Meta与英伟达合作优化Muse Spark Open模型的预训练流程，整体速度提升至原来的4倍，其中约一半的增益来自软件层面的优化。",
+  "en_oneliner": "Meta and NVIDIA sped up pretraining of the Muse Spark Open model by 4x, with about half of the gain coming from software optimizations.",
+  "en_title": "Meta and NVIDIA speed up Muse Spark Open model pretraining by 4x, half from software optimization"
+ },
+ "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVlZuVk4tcUo5aTZ4N2xISlh6WnVBU1RQTjd3RXg5RjFCVmZ2RzNwRkNNYlRnaUtpaXF6ZWREaHBGMzExRG1UTXRwNXZpdlR5cEc0NEpyeHZFc1FxMHVZTHpSWFp1bXNnREVJUnFoYUtOQ2hRS2ZBc0FSRGRXem04a2oweG1adGpMRlNPbnp0S01PQlZqMEwtS1h6Z1ZkeHlHQTFBN1RNblpsYVY1dGpOa1J3YlpsYV9CeFZVUEhfRGljM1U4cFhONlFSSGpRSnVBQldMOTY1SlBLMENxelRMLXJUYVQ1UFR0VFptc0xlWlBqWmEtc3l0RmtNNVNfd1p3enFTNURmbDY4Y0VLOWpqaQ?oc=5": {
+  "zh_title": "Muse AI：如何在WhatsApp、Instagram和Facebook上关闭Meta的助手",
+  "zh_oneliner": "一篇法语指南介绍如何在WhatsApp、Instagram和Facebook中停用Meta的Muse AI助手，适合不想在这些应用里使用该助手的用户参考。",
+  "en_oneliner": "A French guide explains how to disable Meta's Muse AI assistant in WhatsApp, Instagram and Facebook for users who would rather not use it in those apps.",
+  "en_title": "Muse AI: how to disable Meta's assistant on WhatsApp, Instagram and Facebook"
  }
 }
