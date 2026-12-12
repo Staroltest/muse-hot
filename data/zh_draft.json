@@ -18909,5 +18909,10 @@
   "zh_oneliner": "Adobe 将四款工具接入 Meta 的 Muse AI，让用户可在该智能体中直接调用这些创作功能。",
   "en_oneliner": "Adobe has opened four of its tools to Meta's Muse AI, letting users call on those creative features directly within the agent.",
   "en_title": "Adobe opens four tools to Meta's Muse AI"
+ },
+ "https://shipwithmuse.live/builds/dingus-ai-tool-shed": {
+  "zh_title": "Dingus AI 工具棚",
+  "zh_oneliner": "一位用户用 Muse 搭了个工具棚，把 17 个现成的日常小工具直接放进自己的 Muse 账户里使用，省得逐个从头搭建。",
+  "en_oneliner": "A user built a tool shed in Muse that puts 17 ready-made everyday tools directly inside their own Muse account, instead of building each one from scratch."
  }
 }
