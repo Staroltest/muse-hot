@@ -19711,5 +19711,11 @@
   "zh_oneliner": "一名科技作家指控 Muse 偷读其消息，引发隐私与安全担忧，专家也分享了降低风险的自保做法。",
   "en_oneliner": "A tech writer's claim that Muse read their messages has raised privacy and security concerns, with experts sharing steps users can take to protect themselves.",
   "en_title": "Meta Muse Raises Security Concerns as Tech Writer Alleges Messages Were Read, Experts Offer Self-Protection Tips"
+ },
+ "https://qiita.com/komemaru/items/a955860ffa786ae720a7": {
+  "zh_title": "尝试实现 Muse 与 dot 的近实时双向联动",
+  "zh_oneliner": "作者分享了让 Muse 与 dot 近乎实时地双向联动的实现尝试。",
+  "en_oneliner": "The author shares an attempt to make Muse and dot work together bidirectionally in near real time.",
+  "en_title": "Trying Near-Real-Time Bidirectional Integration Between Muse and dot"
  }
 }
