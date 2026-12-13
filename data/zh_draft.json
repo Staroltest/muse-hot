@@ -19797,5 +19797,29 @@
   "zh_title": "Accor 将酒店预订平台接入 Meta 的 Muse AI",
   "zh_oneliner": "Accor 已将其酒店预订平台与 Meta 的 Muse AI 连接，酒店预订服务进入 Muse 助手。",
   "en_oneliner": "Accor has linked its hotel booking platform to Meta's Muse AI, bringing hotel booking into the Muse assistant."
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YZk5Mb2t6WWZ0LWw0a01UVC1PSFVPaWR1WHUxcXpLQ1JuMHVidWJzUHBLUEJJU01vWE82N0dGR2cwcTJHS2hvNmVMT3E?oc=5": {
+  "zh_title": "Meta AI 助理 Muse 登上 Apple Watch：抬手就能对话，台湾可以用吗？",
+  "zh_oneliner": "Muse 登上 Apple Watch，用户抬腕即可与 AI 助理对话，报道同时探讨台湾地区是否能使用。",
+  "en_title": "Meta's Muse AI Assistant Comes to Apple Watch: Talk with a Raise of the Wrist, Is It Available in Taiwan?",
+  "en_oneliner": "Muse has arrived on Apple Watch, letting users talk to the AI assistant by raising their wrist, with coverage also asking whether it is available in Taiwan."
+ },
+ "https://zenn.dev/nalt/articles/muse-space-timeline-todo": {
+  "zh_title": "用 Muse 的 Space 做了一个时间线型 ToDo，智能体每天早上帮我整理",
+  "zh_oneliner": "作者用 Muse Space 搭建时间线式待办清单，由智能体每天早上自动整理当天的任务。",
+  "en_title": "I Built a Timeline To-Do in a Muse Space That My Agent Tidies Every Morning",
+  "en_oneliner": "The author built a timeline-style to-do list in a Muse Space, with an agent automatically organizing the day's tasks each morning."
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tUHpGcTREcFZDeDkxX1JqcHdGUHVRS3UtMHRfMXpwYmVyTnR3MDh3YVdYNWJ4U0NTbURvSGQ2T2JhLVYxWExZQmVBYi1ESUZNWW04?oc=5": {
+  "zh_title": "Meta AI 助理 Muse 登台就有灾情！被爆偷读私讯、乱订住宿，网友急删 App",
+  "zh_oneliner": "Muse 在台湾上线后被指偷读私讯、擅自预订住宿，引发用户恐慌并急忙删除 App。",
+  "en_title": "Meta's Muse AI Assistant Hits Trouble in Taiwan Launch: Accused of Reading Private Messages and Booking Lodging, Users Rush to Delete the App",
+  "en_oneliner": "After launching in Taiwan, Muse was accused of reading private messages and booking lodging without permission, prompting panicked users to delete the app."
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XbEJyODJ0Q21EYllfMkhkZnR0OUdLTXE3TTRqRnczbDRKMU9YN2kwUU54ejJMTTVYOGNPcURpSmFNa0lLSWtyb1g0NlpTdw?oc=5": {
+  "zh_title": "Meta「Muse」台湾开放！还串接 momo、长荣航空等商家，可以做什么？",
+  "zh_oneliner": "Muse 已在台湾开放，并串接 momo、长荣航空等商家，报道介绍它能帮用户完成哪些事。",
+  "en_title": "Meta's Muse Opens in Taiwan, Connected to Merchants Like momo and EVA Air: What Can It Do?",
+  "en_oneliner": "Muse is now available in Taiwan and connected to merchants such as momo and EVA Air, with coverage explaining what it can do for users."
  }
 }
