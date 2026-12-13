@@ -19511,5 +19511,29 @@
   "zh_oneliner": "有人用 Muse 一天清掉 961 封邮件，资安专家提醒别急着交出所有权限。",
   "en_oneliner": "A user cleared 961 emails in a day with Muse, while security experts warn against granting all permissions.",
   "en_title": "Meta Muse trial wave in Taiwan: 961 emails cleared in a day, experts warn on permissions"
+ },
+ "https://qiita.com/musing_lab/items/710793fea21cd58d00a2": {
+  "zh_title": "把网站运营交给 AI 智能体（Muse）的验证框架——把失败变成改进的机制",
+  "zh_oneliner": "作者为让 Muse 负责网站运营搭建了一套验证框架，把运行中的失败记录下来并转化为后续改进。",
+  "en_oneliner": "The author built a verification harness for letting Muse run a website, turning operational failures into subsequent improvements.",
+  "en_title": "A verification harness for letting an AI agent (Muse) run a website — turning failures into improvements"
+ },
+ "https://www.ithome.com/1/041/082.htm": {
+  "zh_title": "极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse AI 智能体安排购车试驾",
+  "zh_oneliner": "极星汽车与 Meta 合作，让部分地区的用户可以通过 Muse AI 智能体安排购车试驾。",
+  "en_oneliner": "Polestar has partnered with Meta so users in some regions can arrange a car test drive through the Muse AI agent.",
+  "en_title": "Polestar partners with Meta, letting users in some regions book test drives via the Muse AI agent"
+ },
+ "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kUUhNMGxCXzQ0UHFnT3JlOFpBbnZYOW5XanhaYlR5bUtnWFFTZjR0enJZLTlsODJRLUhOLUs4aFJWa21rRGtmVTI1QlRQOTd2N1BQYkJ5ZVMyZDNERjV0ajBndHpLcnFM?oc=5": {
+  "zh_title": "Meta Muse 在台湾上架，如何下载并交办第一个任务？",
+  "zh_oneliner": "Meta Muse 已在台湾上架，文章介绍如何下载并向它交办第一个任务。",
+  "en_oneliner": "Meta Muse is now available in Taiwan, and the article explains how to download it and assign it a first task.",
+  "en_title": "Meta Muse launches in Taiwan: how to download it and assign your first task"
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41Uldwdmh2d3dYc3psNGVyU01xMkl1MXJnbGpFWUdnd0hKRE5MM1pBanpZNld2QmVLYS1MQzg0LXB0TGU2THhQR2pVRUJlT2xvOVdNbU8xbUFHTmVsZGRQOVhjVEp0QQ?oc=5": {
+  "zh_title": "Meta 个人 AI「Muse」在台湾开放体验：日常事务、购物、旅游规划、预订餐厅一手包办",
+  "zh_oneliner": "Meta 个人 AI Muse 已在台湾开放使用，可协助处理日常事务、购物、旅游规划和餐厅预订。",
+  "en_oneliner": "Meta's personal AI Muse is now available in Taiwan, helping with everyday tasks, shopping, travel planning and restaurant reservations.",
+  "en_title": "Meta's personal AI Muse opens in Taiwan for everyday tasks, shopping, travel planning and restaurant bookings"
  }
 }
