@@ -3040,6 +3040,160 @@ def dedup_publish(items):
     return ranked
 
 
+# ---------------------------------------------------------------- 旧事件重报降权
+# 2026-12-13 新增：同题簇里 dedup_topics 保留排序最前一条，hot_score 带新鲜度，
+# 于是旧事件的最新重报会成簇代表冲到热榜前列、原稿被并掉（Accor/雅高接入
+# 12-07 已报道，12-13 重报冲到热榜第 2；英国 CMA 调查 12-11 已报道，12-13
+# 重报进前 10；两者还同时进了次日日报池）。修法：给条目标记「事件首见时间」，
+# 热榜按事件年龄算衰减，精选/日报池直接排除。时间线与详情页保留。
+# 事件键 = (实体, 谓词组)，故意用窄锚词，不用 _same_topic() 全量算簇首见
+# （规则 (2)(3) 过宽，30 天回测会误杀真新条目）。判定保守：条目的全部事件键
+# 都在 3 天以前首见才算重报——任一键是新的（如 Shopify 股价分析带新的合作键）
+# 就保留。实测/扩展到/新增功能等新角度标记、涨跌幅数字、预告类条目豁免。
+# 实体只认三类，防标题普通英文词冒充品牌：zh_title 里的拉丁品牌词、英文标题
+# 里的全大写缩写（CMA/KTX）、curated 中文品牌与地区。非 curated 实体要求
+# 30 天库内出现 2~40 次：只出现 1 次的是新事件，超过 40 次的是 Charm/Ember
+# 这类常驻主题。事件起点取最早一个「48 小时内同键 >=3 条」的密集波次起点，
+# 防预告/磋商报道污染首见（欧盟上线 11-30 有磋商报道，12-07 才是上线波次）；
+# 无密集波次时退回最早一条。回测（2026-12-13，3005 条）：近 7 天标记 19 条，
+# 全为重报/波次尾巴，地区上线日、Shopify 涨幅、Polestar 试驾、Adobe 接入、
+# 澳大利亚小企业版均未误杀。
+
+_STALE_CJK_BRANDS = ("雅高", "极星", "花旗", "摩根大通", "亚马逊", "沃尔玛", "苹果",
+                     "谷歌", "微软", "英伟达", "三星", "长荣", "路透", "彭博", "高盛",
+                     "瑞银", "巴克莱", "汇丰", "甲骨文", "英特尔", "高通")
+_STALE_REGIONS = ("英国", "欧盟", "欧洲", "韩国", "台湾", "香港", "日本", "巴西", "印度",
+                  "澳大利亚", "加拿大", "法国", "德国", "新加坡", "西班牙", "荷兰",
+                  "爱尔兰", "瑞士", "墨西哥", "新西兰", "阿联酋", "冰岛", "列支敦士登",
+                  "挪威", "瑞典", "丹麦", "芬兰", "意大利", "葡萄牙", "波兰", "泰国",
+                  "越南", "印尼", "马来西亚", "菲律宾", "沙特", "以色列", "土耳其",
+                  "南非", "尼日利亚", "肯尼亚", "埃及", "阿根廷", "智利", "哥伦比亚",
+                  "秘鲁", "奥地利", "比利时", "捷克", "希腊")
+_STALE_SYN = {"雅高": "accor", "极星": "polestar"}  # 中英品牌名归一到同一实体
+# 谓词组：(中文子串, 拉丁词干)。股价组故意不收——涨跌跟进本身是新数据，
+# 且会误杀投行首选股这类新报道。拉丁词干用词边界匹配，防 ban 命中 Ray-Ban。
+_STALE_PREDICATES = {
+    "investigate": (("调查", "反垄断"), r"antitrust|probe|investigat\w*"),
+    "booking": (("预订", "订房", "订票", "购票", "订位"), r"booking"),
+    "integrate": (("接入", "整合", "入驻", "集成"), r"integrat\w*"),
+    "partner": (("合作", "联手", "携手"), r"partner\w*"),
+    "launch": (("上线", "登陆", "推出", "开放"), r"launch\w*|rollout|roll\s*out"),
+    "ban": (("封禁", "封杀", "禁止", "挡在", "封锁"), r"ban|banned|block\w*"),
+    "pricing": (("定价", "降价", "价格"), r"pricing|cheaper"),
+    "lawsuit": (("起诉", "诉讼"), r"lawsuit|sued|suing"),
+    "privacy": (("隐私", "泄露"), r"privacy|breach"),
+    "scale": (("下载", "留存", "日活", "月活", "登顶", "纪录"), r"downloads|retention"),
+    "testdrive": (("试驾",), r"test drive"),
+    "shopping": (("购物", "下单"), r"shopping|checkout"),
+}
+# 实体停用词：通用词/平台/地区英文名/谓词本身，都不算品牌锚。
+_STALE_ENTITY_GENERIC = set("""meta muse ai the and for with from that this new how why what all its are has have will can now get use using used via per into
+brands brand account accounts beginner beginners create full guide guides tutorial step steps bot bots email address users user
+report reports news update updates launch launches release feature features app apps model models data privacy security
+review reviews analysis opinion story stories world week month year time people company business market stock stocks shares
+price prices growth digital online service services platform platforms tool tools way ways thing things make makes take
+show shows first more most over after before about their they them then than when where which while your yours our out
+off up down black friday christmas iphone android ios mac windows linux api sdk mcp gpu cpu llm vr ar xr
+google apple microsoft amazon samsung agent agents ray ban booking partner partners
+downloads retention shopping checkout pricing cheaper lawsuit probe antitrust
+uk eu us usa europe european asia asian korea korean japan japanese india indian brazil australia canada france french
+germany german singapore mexico spain spanish netherlands ireland irish switzerland swiss britain british england
+""".split()) | {w.lower() for w in _GENERIC_ACRONYMS}
+_STALE_ANTICIPATORY = ("即将", "将要", "计划", "准备", "有望", "最快",
+                       "coming soon", "expected to", "plans to", "set to")
+_STALE_NEW_ANGLE = ("实测", "亲测", "上手", "新增功能", "新功能",
+                    "扩展到", "扩大到", "扩大至")  # 注意不含裸「扩展」：CMA 重报标题带「扩展至多项服务」
+_STALE_FIGURE_RE = re.compile(
+    r"(涨|跌|升|降|增长|下跌|上涨|大涨|大跌)[^，。；]{0,8}?\d+(\.\d+)?\s*%"
+    r"|\d+(\.\d+)?\s*%[^，。；]{0,6}?(涨|跌|升|降)")
+
+
+def _stale_entities(it):
+    """条目的实体集合：{(实体, 是否 curated)}。"""
+    ents = set()
+    zh_title = it.get("zh_title") or ""
+    title = _strip_outlet(it.get("title") or "")
+    for w in re.findall(r"[A-Za-z][A-Za-z0-9]{2,}", zh_title):
+        lw = w.lower()
+        if lw not in _STALE_ENTITY_GENERIC:
+            ents.add((lw, False))
+    for w in re.findall(r"[A-Za-z][A-Za-z0-9']*", title):
+        if w.isupper() and len(w) >= 3 and w.lower() not in _STALE_ENTITY_GENERIC:
+            ents.add((w.lower(), False))
+    text = title + " " + zh_title
+    for b in _STALE_CJK_BRANDS:
+        if b in text:
+            ents.add((_STALE_SYN.get(b, b), True))
+    for r in _STALE_REGIONS:
+        if r in text:
+            ents.add(("region:" + r, True))
+    return ents
+
+
+def _stale_predicates(it):
+    text = ((it.get("title") or "") + " " + (it.get("zh_title") or "")).lower()
+    out = set()
+    for name, (cjk, lat) in _STALE_PREDICATES.items():
+        if any(w in text for w in cjk) or re.search(r"\b(?:" + lat + r")\b", text):
+            out.add(name)
+    return out
+
+
+def mark_stale_events(items):
+    """给每条目标记 _stale_first：旧事件重报的事件首见时间（datetime），
+    非重报为 None。items 须带 _pub/title/zh_title，覆盖整个 30 天库。"""
+    from collections import Counter, defaultdict
+    df = Counter()
+    per_item = []
+    for it in items:
+        ents = _stale_entities(it)
+        per_item.append((ents, _stale_predicates(it)))
+        for e, _ in ents:
+            df[e] += 1
+    key_times = defaultdict(list)
+    item_keys = []
+    for it, (ents, preds) in zip(items, per_item):
+        text = (it.get("title") or "") + " " + (it.get("zh_title") or "")
+        # 小企业版是独立产品线，上线键与地区主产品分开（澳大利亚小企业版
+        # 12-10 上线不算澳大利亚 11-17 上线的重报）
+        smb = bool(re.search(r"小企业|中小企业|small business", text, re.I))
+        keys = set()
+        for e, curated in ents:
+            if not curated and not (2 <= df[e] <= 40):
+                continue
+            for p in preds:
+                if p == "launch" and not e.startswith("region:"):
+                    continue  # 上线键只认地区，产品/功能推出不算事件键
+                keys.add((e + ":smb" if (p == "launch" and smb) else e, p))
+        item_keys.append(keys)
+        if any(m in text.lower() for m in _STALE_ANTICIPATORY):
+            continue  # 预告不算事件首见
+        for k in keys:
+            key_times[k].append(it["_pub"])
+    first_seen = {}
+    for k, ts in key_times.items():
+        ts.sort()
+        start = ts[0]
+        for t in ts:  # 事件起点 = 最早一个 48h 内同键 >=3 条的密集波次起点
+            if sum(1 for x in ts if t <= x <= t + timedelta(hours=48)) >= 3:
+                start = t
+                break
+        first_seen[k] = start
+    for it, keys in zip(items, item_keys):
+        it["_stale_first"] = None
+        if not keys:
+            continue
+        text = (it.get("title") or "") + " " + (it.get("zh_title") or "")
+        if (any(m in text.lower() for m in _STALE_ANTICIPATORY)
+                or any(m in text for m in _STALE_NEW_ANGLE)
+                or _STALE_FIGURE_RE.search(text)):
+            continue  # 预告/新角度/涨跌幅数字豁免
+        if all(k in first_seen
+               and (it["_pub"] - first_seen[k]) > timedelta(days=3)
+               for k in keys):
+            it["_stale_first"] = min(first_seen[k] for k in keys)
+
+
 def timeline_slot(it, sel_ids, base=""):
     pub = it["_pub"].astimezone(CST)
     badge = it["id"] in sel_ids
@@ -4517,14 +4671,19 @@ def main():
     live.sort(key=lambda x: x["score"], reverse=True)
     live = maybe_llm_rerank(live, site)
 
+    # 旧事件重报降权（2026-12-13）：标记事件首见时间，精选池排除重报，
+    # 热榜按事件年龄而非本条发布时间算衰减；时间线/详情页保留。
+    mark_stale_events(live)
+
     recent_48h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["selected_hours"])]
-    selected = [it for it in recent_48h if it["score"] >= sc["selected_min"]]
+    selected = [it for it in recent_48h
+                if it["score"] >= sc["selected_min"] and not it["_stale_first"]]
     selected.sort(key=lambda x: x["score"], reverse=True)
     selected = dedup_topics(selected)[:sc["daily_top"]]
 
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
     for it in last_7d:
-        age_days = (now - it["_pub"]).total_seconds() / 86400.0
+        age_days = (now - (it["_stale_first"] or it["_pub"])).total_seconds() / 86400.0
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
     hot = cap_families(dedup_topics(sorted(last_7d, key=lambda x: x["hot_score"], reverse=True)))[:sc["hot_top"]]
     # 2026-12-02：全部动态推送前去重——时间线也按同事件去重（此前只去精选/热点），
@@ -4831,8 +4990,12 @@ def main():
           f"days {raw_day_total}->{len(all_pub)}")
 
     if args.daily:
-        def build_period(kind, pool, window_label):
-            pool_sorted = sorted(pool, key=lambda x: x["score"], reverse=True)
+        def build_period(kind, pool, window_label, exclude_stale=False):
+            # 日报排除旧事件重报（2026-12-13）；周报/月报是回顾性质，不排除。
+            # pool 本身保留全量，摘要里的收录数不变。
+            cands = [it for it in pool if not it.get("_stale_first")] \
+                if exclude_stale else pool
+            pool_sorted = sorted(cands, key=lambda x: x["score"], reverse=True)
             items = dedup_topics(pool_sorted)[:sc["daily_top"]]
             per_cat = {}
             for it in items:
@@ -4902,7 +5065,7 @@ def main():
 
         # --- 日报（每天一份存档）
         last_24h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["daily_hours"])]
-        daily = build_period("daily", last_24h, "过去 24 小时")
+        daily = build_period("daily", last_24h, "过去 24 小时", exclude_stale=True)
         save_json(os.path.join(data_dir, "daily.json"), daily)
         daily_data_dir = os.path.join(data_dir, "daily")
         os.makedirs(daily_data_dir, exist_ok=True)
