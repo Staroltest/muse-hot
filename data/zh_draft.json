@@ -19904,5 +19904,32 @@
   "zh_oneliner": "这篇报道介绍用户如何用一条指令查看 Muse 保存的记忆内容，并手动修改这些 AI 记忆。",
   "en_oneliner": "This report explains how users can view what Muse remembers with a single command and manually edit those AI memories.",
   "en_title": "How Many Secrets Does Muse Remember? One Command Lets You View and Manually Edit Its AI Memory"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEd2UU9uS1IwcFNwcEk3UmJkdTRibDZqNEtfelNmYzIyeHkyYVRENnNnWTJXQ2lHOTZfVWVHdV9yck9SR2pxNzNuVDByMWpzMmZUaTJXMTRZcmp6TVdlaWVWQnpOX2pEMWZOb0JRVkNNWE1fZ2Y5c2FjeW8xcTQzcmcwM3VsUFF1R3ZNWWR3?oc=5": {
+  "zh_title": "Meta Muse 在欧盟27国全部登顶，这对 Meta 利润率意味着什么",
+  "zh_oneliner": "Muse 在欧盟全部27个国家登顶，报道分析这一势头可能如何影响 Meta 的利润率。",
+  "en_oneliner": "Muse has reached No. 1 across all 27 EU countries, and the report examines what that momentum could mean for Meta's margins."
+ },
+ "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3NGOXBhOGh3UWNLWEN1bjZLUFJVY0JsTXRLYjBTSEp3UGFfZ0RtT045alEtLTYxUFdlMFNmU1A4WHp1V3haVkZFY3ktUlhVeGkxaGphTFE2NVUxMjg4anFob2l0YzdMdHFrVnJDalQtZU5lVHlmMksxZlJUM0FzNzFLRWZWTHlaLU1paHdnTnlNcmhOeWlV?oc=5": {
+  "zh_title": "Muse 扩展至多项服务之际，Meta Platforms 遭英国反垄断调查",
+  "zh_oneliner": "随着 Muse 推广到 Meta 的多项服务，英国监管机构对 Meta Platforms 展开反垄断调查。",
+  "en_oneliner": "As Muse rolls out across Meta's services, UK regulators have opened an antitrust probe into Meta Platforms."
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlpORUc0NzFvOTJMTnJPTkg4aWJxY19wcWVrUnpvNld6aFk4alNBOHdCM25KaGM5WktRcTVZLUg5dGhjWkk0R1BweFo1N1VvaksyTk9JNEI5NzNadUtJc3hSNm9icGRsaTdzRzE2NWhHS2tHTFI3eU9RdkJnMmVHUTBvbEwxb1FHOVRzWFdORGRSRE5qZzZVOGx0RFZTUEtpeVVWYkV4STFmWUxq?oc=5": {
+  "zh_title": "Muse 登陆法国：你会把整个人生都托付给 Meta 吗？",
+  "zh_oneliner": "Muse 在法国上线，文章探讨用户把日常生活全面交给 Meta 的智能体意味着什么。",
+  "en_oneliner": "Muse has arrived in France, prompting a look at what it means to entrust everyday life to Meta's agent.",
+  "en_title": "Muse arrives in France: what if you entrusted your whole life to Meta?"
+ },
+ "https://qiita.com/kaz32/items/6cfd57176984f694fc6c": {
+  "zh_title": "让 Meta Muse 构建内核，核对位级一致后在真机上启动——Qua Station 部署记录（8）番外篇",
+  "zh_oneliner": "作者让 Meta Muse 为 Qua Station 构建内核，核对位级一致后在真机上成功启动。",
+  "en_oneliner": "The author had Meta Muse build a kernel for Qua Station, verified it was bit-identical, and booted it on real hardware.",
+  "en_title": "Having Meta Muse build a kernel, verifying bit identity, and booting it on real hardware — Qua Station deployment notes (8), extra edition"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1J1cFFUX2pWcl93ZF9VeWM1YklVN0Z6d2pzdjVEdUR3MUhuSzlPcjhLR2NWM1NfNEIzd3dRY0VUOHp2MmVNSzgyQmNld2lHaGhPcmhkd0s3TG9wQmstQUJlZ2JXV0NMaFdzdHJRX3RKRUJYc05uQnhuUS1vMHh0VVd3OE5rZmduSHV5azZObXBUMTFySWYzQ0tTNF92eFhoRHlSY0k4elY4ZFhIaEI3XzFFektoZVBFVk9B?oc=5": {
+  "zh_title": "Epoch AI ECI 记分卡：Meta Muse Ember 1.1 在253个模型中排第22，AIME 100%、SimpleQA 30%",
+  "zh_oneliner": "Epoch AI 的 ECI 记分卡将 Meta Muse Ember 1.1 列在253个模型中的第22位，并给出其 AIME 与 SimpleQA 成绩。",
+  "en_oneliner": "Epoch AI's ECI scorecard ranks Meta's Muse Ember 1.1 22nd among 253 models, with its AIME and SimpleQA scores noted."
  }
 }
