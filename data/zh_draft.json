@@ -15265,11 +15265,6 @@
   "en_oneliner": "Gmarket is bringing Meta's Muse AI agent into the shopping flow to make ordering faster.",
   "en_title": "\"AI Agents Accelerate Shopping\": Gmarket Links Up with Meta Platforms' MUSE"
  },
- "https://medium.com/@julius20htx/metas-muse-ai-agent-is-now-live-in-the-eu-here-s-what-it-does-and-how-to-get-1-billion-bonus-67d9e937edd5?source=rss------muse-5": {
-  "zh_title": "Meta 的 Muse AI 助手现已在欧盟上线：功能与奖励领取方式详解",
-  "zh_oneliner": "介绍 Muse 在欧盟上线后的主要功能，以及文中提到的奖励领取方式。",
-  "en_oneliner": "An overview of what Muse can do now that it has launched in the EU, plus how to claim the bonus mentioned in the article."
- },
  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlFUcW9TbXN3SE9mWG5xQnhmVWE0QUxPNDlTOEY2ODBDUFV6TzdrUUZqYWlDM1VGU1cwblVGczRmdXR4X1dkdWJCbkpadjBDWU84WDRUNnhCcFNFaVpzX2thbWVlV3Q3V3AwdC1qckNIUFM3akdLaGtEaHI1SkhueFdieDhUdnYwa3c?oc=5": {
   "zh_title": "Meta 在欧盟推出 Muse，一款面向 iPhone 与安卓的免费 AI 助手",
   "zh_oneliner": "Meta 把免费 AI 助手 Muse 带到欧盟，iPhone 与安卓用户均可使用。",
@@ -16123,11 +16118,6 @@
   "zh_oneliner": "作者分享了反复试验 Meta 的 Muse SOUL.md 的经历，这次把角色扮演效果推到极致，看看能玩出什么花样。",
   "en_oneliner": "The author shares their trial-and-error experiments with Meta's SOUL.md for Muse, this time pushing role-playing to the limit to see what it can do.",
   "en_title": "Experimenting with Meta's SOUL.md for Muse 03: Going All-In on Role-Playing"
- },
- "https://dev.to/felixheo/muse-just-opened-in-the-uk-and-eu-heres-what-i-actually-use-it-for-and-1-billion-tokens-to-try-1nbb": {
-  "zh_title": "Muse 刚在英国和欧盟上线——我的真实用法分享（附 10 亿 token 试用）",
-  "zh_oneliner": "随着 Muse 在英国和欧盟上线，作者分享了自己日常真正用 Muse 做的事情，以及上手试用的方法。",
-  "en_oneliner": "With Muse now available in the UK and EU, the author shares what they actually use Muse for day to day and how to try it out."
  },
  "https://www.youtube.com/watch?v=JiJ7cUIZpm4": {
   "zh_title": "Muse Charm与「入口争夺战」：谁将站在人工智能与我们之间",
@@ -20076,5 +20066,29 @@
   "zh_title": "个人 AI 智能体入门：Meta Muse、Claude Duet、ChatGPT Dots 与 Grok Bot 该选哪个",
   "zh_oneliner": "一篇入门指南对比四款个人 AI 智能体，并精选 18 篇帖子说明各自适合的使用场景。",
   "en_oneliner": "A beginner's guide compares four personal AI agents and curates 18 posts showing which one fits which use case."
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpuVnNMYlJSUzlmb2sxUElFeU9Lak5mVVdsM0FMLXpBeXgtM3JsZWZFTjh3MlNMR3YtNnhua3NJYUNxU1JQdVdyMWQxZEVkTDVwblJ0QkJtZEs1VTN3d004QWRTdW1YcmFyNjZ5bHN4OUQwVzV6VncxMlQtNUlrZlFTUzJLVUtWVnM0TXl5VldNNTRwZ2xZaWlYT3BscnJROHRPVGhEVkhvUzNDTTYtQTFYcjFCcmxod2tpTWZ3?oc=5": {
+  "zh_title": "Meta 的 Muse AI 智能体：增长放缓，广告将至",
+  "zh_oneliner": "文章讨论 Muse 增长放缓的迹象，以及 Meta 可能为其引入广告的动向。",
+  "en_title": "Meta's Muse AI agent: slowing growth and advertising",
+  "en_oneliner": "The piece looks at signs of slowing growth for Muse and Meta's possible move to introduce advertising."
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yMHN3bjdqdVhrWTFxZzlQYUFQRVlwOEJ0RXR6Q192ejdNanpVdENzakZKaUxUUlhVY1ozSk5Yb2xaNWQwWGhoZVpfdTljZUZzNnBqVTlZcjA4Z29TTVhydnlyQXlaOG92YzNB?oc=5": {
+  "zh_title": "Muse 免费又好用？杜奕瑾揭资安疑虑：如同自愿交出家门钥匙",
+  "zh_oneliner": "杜奕瑾指出 Muse 免费好用背后的资安疑虑，形容授权如同自愿交出家门钥匙。",
+  "en_title": "Free and handy Muse? Tu Yi-chin flags security concerns: like voluntarily handing over your house keys",
+  "en_oneliner": "Tu Yi-chin warns about security concerns behind the free and handy Muse, likening the access granted to voluntarily handing over your house keys."
+ },
+ "https://nervegna.substack.com/p/muse-has-landed-in-europe-now-your": {
+  "zh_title": "Muse 已登陆欧洲：你的品牌得在没有界面的情况下运转了",
+  "zh_oneliner": "Meta 的智能体已能在 WhatsApp 内购物、预订与付款，常用品牌已接入；对数字产品设计者而言，需求简报就此改变。",
+  "en_title": "Muse has landed in Europe. Now your brand has to work without its interface.",
+  "en_oneliner": "Meta's agent now shops, books and pays from inside WhatsApp, and brands you use every week are already wired in. For anyone who designs digital products, the brief just changed."
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLU9QV25KOWNidEFDOWRpUkh3TWdEd0QtUl9HeWk2UlJ1d0hEY3RvYmxIWVpPcHpSR196SmI0U0R3ZkdOQXRlWGJkQ2xCRGxWS2tzYlkzNXZ3OUlIREJ0TFlfVE8tREw4NWFuZnhBX052UmNvRS1aYnVDQ3BhWGpmV0FGcVhFVDRYODYxMGwzeTR4Ukxwa21pMVhRcFRKQU1tSXlvRGJNcEFmZUc2Slhxa3dLRk5pc2JHTHBKLTFHdw?oc=5": {
+  "zh_title": "Meta 的 Muse：增长放缓与广告支出",
+  "zh_oneliner": "文章讨论 Muse 增长放缓的迹象，以及 Meta 可能为其引入广告的动向。",
+  "en_title": "Meta's Muse: slowing growth and advertising spend",
+  "en_oneliner": "The piece looks at signs of slowing growth for Muse and Meta's possible move to introduce advertising."
  }
 }

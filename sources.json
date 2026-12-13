@@ -364,6 +364,13 @@
       "name": "Google 新闻：Muse Meta（繁中）",
       "tier": "T3",
       "url": "https://news.google.com/rss/search?q=Muse%20Meta&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "category_hint": "opinion",
+      "id": "sorted-pixels",
+      "name": "Sorted Pixels",
+      "tier": "T3",
+      "url": "https://nervegna.substack.com/feed"
     }
   ]
 }
