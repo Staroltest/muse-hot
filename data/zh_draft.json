@@ -20059,5 +20059,22 @@
   "zh_oneliner": "报道提醒下载过 Meta Muse 的用户检查账号，称台湾、日本等地出现来自美国 Cedar Mill 的异常登入记录案例。",
   "en_oneliner": "A report urges people who downloaded Meta Muse to check their accounts, citing cases in Taiwan and Japan of login records from Cedar Mill in the United States.",
   "en_title": "Downloaded Meta Muse? Check your account: Cedar Mill login records reported in Taiwan and Japan cases"
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSHdGd2x2X09YekdCVWliUTgybW9uRlRGaC0xUmFhTVI2RHptM0Vkd2xJY1VTdXFjejhpSmRKRUROQ3BGTlVNMEpZR3F0U0RjNUxHejAzbG9VV0g3b29XVzFaSDlhMnV6Q0lyUnJFLUFjeXRmbUpTSGxrWFFXbXh0cVY4cnpZdVh4U2ZzMnBlb3VXeHZqTE82YW1MdVNwdlR2MEo5WXhLUWo2cXphTDkzOTZFWEF0Nk43QldHY25WRQ?oc=5": {
+  "zh_title": "实测 OpenAI Dots、Meta Muse 与 Pickle：韩国场景下 Pickle 体验更胜一筹",
+  "zh_oneliner": "韩媒在韩国使用场景下横向实测三款个人 AI 智能体，认为本土产品 Pickle 的体验优于 OpenAI Dots 与 Meta Muse。",
+  "en_oneliner": "A Korean outlet tested three personal AI agents in Korean usage scenarios and found local product Pickle outperformed OpenAI Dots and Meta Muse.",
+  "en_title": "Testing OpenAI Dots, Meta Muse and Pickle: Pickle Wins in Korean Scenarios"
+ },
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iMXY1QnctVm5kakVxTmljSG9uczg2Snl6VnczUFZRaXpaLVRnQ2pfZ2ZzRVJJeWFxSzNFeVliNnNRX3gwTGV5VXNHd2w0dEFIejNxSlJ2YWg2Sk5RMDlMdm1ZN2Fpb3FaQWxUSDk0Z2Rmazl4djRzTGVZQkZvQdIBhgFBVV95cUxNTkFhR3dxVGdTem9RUWNxd3lHNkpmZk9pWWRsMmstVlFpTFhyUXRaS3JPMkpsVVdROFhhcGhXWFc2SmFDOWFhSi1oM29jckJHQW1UaTFwelg3RGt2UDBJMTFvbjV6aG1POXZ2Q1JJekRvckJhaEo5RjROX3p3TklpSml6SklTZw?oc=5": {
+  "zh_title": "Meta 手机或主要为其 Muse 助手提供一块屏幕",
+  "zh_oneliner": "法媒称 Meta 潜在的自有手机主要价值在于为 Muse 助手提供专属硬件屏幕。",
+  "en_oneliner": "A French outlet says a potential Meta phone would mainly serve as a dedicated screen for its Muse assistant.",
+  "en_title": "A Meta Phone Would Mainly Give Its Muse Assistant a Screen"
+ },
+ "https://sidsaladi.substack.com/p/personal-ai-agents-101-meta-muse": {
+  "zh_title": "个人 AI 智能体入门：Meta Muse、Claude Duet、ChatGPT Dots 与 Grok Bot 该选哪个",
+  "zh_oneliner": "一篇入门指南对比四款个人 AI 智能体，并精选 18 篇帖子说明各自适合的使用场景。",
+  "en_oneliner": "A beginner's guide compares four personal AI agents and curates 18 posts showing which one fits which use case."
  }
 }
