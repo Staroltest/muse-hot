@@ -19535,5 +19535,29 @@
   "zh_oneliner": "Meta 个人 AI Muse 已在台湾开放使用，可协助处理日常事务、购物、旅游规划和餐厅预订。",
   "en_oneliner": "Meta's personal AI Muse is now available in Taiwan, helping with everyday tasks, shopping, travel planning and restaurant reservations.",
   "en_title": "Meta's personal AI Muse opens in Taiwan for everyday tasks, shopping, travel planning and restaurant bookings"
+ },
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pWUNOZVFubVFfc0E0RVowNlp6UnpPajFXMWRCYmdRV2UtN05Ka08tOTdheDBIYlhLeWtJb2FTS19TdUdXQk11akdzRVRCTnEwRzEyY0puRE9LZw?oc=5": {
+  "zh_title": "极星汽车与 Meta 达成合作，在瑞典等四国上线 Muse AI 智能体预约试驾功能",
+  "zh_oneliner": "极星把 Muse 接入试驾预约，瑞典等四国用户可通过 AI 智能体安排试驾。",
+  "en_oneliner": "Polestar has integrated Muse into test-drive booking, letting users in Sweden and three other countries arrange a drive through the AI agent.",
+  "en_title": "Polestar Partners With Meta to Launch Muse AI Agent Test-Drive Booking in Sweden and Three Other Countries"
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KbHpubEI5U2RIVVpJZVBTMEhzX044NklWa0tBbEhxdVRfcko3cGxvQTUtNURDQlRXaGIyRlI3bFM3Q09Ob3VNNElMNGZvSVZwNEE3V2JYS2xjcFQwOGlaZ3hUeDEyTkVqVWV3dnBELVktLWhvRlZB?oc=5": {
+  "zh_title": "Meta Muse 扩充商务工具整合，测试 Meta One 方案提供使用额度",
+  "zh_oneliner": "Muse 正在扩展与商务工具的整合，并测试以 Meta One 方案提供使用额度的模式。",
+  "en_oneliner": "Muse is expanding its integration with business tools and testing a Meta One plan that provides usage credits.",
+  "en_title": "Meta Muse Expands Business Tool Integrations and Tests Meta One Plan With Usage Credits"
+ },
+ "https://zenn.dev/kanariia/articles/6ae219efea7e27": {
+  "zh_title": "用 Notion 连接 Claude Duet 与 Meta Muse：共享记忆与 AI 之间的书信箱「AI Post」",
+  "zh_oneliner": "作者用 Notion 把 Claude Duet 与 Muse 连起来，让两个 AI 共享记忆并通过「AI Post」互相写信。",
+  "en_oneliner": "The author connects Claude Duet and Muse through Notion, letting the two AIs share memory and exchange letters via an \"AI Post\" box.",
+  "en_title": "Connecting Claude Duet and Meta's Muse in Notion: Shared Memory and an \"AI Post\" Letterbox for AIs"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM3dDRHp1MFBiTzlaTlhZWGVMM3dtX2FIWk1WNUZSTUZLVmJLWDBnTjh4N000UHZkXzhlS04tTGQydUhHc3hpSDZYRVlUMVUyR0Y5b0RaWmktOS1jcDNoNTd0QkFOSk1qMXF2Y2UtVF94TEhFWG9wU1p1UzIzWmw4MENRLVdRZTdObkVWaEN3N1dLX1VfazB1Mw?oc=5": {
+  "zh_title": "Muse 登上 CarPlay：Meta 的 AI 进驻汽车",
+  "zh_oneliner": "Meta 的 Muse 进入 CarPlay 车载场景，驾驶者可在车内使用这款 AI 助手。",
+  "en_oneliner": "Meta's Muse is arriving on CarPlay, bringing the AI assistant into the car for drivers.",
+  "en_title": "Muse on CarPlay: Meta's AI Moves Into the Car"
  }
 }
