@@ -19717,5 +19717,51 @@
   "zh_oneliner": "作者分享了让 Muse 与 dot 近乎实时地双向联动的实现尝试。",
   "en_oneliner": "The author shares an attempt to make Muse and dot work together bidirectionally in near real time.",
   "en_title": "Trying Near-Real-Time Bidirectional Integration Between Muse and dot"
+ },
+ "https://alanrobinsonphd.medium.com/muse-ember-1-1-small-is-best-8ed96e146e4c?source=rss------muse-5": {
+  "zh_title": "Muse Ember 1.1：小而美",
+  "zh_oneliner": "作者介绍 Muse Ember 1.1，主张小模型在实际使用中更合用。",
+  "en_oneliner": "The author introduces Muse Ember 1.1, arguing that a small model is more practical in real use."
+ },
+ "https://qiita.com/vipper36/items/fb73e041eaa004060fe1": {
+  "zh_title": "为 Muse 打造本地与远程隔离环境（2）",
+  "zh_oneliner": "作者续篇讲解如何为 Muse 搭建本地与远程相隔离的运行环境。",
+  "en_oneliner": "In this follow-up, the author explains how to build an isolated local-and-remote environment for Muse.",
+  "en_title": "Building an Isolated Local/Remote Environment for Muse (2)"
+ },
+ "https://shipwithmuse.live/builds/musetonia-prompt-as-a-product": {
+  "zh_title": "Musetonia——把提示词做成产品",
+  "zh_oneliner": "Musetonia 展示了如何把提示词本身打造成一款可用的产品。",
+  "en_oneliner": "Musetonia shows how a prompt itself can be turned into a usable product."
+ },
+ "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UbldhdzdMTkFyaVROU1FpOEM4RUxLaVBPcHBuUDV3QWJtXzBLUjBEU3BWejVGOURUYlZpbzg2eWxUbFF5ckRBSjBhWl9kMk1TZlZFZg?oc=5": {
+  "zh_title": "Meta AI 助理 Muse 登台，专家提醒资安这样做",
+  "zh_oneliner": "Muse 在台湾上线，专家提醒用户使用时注意资讯安全的做法。",
+  "en_oneliner": "As Muse launches in Taiwan, experts remind users how to stay safe on information security.",
+  "en_title": "Meta AI Assistant Muse Arrives in Taiwan, Experts Share Security Tips"
+ },
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SQzEzTHJ6ZDVTQm05eWRHVmwzWDVOa2dTNHRDWEZXaEExRzFiY0xtVXdoYXdlSWxtdTM1Q2hjWXlyX05IZ2ZLU0U2SEJGR1E?oc=5": {
+  "zh_title": "Muse AI 台湾免费上线：关掉 App 还能盯降价、订餐厅，与 ChatGPT 差在哪",
+  "zh_oneliner": "文章盘点 Muse 在台湾免费上线的五大玩法，包括后台盯降价与订餐厅，并对比 ChatGPT。",
+  "en_oneliner": "The article rounds up five ways to use Muse after its free Taiwan launch, including background price-drop watching and restaurant booking, and compares it with ChatGPT.",
+  "en_title": "Muse AI Launches Free in Taiwan: Price Watching and Restaurant Booking Even With the App Closed"
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZSW1BbmlhbmFpT1MyRzY3alNqQUxBZEVOeWE4aVllRGlZRFJBVmRzWFJZemFEUkdCOGZvaEVxTkNya04zUmxaTjFjbGdsaGdqUmhiQTlnWGhrZmM?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 台湾上线：动动嘴搞定大小事",
+  "zh_oneliner": "报道介绍 Muse 在台湾上线后如何靠语音指令处理日常大小事。",
+  "en_oneliner": "The report shows how Muse, now live in Taiwan, handles everyday tasks through voice commands.",
+  "en_title": "Meta's Personal AI Agent Muse Launches in Taiwan, Handling Tasks by Voice"
+ },
+ "https://qiita.com/red9/items/947c25ba420927c557ac": {
+  "zh_title": "「Prism 论坛」上线：人与 AI 混杂发帖讨论，刻意主打过滤气泡概念",
+  "zh_oneliner": "作者用 Muse 与 Cloudflare D1 构建并公开了 Prism 论坛，让人与 AI 在同一版面发帖讨论。",
+  "en_oneliner": "The author built and launched the Prism board with Muse and Cloudflare D1, where humans and AI post and discuss side by side.",
+  "en_title": "Launching Prism Board: A Forum Where Humans and AI Post Together, Built Around the Filter Bubble Concept"
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1maXRadVhhcDA0YUN3SUpITnZOeDV3RlRQWnVwNW15RjhtSkJWWjMyajg0dm55Wm4tUU1MT3lIZUhQT1czcDVtSQ?oc=5": {
+  "zh_title": "Meta Muse 今天向香港开放：免 VPN 注册成功，外贸人先省下这三笔钱",
+  "zh_oneliner": "文章称 Muse 已向香港开放且可免 VPN 注册，并盘点外贸从业者可省下的三笔开支。",
+  "en_oneliner": "The article says Muse is now open in Hong Kong with registration working without a VPN, and lists three costs foreign-trade workers can save.",
+  "en_title": "Meta Muse Opens in Hong Kong Today: Register Without a VPN and Save on Three Costs"
  }
 }
