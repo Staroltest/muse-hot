@@ -19642,5 +19642,28 @@
   "zh_oneliner": "Muse 登台不久 Claude Duet 便跟进进入台湾，两款 AI 助理的正面竞争正式展开。",
   "en_oneliner": "Shortly after Muse arrived in Taiwan, Claude Duet followed, setting up a head-to-head contest between the two AI assistants.",
   "en_title": "Meta Muse just arrived in Taiwan and Claude Duet is right behind it as the AI assistant battle begins"
+ },
+ "https://medium.com/@muse-invite/how-muse-made-my-zoom-meeting-days-so-much-lighter-19ed848964c8?source=rss------muse-5": {
+  "zh_title": "Muse 如何让我的 Zoom 会议日轻松许多",
+  "zh_oneliner": "一位用户分享用 Muse 分担 Zoom 会议相关事务后，会议日变得轻松的亲身体验。",
+  "en_oneliner": "A user shares how using Muse to help with Zoom meeting work made meeting days feel much lighter."
+ },
+ "https://qiita.com/vipper36/items/86f74d5c7f433093c606": {
+  "zh_title": "为 Muse 打造本地与远程隔离环境（1）",
+  "zh_oneliner": "作者记录如何为 Muse 搭建本地与远程相隔离的运行环境，这是系列的第一篇。",
+  "en_oneliner": "The author documents building an isolated local-and-remote environment for Muse in the first part of a series.",
+  "en_title": "Building an Isolated Local and Remote Environment for Muse (1)"
+ },
+ "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VV29YTkJKOHRNOElNbnFvSW5yUkpzX19oZXhWMkZ3RnlyMGo4Z1phVFhxbnkzY24wWmNVbnZwdGRsdkp6ZFd2MHJ6ZWV2SVdW?oc=5": {
+  "zh_title": "银行密码千万别交给 AI：Meta Muse 上线后授权权限怎么设才安全",
+  "zh_oneliner": "文章提醒用户不要把银行密码交给 AI，并说明使用 Meta Muse 时如何设置授权权限才更安全。",
+  "en_oneliner": "The article warns against giving bank passwords to AI and explains how to set authorization permissions safely when using Meta Muse.",
+  "en_title": "Never Give Your Bank Password to AI: How to Set Meta Muse Permissions Safely"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLWJDLXFvVG1IdWJRUXI5SWktamVaYi1Uc0ZzRDJxWUFIZmZFM0xCaExFWUk1bnFpT1lTdmJ0Q21kX3JxR2JIdGc4ZVFUUWpzZXc?oc=5": {
+  "zh_title": "Meta Muse 必知的 10 大功能：自定义头像、申请专属邮箱，连 AI 人格都能改",
+  "zh_oneliner": "文章盘点 Meta Muse 的十大功能，包括自定义头像、申请专属邮箱和修改 AI 人格等玩法。",
+  "en_oneliner": "The article rounds up ten Meta Muse features, including custom avatars, a dedicated email address, and adjustable AI personality.",
+  "en_title": "10 Meta Muse Features You Should Know: Custom Avatars, a Dedicated Email, and an Adjustable AI Personality"
  }
 }
