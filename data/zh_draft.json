@@ -19682,5 +19682,17 @@
   "zh_oneliner": "文章对比 Claude Duet 与 Meta Muse 的核心功能、使用须知和价格方案，帮助读者分辨两款产品。",
   "en_oneliner": "The article compares Claude Duet and Meta Muse on core features, usage notes, and pricing to help readers tell the two apart.",
   "en_title": "What Is Claude Duet and How Does It Differ From the Popular Meta Muse? Features, Usage Notes, and Pricing Explained"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kbEdBSWtjVVhNVVZQN1JQMFZ0YXphWlE2dVVaMWdlSTQwNVZOM3JUOTd5eHcxcTc5T0hwRjlGSF9CY2lMUzBVSHhUN2paVE02RG5QNlFXTFR2RnpiRUhDVFAtSTlrZ1hCYU9zOEpUdnVYUElNQldZY1B5Ql80c3c?oc=5": {
+  "zh_title": "WhatsApp 里的 Muse：Meta 允许关闭哪些功能",
+  "zh_oneliner": "法媒介绍 WhatsApp 中 Muse 的可关闭选项，帮助用户了解如何减少或停用这一 AI 入口。",
+  "en_oneliner": "A French report explains which Muse options in WhatsApp Meta lets users turn off, helping users reduce or disable the AI entry point.",
+  "en_title": "Muse in WhatsApp: What Meta Lets You Turn Off"
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ILWRGU2lNX1hPT0dMWVU1cXJqemlIY2hSMHU2R3FXLVF4QTJmb1JxUHdXWXlXYV9obDRkVnV3VDV4YWJBQVdPMXRyMA?oc=5": {
+  "zh_title": "刚登台！Muse 被指乱报他人银行余额、读取加密讯息，Meta AI 代理爆严重资安漏洞",
+  "zh_oneliner": "Muse 在台上线不久便被指误报他人银行余额并读取加密讯息，引发对 Meta AI 代理安全性的质疑。",
+  "en_oneliner": "Shortly after launching in Taiwan, Muse was accused of misreporting others' bank balances and reading encrypted messages, raising questions about the Meta AI agent's security.",
+  "en_title": "Just Launched! Muse Accused of Misreporting Others' Bank Balances and Reading Encrypted Messages as Meta AI Agent Faces Serious Security Flaws"
  }
 }
