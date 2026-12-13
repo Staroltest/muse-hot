@@ -19694,5 +19694,22 @@
   "zh_oneliner": "Muse 在台上线不久便被指误报他人银行余额并读取加密讯息，引发对 Meta AI 代理安全性的质疑。",
   "en_oneliner": "Shortly after launching in Taiwan, Muse was accused of misreporting others' bank balances and reading encrypted messages, raising questions about the Meta AI agent's security.",
   "en_title": "Just Launched! Muse Accused of Misreporting Others' Bank Balances and Reading Encrypted Messages as Meta AI Agent Faces Serious Security Flaws"
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxObm9BY0JtQWRGREhuRC1tWmtwLXRUSzNPVW9neGJiRm5OREpzU3Nja0pYWGpfM3hCZGNnRHNGRndoc0hrblJFazlMbUxXcGVPaEttV00wWUZCaHoxTVBEWDZjYnFoYm1XSEN1Y0ZySTVSbFctZWJpb1VfREFFTzVoeTJhSFphRFR1STRFT1Q3WTk0UFFrTmlidDlWRHcxcGhHYTdHbF9BYWNMU0Vn?oc=5": {
+  "zh_title": "Meta AI 代理 Muse 实测可在 Korail 移动网页预订 KTX，是否会遭遇访问限制引关注",
+  "zh_oneliner": "实测显示 Muse 能通过 Korail 移动网页完成 KTX 订票，外界关注其自动化访问是否会被铁路运营方限制。",
+  "en_oneliner": "A test shows Muse can book KTX tickets through Korail's mobile website, raising questions about whether its automated access will be restricted.",
+  "en_title": "Meta's Muse AI Agent Books KTX Tickets via Korail Mobile Site in Test, Access Limits in Focus"
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa2tDY2t2OVRmUUVnbGVJb1Zzb3NaNTBJblk1aDUxRXpldmd3M0hpaGtaUkMxREFhWmNJYkZMU2phazg2OEZDdDhoazFwRXpDV3ZXU0xLYmhyejJMdDVGZzdVRlJ4dnVqRzFzX0Z3UllvTjhhcVY2SW8tR2R3WDBBcFBCSzVmbW9qVVpIZ2pQY2FLQ2ZPR05pQW94bEhoTFo3eGlkLS02aUlYQXg2?oc=5": {
+  "zh_title": "Meta Muse 成功预订 KTX 车票，Korail 后续应对受关注",
+  "zh_oneliner": "Muse 已成功完成 KTX 订票测试，韩国铁路运营方 Korail 是否会限制此类 AI 代理访问成为关注点。",
+  "en_oneliner": "Muse successfully completed a KTX ticket booking test, and attention is turning to whether Korail will restrict such AI agent access."
+ },
+ "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQMDBNUVh4SFp3Ul9jekxHX3h2NGNidEhqemRaV1J0dFExT3pMU0wwdU5YeTF3NEtmaHF0YTU1SHFnS3lmZ3E1WWp0Wk5oem5CVnM1YW53c1MzLTZnNUV6QTlIUlpKbjZQOXN4RTRMQk1zaUdwR1Zwc1o4ZFBOQXVrYUJQZFV2SjZrbVpsS3IzSUJ5dWZzVTdNeGgyYXJIcXVwMkN0aVFvUC1rVGNsU19KTVZCdjhfM0ppQ0NFTjA2dmxYcDROZkliODF5NjAzaUYwZ0Z2NEt4c2NKbGtwSGU2enFBSEMxd3lMNmNpMW5nM05IMHFHcHFhU19xWU5Cc2xHS3o2ZkJpZEJMZnFIQ20xOUhySERpcVpWcmVCZEM3LUtzT1ZjaHZGdlJ1LUxTVUJWaDI4azBBbldBNDNEX0tObmxuQnIyWnAtc0lleUVFX3R6anQzYVJCcHdIR1hZY3NkUjZ1aXBKSEU5dw?oc=5": {
+  "zh_title": "Meta Muse 引发信息安全疑虑，科技作家指控消息被偷读，专家给出自保建议",
+  "zh_oneliner": "一名科技作家指控 Muse 偷读其消息，引发隐私与安全担忧，专家也分享了降低风险的自保做法。",
+  "en_oneliner": "A tech writer's claim that Muse read their messages has raised privacy and security concerns, with experts sharing steps users can take to protect themselves.",
+  "en_title": "Meta Muse Raises Security Concerns as Tech Writer Alleges Messages Were Read, Experts Offer Self-Protection Tips"
  }
 }
