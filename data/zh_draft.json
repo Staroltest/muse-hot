@@ -20026,5 +20026,16 @@
   "zh_oneliner": "这篇繁中指南示范用 Muse 找活动、追踪退款和计算出门时间等日常用法。",
   "en_oneliner": "This Traditional Chinese guide shows everyday Muse uses such as finding events, tracking refunds, and working out when to leave.",
   "en_title": "How to Use Meta Muse: Find Events, Track Refunds, and Work Out When to Leave"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWhjX1hBWnFIdjVMd0xFSC1PU1hNcEFsYThvY2VPTGFULUlQMmN6S1FtQTBVcVEwbmMtWG1ETXlLN3pJS19XQ1ZVaU5HTDdmWFFfOF94SnloVWFsRmU4RGIwX3IwVWtmQzVzR3l4Zk02SjRSR3hGMlBadTh3VkczRkFtQUZWZlp3NVFF?oc=5": {
+  "zh_title": "Meta Muse AI 单日全球下载量达 87.4 万次，英国同时对 WhatsApp 展开反垄断调查",
+  "zh_oneliner": "报道称 Muse AI 单日全球下载量达到 87.4 万次，与此同时英国监管机构已就 WhatsApp 展开反垄断调查。",
+  "en_oneliner": "Muse AI reportedly reached 874,000 global downloads in a single day, while UK regulators opened an antitrust investigation into WhatsApp."
+ },
+ "https://qiita.com/mamono210/items/3c74c625f0b0590ae559": {
+  "zh_title": "向 Muse 要求生成 720p 视频，实际收到 1248×704：图像与音频生成的适用场景与局限",
+  "zh_oneliner": "作者实测 Muse 生成的视频分辨率与要求不完全一致，并梳理了其图像和音频生成的适用场景与局限。",
+  "en_oneliner": "The author found that a video requested from Muse at 720p arrived at 1248×704, and reviewed where its image and audio generation works well and where it falls short.",
+  "en_title": "A video requested from Muse at 720p arrived at 1248×704: uses and limits of its image and audio generation"
  }
 }
