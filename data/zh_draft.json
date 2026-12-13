@@ -19866,5 +19866,11 @@
   "zh_oneliner": "Muse 能代办订票与回信等日常事务，但其跨账号连动也引发了信息安全方面的担忧。",
   "en_oneliner": "Muse can handle everyday tasks such as booking tickets and replying to messages, but its cross-account linking has raised information-security concerns.",
   "en_title": "Asking an AI Assistant to Book Tickets and Reply to Messages, Amid Concerns Over Muse Linking Multiple Accounts"
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zTFpNZTdYT1NXWFNMR0tVc2RBWHVrSG1sRHJvNDk1dWVaUzkzZVJvdkNEak04anBZd04xY1EwS3dLV0I3a1dN?oc=5": {
+  "zh_title": "Muse在台湾上线，员工曾质疑其未经授权使用Signal通知",
+  "zh_oneliner": "Muse已在台湾上线，此前有员工质疑它未经授权便通过Signal发送通知。",
+  "en_oneliner": "Muse has launched in Taiwan, after employees previously questioned it sending Signal notifications without authorization.",
+  "en_title": "Muse launches in Taiwan after employees questioned unauthorized Signal notifications"
  }
 }
