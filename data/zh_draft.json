@@ -18960,5 +18960,556 @@
   "zh_oneliner": "作者介绍 Muse Gadgets 的玩法，可以把任意一块开发板改造成能与 Muse 配合使用的小设备。",
   "en_oneliner": "The author introduces Muse Gadgets, a way to turn any development board into a small device that works with Muse.",
   "en_title": "Muse Gadgets: turn any board into Muse"
+ },
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FdGRtQzBXZXBHZFRyWHdvN2dmVzFiX2o2cWg1YU5jZHB5d0pPZ2hXRUIyblJZVWFpQ1VmX2RkVkVlVktQUHY1ZEFLbFE5ZFlkcHV6TTcxZ0p6Rzh1X0tHMC1oUi1aN3hlakNmTkpn?oc=5": {
+  "zh_title": "Muse 是什么？实测 Meta 爆红 AI 助理：免费额度大方，3 个玩法比 ChatGPT 更像助理",
+  "zh_oneliner": "实测认为 Muse 的免费额度大方，几种用法更接近能办事的助理而非只聊天。",
+  "en_oneliner": "A hands-on test says Muse offers generous free usage and feels more like an assistant that gets things done than a chatbot.",
+  "en_title": "What is Muse? Testing Meta's viral AI assistant: generous free limits and three uses that feel more assistant-like than ChatGPT"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSM3dLazA0VTNDeVBuQ3RKRVU1N1hSQkhRbXl3OUY4eDJJN1BLRHJzaUlKemlMUEJjS2dpZzJDajZEeEx0ZHlCT1puX3ZlZw?oc=5": {
+  "zh_title": "Meta Muse AI 代理人在台湾上线，整合到 FB、Messenger",
+  "zh_oneliner": "Muse 在台湾上线，并与 Facebook、Messenger 等入口整合。",
+  "en_oneliner": "Muse has launched in Taiwan with integration into Facebook and Messenger.",
+  "en_title": "Meta's Muse AI agent launches in Taiwan, integrated with Facebook and Messenger"
+ },
+ "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jYm54TU5LTGJrVVk4RmZMNFJFaFZKNTU0cWh0NVhpQTE5YjhqSUotVmhoNEdPaF9lcnVXaWZjMDFLT3V3MXljaEpwWkN6eW110gFWQVVfeXFMTjJJbU4zMnN2TW5VY255czhneWtRYVVFWEFIZ2MySzk0dTdoLVlqdWIwdGNjUGJHRWVJeHBfY19zTVhaWEdsSy00b2tQM0RYdVp5TzhrSHc?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 台湾上线！动动嘴搞定大小事",
+  "zh_oneliner": "Muse 台湾版主打用一句话交办日常大小事。",
+  "en_oneliner": "Muse in Taiwan is pitched as handling everyday tasks from a single spoken request.",
+  "en_title": "Meta's personal AI agent Muse launches in Taiwan, handling tasks by voice"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90cHVmTlcwR0QzTjlYMGhjMGVtZEd1VllXbW15bjd5UUpwZWNxRXBiZE9BWDM2Z1RqOFJuWGxZWXotRkxPNEZIOEdwVnJ0em5jdjF6LVBPYmhCVElRRUNN0gFkQVVfeXFMTXlaQUszNUw3NGdXOV9HM2Fia0lVSExGWnd3bm5XY25URHJZWkpHVFY1a3VJNEhxX1RKN0U5X0R1b184bXoxRzRQdmg5Ul9pR28xSWpLZHJsam5ZbEtDR2ZtMUl2Mg?oc=5": {
+  "zh_title": "Meta 个人 AI 助理 Muse 在台上线！首波合作长荣航空、momo、华硕等 11 家业者",
+  "zh_oneliner": "台湾首波有 11 家在地业者与 Muse 合作，涵盖航空、电商与硬件。",
+  "en_oneliner": "Eleven local partners joined Muse's Taiwan launch, spanning airlines, e-commerce and hardware.",
+  "en_title": "Meta's Muse launches in Taiwan with 11 first-wave partners including EVA Air, momo and ASUS"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WM2N0ZC1Id1ZUakVTNDI2aVdFNHdtOU80UUFsdU9jaU5DU0M0WGc4dWE1UEhQNEhOWE01cDljMXpHNGVrZzF3US1yZEFkQmRGRjVIYm45V2dPbWQyZUZwNXJfMzZlTW9QOXNKTXhMR05tNkg3?oc=5": {
+  "zh_title": "Meta Muse 个人 AI Agent 正式登台！日常、购物与旅游一手包办，苹果安卓都能免费用",
+  "zh_oneliner": "Muse 登台后 iOS 与安卓都能免费使用，覆盖日常、购物与旅游。",
+  "en_oneliner": "Muse is now free on iOS and Android in Taiwan for daily tasks, shopping and travel.",
+  "en_title": "Meta Muse personal AI agent arrives in Taiwan, free on iPhone and Android"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HTjhCNVl4bll6UlFaM2FJTXdTS0JUREl0RFF6QWFoMzFldVZUNEdsZ0lINWs4aFIzV3l4UnpXYTZXVWlmV0k1MUpmeklmQQ?oc=5": {
+  "zh_title": "Meta Muse 是什么？脸书推个人 AI Agent，功能、价格、开放地区一次看",
+  "zh_oneliner": "一篇整理 Muse 的功能、价格与开放地区的入门说明。",
+  "en_oneliner": "An overview of Muse's features, pricing and availability by region.",
+  "en_title": "What is Meta Muse? Features, pricing and regions for Facebook's personal AI agent"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUtmU0FiVVVHUDhJaGx3Sm9GdVlUVF9lS0l1ZTBtdEEzMmdEbnN2VVZMNTR3SS1NSlltVk5MdEhXa1NhZ0t6Rk8xaWRwLWFBeEkxZTZ6dUhSSlNWRmZKZm43ei1YRnhHaDE3aF9OTmhfV3U5R0RNcVpEb2FqOU1lb0M4akN1d1h3aVVhMmtiQnZlejdVckE?oc=5": {
+  "zh_title": "台湾 Meta Muse 开放注册！免费配云端电脑的全能 AI 助理",
+  "zh_oneliner": "台湾用户可注册 Muse，免费方案还附云端电脑。",
+  "en_oneliner": "Taiwan users can sign up for Muse, with a cloud computer included in the free plan.",
+  "en_title": "Meta Muse opens registration in Taiwan with a free cloud computer"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSRTc5SXVSeEhySVhQM2JnWDJWZlR3NVJvUGR6aFJRWUhwS1l1dWZmczJjWW1zbVNxaWFFbWJyOFZwQmxzc1IzaWl3ZW5uZw?oc=5": {
+  "zh_title": "Meta 最强个人 AI 助理 Muse 台湾上架！曾带动股价单日涨 11%，它到底红什么",
+  "zh_oneliner": "报道回顾 Muse 曾带动 Meta 股价大涨，并解析台湾上架后的热度来源。",
+  "en_oneliner": "The report revisits Muse's stock-moving debut and why it is drawing attention in Taiwan.",
+  "en_title": "Meta's Muse lands in Taiwan after once lifting the stock 11% in a day"
+ },
+ "https://news.google.com/rss/articles/CBMiugJBVV95cUxQQ0JHTHkxMFBqMkNnNlB6WGJLSlpIdXl5T1VkdVgtS3pmbzN0YktnNkM1dUtCaGdCU0F1UC00c1YtMFdkUFRIUmk4REtCUGtnOS04eW9IbDllMEhGSklWODd6cUlFSVRlR1dFT0JOY1Y1WldTQXE1YzRLSG10Y1R2R2Rsbld1cU1nZ2xtOVFBak10TlJldE5zbUVPbVhJWDlFeGQ0TS1BYkRUb3hXT25KMHY1WlNyVkdLVnVqWHV6Q256Zzh6NHJvYjUxR3p0SzlVZkJOZUo5NTdvVm9NRUtwSzcybGtkTlk2RjdDOWZZcXJjRVh0NjZGSGk3WU90OHNtMnhGUGVHaDRGTEtJcExMU1lTc1psLUs1WXRiblBtVUJMRDRTVlh6bGtvLXJDX1ZrQ3hEYnFpRzBydw?oc=5": {
+  "zh_title": "Meta AI 代理 Muse 爆越权风波，被揭偷读加密讯息",
+  "zh_oneliner": "Muse 被指越权读取加密讯息，引发隐私争议。",
+  "en_oneliner": "Muse is accused of overreaching by reading encrypted messages, sparking a privacy row.",
+  "en_title": "Meta's Muse faces overreach claims over reading encrypted messages"
+ },
+ "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xVXhpODRUYy1oOEtTUUpGTWt0eWRCa2MyU2lTaDZJVUlEemYzdjM2M1hfdW54c2V6aEhCUlJ4Szl5WThsN2Z6SExCZVRPQTJKOEpReDlSbHlGTm9aOU5COVJJeFRTM1dY?oc=5": {
+  "zh_title": "Meta Muse AI 是什么？台湾免费下载！帮订高铁票、整理 IG 珍藏，实测下载与隐私设定",
+  "zh_oneliner": "实测在台湾用 Muse 订高铁票、整理 Instagram 珍藏，并检查隐私设定。",
+  "en_oneliner": "A Taiwan test uses Muse to book high-speed rail tickets and organize Instagram saves, and checks privacy settings.",
+  "en_title": "What is Meta Muse AI? Free in Taiwan for rail bookings and Instagram saves, with privacy settings tested"
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54RlNYSjhqaV9iTkE2bXFSaWhlVTljVEd2UkZJNjRVMVFRYjRTT1hDTVFRSlNNZWs3eFZpTHNqUHU3Q3ZMQVpjOWIza9IBSkFVX3lxTE1tNWt4anRDNWwwNjJsckV4bVZ0VllReUlHY0kycGpfZ0htdnRickRPMnYtdXJmZVVrMHVzZ3pCc3pTVGdFbGItd0R3?oc=5": {
+  "zh_title": "Meta Muse 怎么用？台湾版功能、订阅价格与新手设定教学",
+  "zh_oneliner": "台湾版 Muse 的功能、订阅价格与新手设定步骤整理。",
+  "en_oneliner": "A guide to Muse Taiwan's features, subscription pricing and first-time setup.",
+  "en_title": "How to use Meta Muse: Taiwan features, pricing and beginner setup"
+ },
+ "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNNzlWc2hyM0xvYXFneWtjclhBTHh2elYtNzlUWEROSzlrTllVYXlXOF9CQjdSTmIwd3EwWFZiX3J4WWEtOU13RmV3UzRSX2l4ZjFneUhZNVBBMXhhQXFpcG5Jc0NZVzI5Vk5wSnhIVWt5T2NEcHhGeWNIX1dZNEJweHRTbEVjQ0JjdG00NzZhZXUtZ2JzTUFxQU1TT0otRHJpdVVKVDNQZm9CMFZHaDBxRmZaNHNSNGJGVnRkZnJDMVVKU0M2UnFseDhFdmVWQ0I4WllCVHFjRVQxY0FwZjkybzhObjd6R3JVRlBKSmF5QVU2OGdfaWh5NHUwRTdrb29mVmI3bnlaRkJ3d2NvQ0tnRWlKYUxpX3ppMHpRUFJyUlI1Ulo3ZXFtV3VTZE5TSEtFZXMwRVJuRmdjcE9PcXl5dWlXaHBlYWdpVEJNVU03ck8tRWJvZ2V0cUdqSGsxeThwekoydXZQUFlETEpzekxYY3dGTzVEYkJyYXl3OWRhWHhmOFc1Snh6ckNnY3d4dUJZMmZ3RmR1MUtNOXpFaTk4eFFYUkk5NlBLRkhrZ3doYTZMTHZMeW04WGJQMThJazNfTW1Sb2pTM1NUVmdEaVJHTS1Edw?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 正式登台！使用教学与 11 家合作伙伴一次看",
+  "zh_oneliner": "整理 Muse 登台后的使用教学与 11 家合作伙伴名单。",
+  "en_oneliner": "A roundup of how to use Muse in Taiwan and its 11 launch partners.",
+  "en_title": "Meta Muse arrives in Taiwan: usage guide and 11 partners"
+ },
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55SExacnY0OWx2d1dFMUpZZjJRbjFSdmlFRVE3ZFFKXzJ3Vnc5ZU1jZVczODBkWGlNZG1oRzdQRC1uY01Wbll1VjUxZTAtQ2pCXzhVcDJDTkI1QQ?oc=5": {
+  "zh_title": "Meta Muse 正式登台！怎么用、免费吗？11 家合作平台与订阅费用一次看",
+  "zh_oneliner": "说明 Muse 在台的用法、免费范围、合作平台与订阅费用。",
+  "en_oneliner": "Explains how Muse works in Taiwan, what is free, its partner platforms and subscription cost.",
+  "en_title": "Meta Muse launches in Taiwan: how to use it, free tier, 11 partners and pricing"
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FQS0wZlREeXZoMkY3ZHRPeEppR1lUODI2ZmJOYVlSRXFMRXFwaHZoTFpvU3FXdUpWN3FiTktkcndHOVpsWWNz0gFMQVVfeXFMT29JbGtOaTdhSGVadXFaU2NkcU85VjJCNTdEYm9vVHRIeW5WcGEzX3JYeFM2THNjRk9Jci1HOEtFVnd5cmV5RHd3VVFQUw?oc=5": {
+  "zh_title": "一票人急删 Meta Muse！2 大劝退原因曝光，网喊它知道太多了",
+  "zh_oneliner": "部分用户因隐私等两大原因急着删除 Muse，担心它知道太多。",
+  "en_oneliner": "Some users are rushing to delete Muse over two concerns, saying it knows too much.",
+  "en_title": "Users rush to delete Meta Muse over two turn-offs, saying it knows too much"
+ },
+ "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GTDdIdXBub2lTN253dFhkWTRlNTdqZ0xKYzdRS1kyS3JwX1Zhd1VhQWVaUTM2VGRQOV9zcE9wcWRFbnl1N3dsSUlDaUc3amIyU1JWWQ?oc=5": {
+  "zh_title": "Meta Muse 台湾可以下载了！免费额度大方，实测 3 大玩法有多好用",
+  "zh_oneliner": "实测 Muse 在台湾的三种主要玩法与免费额度。",
+  "en_oneliner": "Testing three main ways to use Muse in Taiwan and its free allowance.",
+  "en_title": "Meta Muse is downloadable in Taiwan: free limits and three uses tested"
+ },
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KTHBxYTlQUmxnTmJfWnNKTjhrblNwZGJQWFNJOEVCd0lyUVFfMkNnTHdfb0ZjZEJDcGtzdmdIYVJwMFdSbkxfVk1XZEtRM1hETE54aFpSZElmajd1cUh2WUZzTnQ?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 正式登台！携手 momo、Klook 等在地伙伴，Muse Charm 未开放订购",
+  "zh_oneliner": "Muse 登台与 momo、Klook 等合作，但 Muse Charm 尚未开放订购。",
+  "en_oneliner": "Muse launched in Taiwan with partners such as momo and Klook, while Muse Charm is not yet on sale.",
+  "en_title": "Meta Muse arrives in Taiwan with momo and Klook; Muse Charm not yet orderable"
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUZ19OTkV4bVA3VDJXRjFLLWM1cUFIRlZVN1ZpdVFhRjJ5c0pGeVNFNTJfcnFFeU1NcFFKckRLWU5ya3AyaXZv0gFMQVVfeXFMTkJMeWdDSnlKSWhEbEtTTFBQeDlwVjhnci1oeTAxdTdnVU9mcmg0MW1WQnVXQVNSbkRjYWR1ODJBU0tWamNXc25oNnhOaw?oc=5": {
+  "zh_title": "真假 Muse 霸榜 iPhone！Meta AI 助理登台爆红，下载错恐多花钱",
+  "zh_oneliner": "Muse 登台后真假应用同时冲上 iPhone 榜单，下载错可能多花钱。",
+  "en_oneliner": "Real and fake Muse apps topped iPhone charts in Taiwan, and downloading the wrong one could cost money.",
+  "en_title": "Real and fake Muse apps top iPhone charts in Taiwan; wrong download could cost you"
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NU16emJmNUtnRDJzUVV1N0JpRmNwVGVEY2VhSjlIS29HUUhXaVlaR19wNXVVT2dIQXlYbk1wSDFIUFROZERmVUhsNFBPV1JtcjBJOHF2U1p5enZnUnBMcw?oc=5": {
+  "zh_title": "Meta Muse AI 是什么、怎么用？6 大功能、下载方式与海外评价一次看",
+  "zh_oneliner": "整理 Muse 的六大功能、下载方式与海外用户评价。",
+  "en_oneliner": "A roundup of Muse's six key features, how to download it and overseas reviews.",
+  "en_title": "What is Meta Muse AI? Six features, downloads and overseas reviews"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRFg3TVNMZTVXWXlPTEdMOXdvWVY3MVlBV2g2ck9ZaC1udTJ3VnplbHF6TVA5WVJhRXE1V1JkVFM3Tm9wejB5Z2VYRDE5VVEyem1vaEFn?oc=5": {
+  "zh_title": "Meta Muse 在台上线，免费 AI 代理怎么赚钱？",
+  "zh_oneliner": "分析 Muse 在台湾免费推出后可能的变现方式。",
+  "en_oneliner": "An analysis of how Meta might make money from the free Muse agent in Taiwan.",
+  "en_title": "Meta Muse launches in Taiwan: how does a free AI agent make money?"
+ },
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laXhxLW1vVlJqSlZ0RW55R1JhaXBqallVeUZobDZ2UmtiaDhFMml3eXB3YUdSWU9vVUNOMjRFZjJNUG5hcjVsN0pmbmp6ZDk0VkVWUDN4dWlYbHBDd3prdFRyVHlMc1nSAWxBVV95cUxNa1NiMnhMc1cxOHJHdHRmbl9xb2sydTVVN2owUjllUldsaW05bEhSQ1VWRkRpblZLei1NaGdpVjV4aXpxQlhyNHBaNkFCNFZtZkZFTmFQYTRQemk1Xy0xQ01tTGNSOE40WGtqbFY?oc=5": {
+  "zh_title": "Muse 登陆台湾香港：AI 代理能做什么？风险怎么防？",
+  "zh_oneliner": "Muse 登陆台湾与香港，报道梳理其能力与使用风险的防范。",
+  "en_oneliner": "As Muse lands in Taiwan and Hong Kong, the report covers what it can do and how to guard against risks.",
+  "en_title": "Muse lands in Taiwan and Hong Kong: what the AI agent can do and how to stay safe"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE41OXE3SlVIMC1RNTBtRW1wSDNyMVVVQjBIYTRTVzhfc3lxSUtVcWlIbG5IS0JJcjhxaXdaSGFDRWxVQWdOQ1U1dGFodFcyanVCZzYzYjhiZ1h1MlpBSTJCUEJ3NlpPNnFSZTE1OFZhXzU4WnBpdk1MMjdLNUMzQzg?oc=5": {
+  "zh_title": "Meta Muse AI 可以做什么？最狂 AI 助理登台，4 大亮点一次看",
+  "zh_oneliner": "以四大亮点介绍 Muse 登台后能做的事。",
+  "en_oneliner": "Four highlights of what Muse can do after its Taiwan launch.",
+  "en_title": "What can Meta Muse AI do? Four highlights as it arrives in Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMiggNBVV95cUxNNnJGelJncjRHdXJqRk9UTGpmdjVzNFpDbTJPVjBrZ1lhQzByQVU3TzJfUU9qYXNMaWJMTmtNNnZCcnM5bEZlYVA5aVg2QnA2MUxEWXZoV0R2emh1SHQwaDJVLWNNWmVIZUtuZ1VCWTRMQzRfdFJ2TDkybXJmalFHLVJKNFNnN3ZrTnFuU1c1M3YtUFQwZ05jZVo5NkRwTDlOWEE2eFJWdy1HNmlsdkxMck9kLTRmVDlSN3ZNVDhmaU9kMWJvU0xSM0VjVEN6cUxqOFhpb3diYzV6cWc3S1E1NHVSRmZWMHhZUE9DNUFzNGo3RzVtQUM5VVIyQ0ZJYnFQeEJESi03VU5EdTN0UVRtYU5FYV9ZdGprbnVyU0QwWk1wQ0ZHSWRYT2tlNmpxRGdKX1M0ZW4yZVNTcjVtMlhudGk4M0huYko2UnhQajVzN1JNNWQ2M2JVUmRSb3dFSVdEZVFZMm43ang3Z0pYbEVfZEZNM19OcXZidkE3WHJ5c2RrZw?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 正式登陆香港！实试拆解 8 大本地平台功能",
+  "zh_oneliner": "Muse 登陆香港，实测八个本地平台的接入功能。",
+  "en_oneliner": "Muse has landed in Hong Kong, with eight local platform integrations tested.",
+  "en_title": "Meta Muse launches in Hong Kong: eight local platform features tested"
+ },
+ "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNazM2cW1NTmNDSmVNM05LYnVaaVJRU1pGNWRYYXc4bGRVejhqelEtRUxtc3JOaDlPdWgtUUt1QUV0bFVHS3NkUHdnMm9PNWpWQWtIWnl6RHVOQm5IVXMwbU0yZTV1OXBDeW0yRFJNejRuYjdwZWVpelJxdnJwbEd2aVM4UTcxMWgyc3FzNVJjTWVSWjZkb2plclBtZTdJeDJ0ZnlVSHJycmVKZUhYM05mLXh5VWxmWkZ1TmxmMHc1QWYyejRBZGp3V3RlQ3VEQ1lXS1hJeExkbkhVZWQtVk1ROGc2SlZtcUZVRGowWHc3Q1RwZ2FVUER0YWZIeDNFeGttSTZpbnNEUDBJMlpET3E2b1dQbk1vZEhYX2FXOUNRWTJGYXN0YmRGUDlqQkpYX1A4VFc2eFRnLVZ0bW4yVEtrN0xBTS1mUWVfemc5X0FjRDhvV2Fsa2ZzckJzclFubXh1RGNRdThaWV9rMVphcU9jRDFCRnNMeU9ha01RU2J3?oc=5": {
+  "zh_title": "假冒 Meta Muse AI 山寨 App 攻陷香港，专家揭账户认证偷密码陷阱",
+  "zh_oneliner": "香港出现假冒 Muse 的山寨应用，专家提醒账户认证环节的偷密码陷阱。",
+  "en_oneliner": "Fake Muse apps are circulating in Hong Kong, with experts warning of password-theft traps in account verification.",
+  "en_title": "Fake Meta Muse apps hit Hong Kong; experts warn of password-stealing verification traps"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcnMzeE5La1o2ZS1SSWJVSy1ESU11dU9xOWhvV2wzT3JLbGxkdEx6aV8yU2dMVVN5NlhqOElNU3lEcmRZeHNYOHN2WUk5ZDgyYXctVWpKcE9icU1KbDBjVXNUak12NjRLN21BMG15Sm9SSUhOUzFuRHBJRDR6UUJqZ2ZITQ?oc=5": {
+  "zh_title": "Meta 推出 Muse Ember 1.1，每项任务成本约减半，输入每百万 token 降到 0.07 美元",
+  "zh_oneliner": "Muse Ember 1.1 把每项任务成本约减半，输入价格降至每百万 token 0.07 美元。",
+  "en_oneliner": "Muse Ember 1.1 roughly halves per-task cost, with input pricing down to $0.07 per million tokens.",
+  "en_title": "Meta releases Muse Ember 1.1, halving per-task cost to $0.07 per million input tokens"
+ },
+ "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2JaNTlUOWFMZU5IMzYxbTBXbVRGT2d0Wi1XNHpvMmtIUHVFQUVEMTdCcS14aTF2MmZDMV9ucktnUk41VkJXZjJKTHdDZWY2NFFhQXB0ZWhsTXQxS3Z6Zk1ZcldGTW5vdElfQjg2T0pLSjZRNTZlQ2ltQmpwb3JBUEl5cllJNmpNNDJRU2tVT19rV3JPNXBCcS1NT3lHQVRLUVd3b0k2VXlqTzhJLUpVX3dHNW5hSlZYdm94akxaOXJpaEhzRTBHSjRlMlR5OWZ5MElGN0xtWkdJczladTNJT1BtRnY?oc=5": {
+  "zh_title": "Meta 个人 AI Agent Muse 正式登台，功能、使用、串接方式一篇看懂",
+  "zh_oneliner": "一篇看懂 Muse 登台后的功能、用法与服务串接方式。",
+  "en_oneliner": "A single guide to Muse's features, usage and service connections in Taiwan.",
+  "en_title": "Meta Muse arrives in Taiwan: features, usage and integrations explained"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LZklyTFlyZnpFSEFZNVJCV21oLWFhR1JQaGJjZDhxNmpMSDB1SHVmMkRiWFF4RVRzNlNRWlZiSnRLVHFXdG0tRmlhNm1iQQ?oc=5": {
+  "zh_title": "Meta 公布 Muse Ember 1.1 降价 30%，提供一周免费使用",
+  "zh_oneliner": "Muse Ember 1.1 降价三成，并提供一周免费使用。",
+  "en_oneliner": "Muse Ember 1.1 is 30% cheaper and free to use for a week.",
+  "en_title": "Meta cuts Muse Ember 1.1 price by 30% with a free week"
+ },
+ "https://news.google.com/rss/articles/CBMigwNBVV95cUxOTHF5NmZRVk5NY3ZIM2w3UGtyT3NIUFp1UlhMR3dNZUNEUzJhS2xzZEljdlVnaTNtMU1lSUlqS3pZazFQejNrWWNNc3FZc28tN2x5NnJkVThjT2g5UE0zNmpibnQ5NXRNYVV2QS1LQmt6ZW1sekprb1FuNmNweW1NNF9lbC1PM1hvYTVjRGE3UDVVODF0eWdLcUVfcHI2YUFhcmxOZjhfOHpRazRMOF9LbEJwamN2MU1ZVXI5Z3NrM1M0eU9SLXJ1bERubElkZlFabmlreXlfdl9wc2VZR0gzQXpJc0tkWlZZc29OTEFhRDNDUUtkVWZlQWp2WVNVckdsSUJYYnJtaE11NV93eTI1WmtWbU5KQjBWZUNWZW9LQUwzQ0JXR2F2SVhTS1RYaVVtYmo3dF8ybGpEZXhVRHRqMFVtdjdjeTdtTDQzUXVCMmQ3SlQwdGhGOGRJUmRBTXhPZzQ2MXhiRkJ0UUJWZmk0ZjM0UDVHSWltS0tJV1VUREt5anM?oc=5": {
+  "zh_title": "Meta Muse 是什么？3 分钟了解功能，美国上线 3 个月已惹隐私争议",
+  "zh_oneliner": "用三分钟介绍 Muse 功能，并回顾其在美国上线三个月来的隐私争议。",
+  "en_oneliner": "A three-minute explainer on Muse and the privacy controversy from its first three months in the US.",
+  "en_title": "What is Meta Muse? Features in three minutes and US privacy rows after three months"
+ },
+ "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQdktQb0FHX3pGM0dHbHNDYmlsTFQ5b0hQdDBzY0huemtsdklZVFQyY3VaeWZGMGhRT1lnd2cwX25DakY0LUpicENleDBxRjZlWWlxMFhWMS02dVhveTJqQzU5MGxyakU0YUdwUlZWTm5sTEdVMTExcHNqakF1WWFkajAyVWloMXhFMS1iN2FwbGVuYTI2N2x5U1Uxb01vUVlkejFjaUFDZi1aRmFZcHRBbXE5U1Q2bngtckRkaGNIQXViV2N3OVJ2cWhNamdzUmxUXy10X19xN0hmaGd1X0o1cGpCU1VOYnktTWZzd3pjd0tNb2g3NzZTQkMxSlBPN0JtTHA2dHcyYm9WME5OTm0tMGpOYXlZYXVqaDVpWkFwdTV5cVpKY2lRNlZueURsRGxXQk84UzV6UGc0dGhPSGE1WU42Um9wM1FSaWY2RU0ybjhySUt0UlQtallSckx5WlR0azFWQTVHc25xVXFDTFlzMy05R1U?oc=5": {
+  "zh_title": "Meta AI 代理 Muse 登台！关掉 App 也能工作，携手虾皮、长荣航空等 11 家业者",
+  "zh_oneliner": "Muse 关掉应用也能继续工作，台湾首波有虾皮、长荣等 11 家合作业者。",
+  "en_oneliner": "Muse keeps working with the app closed, launching in Taiwan with 11 partners including Shopee and EVA Air.",
+  "en_title": "Meta Muse arrives in Taiwan, works with the app closed, with Shopee and EVA Air among 11 partners"
+ },
+ "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vcXFEVEItUXIzTnFkX1czU0xxcjlVTllLeVRtbG1QX3pVTkw5ZDN0N1o4bDJNUFMweDZDQ2ZmQjlRX3poRW5yV3ViRGJZaEZG?oc=5": {
+  "zh_title": "图解 Meta Muse 登陆台湾！免费 AI 助理关掉 App 也能工作，下载、注册、中文设定一次看",
+  "zh_oneliner": "图解 Muse 在台的下载、注册与中文设定，强调关掉应用也能工作。",
+  "en_oneliner": "An illustrated guide to downloading, registering and setting Muse to Chinese in Taiwan.",
+  "en_title": "Meta Muse lands in Taiwan: download, registration and Chinese setup in pictures"
+ },
+ "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzZFMyWkV3cjAwUG9PdlNiaFA0YXFNdjZjOTdrcmNJeE1CNXpCN0pMVi04VTZYektTcW9TcV9mcmpUaEppNl9USWdpMGtMLWpX?oc=5": {
+  "zh_title": "Meta Muse 怎么用？国外用户实测买东西杀价、退费、做 Podcast，隐藏功能曝光",
+  "zh_oneliner": "国外用户用 Muse 杀价、退费与做 Podcast，报道整理这些隐藏用法。",
+  "en_oneliner": "Overseas users have used Muse to haggle, get refunds and make podcasts, the report says.",
+  "en_title": "How to use Meta Muse: overseas users haggle, claim refunds and make podcasts"
+ },
+ "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBN1VodnpTYlVvLU1LTVFPUlVPRGgwQXFiX05ndDFLZXlPZTBRZW9Hc2RTM2lZQm9VZWRzQlNnbGlKaHRNUmFTUjJXbFpSVGdn?oc=5": {
+  "zh_title": "Muse 是什么？Meta 个人 AI Agent 台湾正式上线，实用功能一次看",
+  "zh_oneliner": "介绍 Muse 在台湾正式上线后的实用功能。",
+  "en_oneliner": "An introduction to Muse's practical features after its Taiwan launch.",
+  "en_title": "What is Muse? Meta's personal AI agent launches in Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnM2tUV2FJdHVrckpwaDNZN0NiLVZJZk54aEpJWmhnZGdQNWdxTW9kS0VheGpoZ1NJZTlTRjhkTVBCdnMwTkRnNl9uQWJpbjRSTVNmVDdzSnpIb0VmUFh5cDczeU1iQQ?oc=5": {
+  "zh_title": "Meta 自曝：最强 Muse 代理长期任务只过 27.6%",
+  "zh_oneliner": "Meta 自曝其最强 Muse 代理在长期任务上的通过率只有 27.6%。",
+  "en_oneliner": "Meta disclosed its strongest Muse agent passes only 27.6% of long-horizon tasks.",
+  "en_title": "Meta reveals its strongest Muse agent passes only 27.6% of long tasks"
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEOXRYaUNtM2FIVFBtYmNZVTAxQVR2Z0tWTzV3bEdkLV9RSzJlWU4yaDZBeHR1dzVWbFhpbldDT1JhTGZvSDM0M2tlOXVQT1l1S0hn?oc=5": {
+  "zh_title": "Meta Muse 是什么？台湾怎么用？功能、订阅费用与 Muse Charm 一次看",
+  "zh_oneliner": "整理 Muse 在台用法、功能、订阅费用与 Muse Charm 的信息。",
+  "en_oneliner": "A roundup of Muse in Taiwan: usage, features, subscription cost and Muse Charm.",
+  "en_title": "What is Meta Muse? Taiwan usage, features, pricing and Muse Charm"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94ZmdmSVYwRUR5WjRBaFNocnVENlRIaXBFeTVxSzI1ZW9nRDBaYzBPLWpPY0pBSjNUQWtsUndGckdtcDJwb0F0YnNZQTJTUQ?oc=5": {
+  "zh_title": "下载 Meta Muse！他竟一天改 4 次密码，崩溃喊灾难的开始",
+  "zh_oneliner": "一名用户下载 Muse 后一天改了四次密码，直呼是灾难的开始。",
+  "en_oneliner": "One user changed passwords four times in a day after downloading Muse, calling it the start of a disaster.",
+  "en_title": "He downloaded Meta Muse and changed his password four times in a day"
+ },
+ "https://news.google.com/rss/articles/CBMilgJBVV95cUxQX0VSejNBaVc4UG5KNXptd1NGZEJSWjJuVEFjS3dSaXJUUUFsZktITlRicWFJLWVkemdSWDVlTDhmeENYWk0xWE9pZDVOVUVZWTRneTZuUDV5Vzg4RDNXRTNvNlNtSVRFQVllRTJyRloyLTBoUnE0WGNaNFdwc3hfVldhOUdQVmMzam93aTdjdW52RndKUE9CWFg2YkN1dlhJMGFYR08wVEtNYlhVZldCZWdPSEhGNnlEZnlDdDdLaHBpRTVuQktyeUlGcWR2NjA1bEhURzBSaDg2T1hfbmxUcUZWdVFZNDJ6aVp4SDU1Yzl5VktRS1hPOFJ4VVJBMUxKRlFacUdSUk5wdzhJZ0lBZkNVd29kUQ?oc=5": {
+  "zh_title": "盯机票、比价订位靠它！Meta Muse 台湾正式推出",
+  "zh_oneliner": "Muse 台湾版主打盯机票、比价与订位。",
+  "en_oneliner": "Muse in Taiwan is pitched for tracking flights, comparing prices and booking.",
+  "en_title": "Track flights and compare prices with Meta Muse, now launched in Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1SnJwYlVFei03bmllNFF2blR0T1MwUWxxcThhWnpRam9sVzZXRldmV19rTzVzV0J5SlROY0ZzVVIzSEMtS0N5ZXVYWXYwVnc4NXlxb1JR?oc=5": {
+  "zh_title": "一票人急删 Meta Muse！2 大劝退原因曝光，网喊它知道太多了",
+  "zh_oneliner": "部分用户因两大原因急删 Muse，担心它掌握太多个人信息。",
+  "en_oneliner": "Some users are deleting Muse over two concerns, worried it knows too much about them.",
+  "en_title": "Users rush to delete Meta Muse over two turn-offs"
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iYURqNHZhRzZkYjBXZk1wUTZ1ZElJZmlHNVQ4MTQ3MW0wT0pSOVpET2lhcU4xNW1qM1BVUzQwTWpDdXRaRERoMjhNc1lUSEg2aVVqa1N0eXFxZHRrWmlFQw?oc=5": {
+  "zh_title": "AI 帮你网购安全吗？实测 Meta Muse：每笔付款都要你按允许",
+  "zh_oneliner": "实测显示 Muse 代为网购时，每笔付款都需要用户亲自按允许。",
+  "en_oneliner": "Testing shows every Muse shopping payment requires the user to tap approve.",
+  "en_title": "Is AI shopping safe? Meta Muse requires approval for every payment"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE93c3JnUmdRd1VyLUpsVkRHRlFDcW9qVnBWekJNYVhXaWhhdmpQWjhNODl6OVB6ZWMzVVdqSXRDeUtSYjZLaGlSMHdMOHFrdjNVYU1FZVNGa0Y2ZHBHdnNHQXg0SldIQm5sVklERzQtUzR2MXBh?oc=5": {
+  "zh_title": "Meta Muse 助理在台上线，透过好友邀请赚取 token 额度",
+  "zh_oneliner": "Muse 在台上线，好友邀请可赚取 token 额度。",
+  "en_oneliner": "Muse launched in Taiwan with friend invites earning token credit.",
+  "en_title": "Meta Muse launches in Taiwan with invite-to-earn token credit"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpNnJ3STY4XzM2RW04dDFwNjNuZHhPdjBOSGM4ZVByelJCbzQ0TGNVZFdUVDhDbDBpbi1YSGhfQVctcWlBU01XbFVNRjZ3bm5PdlHSAVJBVV95cUxQaTZyd0k2OF8zNkVtOHQxcDYzbmR4T3YwTkhjOGVQcnpSQm80NExjVWRXVFQ4Q2wwaW4tWEhoX0FXLXFpQVNNV2xVTUY2d25uT3ZR?oc=5": {
+  "zh_title": "实测 Meta Muse！比 ChatGPT Dot 还好用？下载门槛低、功能完整度高",
+  "zh_oneliner": "实测认为 Muse 下载门槛低、功能完整，并与 ChatGPT Dot 比较。",
+  "en_oneliner": "A test finds Muse easy to download and feature-complete, compared with ChatGPT Dot.",
+  "en_title": "Testing Meta Muse: better than ChatGPT Dot, with low barriers and complete features"
+ },
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YTnU2UUlkMUVRRGxzZEpha2M1MkV2T01ieGtWeFBEamVTTmt0aU9kUkJKWTJFZ2dUMmhsMjFtRi1HcEF5aEJWY2lZRjZpV3pKb1dxbkVad195cnBlRHVyQXVLZ0sxVkxEZTVwLU1pME1xYXpBY0hoV2c1SQ?oc=5": {
+  "zh_title": "PChome 携 Meta Muse 布局 AI 电商，购物选得快又送得快",
+  "zh_oneliner": "PChome 与 Muse 合作布局 AI 电商，主打选购与配送都更快。",
+  "en_oneliner": "PChome is teaming with Muse on AI e-commerce for faster shopping and delivery.",
+  "en_title": "PChome teams with Meta Muse on AI e-commerce"
+ },
+ "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ0pJM2Zkbk1HY3RaQm94bTR6LUpjMkxKdlRVMTdaNGNLRjBDUXQwbUNkM1ZfZVdMODBvM1FuaVVodEdLQS1sMGxHbk8zVkZta0x3bXBpdGZCaGMwMElvczVMd1lwdjhsS2JfQURQdDBTTnFIOFJPUmhsOUhjbFBTVTJMbTFLUWExYmZmNVRjazBEdHAxVnJOZ0ZFendXV01ja2o2a01NVnFxa2V3eWNMcmd6UnpWbTRuc3VDa1o0Q3VPS1JjTGNFUWcyX25WWmVib1RmRDJpQzZHWnc?oc=5": {
+  "zh_title": "跟 ChatGPT 哪里不同？Meta AI 代理 Muse 亮点一次看，还可盯降价、订餐厅",
+  "zh_oneliner": "对比 Muse 与 ChatGPT 的不同，亮点包括盯降价与订餐厅。",
+  "en_oneliner": "How Muse differs from ChatGPT, including price-drop tracking and restaurant booking.",
+  "en_title": "How Meta Muse differs from ChatGPT: price tracking and restaurant booking"
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DU3hkMUJkYWcyNUdnN1FaT1FJazBubW5SQnZGUU1SLVVvbFVkSlFXSEpIT2NxX2xFT2ZOX3otVEN4SEU0NE53NnhlONIBSkFVX3lxTFBpREM4ZEl4N1FxN2F4TDliYTFGTHEzd2NyN3BIUGx1WmkxZFNNeHF0bDhPNzNLRUtRM3FISjQxM2NCdWhtQ2xQV2dn?oc=5": {
+  "zh_title": "Meta Muse AI 登台！国外网友挖出 8 大神级用法",
+  "zh_oneliner": "Muse 登台之际，报道整理国外网友挖出的八种进阶用法。",
+  "en_oneliner": "As Muse arrives in Taiwan, a roundup of eight advanced uses found by overseas users.",
+  "en_title": "Meta Muse arrives in Taiwan: eight power uses from overseas users"
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OcWNvdFpBbmpFVmN5ZHM3S01xMTZhOXlKbW9fOW83Y0NnOWIyZmZ4bHhKZTlWNlNhSnpPVjNZSXpONWlzQmh2Yg?oc=5": {
+  "zh_title": "盗版 Muse 跟本尊长超像害人下载错！官方提醒认明 3 点最保险",
+  "zh_oneliner": "盗版 Muse 与正版外观相似导致误下载，官方提醒认明三点。",
+  "en_oneliner": "A lookalike fake Muse is causing wrong downloads; officials give three checks.",
+  "en_title": "Fake Muse lookalike tricks users; officials give three safety checks"
+ },
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tN05CVlVCMVNGR3MtR3RIdDdFS2tGaWhNV3JOVEF3RkdUTDZ4d1p0Z1FfVVhwUjYzd2lnczJ4QS12WjVraHhCaEVYUE04Z2c?oc=5": {
+  "zh_title": "Meta Muse 台纽韩港同步免费上线！全球用户破千万，能订餐厅、买机票甚至杀价",
+  "zh_oneliner": "Muse 在台湾、新西兰、韩国与香港同步免费上线，全球用户已破千万。",
+  "en_oneliner": "Muse launched free in Taiwan, New Zealand, South Korea and Hong Kong, with over ten million users globally.",
+  "en_title": "Meta Muse launches free in Taiwan, New Zealand, Korea and Hong Kong; global users top ten million"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RWmFyN0I4U1pDdHluR3l4czVhT19tYXU5WldrYkt5OWFSWjVSMk92NzFYcUtrSF9VeGdTQ0lzd2VESzlYVlJOcnFJRFdtRXB5TlZPQ1AtTVZsNnpTSm1v0gFkQVVfeXFMTzl5VUlRTkFteXdCWXVQQjB2YnAwb3RmSnU1Mlo4MTBDUnNFVVZHdFFQRi1MNWI1VDFmaEphSUFzRThtWmlPcnA2RHBRUWtIRkV4eXExM3QwMWpwUzhZM3BIZTlHSw?oc=5": {
+  "zh_title": "Meta Muse 登台！电商迎战 AI 购物入口，品牌布局 AI SEO",
+  "zh_oneliner": "Muse 登台后，电商与品牌开始布局 AI 购物入口与 AI SEO。",
+  "en_oneliner": "With Muse in Taiwan, e-commerce brands are preparing for AI shopping entry points and AI SEO.",
+  "en_title": "Meta Muse arrives in Taiwan as brands prepare for AI shopping and AI SEO"
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tRDhCakxjQk9idnJNN1REZmlSd1F5dnNTLWlUSTZHUXRZeGdjZWxOVDRzOUE0YVhlWkFXQUxnMDJyazRBNWJnRHlsSExvdWs5bFdR?oc=5": {
+  "zh_title": "Meta Muse AI 登台！免费下载、11 大平台都能用，订机票、找餐厅、网购一次搞定",
+  "zh_oneliner": "Muse 登台免费下载，11 大平台接入，机票、餐厅与网购一次搞定。",
+  "en_oneliner": "Muse is free in Taiwan across 11 platforms for flights, restaurants and shopping.",
+  "en_title": "Meta Muse arrives in Taiwan: free, 11 platforms, flights, restaurants and shopping"
+ },
+ "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQ0wxTUFuZnYybkdiOGNfenR1QXRRLVpZYkNHUk1FWkJiMDY1VUdHZk1tM2g3NGhDb0J2bXExVFl1dFhiOThBNy1wbktva0UxWUNaZnZkZDZQcDliSk1WYnNDeHNxWFdZUnZLNWk5QXpLNmZpaDRWZ0tCem1Ici00TGpGV2JnZS1tSmZ6WHRIYVA3SW5MSjRRV2hjb0NFeE9kV2NIWmRva2Qta0xVVnVhOTdndjljX1RuNjcyNzBVUm9HT05GS0dER3pqbW16SC1Qd1c0d1YyckdJR0N4TDdvY3o3UkJ1TzNadjktZHZYcDVGZTR6bDNMY0s0ZndDbEVreDRjWkU3SUN6VzNNdUE?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 正式登台，日常、购物、旅游规划一手包办",
+  "zh_oneliner": "Muse 正式登台，覆盖日常事务、购物与旅游规划。",
+  "en_oneliner": "Muse has arrived in Taiwan covering daily tasks, shopping and travel planning.",
+  "en_title": "Meta Muse officially arrives in Taiwan for daily tasks, shopping and travel"
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00aW5jR3NadWdrOGdXMmo0a29RdzFKVEdkVXZ0aGh0TlVKZGh4X2JKc29OanY0UXFlQVd6Ukx3a09oRjB4Wl9JcmVtQVlUODBxNXVseHVOUGhxRFluUS1jckQ2LTdXZw?oc=5": {
+  "zh_title": "Meta AI 代理 Muse 登台！虾皮、momo、PChome 抢入局，酷澎为何缺席",
+  "zh_oneliner": "虾皮、momo、PChome 抢着接入 Muse，报道追问酷澎为何缺席。",
+  "en_oneliner": "Shopee, momo and PChome joined Muse's Taiwan launch; the report asks why Coupang is absent.",
+  "en_title": "Meta Muse in Taiwan: Shopee, momo and PChome join, why is Coupang absent?"
+ },
+ "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOQ1JOYUlHUEJzVkNhenF5TjU3TkhXM0RVVG9QYjNpa2gxMHUxU0VLUlYtR0hkS3R1Y2ZkellBVTI2d2t4Qld6UWQta0NRZXdQTTNPN1dMSEw5NlAtcTUwVktPMHJNUzdYOXhpelhXN1Voa1YzdE5ZVFYxNkkwRk90UDN3Nks2dV9JM1RkTk9KYUluamFWbXVGbnVnNGoyc3RtaVpCNzgxM0xkT0FqWlFPSTJtNHdtSDJJc2Y1V05kY2RqeC00QWlxUnRUYkp3bGk4VC1WRGg4QjNTMnp0SF9GODgyRy1LMjhHQjhWVFFxeFdaOWJwV2VQdkdGNlhWYzRnR2UtWG9hMFZnYlpnQjg3T0FLYmZQUGRmTXVwOVhOY2xxNm5nN0xpNGlLeVRhS1lKak9fODNDdWszdEdCMVFaMzZsSFRjM0x0S1NjbEtyTmxEcWg5cHl3UGQ2a9IBjAFBVV95cUxOT29HQnpXWUZTWlJwd2JGSk5KRFVKVWc0Tnd6bTFoZ1ZVM0tidFBXaExpYnl3cWlCVmp6SzExWDdyZXF5ZzVDbjNOTXNKend0WXVCbU9DTkVVNmlUUnFBSTdDVWNQTVlLblpVN1hpd2UtSHZxWkQ5cVRiQy1IemhzVVpPTnl4YjgtVWdYdA?oc=5": {
+  "zh_title": "Meta 个人 AI 助理 Muse 进军亚太，台湾爆多宗账户遭入侵疑云",
+  "zh_oneliner": "Muse 进军亚太之际，台湾出现多宗账户遭入侵的疑云。",
+  "en_oneliner": "As Muse expands in Asia-Pacific, Taiwan reports multiple suspected account intrusions.",
+  "en_title": "Meta Muse expands in Asia-Pacific amid suspected account intrusions in Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTE16T2pSZGRpeUNqSmZnQnlxblNuNWxVWEF1SmVFQXhSclVMck1zVHN2ZkgyS2FiU1ZMRXkyTndzVkFtVTRQUXBr0gFMQVVfeXFMTzQydVc3c0lnRU5Tcm40cnpPQklhYVp3SzVHQTBFMHpIYktKaEhPSlhxeXdZY2xWaVdFV2lPa0M0MFEwQnd1MUt0SjV1aA?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 在台上线，跨平台自动协助生活庶务",
+  "zh_oneliner": "Muse 在台上线，跨平台自动处理网购、订房、排行程与传讯等庶务。",
+  "en_oneliner": "Muse in Taiwan automates shopping, hotel booking, scheduling and messaging across platforms.",
+  "en_title": "Meta Muse launches in Taiwan, automating everyday tasks across platforms"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzMTdmSzRYS1AwaXJmVlFFU2pEVTZZdEVjbFpSd29BdmZjRWdGMW9SeEd5MkR2ZWdzcVpzWXd5T1hTQ1lHdmhkd2lNMlAwTXVhZ1RsOFdJdWRydUd2LWdN0gFkQVVfeXFMTmE0SXc3NXZMU19nTkMyaXNZS3RpUHpHME9oamxncmRQbEN1V3htRm1TRVN0YmJ1TUkzbnZ4ZkVrNG53SzB3UkRJZElsdTd1YVI5VUxDcGkyTkdyMl9IUS1sQlhVNg?oc=5": {
+  "zh_title": "Meta 个人 AI 助理 Muse 怎么用？从取名、连结账号到设定排程一次看",
+  "zh_oneliner": "从取名、连结账号到设定排程的 Muse 新手完整教学。",
+  "en_oneliner": "A full beginner guide from naming Muse and linking accounts to setting schedules.",
+  "en_title": "How to use Meta Muse: naming, account linking and scheduling"
+ },
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SLTBVVDROSWpiTHlndnJvNEhTd2kzWF85dU1nWUhqNWplM2pfOXp3RDZNcndlajBXbzFaaERFdDR3ajNxZWFTZms3VEdoY2Nld2lxMDdsSQ?oc=5": {
+  "zh_title": "Meta Muse 正式登台，关掉 App 还能查价、追进度，跟你认识的 AI 不一样",
+  "zh_oneliner": "Muse 登台后关掉应用还能查价与追进度，定位不同于一般 AI。",
+  "en_oneliner": "Muse keeps checking prices and tracking progress with the app closed, unlike familiar AI.",
+  "en_title": "Meta Muse arrives in Taiwan and works with the app closed"
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ScTRiUzhKS2dsN2NBNVVOU1JRTFdfSU9fazJtZTM5aHVNOVB0ME5DOEZyT2d2WHN1a1dnSU9fbFlIRkt0OV9zOTlHVdIBSkFVX3lxTFBxU3o3d3B1SkRIT194cnNNb2RGYzRCNjVlalEyVVprSkpVWFNfUnUxRGNBYTR4X2FmNE1KVGpuQmEtUmJ2SkN5X2FB?oc=5": {
+  "zh_title": "Meta Muse、Claude Duet 怎么选？一图解析",
+  "zh_oneliner": "一图对比 Meta Muse 与 Claude Duet 该怎么选。",
+  "en_oneliner": "A chart comparing Meta Muse and Claude Duet to help users choose.",
+  "en_title": "Meta Muse vs Claude Duet: which to choose, in one chart"
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHUk9vSXA3Z1QzdVVUVVVSc2FQYWhGQmg2YnVNM1J1ZVNoTm9UZWVjTWFhY3pNMWtPeF81bWhTT3dJMHR3ZzJrQ2g3eUfSAVJBVV95cUxNY3Bja05FVEcxMFE1WkN2LXRtVnBOTUI5Nm1WQ2dmOWZuZVk5VW0zVm1oUmJJSW4wbC1OWU1NWklPS1ZtWG1ZT1FibUtoa2RleEJB?oc=5": {
+  "zh_title": "FB AI Muse 个人助理如何使用？App 下载连结、电脑版网址直接点",
+  "zh_oneliner": "整理 Muse 的应用下载连结与电脑版网址及使用方式。",
+  "en_oneliner": "Links and instructions for Muse's app download and web version.",
+  "en_title": "How to use Facebook's Muse assistant: app and web links"
+ },
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RMXh3cEhuOUlmWGs1X2M3M2daT0pFZEh6NHRFWGRRZGZTV21sdnNMeGxubng5eWllRzREaXFWUWVURndjR2ZORFpuOGRxRmJvMUgyMEp6b0pHdw?oc=5": {
+  "zh_title": "Threads 上讨论的 Muse 是什么？Meta 全新 AI 助理正式登台",
+  "zh_oneliner": "解释 Threads 上热议的 Muse 是什么，以及它登台的背景。",
+  "en_oneliner": "Explains the Muse being discussed on Threads and its Taiwan launch.",
+  "en_title": "What is the Muse discussed on Threads? Meta's new AI assistant arrives in Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UVmFiSzBGaElGd1NySFBWRjRZOXhDaDY1WnVqNlBsdGNCQVZENXdCYkU0X0g5MlRDb05hSTlVQjRYbVkyYTh30gFMQVVfeXFMUFlEQTZzNzVzYzdMVFB0Vm9EZjdyZ2tISlc0UDZLc3VtVGVJVW42NkVQY2N6NjBtNERFWU9zM2VHZjc3dHNNSW1XejhGUQ?oc=5": {
+  "zh_title": "Meta 个人 AI 助理 Muse 登台！携手 momo、虾皮、长荣航空",
+  "zh_oneliner": "Muse 登台与 momo、虾皮、长荣航空等在地业者合作。",
+  "en_oneliner": "Muse launched in Taiwan with momo, Shopee and EVA Air among its partners.",
+  "en_title": "Meta Muse arrives in Taiwan with momo, Shopee and EVA Air"
+ },
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NY2Z2VnlFWHFMTnpiQ2NXUHg0VTBId21IUTUyOURVX0Y0OHF0Q005cHlYSGFLa0dqQlMwNGdNcTlVcExMUmFTWVVmTmt1Nm_SAVRBVV95cUxPbEFmWWJ3QTBPcWlRTjRwck8wRnJ6WHVVeDM5M2JhLURkTno3UnRCNHA2alpYQXYzZU8wQldqTjJ4RE95dkhsbFZINlNDeko2VnlyR3M?oc=5": {
+  "zh_title": "Meta AI 助理 Muse 登台！关掉 App 也能继续工作，3 大实用功能一次看",
+  "zh_oneliner": "介绍 Muse 关掉应用也能继续工作的三大实用功能。",
+  "en_oneliner": "Three practical Muse features that keep working with the app closed.",
+  "en_title": "Meta Muse arrives in Taiwan: three features that work with the app closed"
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMdlRvZ0NIdEVsN3BjNnJINWNFUE9zUGllZ0JLMnVaZWQ3QXBDWGJmcE1ST0lCdktSaGZEdzcyQmRxal9lSXFRZ3o5N0LSAVJBVV95cUxNQTlzTC1RYXRqN3Q5ZnVkV0sybFd5TnEzajJvdEZ4bE1QY0FqbWllWDRYaGxhckU5dVF6UFc5Vi1SQ3VsRFZlU18wMGZlTFpoeVR3?oc=5": {
+  "zh_title": "Meta Muse 登台！玩游戏不用自己练？3 大厂早已投入游戏 AI 技术研发",
+  "zh_oneliner": "借 Muse 登台讨论游戏 AI，三大厂早已投入相关技术研发。",
+  "en_oneliner": "Muse's Taiwan launch prompts a look at game AI work by three major firms.",
+  "en_title": "Meta Muse in Taiwan: game AI research by three major firms"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rUzFrTWl5M0hZbFpvSzNZelI3ay1YbUZNT29QSElnS3Jia2NuTFhZMjA1VnhVOE9USktwVkQwSDVabVRDbldhRm81M2NVQ1NzOVVCX0M5aUNqeTdaSzhjcGNvaU5YSHAzeG40c2pZTnljVXRV?oc=5": {
+  "zh_title": "Meta 全新 AI 助理 Muse 登台！5 大亮点一次看，自订外型、订餐厅一秒搞定",
+  "zh_oneliner": "以五大亮点介绍 Muse，包括自订外型与快速订餐厅。",
+  "en_oneliner": "Five Muse highlights, including custom appearance and quick restaurant booking.",
+  "en_title": "Meta's new Muse assistant in Taiwan: five highlights"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YWmFzUGcyNThzblV6TWRjWlNuRm43Mm5SUEhxZ1l5MmJHMXZVZ2JxbkQ5YmJaZHNjZ2RNUldfQ0FsU0lxclBaVnlBb0JwQzRFN3hETjlJS09uTnZ6R0dj?oc=5": {
+  "zh_title": "不只聊天还能帮你办事！Meta 个人化 AI 代理 Muse 在台湾正式上线",
+  "zh_oneliner": "Muse 在台湾正式上线，主打不只聊天、还能实际办事。",
+  "en_oneliner": "Muse officially launched in Taiwan, pitched as acting, not just chatting.",
+  "en_title": "Not just chat: Meta's Muse agent officially launches in Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JdjJGX0I1djVrZXdBeExyVXNZUS1SYnBZVlZGWTRmWmhJNGtzR0NRQ3NVaGp5ZnF2VlY3UFppMFRnVzJEc3pmQWo3X09FaFFUWV8w?oc=5": {
+  "zh_title": "Meta Muse 台湾上线，iPhone 山寨版同步窜升排行榜惹议",
+  "zh_oneliner": "Muse 台湾上线同时，iPhone 上的山寨版也窜升排行榜引发争议。",
+  "en_oneliner": "As Muse launched in Taiwan, a fake iPhone version also climbed the charts.",
+  "en_title": "Meta Muse launches in Taiwan as a fake iPhone version climbs charts"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vQ2N5SFVCUlFnSHI4SHFyS2xxVEJHRGs4MXlLLVkyYXpacjItZTJWTUZFZ3haYmIzVkFpLVp5OWdRZ2xNUVQ4U2F2Z3VhaU5Ld3ZMYXFn?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 来了！功能、串接、使用方式、拿代币全攻略",
+  "zh_oneliner": "Muse 的功能、串接、使用方式与代币获取全攻略。",
+  "en_oneliner": "A complete guide to Muse features, integrations, usage and earning tokens.",
+  "en_title": "Meta Muse is here: features, integrations, usage and token guide"
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iYWZONzU4U1lreHljcklZUGhLcFIxYWlZQXVwZ29vRDhvVzIyUnI3OTgxYkd4NW1QbWtQY1dxWUdIMXY0cXkzSTZISDEwLW1CMExiMGJLNHVxT1E?oc=5": {
+  "zh_title": "Muse AI 是什么？Meta 个人 AI 代理登台，串接在地服务体验",
+  "zh_oneliner": "介绍 Muse 登台后串接在地服务的体验。",
+  "en_oneliner": "What Muse AI is and how its Taiwan version connects to local services.",
+  "en_title": "What is Muse AI? Meta's agent arrives in Taiwan with local services"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pRVhjb2xldVJWc3N3TzhOWl9JR2tvRThtYlBfTmNzZjNncmc3Z1owWmgyWDJwWVo1RERKdlA1TDZmWktzUm81OWxtYUVtVWFXTkHSAVJBVV95cUxNaUVYY29sZXVSVnNzd084TlpfSUdrb0U4bWJQX05jc2YzZ3JnN2daMFpoMlgycFlaNURESnZQNUw2ZlpLc1JvNTlsbWFFbVVhV05B?oc=5": {
+  "zh_title": "Meta Muse 今登台！AI 不只聊天还能办事，全联、7-11、全家早布局",
+  "zh_oneliner": "Muse 今日登台，全联、7-11、全家等零售通路早已布局 AI 服务。",
+  "en_oneliner": "Muse arrived in Taiwan as retailers such as PX Mart, 7-Eleven and FamilyMart prepare AI services.",
+  "en_title": "Meta Muse arrives in Taiwan as major retailers prepare AI services"
+ },
+ "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPOGE1UDR6c1FKUjQ1T284YUl6MVBmQVBlaVV0UGFGdS1tWVlEMHhkS2JxLVA2VHlyVjlrQ3NXZGJhQ0U4ZnpXNmVRTUpfbFZMazVYSS1lUmluc0dRTXAwNDFISTBuaHVnV1QzelFRcGFkaG9STy1wczBWVUhUMm5CU1M0UWMxVDdZOU1sZ1RhY0U4NHlJT1JIM3J5R0s1TURQMy1rV3dZR3QtYTR4dFQtcFVEai1jWkhiMy16ckE3SnozNzc1U1oxV3lmQTB4cjNzQ3BONHVGSl91ajZMQUUxU3lOOUx6ZFZFeEFBSWZsNnh5N1JOeElNUWQ4MlY1WmlIWGY2YXNPVFJVVVR0c05ObWZuZGo4TWo0blFDNGNsSEJ3SGhWM1YzQjE3QlBUblZkTS1XNjNnOTd2OW1FdkxXMkhRTVpONlU5TTh3aFJXaDlldklmVGxpOUpZQ2JiYXVpZWxTRFZiUVVPVXo5czZNZGxTTFlDZzlq?oc=5": {
+  "zh_title": "Meta Muse AI 登台！国外网友挖出 8 大神级用法",
+  "zh_oneliner": "一则社群贴文分享国外网友挖出的 Muse 八种进阶用法。",
+  "en_oneliner": "A social post sharing eight advanced Muse uses found by overseas users.",
+  "en_title": "Meta Muse arrives in Taiwan: eight power uses from overseas users"
+ },
+ "https://news.google.com/rss/articles/CBMiygJBVV95cUxQdWYxVGVjVjk1cHRVMlZqaGpCejJmaThaQjZETndrTEJBeE5kOWY5UXdJRHllX21rUWVLenpld3Z3RlJwUlVxTmZaaGhVNDRydkJoakJSVFVyU2xPQnhXT1NHSGxXa0dzM1hpTjlUeEJoaXk1YjZQMjdQaGpNanNUWWdPLVBPLTBiNGo0RHZSeVB2emFvV1ozZFE3X2ptVko0WHI5TGhNR0ttdmdNTE82Rlg5cDNNXzlWbXJYa204WUVMTEtZR19Na2J5ZTdRTXhQYXlhZW5ObkhKejlOZm5kNTBVV0N4Z3JKUU0wV21sU2hVVWtJZlg5NUlTN0VKaThOLUlhZUE5VDQ1V3BibDZtVmZ0TW1TQnloU2VVRnk2TnBGcV82RGxENEV3dG9oeGpuVF9fQ00yYUVnT1Z3QjBRa2FNalI5NXNtYUE?oc=5": {
+  "zh_title": "Meta AI 助理 Muse 登台！公布 momo、PChome 等首波在地业者合作名单",
+  "zh_oneliner": "公布 Muse 首波在地合作业者名单，包括 momo 与 PChome。",
+  "en_oneliner": "Muse announced its first local partners in Taiwan, including momo and PChome.",
+  "en_title": "Meta Muse in Taiwan announces first local partners including momo and PChome"
+ },
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lOUNFTmh0cldhazdhQjNIcXdueXhKM21qblZEaXZWYkx5MjBIR3pxY2FSWnQzcFNnemFmcEhjbEdMZjlMcTFHdjVqLXprQnhxSS1VQ3pTQVpiTjRhMXk2dFpPcnhtcE52Snd3ekU5cnBwWlV6Ujk3NU1tYw?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 登台！传讯息就能购物、订位、排行程，寄信下单前怎么把关",
+  "zh_oneliner": "Muse 用传讯息就能购物、订位与排行程，报道说明寄信下单前的把关机制。",
+  "en_oneliner": "Muse shops, books and schedules by message, with safeguards before sending mail or orders.",
+  "en_title": "Meta Muse in Taiwan shops and books by message, with approval safeguards"
+ },
+ "https://news.google.com/rss/articles/CBMieEFVX3lxTE5abkJqQ2Y4MTBnXzhWZmxqYXJ6YmdmaDFDbF9GZEUtWjladlhsNU0zcU40c214YVFpOURyNkVLR2lOY1FGd2N6YTEzdGxOQW8zc1ZWeTFGZWU4dkt3QjlLVWNFOFRwMkVpMm5RbnRYUnFpZzZhMVljUg?oc=5": {
+  "zh_title": "假版 Muse App 冲下载排行第二，Meta 急喊别载错",
+  "zh_oneliner": "假版 Muse 应用冲上下载排行第二，Meta 急呼用户别下载错。",
+  "en_oneliner": "A fake Muse app reached number two in downloads, prompting Meta to warn users.",
+  "en_title": "Fake Muse app hits number two in downloads; Meta warns users"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fSUdBUi1jRXlVdHh3dW9JdUowZXFJV21ZUzdyNVVJMkpuVHFPSFZWaUoycnJHZkU4UWJmbTFPUVcxckNSa05UUC1zODl6U0NqQWc?oc=5": {
+  "zh_title": "Meta Muse 在台上线，怎样用最安全？从草稿、授权到撤回",
+  "zh_oneliner": "从草稿、授权到撤回，说明在台湾安全使用 Muse 的做法。",
+  "en_oneliner": "How to use Muse safely in Taiwan, from drafts and permissions to revocation.",
+  "en_title": "Meta Muse in Taiwan: safest use from drafts to permissions and revocation"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50elZ4WUNoVEZrdGhfQlZRcF9URkpXaFNUZXJrZ1FMWDA2NndFcHVxdWViOFBMWkVlME1VbkhWWEwzWHdwbWltS3lwVy04N09BZ3c?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 正式登台：传讯息交办大小事，台湾 11 家伙伴陆续上线",
+  "zh_oneliner": "Muse 正式登台，台湾 11 家伙伴陆续上线，用户传讯息即可交办。",
+  "en_oneliner": "Muse officially arrived in Taiwan with 11 partners rolling out, tasks assigned by message.",
+  "en_title": "Meta Muse officially in Taiwan: 11 partners rolling out"
+ },
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNFNjb3VDS1M1dFF4cjJOMnRyOThCV01yN0Z4Qm8xRWQ3VkdlRXI1dmwxT1h4Qk4wem1jTDFnRG5mY0xOQm5sd0tIYy1RZU80cGJNVV9VdjRqYm90Tlg4Y1RES09IRzE4S0V0aTRn?oc=5": {
+  "zh_title": "Meta AI 助理 Muse 登台！关掉 App 也继续做事，3 大亮点一次看",
+  "zh_oneliner": "以三大亮点介绍 Muse 关掉应用也继续做事的特点。",
+  "en_oneliner": "Three highlights of Muse continuing to work with the app closed.",
+  "en_title": "Meta Muse in Taiwan: three highlights, works with the app closed"
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iVkl1a3lGYk0xUUVJRnVtcjJfenpKc0VMVzk4Q0ljMURrS2l6Z0E4a1lIV0djU2plOFZQbmFtdlMwU0VPZHRhbHp0X2fSAVJBVV95cUxObTNhd3ZiQWlJX043c0s0eGktNUxYV1FxNDR5cTdEX2ZIUll6Rmc1cDdfZzZRcEJlN0JNSGRNUlBuODhfeVBnQk42VHdWMTF4RkFB?oc=5": {
+  "zh_title": "Muse 有多厉害？廖阿辉大赞目前最强免费 AI 代理，一大缺点超可惜",
+  "zh_oneliner": "廖阿辉称 Muse 是目前最强免费 AI 代理，但指出一大可惜的缺点。",
+  "en_oneliner": "A reviewer calls Muse the strongest free AI agent yet, with one regrettable drawback.",
+  "en_title": "How good is Muse? Praised as the strongest free AI agent, with one drawback"
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ROXozTlJKeE9hbVcxSDhsV1c1YUc2MW1ZYTR2VWxVUXNkLVJuR2ExRVZBQ2g5NmduWldJandFM3pOUExoTE54Sw?oc=5": {
+  "zh_title": "Meta Muse 上线香港，八家本地平台接入",
+  "zh_oneliner": "Muse 上线香港，八家本地平台接入。",
+  "en_oneliner": "Muse launched in Hong Kong with eight local platforms connected.",
+  "en_title": "Meta Muse launches in Hong Kong with eight local platforms"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CU2RrYzJVS2htYTZRY0NiazJqRnFhamZOMXVHRlVVeVRWWUhIa25MTUdyb2Q5T295VDJQVFF5QUNTNXVMNDdXMjlKTXJodw?oc=5": {
+  "zh_title": "Meta Muse 登台爆红！一票人却喊快删，亲揭 2 大劝退原因",
+  "zh_oneliner": "Muse 登台爆红的同时，部分用户喊快删并揭露两大劝退原因。",
+  "en_oneliner": "Muse went viral in Taiwan while some users urge deletion over two concerns.",
+  "en_title": "Meta Muse goes viral in Taiwan as users cite two reasons to delete it"
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkczhacUtWTXJ1dFZZNWtwVUxacWhXQjdua1VMYXd3elBoN3BqNjB2UXk1eGFwaU9lWGVodHVtSUF4SXNnWHI4cGRCb3QzY2lLcTdXVXBFN1QyZVE?oc=5": {
+  "zh_title": "Meta Muse 登台冲上 iPhone 下载冠军！同名 App 紧追在后，下载错恐每周多花 290 元",
+  "zh_oneliner": "Muse 登台冲上 iPhone 下载冠军，同名应用紧追，下载错恐每周多花 290 元。",
+  "en_oneliner": "Muse topped iPhone downloads in Taiwan with a same-name app close behind; the wrong one could cost NT$290 a week.",
+  "en_title": "Meta Muse tops iPhone downloads in Taiwan; wrong app could cost NT$290 weekly"
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01WlNzcFVFZEYzcVR4b290UTJPSHlmdUVfazJoeGxCWDNPWWhxRHFHRFlxQVlFYlRHaDZJbjVvd3JBNEVJZ2dOVQ?oc=5": {
+  "zh_title": "刚在香港登顶榜首，却遭亚马逊和摩根大通封杀！Meta AI 代理 Muse 被曝读取加密讯息，还误报银行余额",
+  "zh_oneliner": "Muse 在香港登顶后被曝遭亚马逊与摩根大通封杀，并被指读取加密讯息、误报银行余额。",
+  "en_oneliner": "After topping Hong Kong charts, Muse was reportedly blocked by Amazon and JPMorgan and accused of reading encrypted messages and misreporting bank balances.",
+  "en_title": "Muse tops Hong Kong charts, then faces Amazon and JPMorgan blocks and encrypted-message claims"
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNcllRTVNWVnY5b3NkSUFuWWpZX2lsX3VwSXRzTENzaTdLWktrNF9kdjlieGZMVFg1Qm94b3NVaFpvY3Z0UFdFdmlsMXHSAVJBVV95cUxQRkRRUGRnSml4TlZDSlJIYWRNeF96R3hqYXlEbjZsZnRYdTFOeng0RDczLW1OZVQwdWVFSGZrUk1XVDNGS0doemc0c29BdmR3UENB?oc=5": {
+  "zh_title": "Muse 个人 AI 代理台湾上线！帮买机票、逛 momo、餐厅订位、规划行程",
+  "zh_oneliner": "Muse 台湾上线，可帮买机票、逛 momo、订餐厅与规划行程。",
+  "en_oneliner": "Muse launched in Taiwan for flights, momo shopping, restaurant booking and trip planning.",
+  "en_title": "Muse launches in Taiwan for flights, shopping, dining and trip planning"
+ },
+ "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qU1ROSmM1eVlPaDdGc2poZ09MNkd4ZFlFUGxabndFQUt2UnA3R1FBLVU2M0p2amRmY1RwYUF3YUNvSE90VmhDN2YtS05uWkgtelMxYmlKcWEtTXUxQzJFWDhqRDB4RGZfMENkWUYxeGhxczV4a1Zadw?oc=5": {
+  "zh_title": "Nano Banana 3 与 Meta Muse Image：价格与输出",
+  "zh_oneliner": "对比 Nano Banana 3 与 Meta Muse Image 的价格与输出表现。",
+  "en_oneliner": "Comparing Nano Banana 3 and Meta Muse Image on price and output.",
+  "en_title": "Nano Banana 3 vs Meta Muse Image: pricing and output"
+ },
+ "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPbXVOV2pYMWJIRGg5NlVkNGVKR19nZnU5elNna200SmNyZHlnMEwwYURsdjZoM3BoNFgwWjloYTRiYzQxak9waFhNQmVIYzlGRDFYY3k4ZmxISGFnRmFlbTNmTEhrMGxqSGJqMjZ3cHF1SlNCWEpiajBpSHpVNW1kMldqUndPSTN5Q1p6UUxoTVJtM0huMkF6UDJBX3pVM05POEZhWkdHbW8zOElVQjJic2Q3andJMllsWll0QUNsU0xYemlENE5wTTRfOEhMcnhUSjUtR1NYRzFMd0lrMVpoUksxU19RZE9MYzNKS1NjY1N0clZJVnpFYjhwZ3oyVk1yS2JNRnpRZ2ZuUjhxZWNzLWltb0NJZF8zcThiQzY3NVpGQUdqYUlQVm9IVnp3QnF3Q3gyMGo3U2QwUHVDSXN6YVA4Q0hGbEp1VmR5VWU5dzN3TkpydjhYcmNleXJLN2tSWDl0ZTg3Y2FUNURmOEE?oc=5": {
+  "zh_title": "Meta AI 助理 Muse 爆红！杜奕瑾示警免费背后的代价：像给出家门钥匙",
+  "zh_oneliner": "杜奕瑾提醒 Muse 免费背后的代价，形容授权如同交出家门钥匙。",
+  "en_oneliner": "A warning that Muse's free service comes at a cost, likening its access to handing over house keys.",
+  "en_title": "Meta Muse goes viral; warning that free use is like handing over house keys"
+ },
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZTUdmSlRBTE9RWXR6VE9pT1o0T0hMR1R1WUxJSFUwQk05bjloX19jdEsxZ28xaHdVSEhOSzlSeFpWQ3VxRDY4TldsVGF5UXM?oc=5": {
+  "zh_title": "Meta AI 代理 Muse 资安争议大遭调查！乱报别人账户余额、偷看加密讯息",
+  "zh_oneliner": "Muse 因误报他人账户余额与偷看加密讯息的资安争议遭到调查。",
+  "en_oneliner": "Muse faces investigation over misreporting others' account balances and reading encrypted messages.",
+  "en_title": "Meta Muse investigated over account-balance errors and encrypted-message claims"
+ },
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbHR3NDR6d0Rsb1RCaUtpamJDc0EzVVE4c2gyc2FCVlF1N1BScWtqVHE1VUVmRDRXaTZraUhlZ0dBMXVOYjFPMk8xSW1nX2lSM3d6dzFQeDc1QdIBX0FVX3lxTE9OWXllUk5WNVllX0R2eXNTMk1uV2lOekFwaXdPTXRBcWRBVXVod3dMeE5kX2NnNlBPM3RocmROSUhaZ1l0RUgzMkZvdUhKMVU0SWRvYm50b3FWU3VsWGFR?oc=5": {
+  "zh_title": "Meta 个人 AI Agent Muse 正式登台，包办多项生活服务",
+  "zh_oneliner": "Muse 正式登台，包办多项生活服务。",
+  "en_oneliner": "Muse officially arrived in Taiwan covering multiple everyday services.",
+  "en_title": "Meta Muse officially arrives in Taiwan covering everyday services"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vT0FzTjFoY0JlT2tCdUxmQ1Zoa19NT1NyMHFMS0l4QXNOcVYySGNsM0dVTTRaOG9UZDdOZGlsTmY3VlhoS25XWmowVWZFUQ?oc=5": {
+  "zh_title": "别下载错！2 款 Muse 长超像，假版竟冲热门排行前 3 名",
+  "zh_oneliner": "两款 Muse 外观极像，假版冲进热门排行前三，提醒别下载错。",
+  "en_oneliner": "Two Muse lookalikes are confusing users, with the fake reaching the top three.",
+  "en_title": "Do not download the wrong Muse: fake version reaches top three"
+ },
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ydG4tUzBqSnlzZU1remJLTWRSbC03MnFwNDcwN3hFOUVVQ1k5RFJPdWh6cDZxWnZ2WXhIdnQzRURscEtObmhaX3lxd2U3bVZMV2l1STFFc0JDUdIBX0FVX3lxTE4xU0tvZE05dXRVVGh1Ym9xcDJJMGYxa2lzWktxT2N1MWNqNUhHc0tPOWotVUZEQlJFZmozYVA3SDRqb2RXdGdrRktZLWREZTV3blF5bzY3c2wycW9JaXZF?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 登台，串接在地服务体验陆续上线",
+  "zh_oneliner": "Muse 登台后，串接在地服务的体验陆续上线。",
+  "en_oneliner": "Muse's local-service integrations in Taiwan are rolling out after launch.",
+  "en_title": "Meta Muse in Taiwan: local service integrations rolling out"
+ },
+ "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQRGxTY2lqb1gxOFc1cmNucEVjNmFSZEVJQjVCc0c1ejFLNDVWajhjcUxQbF8yUHZpVnlCRWt1bU8wUEJndWkyczZ1NGhpN25vc2h1bGRtVWFHck1tVFI2aTBudHlob1JiQjlaaTlqMVE0c0RhUld0bDVkbVlpU1ZJb2tOWmNPLTF6c2phMEgybjA4YTdiRHJkSXBtcWFYQ1lTcDR0ZVJicHRCcy14SEo1UzVkYU1wZWxOSlpxOWs5YWJHOVR4WU9YSDhlc1RRbW94V05lZnBiUWYxaVNSc1JvMzlhZmZZTmQ4QXNlUGw1V0dCSlBrQjRrUlhBT0FlQ2MzN0FjUkgwREtXWVRuQ2Jtc0lPV1ZIYlNfYzZjUGhyZ3FQVXRSV0JFMHp5OXhiVXNRM205WUNmVXBvS05VSU9hVlgteUpueGpKZlFVMlpLYzJZbnZHTFc1SzNDb2NqOF9aYkFjb0dFaEEyamlHLXR4OG1rWTNaZkcw?oc=5": {
+  "zh_title": "Meta 旅游 AI Muse 台湾开放下载！5 款出国必备 AI 排行程比价攻略",
+  "zh_oneliner": "Muse 在台湾开放下载，报道把它列入五款出国排行程比价的 AI 工具。",
+  "en_oneliner": "Muse is downloadable in Taiwan and listed among five AI tools for trip planning and price comparison.",
+  "en_title": "Meta Muse travel AI downloadable in Taiwan, among five trip-planning tools"
+ },
+ "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WOWFoTVdlQ2JXTHphV1RjRFFmajFHUXhSaDFEbzFsU04xSjExWkRUeERqc25UcXRsazNsd084YUZ6YVJaYTlRM2pzeTVQR3U4VXBweA?oc=5": {
+  "zh_title": "动动嘴就好！Meta Muse 台湾正式开通",
+  "zh_oneliner": "Muse 在台湾正式开通，主打动动嘴就能交办。",
+  "en_oneliner": "Muse officially opened in Taiwan, pitched as working from spoken requests.",
+  "en_title": "Just speak: Meta Muse officially opens in Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMilANBVV95cUxQOXVJdU9qN2VlVm5zeHZsbXZfVVEyQlU0QzdIeUdCazlUOHlXbWNxV2xxc1FaNjRIcVJjMFFGSUpiSU9RLTdfZkZXbDRlUUVLT3lOc25qZVcxcEg0dW5qQVEyMHVwVEc4b3dheG9ZSjFvQnlDVVJCTTZFNDNycmgzWGg1T1N2a3dXV3hWUUIzakFyNmptM0xEUkNWUFRGQURmS3hoNlowWDBaNFJPdFZlMmtXWU90a1NJTmI0bkVibl9aTEktSXp0c3p6QU9nVEZRYm0xSkptMkktOWw3Sl9ZNEFWSVhqSzhCUnhtdEhuU2gxZXFST3A0Qkg2emx1SEllOGtVUkNBaHlwMXlQSjNUXzBJVS1yVXpzVGVjV1lDcEg5LS14S1I5UFB4UW5qeFh1Yy1tU2VzdkJtTVV5aXk2aVZfS0tLVG9YbXRrYkVuNHF5NWdNenVPbXFOa084TTJ6Q3ZhYUwxczdVRHBSSFFJLUowaFhqSTltaXRJWk50TF9qN2hpYXhkZlpuYjhsclNsMkV0TQ?oc=5": {
+  "zh_title": "AI 代理对决：Meta Muse 登陆香港对决 Gemini Tasks，体验、功能及收费差异",
+  "zh_oneliner": "对比 Muse 登陆香港后与 Gemini Tasks 的体验、功能与收费差异。",
+  "en_oneliner": "Comparing Muse in Hong Kong with Gemini Tasks on experience, features and pricing.",
+  "en_title": "Meta Muse lands in Hong Kong vs Gemini Tasks: experience, features and pricing"
+ },
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HM1hfZUF4RHQ2N1RUWTZwdzFKSDhIZlp4WmRUUjl4NWdFTUJfYTNIVVIyMHBGLUpMOU13dFg0eHY5ZmU3UnBpRll3WkEyTlU?oc=5": {
+  "zh_title": "个人 AI 代理 Muse 在台上线，Meta：敏感操作仍须使用者同意",
+  "zh_oneliner": "Muse 在台上线，Meta 强调敏感操作仍须使用者同意。",
+  "en_oneliner": "Muse launched in Taiwan, with Meta stressing sensitive actions still need user consent.",
+  "en_title": "Muse launches in Taiwan; Meta says sensitive actions need user consent"
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TUkpMWUNtN25uOS1DSEVqU3hMUFRBemJjdlhaYzNmWF9qQWwtYlBtWTJLWXhVczhBRkVtRmZEcVNHVUhLS3Naa1IzRVlaM3dLbWUzd3U3Mnp6ak5QWURZUDN2TWQ2ZHRIVTBCaVpHUEJoSkNOcl9N?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 正式登陆香港及台湾",
+  "zh_oneliner": "Muse 正式登陆香港及台湾。",
+  "en_oneliner": "Muse officially landed in Hong Kong and Taiwan.",
+  "en_title": "Meta Muse officially lands in Hong Kong and Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQdkRrTnM1bUpRZ0pSbnNkd2xRNDI3RmlyMFRCYmlrWXJuT3psSk5KWFp2YXVzOWpUMGtNODFLbGlJTEN0SDg1TVBtbHJqY0YxaFNuTk5UZFZwbHNxR2pNQnh4ektNWmtCa2ROREducEd4X2xOUkFDVXlnZ1VNMnZDNFZKclhaT0o2Mjl2WUgtY1pEaW1KTWJ4QUtYMWNpM3Z2eWVkOGp6bDhURXhYVE9hUjJnVjhSQ29uZW5EMzJhSlpVRXMwXzRQajB5T1lXMDBSQXp3OC1wRzUteS1oOVNaLUdVMXF0Tzk4cFk3QlY0YjNFZXFCa0RhbkJjTmxhZGI1VUlZZ2N6NVI1Z0dWd1pXakpTX0RCNFdEWGhrbk9zVF8xY0ZhRGxIa2Rxel9XdXhkVkttc1RPZHJtSXJDYjRQNldyUEt3UlM2RlpUbXZEWlNQcm1ZNV9qcjUyeUlBc2lacmQtQU0yX0ttYWxaWXNYQTlFaGZRZ19W?oc=5": {
+  "zh_title": "Meta AI 代理 Muse 登陆香港！网民呼吁勿急绑主账号，必设 4 招隐私防线",
+  "zh_oneliner": "Muse 登陆香港，网民呼吁不要急着绑定主账号，并设四招隐私防线。",
+  "en_oneliner": "As Muse lands in Hong Kong, users urge caution binding main accounts and suggest four privacy safeguards.",
+  "en_title": "Meta Muse lands in Hong Kong; users urge four privacy safeguards"
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55LXBmZHFLOXo3d2dTTWdCaTAtbGNSQk5DWG0wY05KNEtJNDlhY09KMldoOF9Kbm1JbUFpUGo4TnFaMVZyWFZ1Q01KSk1wYU00REp4VjRVaVliRDA?oc=5": {
+  "zh_title": "Meta 的 Muse Wonder Full 平均通过率 27.6%",
+  "zh_oneliner": "Muse Wonder Full 在相关评测中的平均通过率为 27.6%。",
+  "en_oneliner": "Muse Wonder Full posted a 27.6% average pass rate in the reported evaluation."
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1Q3ZhX2prc2l2UkdHQXo1cVM2b3poNjgxcWZLUUV5UFJzRVhEWWx6cUl6N1BNU0thVlFTWWQtazNuNGd1QjFWOEtUaW90MFB6NFZackFwbS1RRG8?oc=5": {
+  "zh_title": "Muse 才登台就爆灾情！旅日达人不敢全授权，设一道防线防个资被整包搬走",
+  "zh_oneliner": "Muse 登台后出现灾情讨论，有用户不敢全授权并设防线保护个资。",
+  "en_oneliner": "Muse hit trouble right after its Taiwan launch, with a user limiting permissions to protect personal data.",
+  "en_title": "Muse hits trouble after Taiwan launch; user limits permissions to protect data"
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xNmdwVjFTNkxtLWlQVnBlVUZ4NDNOY2FtdWZ6eXA1dUQwRDdnWnlnUU9XbXRxdC1MSXNPVXB2MWF1bDhRM2hsRjhpWTkxWlNpenJuWVh6Y1RsZW8?oc=5": {
+  "zh_title": "Meta Muse 登台掀试用潮！一天清掉 961 封信，资安专家示警别急交出所有权限",
+  "zh_oneliner": "有人用 Muse 一天清掉 961 封邮件，资安专家提醒别急着交出所有权限。",
+  "en_oneliner": "A user cleared 961 emails in a day with Muse, while security experts warn against granting all permissions.",
+  "en_title": "Meta Muse trial wave in Taiwan: 961 emails cleared in a day, experts warn on permissions"
  }
 }
