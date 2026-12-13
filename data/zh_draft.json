@@ -20037,5 +20037,16 @@
   "zh_oneliner": "作者实测 Muse 生成的视频分辨率与要求不完全一致，并梳理了其图像和音频生成的适用场景与局限。",
   "en_oneliner": "The author found that a video requested from Muse at 720p arrived at 1248×704, and reviewed where its image and audio generation works well and where it falls short.",
   "en_title": "A video requested from Muse at 720p arrived at 1248×704: uses and limits of its image and audio generation"
+ },
+ "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaWlNZENSUF9rNm1iZk9OeXlSbU4tcDVUSm9mU0dwemxjZ2RaRHlSbzNZT3l5WEpkdmhtQ3A2ZGlVUU9nRHR1cG5OY09sX3VNV18xb2RKNzIyMnQ2WWZPS0lfNF9GNHFKRVVXY05oNmtJV0t5UVMyQnZuclBHU2hSMGpVV2ZxR0RwcWFSckxZZ0pDVUNDX0tTdUFhNjZqVGo0VXRPXzNXWktIR2Z0ZWVoR3hVYnNMak5wRkVzVTMtUDF2ZkVxSWpaSENEaW5YWGJrTFc0U0NyNWFMX1Azc0RlR3hCY3Q0RV9xRDY0?oc=5": {
+  "zh_title": "Meta推出Muse Ember 1.1，号称迄今Token效率最高，但单靠它难平息Meta投入争议",
+  "zh_oneliner": "Barchart报道Meta发布Token效率更高的Muse Ember 1.1，并指出新模型本身不足以终结外界对Meta AI投入的争论。",
+  "en_oneliner": "Barchart reports that Meta has released the more token-efficient Muse Ember 1.1, while noting the model alone will not settle debate over Meta's AI spending."
+ },
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jYmhTa3RYT1g0MjFYaDBjSnNfUG5ZY1hJdGpCN21mT2dpVVdqTGVmcV85aTVJb2lMd0xFLW4tSnlSYkk2WmxBLU8yMmtNVXRDVndMRVdJaFJ5cnRjcnNZeVE2eE_SAWpBVV95cUxQckZxcXZadUowZ3J2bkpyWUNrblhVeHhHbnVTVV9YNkE1U2ZUak5zN2pOMEE4ZHdWbV9HWXlyaWtIbVc3MENBQ09XMnhBc3hGWVg5SXk1bklaV2JQV3laYndBVE1tb3EtaUxR?oc=5": {
+  "zh_title": "Meta新AI「Muse」登台掀资安疑虑，杜奕瑾示警：免费的最贵",
+  "zh_oneliner": "自由时报报道Meta新AI Muse在台湾引发资安疑虑，杜奕瑾提醒免费服务背后可能付出更高代价。",
+  "en_title": "Meta's New AI 'Muse' Raises Security Concerns in Taiwan; Tu Yi-chin Warns the Free Option Costs Most",
+  "en_oneliner": "Liberty Times reports that Meta's new AI Muse has raised security concerns in Taiwan, with Tu Yi-chin warning that free services may carry the highest cost."
  }
 }
