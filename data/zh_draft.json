@@ -21279,5 +21279,27 @@
   "zh_oneliner": "Meta 个人 AI 代理 Muse 上线后因自拍上传与乱作承诺引发隐私争议，热度迅速降温，报道梳理了退潮的四大原因。",
   "en_oneliner": "Meta's personal AI agent Muse sparked a privacy backlash over selfie uploads and overpromising after launch, and its hype quickly faded for four reasons the report outlines.",
   "en_title": "From Viral Hit to Quick Deletions? Meta's Personal AI Agent Muse Sparks Privacy Backlash on Launch"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZU1sUmJIUjZhV2xOd3lNV2VGQy1uckx0VXFMelhEWjhkekJ2bTl3UFBGXzhIblAtdFgwcDduUUc4TnJET0dHZTM0amswR2RuWUk4bzMxMndKTlQtNlQxblFxMG9hdmFRczRwY2V1dW0xYy1XRG1kSFZLYTZhTEFxNWhpOXBoelRxbEpRaDZfQzhVOVF2?oc=5": {
+  "zh_title": "Google 推出新的 Gemini 智能体，与 Meta 的 Muse 竞争",
+  "zh_oneliner": "Google 发布新的 Gemini 智能体产品，目标直指 Meta 的 Muse，AI 智能体赛道的竞争进一步升温。",
+  "en_oneliner": "Google has released a new Gemini agent product aimed squarely at Meta's Muse, heating up competition in the AI agent space."
+ },
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ldG9IZDlvZkR2a1V2VzdVSklSYWNaRFp4cHAzT1I3aXhJZFBhWW5tUFR1X1FXWm93cnRnU2hHOWlGUGtOMzlHR0taUzUwSGYtTUVWb25tbnppcjZsRU5hZy10V0U?oc=5": {
+  "zh_title": "AI 开始「做事」！Muse 席卷全台，服务器 CPU 明年出货估增逾四成，台厂卡位",
+  "zh_oneliner": "Muse 在台湾走红带动 AI 智能体热潮，机构预估明年服务器 CPU 出货量增长逾四成，台湾厂商积极卡位供应链。",
+  "en_oneliner": "Muse's popularity in Taiwan is fueling the AI agent boom, with server CPU shipments forecast to grow over 40% next year as Taiwanese vendors position themselves in the supply chain.",
+  "en_title": "AI Starts 'Getting Things Done'! Muse Sweeps Taiwan, Server CPU Shipments Forecast to Grow Over 40% Next Year as Local Vendors Jostle for Position"
+ },
+ "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMkRxbXJiUExXRW9EN0lvSTNHbXFHRVltb2dJcnJSSzBidHlWXzFQVU9uV3ZfcGVXR1R1c3FyaTl3c053dEdURE1hZXlybUJSRUxNTDRmWlJRcnM1TGZZZlJ1UVpPT0prYlNZN0lNWDAycmc3dzdMQmpHRWhubmJHY0o3V1FkV1VkQkZyZzVSUHJQSGtNTVRFWWo0RDkzTlc5d2pnVmlNRkxOQXJfUC1wRy1QbUdJMG9iZGQtTTNEZTVtWFZMZTQycDZkZDM0TTN6MnZrWGV2QVFaZTVxUF9GVzNjeTVYY0tiUjVlWi00SHBhTS1DV0pQaC12SWtJZw?oc=5": {
+  "zh_title": "「重大故障」：Instagram、WhatsApp、Facebook、Muse……Meta 旗下应用遭遇宕机",
+  "zh_oneliner": "Meta 旗下 Instagram、WhatsApp、Facebook 与 Muse 等应用出现大面积故障，多项服务一度中断。",
+  "en_oneliner": "Meta's Instagram, WhatsApp, Facebook and Muse apps suffered a major outage that disrupted multiple services.",
+  "en_title": "'Major Disruptions': Instagram, WhatsApp, Facebook, Muse… Meta Group Apps Hit by Outage"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/9efe75e83cc8a5137f83eed021b0269851e1201a": {
+  "zh_title": "esp32：修复设置后 25 至 50 天离线片段被丢弃的问题",
+  "zh_oneliner": "Muse gadget SDK 的 esp32 组件修复了一个问题：设备在完成设置 25 至 50 天后，离线录制的片段会被丢弃。",
+  "en_oneliner": "The esp32 component of the Muse gadget SDK fixes a bug where offline clips were dropped 25 to 50 days after setup."
  }
 }
