@@ -21301,5 +21301,26 @@
   "zh_title": "esp32：修复设置后 25 至 50 天离线片段被丢弃的问题",
   "zh_oneliner": "Muse gadget SDK 的 esp32 组件修复了一个问题：设备在完成设置 25 至 50 天后，离线录制的片段会被丢弃。",
   "en_oneliner": "The esp32 component of the Muse gadget SDK fixes a bug where offline clips were dropped 25 to 50 days after setup."
+ },
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFU3aEtleGVVZmF1OVNXZXFwRnBmV3VQTXZOWHJFY2ZVc1NxTmY1NXZPUWNzQ24yclZnQWpEWWNzS0pjd3VGRHdXY2hIT3ZzNWppOVF6Y3NiTnI0RVZ1UDMwZ2NsaVNuTV9EdkFWUFR1MDY5Ul9EcmJHbEVDTjdhVVFqc1laQ0V0SW85bzZ2dWdFb1lCaVpmVFhsSmxGOU1acGNjUktXbndTRXItcERvYm1NZ0RLVy1pU0NSNVg0ZmYxZUU?oc=5": {
+  "zh_title": "英国反垄断监管机构就 Muse AI 主导地位对 Meta 发布 WhatsApp 紧急临时令",
+  "zh_oneliner": "英国反垄断监管机构针对 Meta 旗下 Muse AI 的市场地位，紧急发布涉及 WhatsApp 的临时命令。",
+  "en_oneliner": "Britain's antitrust watchdog has issued an emergency interim order involving WhatsApp against Meta over Muse AI's market position."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/a24dcacc24207f2df75be5f420b1dd0f9740e873": {
+  "zh_title": "web-flasher：在设置状态表中遮蔽 Muse 凭据",
+  "zh_oneliner": "Muse gadget SDK 的 web-flasher 更新会在设置状态表中遮蔽 Muse 凭据，避免其直接显示。",
+  "en_oneliner": "A Muse gadget SDK web-flasher update masks the Muse credential in the settings status table so it is not shown directly."
+ },
+ "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05VlYzQTlENTBkdHM5bHd2ZlBUVEp2UzhDYkxYdkh5U083TmFLeGJSS3g1X21uNF9FZld5STRGU3lxcmljYWdGRFpwS19vYzRkbDBrblYwSDl6a09hZnR4cVpB?oc=5": {
+  "zh_title": "谷歌新 Gemini 智能体对标 Muse 和 Instinct",
+  "zh_oneliner": "报道称谷歌推出新的 Gemini 智能体，与 Muse 和 Instinct 展开对标竞争。",
+  "en_oneliner": "A report says Google has launched a new Gemini agent positioned against Muse and Instinct.",
+  "en_title": "Google's new Gemini agent takes on Muse and Instinct"
+ },
+ "https://www.youtube.com/shorts/4iRCrJDCfgI": {
+  "zh_title": "我们把手机递给几位妈妈，分享她们希望更多家长知道的 Muse 用法",
+  "zh_oneliner": "Muse 官方频道请几位妈妈分享她们希望更多家长了解的 Muse 功能与用法。",
+  "en_oneliner": "Muse's official channel asks a few moms to share the Muse features and uses they wish more parents knew about."
  }
 }
