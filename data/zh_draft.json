@@ -21215,5 +21215,30 @@
   "zh_title": "Google 推出 Gemini 智能体，迎战 Meta 的 Muse 与 Instinct",
   "zh_oneliner": "Google 发布 Gemini 智能体，加入与 Meta Muse 和 Instinct 竞争的个人智能体市场。",
   "en_oneliner": "Google has launched its Gemini agent to compete with Meta's Muse and Instinct in the personal-agent market."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zd1VNeHYxMXlTczNCVEVYQUg2VEVsbFc2WlBMM1ozb2FfUmgxNVN4aXhXWjJqaDlhUFlheXF6Qm9hYjJTNkNtU2J6eUFYWVBJeWRKU0JHUnlzX0ptd0UwY3Y4ekM1ZlItandpOTA3Y1kzMTBTWmc?oc=5": {
+  "zh_title": "Google 推出面向消费者的 Gemini 智能体，对标 Meta 的 Muse 与 OpenAI",
+  "zh_oneliner": "Google 发布面向普通用户的 Gemini 智能体，直接与 Meta 的 Muse 及 OpenAI 的同类产品竞争。",
+  "en_oneliner": "Google has launched a consumer Gemini agent to compete directly with Meta's Muse and OpenAI's rival offerings."
+ },
+ "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXJXWEViZEhZSFZDaFZoYlRYZjZST1lsNXJreTVTMXlwaVp4bFAtc2ktWVFDNi0tLUVlN2F2V20xMFZhdm1WWEpEQmZhaV9KREhYYnk2RGxPcXl6R1JYYWxORUhVRGlMQ2hTSnBiRUJKUHRkTEtOVW5wNGpPUTZMalpaa3dsc29vak9hdXVadDdwVDVjUm9qMGhQalh2YnJoMFg5RnVB?oc=5": {
+  "zh_title": "Meta Muse 与 OpenAI Dots 正面交锋，AI 智能体对决升温",
+  "zh_oneliner": "报道将 Meta 的 Muse 与 OpenAI 的 Dots 放在一起对比，呈现两家 AI 智能体产品的正面竞争。",
+  "en_oneliner": "A report compares Meta's Muse with OpenAI's Dots in a head-to-head look at the two AI agent products."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/ef2a01acd79c244018b2b17497b47b2a56fce3fa": {
+  "zh_title": "Linux：处理配对与安装时被 rfkill 拦截的蓝牙",
+  "zh_oneliner": "Muse gadget SDK 的一次提交让 Linux 端在配对和安装流程中处理被 rfkill 屏蔽的蓝牙状态。",
+  "en_oneliner": "A Muse gadget SDK commit makes the Linux side handle rfkill-blocked Bluetooth during pairing and installation."
+ },
+ "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVdRS2VXWUZ5T3JMdmdyRDVnNDRqMXU3MnlKVFVMVl9CTS1vZ29aXzd2eDYxMHlVakdJUzZMT1VDN2VLUjd0Z2F3ZHoxTWk4NEZUV01UaTZhVDM4QlEwRDRYdHZmdXRyX0RyWEdVaHpIWktid3BOTWRTMGpPRnNndzJyWHNYOXJIaHg4Nmd0WEVudmxJQ0xZQ2FfWGxIbTJpbldiR05vdUNYNmhZZlpIdnlVVDFHRnRCOGc?oc=5": {
+  "zh_title": "Google 发布面向消费者的 Gemini AI 智能体，剑指 Muse 与 Dots",
+  "zh_oneliner": "Google 推出面向消费者的 Gemini AI 智能体，目标直指 Meta 的 Muse 和 OpenAI 的 Dots。",
+  "en_oneliner": "Google has unveiled a consumer-focused Gemini AI agent aimed at Meta's Muse and OpenAI's Dots."
+ },
+ "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbnQ5S3ozeVpndzdVYy0zUHZhOWZ5Zi1fcXBMTFFXNVdnYlpwaVEydTdpUGg1bkRfa1YwN2RsWEMxSEd6LXVGUGlYZHRucDkwX1hVNW8taF8zYkxJNElFdXJvSGNyQU5ZaGxzS1ZHcDEtSUVlNGxqVWN2Zlo1R3ItTkVSeEd5dnVGbm1wRGpYSlJ1YVM2VDhlVHhMUFNWZldkT2ViNnBjeWZRRWRobldmTGhaNUNFVDB6ZVg0R1ZzTV81TWZpek12TzVORnk3NldRUlp1VEVnaTLSAd4BQVVfeXFMT05IQ0VPNld1NGR0R3FUYlZveWhVQ050eHY3Q0xiYTlJNkY0X0RXYmF3dFk5c1FoOWZqazUzZk9HUER2UEVGMWNidTl1d0NwZUFMRWRocTZBejdRT1otQVFOS3NmRkU3Sl9QbnEwdEYzQTI5Y2tJOHBmMXk0d04wZGZKNXNHNmNBZU8zSC1qNk5YWGp0cU5wNEplN0lXTHNsamQxS3dJTjRLLVlESlRCQ1E2TjMxUHZjMjMzU2E0T3gwcDg4eW9RbTN0c215R0ZnbGYyekZFQ3ZucXJwbnJn?oc=5": {
+  "zh_title": "Muse：Meta 的新 AI，即使用户从未下载应用也能收集其信息",
+  "zh_oneliner": "报道称 Meta 的 Muse 即使面对从未下载该应用的人，也能收集与之相关的信息，引发隐私关注。",
+  "en_oneliner": "A report says Meta's Muse can collect information about people even if they have never downloaded the app, raising privacy concerns."
  }
 }
