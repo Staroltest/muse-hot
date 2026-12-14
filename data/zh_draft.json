@@ -21450,5 +21450,17 @@
   "zh_oneliner": "Meta 的 AI 助手 Muse 已进入欧盟市场，向当地用户开放使用。",
   "en_title": "Meta's AI Assistant Muse Launches in the EU Market",
   "en_oneliner": "Meta's AI assistant Muse has entered the EU market and is now available to local users."
+ },
+ "https://ultralab.tw/blog/ai-agent-security-checklist-before-connecting-2026": {
+  "zh_title": "AI 智能体安全体检：把 Gmail 和 IG 接给 Meta Muse 之前，先看这 7 件事",
+  "zh_oneliner": "接 Gmail 或 IG 给 Muse 前的 7 项检查：读信权限、训练开关、账号联动与断开后残留，附检查表。",
+  "en_title": "AI Agent Security Check: 7 Things to Review Before Connecting Gmail and IG to Meta Muse",
+  "en_oneliner": "A 7-point checklist before connecting Gmail or Instagram to Muse: mail-reading permissions, the training toggle, account linking, and what remains after disconnecting."
+ },
+ "https://ultralab.tw/blog/meta-muse-ai-agent-taiwan-guide-2026": {
+  "zh_title": "Meta Muse 是什么？台湾上线当天试用：能做什么、费用、限制与怎么开始",
+  "zh_oneliner": "台湾上线当天实测 Muse：接上 Gmail 的观察、费用与隐私设置，事实逐条附来源。",
+  "en_title": "What Is Meta Muse? Taiwan Launch-Day Trial: Capabilities, Pricing, Limits and Getting Started",
+  "en_oneliner": "A launch-day hands-on in Taiwan: connecting Gmail, pricing and privacy settings, with sources cited for each claim."
  }
 }
