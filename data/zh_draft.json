@@ -20128,5 +20128,11 @@
   "zh_title": "Meta 的 Muse AI 在新西兰上线：营销人员需要知道什么",
   "zh_oneliner": "Meta 的 Muse AI 已在新西兰推出，这篇报道梳理了当地营销人员需要了解的要点。",
   "en_oneliner": "Meta's Muse AI has launched in New Zealand, and this report outlines what local marketers need to know."
+ },
+ "https://qiita.com/ttrsato/items/4e0319263fc7198e2164": {
+  "zh_title": "用 Muse + Claude Code 搭建 SLG47910V 开发环境",
+  "zh_oneliner": "一位开发者分享如何用 Muse 与 Claude Code 为 SLG47910V 芯片搭建开发环境。",
+  "en_oneliner": "A developer shares how they set up a development environment for the SLG47910V chip using Muse and Claude Code.",
+  "en_title": "Setting Up an SLG47910V Development Environment with Muse and Claude Code"
  }
 }
