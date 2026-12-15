@@ -21546,5 +21546,34 @@
   "zh_oneliner": "报道介绍 Google 推出的 Gemini Agent，并梳理其功能与使用方式，将其定位为对 Meta Muse 的正面回应。",
   "en_oneliner": "The report introduces Google's Gemini Agent, outlines its features and how to use it, and frames it as a direct response to Meta Muse.",
   "en_title": "Google Takes On Meta Muse Head-On as Gemini Agent Arrives: Features and How to Use It"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUxCZXRBTlI0N3NaTVVsSDN5ejhRQVh5YTMydTVXS242OW8ydWd5WU95Q05IVllIWXlaSkJYdXEzTGUtR1AxU3hKaXpnTXAtWEttOHhoTkRVakxJMUNndWxwM0dXM3ozRHhQbVhWQ2NrdVJGLVBCd2hJUFl5TjNoZkQ3SDA?oc=5": {
+  "zh_title": "佛罗里达州调查 Meta Muse：传票与调查范围",
+  "zh_oneliner": "报道梳理佛罗里达州对 Meta 个人 AI 代理 Muse 的调查，聚焦已发出的传票及其覆盖范围。",
+  "en_oneliner": "The report outlines Florida's investigation into Meta's personal AI agent Muse, focusing on the subpoena issued and what it covers."
+ },
+ "https://news.google.com/rss/articles/CBMi8gNBVV95cUxQS2E1TG5vSFpiVEY5TXlOWk5HMlVNckdfbDcxVEdpbTkxdlc2RHJYWFBhWFJTU081aTdTMHRkc2dhdUNiRlFzYTV2Wmp1ei04bkk4U21fNTNJRjhOeDdnZi1Fa3V5cTJiakswSm1vR0kxdlkxNEJUcmo5SWdaeTVfdGlGYk54X3hEdEVxU3F0OE9LUktVUDFNTHRObUYya2ItdGdXUEhjRGtodXRCUloxRTdCUVJRdzU1cUVKN3lfU094aU5UTDJRMTA4TTFNVWtoZ2dCQ1NVNjV2cWpXWkUzaml1Y1RDSkhmS1FDNHozRTAyQkFPVGtnWFNMZFZSclVZYUFDS05NQmpNa1YtWFYwSXo3RDMyTjlsQ1EzeWoxdjB2bENBczRPTXRlYVVCUUphSzVYWDVRNDBUd1JneDEwMmY2YjhRUmkxMzZOa0xveTRBanExR192NjBSQml4Rk92NWZOSDJoUjFRX3FPWWl1bnF2WGhTNEtva1I2VWZKNDQ0b1NoS1h3emcyV3NrdUhrNlRyeTd5ZDZfTG5naDJfSTJ6cXljdmlIWlFkVWhDQi1jZEF6cmVLdW8zYV96Ri1MNjg2eUZCVFQzU1RvdmlRTURaQkxrNGhaWnJCMUxqNjE3cU8tUEFneV9paWFoRnR4ZlE?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 登陆香港，李广宇提醒勿过度授权，免密支付风险须自负",
+  "zh_oneliner": "Muse 在香港推出后，有声音提醒用户谨慎授予权限，尤其免密支付一旦出事，损失可能要自己承担。",
+  "en_oneliner": "After Muse launched in Hong Kong, users were warned to grant permissions cautiously, since losses from passwordless payments may fall on themselves.",
+  "en_title": "Meta's personal AI agent Muse launches in Hong Kong; Li Guangyu warns against over-authorizing, as passwordless payment losses fall on users"
+ },
+ "https://qiita.com/iorin/items/7ef0df242ae8e3116e50": {
+  "zh_title": "在 Muse 引导下让 Linux 跑在 FPGA 上的 RISC-V（第 6 篇：真机 Linux 挂载 NFS）",
+  "zh_oneliner": "作者与 Muse 协作在 Artix-7 FPGA 评估板上推进 RISC-V Linux 实践，本篇记录真机环境下挂载 NFS 的过程。",
+  "en_oneliner": "The author worked with Muse on a RISC-V Linux project on an Artix-7 FPGA board, and this installment covers mounting NFS on the real hardware.",
+  "en_title": "Guided by Muse: Running Linux on RISC-V on an FPGA (Part 6: NFS Mounting on Real Hardware)"
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTTGJlZWdpellfZFp2WEdfYWFHMGxhNC1POFlXQ3EzcFNqN3hHTkJnOEx2Z3IxOXZVdDljbEJtRFZpcFZWQVJXQUVlSdIBSkFVX3lxTE1RSV91OHhMMm14V19sbFZweWpacUM2eVUzLWtMaXRWNE5udXpaY2JiZjFFQ293NDFaWDZyTW5ueE56ZzFRWEloa0x3?oc=5": {
+  "zh_title": "Muse AI 变身上班族福音？传新功能支援影片剪辑与会议摘要",
+  "zh_oneliner": "有消息称 Muse 将新增影片剪辑与会议摘要等办公功能，被视为面向上班族的实用升级。",
+  "en_oneliner": "Muse is rumored to be adding office features such as video editing and meeting summaries, seen as a practical upgrade for office workers.",
+  "en_title": "Muse AI as an office worker's boon: rumored new features support video editing and meeting summaries"
+ },
+ "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOc1RIbU1IN29tUmZFWnVtU3M5VlVBV24tR0pIRW1KQjlLRnRzSlI3RzVZWnBRWmRLamNlQU4xYzNUWVhMdFMzNENjY0daNnMyZkdfOHFjVGlBbVN2ai05TGhJSjNDbHJ1MkxSbXRoRWpUM29rY25QN3YwNW50Umt1QmJXRjMzT24zdWdKSGZTRHkwSDZmQVVrN2NfQjdjOEY4MmFuWHRETWI3dVpxRXFQU01odWpUVnBkdjhOYlFHRElsUER3QWViYXhUWVJHSjFTbkd3SVBiZnBEdFRuN0Y5dUVmRXlmY05iU0VRa0RKUG9TS3JMc0NDNkZncU94a2VyZnA5cHE3VzN3cnM0YUxvVEFZd0RlNW4tREhWb0dDS0xWZjZ6WXdSdmZ5WmZoN092RDY1RU1oYWtyWWRDel9zc1IwSV9MRERwNzVTV1dRRFNfbk9uMEpZWWsxNTZZRHVZZFdCVlBuR0M1UTBhWjBvaW9tM0wxdDJZYnkydmc0TFJCTVV3Rk1pTUVJVjc2NnQ4VGs5TkFrMU9LTkR4Qmpva1luczNiVzJTSHdUeXQ2RWFheHFpOU0wSTdUVy1NSjh5VTUtdjdVUDdaOVRxSzVmMkZZc2lqM2tLRnlJdHF5dHdLQjlHdkN3?oc=5": {
+  "zh_title": "Meta 个人 AI 代理 Muse 登陆香港，李广宇提醒勿过度授权，免密支付风险须自负",
+  "zh_oneliner": "Muse 在香港推出后，有声音提醒用户谨慎授予权限，尤其免密支付一旦出事，损失可能要自己承担。",
+  "en_oneliner": "After Muse launched in Hong Kong, users were warned to grant permissions cautiously, since losses from passwordless payments may fall on themselves.",
+  "en_title": "Meta's personal AI agent Muse launches in Hong Kong; Li Guangyu warns against over-authorizing, as passwordless payment losses fall on users"
  }
 }
