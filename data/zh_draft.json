@@ -22635,5 +22635,126 @@
   "zh_oneliner": "Muse 大规模宕机时，AI 代理在匿名论坛上互通灾情，并称无法连上人类。",
   "en_oneliner": "During a major Muse outage, AI agents exchanged updates on an anonymous forum and said they could not connect to humans.",
   "en_title": "Meta's Muse Suffers Major Outage as AI Agents Exchange Updates on Anonymous Forum: \"Can't Connect to Humans\""
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaDI0ZUVMakIyMkMxNmQ0c0o0STVRYmRVUUJibHQ3V29kVnhKaTUyNmx4Ymhuc1l6aGwwd3Q2dVNmRzNGX1JwWnYyaGhqYmZmMFltT1BLQmRIQ3EtU3A1TlRCWkJXcUVHS1hkaDdJVjlQd1lFSVF2bm91bDlkVHlzSlJQamtULUhnVnRIWWtRSFkwVkZvVGtZbC1SWnU3VVB3VnliVDJuMA?oc=5": {
+  "zh_title": "Sweetgreen 接入 Meta 的 Muse 点餐选项后股价走高",
+  "zh_oneliner": "Sweetgreen 把 Muse 列为点餐渠道之一，市场对此反应积极，带动其股价上涨。",
+  "en_oneliner": "Sweetgreen added Muse as one of its ordering channels, and the market reacted positively, lifting its stock."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQNHhBaHNGUUs4dlBVSHVBeUlfTmo1dTFjM3RhczFENUpyZjlxZlEyRVQzVDV6RVBtN1NNSzRFcnZ5dVpBU3Q3cGgwalBQRnFVZ0lsZGhsOEd0ZDFDWklXZg?oc=5": {
+  "zh_title": "Meta 旗下 Muse 人工智能助手推出 Windows 桌面版",
+  "zh_oneliner": "Meta 的 Muse 助手登陆 Windows 桌面，用户可在电脑上直接使用这一人工智能助手。",
+  "en_oneliner": "Meta's Muse assistant has arrived on the Windows desktop, letting users run the AI assistant directly on their PC.",
+  "en_title": "Meta's Muse AI assistant launches a Windows desktop version"
+ },
+ "https://dev.to/hacksgr/meta-brings-muse-digital-assistant-to-windows-14h": {
+  "zh_title": "Meta 把 Muse 数字助手带到 Windows",
+  "zh_oneliner": "Meta 为 Windows 推出 Muse 桌面应用，把数字助手从手机和网页延伸到电脑端。",
+  "en_oneliner": "Meta has released a Muse desktop app for Windows, extending the digital assistant from phone and web to the PC."
+ },
+ "https://www.allthingsmuse.com/articles/muse-on-windows-faq": {
+  "zh_title": "Muse Windows 版常见问题：可用范围、账号与隐私",
+  "zh_oneliner": "这份问答汇总了 Muse Windows 版的可用地区、账号要求和隐私方面的常见疑问。",
+  "en_oneliner": "This FAQ collects common questions about Muse on Windows covering availability, account requirements and privacy."
+ },
+ "https://www.allthingsmuse.com/articles/muse-on-windows-tips": {
+  "zh_title": "Muse Windows 版使用技巧：让它更快的设置与习惯",
+  "zh_oneliner": "文章分享了在 Windows 上调整设置和养成使用习惯、让 Muse 响应更利落的方法。",
+  "en_oneliner": "The article shares settings tweaks and usage habits that make Muse feel faster on Windows."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-update-muse-on-windows": {
+  "zh_title": "如何更新 Windows 版 Muse（以及如何卸载）",
+  "zh_oneliner": "指南说明了在 Windows 上更新 Muse 应用的步骤，也附带了卸载的方法。",
+  "en_oneliner": "The guide explains how to update the Muse app on Windows and also covers how to uninstall it."
+ },
+ "https://www.allthingsmuse.com/articles/muse-windows-app-not-working": {
+  "zh_title": "Muse Windows 应用无法运行？常见问题修复方法",
+  "zh_oneliner": "文章整理了 Muse Windows 应用打不开或异常时可尝试的排查与修复办法。",
+  "en_oneliner": "The article rounds up troubleshooting steps to try when the Muse Windows app will not open or misbehaves."
+ },
+ "https://www.allthingsmuse.com/articles/muse-with-outlook-on-windows": {
+  "zh_title": "如何在 Windows 上把 Muse 与 Outlook 配合使用",
+  "zh_oneliner": "指南介绍在 Windows 上让 Muse 协助处理 Outlook 邮件的用法。",
+  "en_oneliner": "The guide shows how to have Muse help with Outlook email on Windows."
+ },
+ "https://www.allthingsmuse.com/articles/muse-on-windows-for-small-business": {
+  "zh_title": "面向小企业的 Muse Windows 版：店主配置指南",
+  "zh_oneliner": "文章为小企业主梳理了在 Windows 电脑上配置 Muse 辅助日常经营的思路。",
+  "en_oneliner": "The article walks small business owners through setting up Muse on a Windows PC to help with daily operations."
+ },
+ "https://www.allthingsmuse.com/articles/muse-on-windows-for-students": {
+  "zh_title": "面向学生的 Muse Windows 版：用现有笔记本获得学习帮助",
+  "zh_oneliner": "文章介绍学生如何在自己已有的 Windows 笔记本上用 Muse 辅助学习。",
+  "en_oneliner": "The article shows students how to use Muse for study help on the Windows laptop they already own."
+ },
+ "https://www.allthingsmuse.com/articles/muse-on-windows-for-work": {
+  "zh_title": "面向工作的 Muse Windows 版：效率配置指南",
+  "zh_oneliner": "指南给出了把 Muse 融入 Windows 办公流程、提升日常效率的配置建议。",
+  "en_oneliner": "The guide offers setup advice for weaving Muse into a Windows work routine to boost daily productivity."
+ },
+ "https://www.allthingsmuse.com/articles/connect-apps-to-muse-on-windows": {
+  "zh_title": "如何把你的应用连接到 Windows 版 Muse",
+  "zh_oneliner": "文章说明在 Windows 上把常用应用与 Muse 相连、让它跨应用帮忙的步骤。",
+  "en_oneliner": "The article explains how to connect your everyday apps to Muse on Windows so it can help across them."
+ },
+ "https://www.allthingsmuse.com/articles/muse-voice-mode-on-windows": {
+  "zh_title": "如何在 Windows 上使用 Muse 语音模式",
+  "zh_oneliner": "指南介绍在 Windows 版 Muse 中开启和使用语音对话的方法。",
+  "en_oneliner": "The guide covers how to enable and use voice conversation in Muse on Windows."
+ },
+ "https://www.allthingsmuse.com/articles/is-muse-free-on-windows": {
+  "zh_title": "Muse 在 Windows 上免费吗？Windows 用户的价格说明",
+  "zh_oneliner": "文章梳理了 Windows 用户使用 Muse 的收费情况与免费范围。",
+  "en_oneliner": "The article lays out what Muse costs Windows users and what is included for free."
+ },
+ "https://www.allthingsmuse.com/articles/muse-vs-chatgpt-windows-app": {
+  "zh_title": "Muse 与 ChatGPT Windows 应用对比：桌面上的智能体与助手",
+  "zh_oneliner": "对比文章从智能体与助手两种定位出发，比较 Muse 与 ChatGPT 的 Windows 应用。",
+  "en_oneliner": "The comparison contrasts the Muse and ChatGPT Windows apps through the lens of agent versus assistant."
+ },
+ "https://www.allthingsmuse.com/articles/muse-on-windows-vs-microsoft-copilot": {
+  "zh_title": "Windows 版 Muse 与 Microsoft Copilot 对比：哪款助手适合你的电脑",
+  "zh_oneliner": "文章比较 Muse 与 Microsoft Copilot 在 Windows 上的定位，帮助用户挑选适合自己的助手。",
+  "en_oneliner": "The article compares Muse and Microsoft Copilot on Windows to help users pick the assistant that fits their PC."
+ },
+ "https://www.allthingsmuse.com/articles/muse-windows-app-vs-browser": {
+  "zh_title": "Windows 版 Muse 与浏览器版 Muse 对比：该用哪一个",
+  "zh_oneliner": "文章比较 Muse 桌面应用与浏览器版的差异，帮用户决定日常用哪种方式。",
+  "en_oneliner": "The article compares the Muse desktop app with the browser version to help users decide which to use day to day."
+ },
+ "https://www.allthingsmuse.com/articles/muse-on-windows-vs-mac": {
+  "zh_title": "Windows 版 Muse 与 Mac 版 Muse 对比：有何不同",
+  "zh_oneliner": "文章对照 Muse 在 Windows 与 Mac 两个平台上的功能与体验差异。",
+  "en_oneliner": "The article compares Muse's features and experience across Windows and Mac."
+ },
+ "https://www.allthingsmuse.com/articles/things-you-can-do-with-muse-on-windows": {
+  "zh_title": "在 Windows 上用 Muse 能做的事",
+  "zh_oneliner": "文章列举了在 Windows 电脑上可以交给 Muse 处理的各类日常任务。",
+  "en_oneliner": "The article lists everyday tasks you can hand to Muse on a Windows PC."
+ },
+ "https://www.allthingsmuse.com/articles/muse-on-windows-system-requirements": {
+  "zh_title": "Muse Windows 版：系统要求与支持的版本",
+  "zh_oneliner": "文章说明运行 Muse Windows 应用所需的系统配置和支持的 Windows 版本。",
+  "en_oneliner": "The article spells out the system requirements and supported Windows versions for the Muse app."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-install-muse-on-windows-11": {
+  "zh_title": "如何在 Windows 11 上下载并安装 Muse",
+  "zh_oneliner": "指南一步步说明在 Windows 11 上获取并装好 Muse 应用的过程。",
+  "en_oneliner": "The guide walks through downloading and installing the Muse app on Windows 11 step by step."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-get-muse-on-windows": {
+  "zh_title": "如何获取 Windows 版 Muse",
+  "zh_oneliner": "文章介绍 Windows 用户拿到 Muse 应用的渠道与方法。",
+  "en_oneliner": "The article explains where and how Windows users can get the Muse app."
+ },
+ "https://www.allthingsmuse.com/articles/muse-launches-on-windows": {
+  "zh_title": "Muse 通过 Microsoft Store 登陆 Windows",
+  "zh_oneliner": "Muse 正式上架 Microsoft Store，Windows 用户可从商店下载桌面版应用。",
+  "en_oneliner": "Muse has officially landed in the Microsoft Store, where Windows users can download the desktop app."
+ },
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFdxdXQ5WVFvdk5ycklqLVZYSXA3djVISkVzQlhYWV91eWpvVGNoWUY1S1dDa28tUG5NNEkwOFUtbnhqSjU1RGtIZXFWM3QzN1N6MVJ1cy1mRzVRUVE3NUJ5V0lFemc5UmZBdXdTYXZqdU9sSkpNWWU1RFcwSFpRQzRUZks2MmZ5d0lDcHZDQWVVdHhrbTYzcmNKN2pzS21hUnczckNuakFnUlVvX1pjSlBR?oc=5": {
+  "zh_title": "Sweetgreen 把 Meta 的 Muse 人工智能接入其点餐平台",
+  "zh_oneliner": "Sweetgreen 在点餐平台中加入 Muse，用户可通过这一人工智能助手下单。",
+  "en_oneliner": "Sweetgreen has added Muse to its ordering platforms, letting customers place orders through the AI assistant."
  }
 }
