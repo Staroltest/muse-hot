@@ -22931,5 +22931,34 @@
   "zh_title": "esp32：启用错误报告时移除弱 panic hook",
   "zh_oneliner": "Muse gadget SDK 调整 esp32 的 panic hook 定义，启用错误报告时不再提供弱空实现，避免崩溃详情被丢弃。",
   "en_oneliner": "The Muse gadget SDK changes its esp32 panic hook so the weak no-op is dropped when error reporting is enabled, preventing crash details from being lost."
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSWllcWlpMWR1WE1RWjZrZVUwY081UTU0eGI0WHUzaHJtNTFJOGpUR1dkdlhIWGI3MnVrWDFRU3JrWjJJenNFd0tOSjBySlhyX204UHl2aF9ERlFLWlJlRTFqeVlTMDJJVXI5YVgwZHRlaWJVWU5YYkl6NTIxRFhyRW9FcjdwZGxI?oc=5": {
+  "zh_title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，支持 x64 和 ARM64",
+  "zh_oneliner": "Meta 为其 AI 智能体 Muse 发布 Windows 原生客户端，同时支持 x64 与 ARM64 两种架构，Windows 用户可在本地直接运行。",
+  "en_oneliner": "Meta has released a native Windows client for its AI agent Muse, supporting both x64 and ARM64 architectures so Windows users can run it locally.",
+  "en_title": "Meta Launches Native Windows Client for AI Agent Muse, Supporting x64 and ARM64"
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelBHQmk3SWc5a19ISDhIZlZCSnBhcEtqbXF6aEdmb01rSFp3VnZpSVlZSWpkOVdKZHE4dGNRRktzWk52MHotNkJHZTNSNndfZ1FMTE9LTEdnNjF2ZTJEblhIT21DUGhNT1EtX01BRXFNbFRoWjJmZW9nQXVOOExfVg?oc=5": {
+  "zh_title": "佛罗里达州因 AI 智能体 Muse 读取私人短信传唤 Meta",
+  "zh_oneliner": "佛罗里达州在 AI 智能体 Muse 被曝读取私人短信后传唤 Meta，要求其就此作出说明。",
+  "en_oneliner": "Florida has subpoenaed Meta after its AI agent Muse was found reading private text messages, demanding an explanation.",
+  "en_title": "Florida Subpoenas Meta After AI Agent Muse Read Private Text Messages"
+ },
+ "https://www.ithome.com/1/042/526.htm": {
+  "zh_title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，支持 x64 和 ARM64 架构设备",
+  "zh_oneliner": "Meta 推出 Muse 的 Windows 原生客户端，覆盖 x64 与 ARM64 架构设备，Windows 用户有了官方本地入口。",
+  "en_oneliner": "Meta has launched a native Windows client for Muse covering x64 and ARM64 devices, giving Windows users an official local app.",
+  "en_title": "Meta Launches Native Windows Client for AI Agent Muse, Supporting x64 and ARM64 Devices"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOGprNGRZOENXc2VGaGdPa0Nid240OEFaa2ZxLVFUTmt3UWF5MjRmTldLU3Z3UVFIYWFIci10OGM3R0k2a3hoMDhOeHdXZFA5bkx2SXdlVmpIc2hoLU9iUHlfcXZmVHlZVU9vRG1lWHJHWVA3alVFdlowazBlNy1Qa1FhOUN3VlBh?oc=5": {
+  "zh_title": "Meta 旗下 Muse 推出 Windows 桌面版，并非渐进式网页应用",
+  "zh_oneliner": "Meta 旗下 Muse 推出 Windows 桌面版，采用原生应用形态而非渐进式网页应用（PWA）。",
+  "en_oneliner": "Meta's Muse now has a Windows desktop app built as a native application rather than a progressive web app.",
+  "en_title": "Meta's Muse Launches Windows Desktop App, Not a Progressive Web App"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGhYY2VMX0pJZk8yVGdLSk1nTzAyS2hHNk5XYlIyYzQ2aGJDMmtFZWhvNTB1X1ZfQXdOYlpkR0VmZlJxcVVxdlhlcWluYjhhTTZlWkwxVlFjbkl5M1FVRXRpSV9ZTmhOaWQtLTktcGptcC1OQndxSGhqVExSZVVtODY3Q3hkX3VIUFZnTFZzXzdvUGx2bUE?oc=5": {
+  "zh_title": "Meta Muse：点燃 AI 革命",
+  "zh_oneliner": "文章将 Meta 的 Muse 形容为点燃 AI 革命的力量。",
+  "en_oneliner": "An article describes Meta's Muse as a force sparking an AI revolution."
  }
 }
