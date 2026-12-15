@@ -2870,6 +2870,28 @@ def _has_price(it):
     return any(w in t for w in _PRICE_CJK)
 
 
+# 规则 (9) 用：桌面平台上线事件——同平台（windows/macos）+ 上线标记 + 3 天内。
+# 背景见 _same_topic 规则 (9)。只认桌面平台：iPhone/Android 在地区上线报道里
+# 几乎每篇都有，拿它们当锚会把登顶榜单等不同角度一并吞掉（30 天库实测）。
+_PLATFORM_LAUNCH_LAT = re.compile(
+    r"\b(launch\w*|brings?|arrival|arriv\w*|available|availability|debut\w*|rollout|comes to|land\w*)\b")
+_PLATFORM_LAUNCH_CJK = ("推出", "发布", "登陆", "上架", "开放下载", "进驻",
+                        "桌面版", "客户端", "原生应用", "应用上线", "可用性", "有了")
+# 教程/对比守卫：安装教程、技巧、FAQ、平台对比是上线后的独立内容，不并入上线事件。
+_PLATFORM_GUARD = ("如何", "怎么", "教程", "技巧", "常见问题", "对比",
+                   "how to", "tips", "faq", " vs ")
+
+
+def _platform_launch(it):
+    """返回 (桌面平台集合, 是否含上线标记)：标题（去 outlet 后缀）判定。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    plats = {p for p in ("windows", "macos") if re.search(r"\b" + p + r"\b", t)}
+    launch = bool(_PLATFORM_LAUNCH_LAT.search(t)) or any(w in t for w in _PLATFORM_LAUNCH_CJK)
+    if any(w in t for w in _PLATFORM_GUARD):
+        launch = False
+    return plats, launch
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增；2026-11-19 加强；2026-11-20 再加强）：
     (1) 原规则：归一化标题一短一长、短者是长者的前缀且至少 10 字；
@@ -2903,7 +2925,9 @@ def _same_topic(a, b):
     (7) 2026-12-08 新增：同地区上线事件（地区组 + 上线标记 + 3 天内），
     详见 _REGION_GROUPS 与函数内注释；美国组不列。
     (8) 2026-12-09 新增：同模型版本 + 同定价角度（版本号 + 定价词 + 3 天内），
-    详见 _model_version/_has_price 与函数内注释；只并定价角度。"""
+    详见 _model_version/_has_price 与函数内注释；只并定价角度。
+    (9) 2026-12-16 新增：同桌面平台上线（windows/macos + 上线标记 + 3 天内），
+    详见 _platform_launch 与函数内注释；教程/对比守卫不并。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -3001,6 +3025,23 @@ def _same_topic(a, b):
             if abs((pa - pb).total_seconds()) <= 3 * 86400:
                 va, vb = _model_version(a), _model_version(b)
                 if va is not None and va == vb and _has_price(a) and _has_price(b):
+                    return True
+        except TypeError:
+            pass
+    # (9) 2026-12-16 把关新增：同桌面平台上线事件——两标题含同一桌面平台
+    # （windows/macos）且都含上线标记，3 天内发布。背景：12-15 Muse Windows
+    # 客户端上线，22 条上线报道措辞各异（客户端/桌面版/登陆/带到 Windows/
+    # 审批控制），规则 (2)(3) 只并掉一部分，热点前 20 里占 6 席。30 天库实测：
+    # 本规则命中 23 条（12-15 Windows 上线 22 条 + 11-16 Windows 悬浮气泡
+    # 开源发布 1 条，后者与上线簇相隔近一月、3 天窗口外不误并）；安装教程/
+    # 技巧/FAQ/对比类标题被守卫排除，仍可独立进榜。iPhone/Android 不作锚：
+    # 地区上线报道里几乎每篇都有，会误并登顶榜单等不同角度。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                pla, la9 = _platform_launch(a)
+                plb, lb9 = _platform_launch(b)
+                if (pla & plb) and la9 and lb9:
                     return True
         except TypeError:
             pass
