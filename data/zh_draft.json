@@ -22960,5 +22960,17 @@
   "zh_title": "Meta Muse：点燃 AI 革命",
   "zh_oneliner": "文章将 Meta 的 Muse 形容为点燃 AI 革命的力量。",
   "en_oneliner": "An article describes Meta's Muse as a force sparking an AI revolution."
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GeVBKN0lQa0tBc1d4R1RIbE8wVkdzbWlhbnpzQzJEeG5Ec1VMc3RMUzlsQU5XWWNFSXJjVmtMdE1RZWZkMGFURmx0cVVxeXRJZUo1REJVV28?oc=5": {
+  "zh_title": "Meta推出 Muse Windows 客户端，已上架微软商店支持 x64 和 Arm64",
+  "zh_oneliner": "Muse 的 Windows 客户端已在微软商店上架，同时支持 x64 与 Arm64 架构，用户可直接下载使用。",
+  "en_oneliner": "The Muse Windows client is now available in the Microsoft Store with support for both x64 and Arm64, ready to download and use.",
+  "en_title": "Meta launches Muse Windows client in the Microsoft Store with x64 and Arm64 support"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wVW9mXzRNX2JkcjA0TG9rSy10OTVad09rU0xRWVIxUGNma3ZJOGhiSkJCUXZQZXQ1MzhkcW1WRm9EZnQ2X181dnBmdnFsMnNtRXdIWWpnTjNHU05Nb1ZGNHFfd0hmckZXbVRVVWdwczU0RDc5T29Pb3ZB?oc=5": {
+  "zh_title": "Meta AI 代理 Muse 遭佛州传票调查，短信存取争议升温",
+  "zh_oneliner": "佛罗里达州已就 Muse 的短信存取问题发出传票展开调查，围绕其数据权限的争议进一步升温。",
+  "en_oneliner": "Florida has issued a subpoena to investigate Muse's access to text messages, escalating the controversy over its data permissions.",
+  "en_title": "Meta's AI agent Muse faces Florida subpoena probe as text-message access controversy escalates"
  }
 }
