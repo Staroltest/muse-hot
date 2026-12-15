@@ -22546,5 +22546,21 @@
   "zh_oneliner": "Meta 提醒 Muse 用户做五项隐私检查，把授权、模型训练与记忆分开管理，并注意能读信不等于能寄信。",
   "en_oneliner": "Meta urges Muse users to run five privacy checks, managing permissions, model training and memory separately, noting that reading mail does not mean sending it.",
   "en_title": "An AI agent that can read mail cannot necessarily send it: Meta flags five Muse privacy checks"
+ },
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2bkxHc29BSWIxZXdaQ2JKNEtHQjlKd1hmX2NVb2VVWk9VRjJqMjdVNzg2TGI4VzRUTmxBVEY2YnFoS1k5aTE2cERGZndEQ0hXSTBGclBHZ085LVFGTTYwUmRRS2lKSXpuSFdqbkI0RlMxSVVHaGFvMmI5cw?oc=5": {
+  "zh_title": "如何安全使用 Meta Muse，以及开始前要检查什么",
+  "zh_oneliner": "一篇上手指南，介绍安全使用 Meta Muse 的方法，以及开始使用前应先检查的事项。",
+  "en_oneliner": "A getting-started guide on how to use Meta Muse safely and what to check before you begin."
+ },
+ "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPazFWZXVrS240MGtmVXJPQ2VZOWhuRlZ2dHdNaGc5NkdIVXJHdFZ3cEdXMVdyNlpBMnpVWHYyNmptd3pfQm04dTRIeVU3Q3o5VnVZYlVFdUcxQUpGdlRSNnJodFRSWUlNREIyMldXZUE1cENuSVBHQWFwakFjdjFKbVR4cEJwcjVhTmZ4ZXFfX3UxVVBicGJtZDZaX0RVeEhIcTlKTUNNcUY5MUE4a1NQVjl6QjVQaHZrcGdFQ3FtQ1ctUUNVT2xTR2VfaG9IUC1fWHV6VXBVLVZuM0ZwV1k1cENCSmphdVlJQ3BqMw?oc=5": {
+  "zh_title": "我用了几天 Meta 的 Muse AI，它登陆 Windows 11 应让微软紧张",
+  "zh_oneliner": "作者连续使用 Meta Muse AI 数天后分享体验，并认为它进入 Windows 11 会给微软带来压力。",
+  "en_oneliner": "After using Meta's Muse AI for several days, the author shares the experience and argues its arrival on Windows 11 should make Microsoft nervous."
+ },
+ "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WenRDeG4xTUd6VkFhbnMwYzMwQmxUcnNydER2VF9pd0trOGpVajZ5RGlwcVZyQTN1YzByclc2RFNzV1YyOGZiYnBoYTh5SUxNZ2dLWnI4d0tkelgzYWVrRC1JTnRvOFVoSEZaMmFSQUtGSGRMYmpEMg?oc=5": {
+  "zh_title": "Muse 使用指南：使用前要先设置好什么",
+  "zh_oneliner": "一篇 Muse 使用指南，说明在正式使用前应先调整和检查的设置。",
+  "en_oneliner": "A guide to using Muse, covering what to set up and check before getting started.",
+  "en_title": "Guide to using Muse, what to set up before using it"
  }
 }
