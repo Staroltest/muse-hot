@@ -22444,5 +22444,28 @@
   "zh_oneliner": "Sweetgreen 将 Meta 的 Muse AI 整合到点餐平台，顾客可通过智能体下单。",
   "en_oneliner": "Sweetgreen has integrated Meta's Muse AI into its ordering platform so customers can order through the agent.",
   "en_title": "Sweetgreen Integrates Meta's Muse AI Into Its Ordering Platform"
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xcmpiR0RjLUhxUnU3c0RHQWdDakR2UV80SHpTT3o4UTkzSUdBclp3bGZkX1B1N0d5dnNoS2pxemI4QkYtdEU3TlZkdEZBTTRxajRlUzdNcklIbUVmQkZWa0lfODBaZTA3ZTA1MkRscHo?oc=5": {
+  "zh_title": "Sweetgreen 将 Meta 的 Muse AI 引入其点餐平台",
+  "zh_oneliner": "Sweetgreen 把菜单接入 Meta 的 Muse，用户可通过这一 AI 智能体直接点餐。",
+  "en_oneliner": "Sweetgreen has brought its menu to Meta's Muse, letting users order directly through the AI agent.",
+  "en_title": "Sweetgreen Brings Meta's Muse AI to Its Ordering Platform"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZk9qSnJfUnFrT2NnV1RvZkpCam5Jc1VlUjBnZXVfakc3RjNCbGV5eTctU0p6TVR4enJsb3BPTjUtRmJKSE9nVGFnZDlQdmpzZlpWQXNvZUMyTDNsVnJJbzBqVFZra0tWSDNGMTN4bXlMLUtYb196SVZnSVVOeTVmWUdjRDNBOVZqNldHTjRmSDVQa0ZfNHJQdTdmWlpiTnUwYjRTMUc4QQ?oc=5": {
+  "zh_title": "Sweetgreen（SG）将菜单接入 Meta 的 Muse AI 智能体供点餐",
+  "zh_oneliner": "Sweetgreen 已将菜单带到 Meta 的 Muse AI 智能体上，用户可在其中完成点餐。",
+  "en_oneliner": "Sweetgreen has brought its menu to Meta's Muse AI agent, where users can place orders."
+ },
+ "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcE5ZcEJkaDRUOEc1UHBnVUtOc1pCeXVvcHE3bjVoaDJhNU0xWmMwU192bzNzTzdac0o3Zk9GN2FaSTAwZFFvekM5azdrMUpNU0hoQkUySGwzZzlvMV9ET3BhR2d4alVJZEpINTVWRWZ2RnNteUcwbmFKb19hUmhMNkhYRlZ1MlRJaWx1NTNGTGYtZVRucEdqOTdFYmM1MWNQdDY2TW1IMkhjLTducDZGY0hoRFYyWG5BT0xfbFg3dFdDWFUtZDdhMVBKeC0tVEdrUmYxaUVVenhodktuOFBZZGk1cl83MUlVTUlKQXlUV0dYQWx3aXhnZ0tJSDZHVGFndGswTFpzSmNXc3M?oc=5": {
+  "zh_title": "Muse 爆盗刷与个资外泄，Meta 公布五招防线提醒用户检查",
+  "zh_oneliner": "围绕 Muse 盗刷与个人资料外泄的担忧，Meta 公布五项防护措施并提醒用户逐项检查。",
+  "en_oneliner": "Amid concerns about unauthorized charges and personal data leaks involving Muse, Meta has outlined five protective steps and urged users to review each one.",
+  "en_title": "Muse Faces Unauthorized Charges and Data Leak Concerns as Meta Shares Five Defenses to Check"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YMGlmYlRSaklseUw5bGlNNUczMXNTelBCa2JsVHd4dTlMZmRBdHg3VkxseUliNHZyTS1EWlI5MWo4djVjMW9sM3NYTkNGZw?oc=5": {
+  "zh_title": "AI 代理能读信不代表能寄信，Meta 提醒 Muse 五项隐私检查",
+  "zh_oneliner": "Meta 提醒 Muse 用户分开管理授权、模型训练与记忆等五项隐私设置，读信权限不等于寄信权限。",
+  "en_oneliner": "Meta is reminding Muse users to manage five privacy settings separately, including permissions, model training and memory, noting that permission to read mail is not permission to send it.",
+  "en_title": "An AI Agent That Can Read Mail Cannot Necessarily Send It: Meta Highlights Five Muse Privacy Checks"
  }
 }
