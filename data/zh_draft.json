@@ -22305,5 +22305,50 @@
   "zh_title": "佛罗里达州就 Muse AI 智能体读取私人短信一事传唤 Meta",
   "zh_oneliner": "佛罗里达州针对 Muse 读取用户私人短信的指控向 Meta 发出传票展开调查。",
   "en_oneliner": "Florida has subpoenaed Meta over allegations that its Muse AI agent read users' private text messages."
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnFYYnVWbzFnLXNlQ2FXU1pmb2lwLWVJS1QwNkhhQWN2NURDUnQ1MUdZTGlaYW1vQnJxbUNUTkQ2cGhFSFJ0RWlRQzZ0SzZRSkJ3VzBXZFVqNERoRW9ZdU0zLWl2SzJlbWFRZ3JoOHBZZGd5dGxnRGplTnV0cFJqX3ZSc1o4T2RNcDRBVDYyOGN5WkRRTUwwb29lQzU?oc=5": {
+  "zh_title": "佛罗里达州因 Muse 被指读取私人消息传唤 Meta",
+  "zh_oneliner": "Muse 被指读取私人消息一事引来佛罗里达州的传唤，隐私争议进一步升级。",
+  "en_oneliner": "Reports that Muse read private messages have drawn a subpoena from Florida, escalating the privacy controversy."
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YWW5IZ092X0pCNXFJU1ZsVFNaTm1FVmczUTN0SGNjY0JQVmpYMmxhZEZMZnhfS2lReURIWlJVaGpzZE1KLWdkWHE5ekZ1RzBFUTVsRW9jT1Q4eHlJMzZr?oc=5": {
+  "zh_title": "Meta Muse 启示：AI Agent 工程五大关键能力与最小落地骨架",
+  "zh_oneliner": "这篇文章从 Muse 出发，梳理 AI Agent 工程的五项关键能力，并给出可落地的最小骨架。",
+  "en_oneliner": "Drawing on Muse, this article outlines five key capabilities for AI agent engineering and offers a minimal skeleton for putting them into practice.",
+  "en_title": "Lessons from Meta Muse: Five Key Capabilities for AI Agent Engineering and a Minimal Implementation Skeleton"
+ },
+ "https://news.google.com/rss/articles/CBMikAJBVV95cUxNV2xJTjBjTWh2dHJkSWZ4cUVGY1J5Y3EtelE3WG5CajJtQ3p6NXh0dURJQ3BkM2lhUkJ4RzNOd3dPTndZSmJYRmZSUEw5cWVqUHBNei1wOGNyYWktZE9nWG1NbHNEV3ZQT1NEM2dYd1NpYVJpLV9iZFFSZkl1TExFRE5MN2FnaWxfTGl4SEgwa21ZZk1GTkNHdlpxMks0QWZ6Z0tqRmJaSGo5ZzZUa0ZZVzJvT2VUVzZxLWJES2p1N3NOZFJ0dnJCaXVzVmhUYjI0Qmo1MmF1MzJwOG9NWWV4ZTExdXEtMkdranN0ZXV3bEhjNnV4OUR5M0lIb0x0ME5Wd3dBdF9NM2R1emxTYTdqNw?oc=5": {
+  "zh_title": "Muse AI：如何在 WhatsApp、Instagram 和 Facebook 上关闭 Meta 助手",
+  "zh_oneliner": "这篇指南介绍如何在 WhatsApp、Instagram 和 Facebook 上关闭 Meta 的 Muse 助手。",
+  "en_oneliner": "This guide explains how to disable Meta's Muse assistant on WhatsApp, Instagram, and Facebook.",
+  "en_title": "Muse AI: How to Disable Meta's Assistant on WhatsApp, Instagram, and Facebook"
+ },
+ "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaFZ2SHIxbXFFZXd4TmcyMVZhcnZqdlJaWXJGWFRsZVgxaDdIekp3WV8wY1JYUFo0X25mbjZUUkZ5S24xSVZWQ3JPbFNLZHpQelc0ODllaVM0M0VhQUpNeV9lTmc1MHpmU29HaGNQaUE1a0RWdko4NUgwUG1KR1JyYmV2UzRuMkIyb1RBOGFLQUFnN0tqd3JERWhMOFA4TU5LYmJ2S0UxVHlPcWRuMmxrLVlTV0ZzR2pMbkJ5TXR4WHdtdDN4S2Jn?oc=5": {
+  "zh_title": "Meta 推出 Muse Ember，以低价 AI 对抗 OpenAI 和 Anthropic",
+  "zh_oneliner": "Meta 推出定价激进的 Muse Ember，试图在价格上与 OpenAI 和 Anthropic 竞争。",
+  "en_oneliner": "Meta has launched the aggressively priced Muse Ember, aiming to compete with OpenAI and Anthropic on price.",
+  "en_title": "Meta Launches Muse Ember, a Price-Slashing AI to Rival OpenAI and Anthropic"
+ },
+ "https://zenn.dev/flutteruniv_dev/articles/ffe1d6d47ca213": {
+  "zh_title": "试着大张旗鼓地用一用传闻中的 FlutterScene",
+  "zh_oneliner": "作者实际试用了备受关注的 FlutterScene，并展示了比较张扬的用法。",
+  "en_oneliner": "The author tries out the much-talked-about FlutterScene with a deliberately showy approach.",
+  "en_title": "Trying Out the Much-Talked-About FlutterScene in a Showy Way"
+ },
+ "https://zenn.dev/hajikenine/articles/68a807bf4cb6de": {
+  "zh_title": "AI 智能体的浏览器自动化会栽在“机器人检测”和“真机权限”上——用真机触发加应用内浏览器实现 47 小时无人运行的设计记录",
+  "zh_oneliner": "这篇设计记录复盘了如何绕开机器人检测与真机权限的坑，让 AI 智能体浏览器自动化无人运行 47 小时。",
+  "en_oneliner": "This design record explains how to get past bot detection and real-device permission pitfalls so an AI agent's browser automation ran unattended for 47 hours.",
+  "en_title": "AI Agent Browser Automation Breaks on Bot Detection and Real-Device Permissions — A Design Record of 47 Hours of Unattended Operation Using Real-Device Triggers and an In-App Browser"
+ },
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDVnc3bklTemhKdGlsWmxFb0kyd0NhR3RXOC1nOThQcWxJcDktOUdBcTItVVZIWk5nQlVNZlNsd2Y4YUg4YVMwOFMxdEM5MnZId1BqNXJMNFN2S0NzeVFCbWtKbUZjekJqZWlhT0gxUVNIRm1OTS1EeEJlNA?oc=5": {
+  "zh_title": "Meta 299 美元的 Muse Charm 把其 AI 智能体放上专属设备",
+  "zh_oneliner": "Meta 的 Muse Charm 售价 299 美元，为其 AI 智能体提供了一个专属硬件载体。",
+  "en_oneliner": "Meta's Muse Charm costs $299 and gives its AI agent a dedicated hardware home."
+ },
+ "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USWhlT21sV0hyV1hiaUx4VW9TdEo3US1tWjA4TWN4Rmd2S2hFUVdFeVZLcnY5d1VRWXlz?oc=5": {
+  "zh_title": "Subtle Voicebuds 与 Muse Charm 初体验",
+  "zh_oneliner": "这篇文章分享了 Subtle Voicebuds 和 Muse Charm 的上手初印象。",
+  "en_oneliner": "This article shares first impressions of the Subtle Voicebuds and Muse Charm."
  }
 }
