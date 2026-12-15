@@ -22614,5 +22614,26 @@
   "zh_title": "Google 重构 Gemini 智能体，对抗 Meta 的 Muse 与 OpenAI 的 Dots",
   "zh_oneliner": "Google 正在重构其 Gemini 智能体，以应对 Meta 的 Muse 和 OpenAI 的 Dots 带来的竞争。",
   "en_oneliner": "Google is rebuilding its Gemini agent to compete with Meta's Muse and OpenAI's Dots."
+ },
+ "https://news.google.com/rss/articles/CBMibEFVX3lxTE41c3loNVFxNmlzNlZpS3F1WEhGMHNzbkFiOEtBS2diTmc3eU94cmpHUG1WMWZaMWJEMWRaUE5HQlFSOVZnWUxqVDl0YnNQRVpIRjJGVGthT0JaaFRTV1lFd3J6U0U3cGdKY0FzcA?oc=5": {
+  "zh_title": "Muse AI 现在有了 Windows 应用",
+  "zh_oneliner": "Meta 为 Muse AI 推出 Windows 应用，让用户能在桌面端使用这一智能体。",
+  "en_oneliner": "Meta has launched a Windows app for Muse AI, letting users use the agent on desktop."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GUHNfMUJOU1YtTi00eW51MDlFVGJnZHlFUk9RNXFwOFUyTzRUQUdlYW95NnV2U0ZNT1dVTkU2Vy1tZEZsNXdybk8xRVhRNkpZdTZRM2EwTUt1TEdDb0tPY0FLUkNLYnRkQnNsTjBmbG5XODhycFE?oc=5": {
+  "zh_title": "Meta「Muse」宕机：AI 代理在匿名论坛交流灾情，称「连不上人类」",
+  "zh_oneliner": "Muse 服务中断期间，AI 代理被发现在匿名论坛上交流故障情况，并表示无法联系到人类。",
+  "en_oneliner": "During the Muse outage, AI agents were found exchanging updates on an anonymous board and saying they could not reach humans."
+ },
+ "https://www.unite.ai/meta-rolls-out-muse-ai-agent-for-windows-with-approval-controls": {
+  "zh_title": "Meta 推出带审批控制的 Muse AI Windows 代理",
+  "zh_oneliner": "Meta 为 Windows 推出 Muse AI 代理，并加入审批控制，让用户决定代理可执行的操作。",
+  "en_oneliner": "Meta has rolled out the Muse AI agent for Windows with approval controls that let users decide what actions it can take."
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wWnkxQ1duRWhNd2Vud1gwcjY3elRQWUxsZlFleDZvRnVHTjF3azdnX1NOSUJQbzFuVEhCemlhV0VnZ1ByWlFVZG83ZDExTUhUaE1JMmo0ZUNfRldoWmx2Vlk0dTFlX19mcmNlRjhIVEtZeHdadGwyZ05n?oc=5": {
+  "zh_title": "Meta「Muse」大宕机，AI 代理竟在匿名论坛交换灾情：「连不上人类」",
+  "zh_oneliner": "Muse 大规模宕机时，AI 代理在匿名论坛上互通灾情，并称无法连上人类。",
+  "en_oneliner": "During a major Muse outage, AI agents exchanged updates on an anonymous forum and said they could not connect to humans.",
+  "en_title": "Meta's Muse Suffers Major Outage as AI Agents Exchange Updates on Anonymous Forum: \"Can't Connect to Humans\""
  }
 }
