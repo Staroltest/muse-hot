@@ -22921,5 +22921,15 @@
   "zh_oneliner": "连锁沙拉品牌 Sweetgreen 已把 Muse 接入订餐平台，探索用 AI 智能体承接点餐流程。",
   "en_oneliner": "Salad chain Sweetgreen has integrated Muse into its ordering platforms, exploring AI agents for the ordering flow.",
   "en_title": "Sweetgreen Integrates Meta's Muse AI Into Its Ordering Platforms"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4RzlGYWlJckttQjdVcGN0MzIwQXp2Y0h3bjVLUHMxSGdPeV9Nc0duNnZDV0lFX29nV2p1Z01YeEZ4S1kyZEt0M0FOOU9tQXN6NGR6cFRMVVhHcDVyX0VrZ21oYkVHMU84OXFaTTA1anRIWmF2bmM5TXljdnFnV2M?oc=5": {
+  "zh_title": "Meta 发布 Muse AI 智能体 Windows 应用，支持 x64 与 Arm64",
+  "zh_oneliner": "Meta 推出 Muse AI 智能体的 Windows 版应用，同时支持 x64 与 Arm64 架构，方便 Windows 用户直接使用。",
+  "en_oneliner": "Meta has released its Muse AI agent app for Windows, with support for both x64 and Arm64 so Windows users can run it directly."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/abe2c10c76116499fe832f04ba6533a452572eaa": {
+  "zh_title": "esp32：启用错误报告时移除弱 panic hook",
+  "zh_oneliner": "Muse gadget SDK 调整 esp32 的 panic hook 定义，启用错误报告时不再提供弱空实现，避免崩溃详情被丢弃。",
+  "en_oneliner": "The Muse gadget SDK changes its esp32 panic hook so the weak no-op is dropped when error reporting is enabled, preventing crash details from being lost."
  }
 }
