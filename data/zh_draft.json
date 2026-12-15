@@ -22238,5 +22238,49 @@
   "zh_oneliner": "这篇指南梳理官方给出的五项隐私与权限设定，帮助用户避免 Muse 误发电邮或误操作付款。",
   "en_oneliner": "This guide walks through five official privacy and permission settings to help users avoid Muse sending emails or making payments by mistake.",
   "en_title": "Meta Muse AI Safety Guide: Five Official Privacy Settings to Prevent Accidental Emails and Payments"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3l5dEQ4T21CeHV1TFNHZWlnS0pER182Y1lITVBjeXpfWExhcHdhZHpSQnVobjFGNEVjTG9NUTdDcmx0QkU3Y21pRHJsNm5vYkUzaGl3RXQxZVZnR0d4aDVwMm9keWE1OTUzVTZ6VTloY3ZDSEI3RmY3c2p0eEFKSGpCdkRrZ1VrNnEyWU9IRFNvTm5ESW0wcXJNQkpDUEk?oc=5": {
+  "zh_title": "Meta 299 美元的 Muse Charm 是对苹果 App Store 的一记押注",
+  "zh_oneliner": "文章把 Muse Charm 看作 Meta 绕开苹果应用生态、直接触达用户的一次尝试。",
+  "en_oneliner": "The article frames Muse Charm as Meta's attempt to reach users directly while bypassing Apple's app ecosystem."
+ },
+ "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXQzTXNmZFhJcXM1cEVRZ3o1emk4bVUxMWt0MTVUUEJ5RnZZZlRzMkxoZUNQUlZjeUc3SFE2Z1BYRFduZkpTa0ZuUG9zNEZOSFM1NnZ6UjJjbkNzU2NmM3hGUzlVT2l4ZmE0LU00Z3BqX3N3aFpCMTJENm50azdJWDV2TUpnV2ludUwxRC1xZWZBN0wyV3o0?oc=5": {
+  "zh_title": "关于谷歌为 Gemini 推出的类 Muse AI 智能体，我们目前知道什么",
+  "zh_oneliner": "文章汇总了谷歌新智能体的已知信息，并将其与 Muse 的定位作对照。",
+  "en_oneliner": "The article rounds up what is known about Google's new agent and compares its positioning with Muse."
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLWNGa1d5ZUQzTkdiUUUwWTh4UTQwbFpWWGpxNEE3WE9zTUMxcV9JWmt5ZmRVbE5Sa3FIQUZGdGVmdHc2TVpQMnhTZzJ0VG1fSG5qd3lCQUxXcmFzeWtGTnE0cjduN2hUQlNfYk95a2VHc3RoSzNoU1otempxNy1CTjlIc3EweFRqejZn?oc=5": {
+  "zh_title": "Muse：佛罗里达州就私人数据问题起诉 Meta",
+  "zh_oneliner": "法文报道称佛罗里达州因 Muse 涉及的私人数据问题对 Meta 提起诉讼。",
+  "en_oneliner": "The French report says Florida has sued Meta over private-data concerns involving Muse.",
+  "en_title": "Muse: Florida sues Meta over private data"
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORXIwZnRYWUlpNGwwbkNxYloyRjFHUDh6dDFVUTQ4dWxYNC14UElyd1VEOTJSU3ZDa21FSmt1VEt4YnVqX2FwdDN5SVZFaGRZMGdZa3pneWhXWVhFeGFVVWFEUzRPbHZ2eHlN?oc=5": {
+  "zh_title": "Meta 299 美元 Muse Charm 是对苹果 App Store 的押注，Motley Fool 如此认为",
+  "zh_oneliner": "报道转述 Motley Fool 的看法，认为 Muse Charm 意在削弱苹果应用商店对用户入口的控制。",
+  "en_oneliner": "The report relays Motley Fool's view that Muse Charm aims to weaken the App Store's control over user access."
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53SF8yN1VEMDZ4VVZMWU45eWlLdHFoM2xKTmpIWUMwSE5WTkRfQU45a0F2dHlyLTcwV1FoeGJ6djlaQ185YnBpRzR0R2NBV1hTTVBMd0xB?oc=5": {
+  "zh_title": "Muse 购物大火，Meta 重掌电商流量入口？",
+  "zh_oneliner": "文章讨论 Muse 购物走红后，Meta 是否借此重新掌握电商流量入口。",
+  "en_oneliner": "The article asks whether Muse's popular shopping features let Meta regain control of e-commerce traffic.",
+  "en_title": "Muse shopping takes off: is Meta regaining the e-commerce traffic gateway?"
+ },
+ "https://qiita.com/hajikenine/items/5a6ab8886435ef91782c": {
+  "zh_title": "让 AI 智能体（Meta Muse）定期在浏览器发帖后发现的两个局限，以及结合 Android 自动化（MacroDroid）的 47 小时实测记录",
+  "zh_oneliner": "作者记录了让 Muse 定期浏览器发帖并配合 MacroDroid 自动化的 47 小时实测，总结出两个局限。",
+  "en_oneliner": "The author logs 47 hours of having Muse post via the browser alongside MacroDroid automation and identifies two limitations.",
+  "en_title": "Two limits found after delegating regular browser posting to an AI agent (Meta Muse), with a 47-hour test log combining Android automation (MacroDroid)"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3JtVXNBcUFTRGtIaWJKamlwdVlGcEl2WV9DVjdXbUVxcDgzREVTWWJsTThJaDhvTVV3MWg0R2VVX1Q2YnpndlNfaWk0VXRQZDVTbTlVcWFkSWNIbTRLZGRfeDlTZHRVMUltQ19LMDUtcTZlN0lwN21BeGRTVTNKejZrODJTT2FvaUlnUW5KUnNFbnBf?oc=5": {
+  "zh_title": "Gemini 智能体：谷歌回应 Meta 的 Muse",
+  "zh_oneliner": "法文报道称谷歌以 Gemini 智能体回应 Meta 的 Muse，加入个人智能体竞争。",
+  "en_oneliner": "The French report says Google is answering Meta's Muse with a Gemini agent in the personal-agent race.",
+  "en_title": "Gemini agent: Google responds to Meta's Muse"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iX3pteUQ4QlRhNGpZazM3cXc4dnMwc25GWWQ5dVN6V2Q0RVRXM19XekhrS0JrcmJmUWRvMmdkTkoxVUtfdnVtZkRJNXc2Y1dnU2c?oc=5": {
+  "zh_title": "彭博社报道：Meta 将 Muse AI 助手带到欧盟",
+  "zh_oneliner": "报道称 Meta 正把 Muse AI 助手推向欧盟市场。",
+  "en_oneliner": "The report says Meta is bringing its Muse AI assistant to the EU market."
  }
 }
