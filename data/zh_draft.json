@@ -21462,5 +21462,48 @@
   "zh_oneliner": "台湾上线当天实测 Muse：接上 Gmail 的观察、费用与隐私设置，事实逐条附来源。",
   "en_title": "What Is Meta Muse? Taiwan Launch-Day Trial: Capabilities, Pricing, Limits and Getting Started",
   "en_oneliner": "A launch-day hands-on in Taiwan: connecting Gmail, pricing and privacy settings, with sources cited for each claim."
+ },
+ "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnNuZG1hVXAyUkkxRktfYXVrN2VuZGY5U2NUOHNlYlhPOWNldEZOWDdLazlGTUhVVlF1RFdwcnFYTXhUZW1uRzNMazVrSDJXbUFFYTg5ZUw1eVFWQXdQWi1QS1B5dGRBR2ZDZFdwSG1Qb1pzdUQ3MU9lMmJNa24tLWs2VVYwcFR0bHNDUmFUUjZIbTlFaTI2NlYzWVQtZnNaNzRWV05yZ19aSVFDZGc3MHpWU1hiYkgtbFVDb29VZVA?oc=5": {
+  "zh_title": "佛罗里达州总检察长调查 Meta Muse：传票与事实梳理",
+  "zh_oneliner": "explainx.ai 梳理佛罗里达州总检察长对 Meta Muse 的调查进展，包括已发出的传票和目前公开的事实。",
+  "en_oneliner": "explainx.ai breaks down the Florida Attorney General's investigation into Meta Muse, including the subpoena issued and the facts known so far."
+ },
+ "https://mastodon.social/@winbuzzer/117787395928361740": {
+  "zh_title": "Meta 用数百万本扫描图书的文本训练 Muse Spark，作者质疑其扫描授权",
+  "zh_oneliner": "WinBuzzer 报道称，Meta 用数百万本扫描图书的文本训练 Muse Spark 模型，作者群体质疑其未经许可扫描图书的权利。",
+  "en_oneliner": "WinBuzzer reports Meta used text from millions of scanned books to train its Muse Spark models, and authors dispute its right to scan the books without permission."
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaU52NWE1T3UtMFhPblBvSmpIcUU1MEdKTFg5bnpia2xnU2tsU0Z4SG92UzdPbHNZTG1DaThOYkhLQnpUNmN1Y2N0eGdodHNtNHJlSjVMeml3RURpRy04NGJQRDcwRDBwUTNYUThwLWd5LUNhclhpN3hvelh6Ym11WDV1OXc?oc=5": {
+  "zh_title": "Klook 旅游服务再升级：Meta Muse AI 助攻规划，台铁假期车票 7 折起",
+  "zh_oneliner": "Klook 升级旅游服务，引入 Meta Muse AI 协助行程规划，并推出台铁假期车票 7 折起的优惠。",
+  "en_oneliner": "Klook upgraded its travel service with Meta Muse AI helping plan trips, alongside Taiwan Railways holiday tickets from 30% off.",
+  "en_title": "Klook Upgrades Travel Service: Meta Muse AI Helps Plan Trips, Taiwan Railways Holiday Tickets From 30% Off"
+ },
+ "https://www.allthingsmuse.com/articles/florida-subpoenas-meta-muse-privacy": {
+  "zh_title": "佛罗里达州总检察长就 Muse 访问私人消息一事传唤 Meta",
+  "zh_oneliner": "All Things Muse 报道，佛罗里达州总检察长 James Uthmeier 已就 Muse 向 Meta 发出传票，加入各州对该 AI 智能体是否不当访问用户个人数据的调查。",
+  "en_oneliner": "All Things Muse reports Florida Attorney General James Uthmeier has subpoenaed Meta over Muse, joining state investigations into whether the AI agent improperly accessed users' personal data."
+ },
+ "https://medium.com/@agentyak/how-to-put-meta-muse-in-a-group-chat-with-other-peoples-ai-agents-19cf5c252c65?source=rss------meta_muse-5": {
+  "zh_title": "如何把 Meta Muse 拉进群聊，与其他人的 AI 智能体同处一群",
+  "zh_oneliner": "Medium 文章介绍如何把自己的 Muse 与朋友的助手、队友的编程智能体拉进同一个群聊线程协作。",
+  "en_oneliner": "A Medium post explains how to put your Muse in one group thread with a friend's assistant, a teammate's coding agent, and the people who run them."
+ },
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91RUI1aTh3d0ZZWC0xWWh6UlZ4eHVFempoYnpYM0FBdjlFWVBGVDRmYVEyZFZZSEJMVmFHSTNsSl9FZnFDdmN4Vm5YUzY2NVpHTUpubC1PTWJzajdG?oc=5": {
+  "zh_title": "Meta Platforms 推出 Muse AI 后面临英国数据保护审查",
+  "zh_oneliner": "Moomoo 报道，Meta Platforms 推出 Muse AI 后，面临英国方面的数据保护审查。",
+  "en_oneliner": "Moomoo reports Meta Platforms faces a UK data protection review after launching Muse AI.",
+  "en_title": "Meta Platforms Faces UK Data Protection Review After Launching Muse AI"
+ },
+ "https://zenn.dev/cococig/articles/7642cd0eaff27a": {
+  "zh_title": "把自宅服务器交给 Muse 时，用 WebSocket 承载 WireGuard 即可连通",
+  "zh_oneliner": "Zenn 文章分享把自宅闲置服务器切出 Proxmox 虚拟机交给 Muse 使用的经验，连接环节最终靠 TCP 443 上的 WebSocket 隧道承载 WireGuard 打通。",
+  "en_oneliner": "A Zenn post shares giving Muse a Proxmox VM on a spare home server, with connectivity finally working by carrying WireGuard over a WebSocket tunnel on TCP 443.",
+  "en_title": "Giving Muse a Home Server: Carrying WireGuard over WebSocket Gets It Connected"
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94VmEwWjBKbzJJRDFIenJLbkkwcmJPVnQxazkzVTVpLXdEWkNBOWxwMlFhWjVSLWk1eGc1dEVRUTN1VlpwbFUzaXFYdEtJZjA4bFQ1VXVXWlpQc3gwU3p3TQ?oc=5": {
+  "zh_title": "支出压力增大，Meta 削减 Muse AI 成本",
+  "zh_oneliner": "cwibc.co.id 报道，随着支出压力增大，Meta 正在削减 Muse AI 相关成本。",
+  "en_oneliner": "cwibc.co.id reports Meta is cutting Muse AI costs as spending pressure grows."
  }
 }
