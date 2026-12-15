@@ -22843,5 +22843,27 @@
   "zh_title": "Meta 全球故障波及 Muse AI 智能体，该产品此前已面临安全警报",
   "zh_oneliner": "Meta 的一次全球服务故障影响了 Muse，而这款智能体此前已经因为安全问题受到关注。",
   "en_oneliner": "A global Meta outage affected Muse, an agent that had already drawn attention over security concerns."
+ },
+ "https://medium.com/the-haven/i-come-not-to-praise-muse-but-to-mock-it-a1e11ed4557c?source=rss------meta_muse-5": {
+  "zh_title": "我来不是赞美 Muse，而是来嘲讽它的",
+  "zh_oneliner": "一篇幽默讽刺短文拿 Muse 开涮，调侃它作为 AI 助手的种种表现。",
+  "en_oneliner": "A humorous satirical piece pokes fun at Muse and its behavior as an AI assistant."
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoRlRXR1g3QlY5MEFiUWZIeVJnN3VILTZrU21EM2hPcjNoeDh2V1V5U05nV1JaZFJpYUFpVG54cVVPUl9jTHF0WkNBb2VieXM2ZThqNHN2R1RXeHM?oc=5": {
+  "zh_title": "Meta Muse Windows 应用上线：它能在电脑上访问什么",
+  "zh_oneliner": "Muse 推出 Windows 应用，文章梳理它在电脑上能访问的文件与功能范围。",
+  "en_oneliner": "Muse has launched a Windows app, and the article outlines what files and features it can access on a PC."
+ },
+ "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmZzbFA3UTlwODJtNmxrbzBoRW1mNjZuV2t6QTJyS0xpVUp6MEpEcXhaM05RaEVjYmF1RS1TMUpZNlkxbkZ3a1dOUGNYSG4xc2R5RXlzN2w1OXdkZUpNanlFTTEtdTQwcmhRYldIeUFPOFdnSVdSTEdnQ1hvVnhBdEZNUnB2UmlsMEVzdjhJb1FUN3RHY1drZlVCa2VVOTNCYkpfM3N3Snk2LTRncnJjN0NEM21WWnhGd3Z0YWZOdnc4U2pGM2VLdXlR?oc=5": {
+  "zh_title": "Meta 为 AI 智能体 Muse 推出 Windows 应用，已上架 Microsoft Store",
+  "zh_oneliner": "Muse 的 Windows 应用已在 Microsoft Store 上架，用户可在电脑上直接使用这一智能体。",
+  "en_oneliner": "Muse's Windows app is now available on the Microsoft Store, letting users run the agent directly on their PC.",
+  "en_title": "Meta Launches a Windows App for Its Muse AI Agent, Available on the Microsoft Store"
+ },
+ "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPREcxMXZ0U2VEMllwSjM1a0ZaeGZjMDdkWGZQZld3bU9WejlabmZMZjYxVXBWQjE2ZzFuNWs0TEQwc21QaHRBQUZYNldfTG93XzltTkhmejVTMlE0RTVYZEdwX3QzNmtmby1WS1RiZ1JYLW9xT3h2anJhUlNhN1A1dlIzSzg4YWl1ZWRvd01NVVItQXZ5VEMzZWx5TFhwd3UyUnp0QU1rWjhYQVpwVFg1OXQwZjB3TjV5SUV3NzVIQlNzcDdOOTNZYXBPenBEVGxPYjhJa0tLSE9uWmxoMTZV?oc=5": {
+  "zh_title": "据 Politico 报道，Meta 购买并扫描数百万册纸质书来训练 Muse Spark 模型",
+  "zh_oneliner": "报道称 Meta 大量采购纸质书籍并数字化，用作 Muse Spark 模型的训练材料。",
+  "en_oneliner": "Meta reportedly bought large numbers of print books and digitized them as training material for its Muse Spark models.",
+  "en_title": "According to Politico, Meta Bought and Digitized Millions of Print Books to Feed Its Muse Spark Models"
  }
 }
