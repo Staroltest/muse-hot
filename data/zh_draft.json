@@ -22176,5 +22176,22 @@
   "zh_oneliner": "Muse 刚在台湾上线引发热潮，Meta 的扫书计划随之曝光，报道点名曾收购台湾 563 吨书的美国书商。",
   "en_oneliner": "Muse has just launched in Taiwan to much buzz as Meta's book-scanning plan comes to light, with the report naming the US bookseller that once bought 563 tonnes of books from Taiwan.",
   "en_title": "Muse Just Launched in Taiwan to Much Buzz as Meta's Book-Scanning Plan Is Exposed, Naming the US Bookseller That Once Bought 563 Tonnes of Taiwanese Books"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USGJpWmwyUldhb2g4aXpPbFhDRDR3NE1uZDZrRzJsTTV1VVJzb1lrZnl4VzJiM2lxLTV2NmI0T21zcEFCWEJUeGc5a3I4OFlEMUI1bUdzSDk3U0xjU05DUkI2Tm5lQnRUajVUT2F6QlNiQXdBMmc?oc=5": {
+  "zh_title": "Meta 在英美面临双重监管压力：WhatsApp 被要求开放 AI 接入，Muse 被指未经授权读取短信",
+  "zh_oneliner": "英美监管同时向 Meta 施压，一边要求 WhatsApp 开放第三方 AI 接入，一边质疑 Muse 未经授权读取用户短信。",
+  "en_oneliner": "Regulators in the UK and US are pressuring Meta at once, demanding WhatsApp open access to third-party AI while questioning whether Muse read users' text messages without authorization."
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xVWpYeFdmWlJJY0pDS1JSU2hNTi13bllvQ09Tbl9uRE14NTNZZXIxaGxITUh4QW5wNXI4M2hGbVR1Vk9NcUR6ZWgtajgxblJNTWxVVEJtMnQ?oc=5": {
+  "zh_title": "偷看简讯掀隐私风暴？佛州发传票调查 Meta AI 代理 Muse",
+  "zh_oneliner": "佛罗里达州已发出传票，调查 Meta 的 AI 代理 Muse 是否在未经同意的情况下读取用户简讯并引发隐私争议。",
+  "en_oneliner": "Florida has issued a subpoena to investigate whether Meta's AI agent Muse read users' text messages without consent, sparking a privacy controversy.",
+  "en_title": "Peeking at Text Messages Sparks Privacy Storm? Florida Subpoenas Meta AI Agent Muse"
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd1U3THhKRjJuV1U1cmRXMjRxQndwNWdVM2lSc1FRVHA1V0hxck00ck9kdDNuUnhGbUlpV3BqZk5IN25FLXRnSWliMEgyTEFBa2NZVXU1c3dhUjVTcHowXzlZQkNtQm9HUm5JTV9FaXhPUW9aa1NVR0hZMWlLNEZ3LVpVN0hEMldxbmVSZGc2T01JZmRYVFVWOXh2dFRhTTZKSUlOYzlUajljMHcxTVZLVnQ4R0pMOWh2b0d6Zg?oc=5": {
+  "zh_title": "Gemini Agent：Google 推出免费 AI 代理，对标 dots 与 Muse",
+  "zh_oneliner": "Google 推出免费的 Gemini Agent，加入与 dots、Muse 等个人 AI 代理的竞争。",
+  "en_oneliner": "Google has launched the free Gemini Agent, joining the competition among personal AI agents such as dots and Muse.",
+  "en_title": "Gemini Agent: Google Launches a Free AI Agent to Rival dots and Muse"
  }
 }
