@@ -22467,5 +22467,33 @@
   "zh_oneliner": "Meta 提醒 Muse 用户分开管理授权、模型训练与记忆等五项隐私设置，读信权限不等于寄信权限。",
   "en_oneliner": "Meta is reminding Muse users to manage five privacy settings separately, including permissions, model training and memory, noting that permission to read mail is not permission to send it.",
   "en_title": "An AI Agent That Can Read Mail Cannot Necessarily Send It: Meta Highlights Five Muse Privacy Checks"
+ },
+ "https://medium.com/@SonjaGreye/ist-muse-wirklich-so-b%C3%B6se-1cc9159deb62?source=rss------muse-5": {
+  "zh_title": "Muse 真的那么坏吗？",
+  "zh_oneliner": "一位 Medium 作者发文追问，Muse 是否真如外界所说的那样令人担忧。",
+  "en_oneliner": "A Medium author asks whether Muse is really as troubling as some people make it out to be.",
+  "en_title": "Is Muse Really That Bad?"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMmMtSDVrX3hCam9IY0lwUURpNmFzXy1QTVBqM2tCR05LNDA1RUxCalFqWURDVlh6ZjN0YVlrTGstVGpLWHdtdUNiSG9SOFFKRHFycVRrcEVaZDFMMnhkeHZrLXdDV0tQVktkS1ItZmxnVjdBOXlZWkZfM2hGVHBhTFUxSQ?oc=5": {
+  "zh_title": "Meta 的 Muse AI 从 Oracle 获得 10 万块 GPU",
+  "zh_oneliner": "Benzinga 报道称，Meta 正通过 Oracle 为其 Muse AI 扩充多达 10 万块 GPU 的算力。",
+  "en_oneliner": "Benzinga reports that Meta is securing as many as 100,000 GPUs through Oracle to expand computing capacity for its Muse AI."
+ },
+ "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUoyLWVWZEtNdGNDLS14NlVLUFFZeGVvOUdyaFlWNC16RHpkSG9ZZHBGSkw0RVFXeDdKaEZnQ3U2OGpWZkhtWXBvUGY5QWlqMml4cmVRU0dVY3V2TmpSX1VNY2tEM19DYmk5RjZZQWNXUVVYOXpGc0ozR29MelprQThpVDVxNlZrYnRkSWRCM3R3N0phZS1ObUlyUC1HcTlWV1JkV1VB?oc=5": {
+  "zh_title": "佛罗里达州总检察长 Uthmeier 就 AI 智能体 Muse 的隐私问题传唤 Meta",
+  "zh_oneliner": "佛罗里达州总检察长 Uthmeier 因新 AI 智能体 Muse 引发的隐私担忧，向 Meta 发出传票。",
+  "en_oneliner": "Florida Attorney General Uthmeier has subpoenaed Meta over privacy concerns surrounding its new AI agent, Muse."
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80MmV3dG1SMzhVVHJua2RTb2pBMHBLakNJblpQNENGSTVQQzExNUtjMy10SWxZbUQ5TGZUbUhtSC1oTTRYRjF5RkFtdzIxdnlLd3d4amF3?oc=5": {
+  "zh_title": "Meta Muse 日访量达 30.8 万次，关税最高 40%",
+  "zh_oneliner": "亿邦动力日报汇总提到 Meta Muse 日访问量达 30.8 万次，并涉及最高 40% 的关税消息。",
+  "en_oneliner": "An Ebrun daily roundup notes that Meta Muse reached 308,000 visits in a day and also covers tariff news of up to 40%.",
+  "en_title": "Meta Muse Hits 308,000 Daily Visits as Tariffs Reach Up to 40%"
+ },
+ "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNM1hpZWdxZ2Z0c3dqa1ZCdVRCRmExLVlxckFLbWJSeEdKQlhITjR1bFdtYm5fYkdxNjNWaVg4LUhKX1k2YUZsZ2FlWUREVUlEeWtXdkpFY0IwVVo0cmhmSURJcFBRMTBGQUhlVDU2MzU3Y2hHTFRkdy02WV9ZS2N6cjVtRVBQWk13eU9sYnNsQ20zTFNHdDdVRm5KLWQtbjVJZ3NNNzFMVjNnMFJhLWRfb3RrVzhjVm8tOEpzYkNkUDlpZDJMczdYYmJrMUhvRXM1d0kwNDJGMUladzBCMEVJa3YyNThBX2l1SFdHV2k4UGF2S1dCQkpSU3FxZTFFRmRfcks3OHlMOUstNTRsZ0JRb2Fya3gzdUpNNmVneXVOOC1WRlRLWHk2aHotVEI2OHk2Qk1GdWYtRmNXUjhHbTlhZUNpaF9QeUdpYlFDa3pIa2EtWTJJOGhKQzJXN196ZXVGMVE?oc=5": {
+  "zh_title": "Gemini Agent 免费登场，5 大 AI 代办功能对决 Muse，港版或等明年",
+  "zh_oneliner": "香港01 对比 Gemini Agent 的五项 AI 代办功能与 Muse，并指出香港版可能要等到明年才推出。",
+  "en_oneliner": "HK01 compares Gemini Agent's five AI task-handling features with Muse and notes that the Hong Kong version may not arrive until next year.",
+  "en_title": "Gemini Agent Launches for Free: Five AI Task Features Take On Muse, Hong Kong Version May Wait Until Next Year"
  }
 }
