@@ -21534,5 +21534,17 @@
   "zh_oneliner": "作者实测 Muse 自动整理邮箱、比较机票与购物价格并预订餐厅，认为日常事务处理相当方便。",
   "en_oneliner": "A hands-on test finds Muse convenient for automatically managing email, comparing flight and shopping prices, and booking restaurants.",
   "en_title": "Muse AI hands-on: automatic email management, flight and shopping price comparisons, and restaurant bookings prove very convenient, with up to 20 billion tokens for inviting friends"
+ },
+ "https://zenn.dev/kurikinton/articles/38f5094e39c69a": {
+  "zh_title": "以 Muse 为统筹，用 T3 Code 与 Codex 搭建每日创作体制",
+  "zh_oneliner": "作者分享让 Muse 负责统筹、T3 Code 与 Codex 执行的日常开发流程，目标是每天都能做出点东西。",
+  "en_oneliner": "The author shares a daily development workflow with Muse orchestrating while T3 Code and Codex execute, aiming to build something every day.",
+  "en_title": "Using Muse as the Orchestrator with T3 Code and Codex to Build Something Every Day"
+ },
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94MVU3NEEwUlo0bW1PeDg3TS1LTUdRaXk5MlFmY0JPNTNrclU4SjFhYXVST2EtX0QxdXd5TkpHWndJbXhfaVZyNjNzcDdjZlFVU3QzTzIxVm9Memc2bnc?oc=5": {
+  "zh_title": "Google 正面迎战 Meta Muse，「Gemini Agent」登场：功能与使用方式一次看",
+  "zh_oneliner": "报道介绍 Google 推出的 Gemini Agent，并梳理其功能与使用方式，将其定位为对 Meta Muse 的正面回应。",
+  "en_oneliner": "The report introduces Google's Gemini Agent, outlines its features and how to use it, and frames it as a direct response to Meta Muse.",
+  "en_title": "Google Takes On Meta Muse Head-On as Gemini Agent Arrives: Features and How to Use It"
  }
 }
