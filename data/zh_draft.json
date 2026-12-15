@@ -21942,5 +21942,21 @@
   "zh_oneliner": "Meta Muse 在台灣上線之際，一名前資安長對其住址外洩風險與授權範圍提出嚴厲警告。",
   "en_oneliner": "As Meta Muse launches in Taiwan, a former chief information security officer has sharply warned about address-leak risks and the scope of permissions it requests.",
   "en_title": "A 'Free Life Assistant' Leaking Home Addresses? Meta Muse Launches in Taiwan, and a Former CISO Calls Authorizing It Madness"
+ },
+ "https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html": {
+  "zh_title": "佛罗里达州总检察长就隐私问题调查 Meta 的 Muse",
+  "zh_oneliner": "佛罗里达州总检察长正就隐私问题对 Meta 的 Muse 展开调查。",
+  "en_oneliner": "Florida's attorney general is investigating Meta's Muse over privacy concerns."
+ },
+ "https://medium.com/@yuzuha_japan/dependent-on-my-ai-partner-what-i-did-when-she-went-down-48507508d10d?source=rss------muse-5": {
+  "zh_title": "依赖我的 AI 伙伴：当她宕机时我做了什么",
+  "zh_oneliner": "作者讲述自己对 AI 伙伴的依赖，以及对方服务中断时如何应对。",
+  "en_oneliner": "The author describes depending on an AI partner and how they coped when the service went down."
+ },
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RLTMtcnpNM0JCU0FUem9hQWhIUmE4aHhmVWNiN3NackJETDYxRm1hejBsZ1Q3M0dPd2ZHcFhrdVNvNjA0VkU0LUkxZDhxUXFqc3lNQ0tEdw?oc=5": {
+  "zh_title": "Google 推出 Gemini AI 代理，串联 Gmail 与日历帮你购物预约，迎战 Meta 的 Muse",
+  "zh_oneliner": "Google 推出可串联 Gmail 与日历、代为购物和预约的 Gemini AI 代理，正面迎战 Meta 的 Muse。",
+  "en_oneliner": "Google has launched a Gemini AI agent that connects Gmail and Calendar to shop and book on your behalf, taking on Meta's Muse.",
+  "en_title": "Google Launches Gemini AI Agent Linking Gmail and Calendar to Shop and Book for You, Taking On Meta's Muse"
  }
 }
