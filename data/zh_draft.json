@@ -24438,5 +24438,49 @@
   "zh_title": "Meta 在印度推出 Muse AI 智能体，可订旅行、买杂货和发邮件",
   "zh_oneliner": "Meta 在印度推出 Muse AI 智能体，用户可用它预订旅行、订购杂货、发送邮件等。",
   "en_oneliner": "Meta has launched the Muse AI agent in India, where users can use it to book travel, order groceries, send emails, and more."
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZPQ3hSdXlWYk9acGpsdlFlZGM5VnJURWVHcFk1cjhpQ2c0N3JDdTlDQUFzRW82MEstY2JqYnR1SUFnYVFlWFp4WjhMMDJlQW91MG9WZDMzVlR5WWNBTmlqOEtNNVNhbDY5NS1xMkdoUDNLTEdPTnpaNDdfWjZZOXpyOU1Qc2lLVnVwc1I0TFNLdw?oc=5": {
+  "zh_title": "现在可以在 Meta 的 AI 智能眼镜上和 Muse 对话了",
+  "zh_oneliner": "Muse 已登陆 Meta 的 AI 智能眼镜，用户可以直接通过眼镜与它语音交流。",
+  "en_oneliner": "Muse has arrived on Meta’s AI smart glasses, letting users talk to it directly through the glasses."
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RemtTNUpMdkhXY3IzZEY1RmlfMnRheFVLYWdkeVdvU2ZQRzNUTS14MHdHRTIycm5WY2VfT0p5WVFkaWhNY3pZeGNqczRhcGNZZTlOWFg0NG00bmtjSktLNGhQVGY5bEN0Nmh0bTllS2MtUGM?oc=5": {
+  "zh_title": "Meta 的 Muse AI 已以测试版形式运行在智能眼镜上",
+  "zh_oneliner": "Muse 正以 Beta 形式在 Meta 智能眼镜上运行，把智能体带到了可穿戴设备上。",
+  "en_oneliner": "Muse is now running in beta on Meta’s smart glasses, bringing the agent to a wearable device."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLU9wcVZJMkNhbm05a3QyNWt3aW9WejJESl85UFJDemk4bTEzOUs2TW5KanAxbUZoazBuQm5uNDBPR29JUzVxRjR1ZF81YUlLamUtbVZXenJ6WVN3YVdQMw?oc=5": {
+  "zh_title": "美股异动：Meta 涨逾 2%，Muse 在印度市场上线",
+  "zh_oneliner": "Muse 在印度市场上线后，Meta 股价在美股盘中涨幅超过 2%。",
+  "en_oneliner": "Meta shares rose more than 2% in U.S. trading after Muse launched in the Indian market.",
+  "en_title": "U.S. Stocks: Meta Rises Over 2% as Muse Launches in India"
+ },
+ "https://zenn.dev/imudak/articles/muse-wolf-dispatcher": {
+  "zh_title": "当“司令塔”停摆，自己成了司令塔——试用从 Muse 的 Wolf 向迷你 PC 上 Claude Code 分派任务的体制",
+  "zh_oneliner": "一位用户分享了把任务从 Muse 的 Wolf 分派到迷你 PC 上 Claude Code 的多智能体协作实验。",
+  "en_oneliner": "A user shares an experiment dispatching tasks from Muse’s Wolf to Claude Code on a mini PC.",
+  "en_title": "When the “Control Tower” Stopped, I Became It: Testing a Setup That Dispatches from Muse’s Wolf to Claude Code on a Mini PC"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkk4dFR2YWVySDktclhGTU95dlE4RmVPaDZvVE05T011REU4bVhRUnYxRTc5VXdKbzNVQmRqUWtVWnFia1FtMTNtZzFob1JZYWZvcVF4SEg3Q1RKeHVWYWJRVjB1MXpfUHdOLUZUMk9xMGxlN3FFbDg2enJMTFVkajBIbDlNREVNcnpV?oc=5": {
+  "zh_title": "佛罗里达州总检察长就 Muse 智能体数据访问问题传唤 Meta",
+  "zh_oneliner": "佛罗里达州总检察长向 Meta 发出传票，调查 Muse 智能体的数据访问权限问题。",
+  "en_oneliner": "Florida’s attorney general has subpoenaed Meta over how the Muse AI agent accesses data."
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3hLb2djY2Z5dFNRSVN5NGNILXdNWDlFa0w5ZHRhZ3JjVW81MVF3Z29TTndBbzVwdXdSRVJNR29yLVVFZ0dpLWJJM1BxTDhxMUdQRk16aGtmenRSS21yYi04RkNYZmt3dmZRSTY5R0xoUUNaSlFLZHA5aHF1WTVzcy1wdDIzQkZ6SjhXT1EtVW1feXM?oc=5": {
+  "zh_title": "Meta 的 Muse 智能体推出 Windows 应用，并登陆 WhatsApp 最大市场印度",
+  "zh_oneliner": "Muse 新增 Windows 应用，同时在 WhatsApp 用户最多的印度市场正式上线。",
+  "en_oneliner": "Muse has gained a Windows app and launched in India, WhatsApp’s biggest market."
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVRsWktZcVdlU0cxeThXb3pKdDA1U1BUUGI2alhTbXVTdHB1c0RTbzJBNWw4QWxsQU9BWUFieDgwQUNkSmNXOGl0cnV3WXNUcUk0TS1EU2xtUU5vRU1JZzVoNmVlS3l3TEMzdFFRdGJOQWpmYzdTQlRvX2x0QzNsSA?oc=5": {
+  "zh_title": "Google Gemini Agent 硬撼 Meta Muse：零设置免费原生助理对云端虚拟机特工，哪款更适合香港人？",
+  "zh_oneliner": "一篇对比评测把 Google 的 Gemini Agent 与 Meta 的 Muse 放在一起，比较哪款 AI 代理更适合香港用户。",
+  "en_oneliner": "A comparison pits Google’s Gemini Agent against Meta’s Muse to see which AI agent suits Hong Kong users better.",
+  "en_title": "Google Gemini Agent vs Meta Muse: Zero-Setup Free Native Assistant or Cloud VM Agent — Which Suits Hong Kong Users Better?"
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFVCdk5Xd2p1dG5sRWtna0Q0WUpPOUROYzhHdi03S0RGQi1TU1JmQUJDOEp5UVE0N2RmUTdyZEFVbmVXMnNkRUdmUVRuQkZwQ2N4NDYtV1dFeEFibWRnNExHTDZrY1dCV1lxX01RYzNJSE1zZ04tRnZKeVNYYk16Yw?oc=5": {
+  "zh_title": "Muse AI 是什么？Muse 怎么用？行程、邮件、旅游管理一手包，与 ChatGPT、Gemini 有何不同？7 种应用场景一次看",
+  "zh_oneliner": "一篇繁中指南介绍 Muse 的用法，涵盖行程、邮件与旅游管理等 7 种应用场景，并与 ChatGPT、Gemini 对比。",
+  "en_oneliner": "A Traditional Chinese guide explains how to use Muse across seven scenarios, from schedules and email to travel, and compares it with ChatGPT and Gemini.",
+  "en_title": "What Is Muse AI and How Do You Use It? Schedules, Email and Travel in One Place, Compared with ChatGPT and Gemini: 7 Use Cases"
  }
 }
