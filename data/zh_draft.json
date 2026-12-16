@@ -23096,5 +23096,22 @@
   "zh_oneliner": "Gemini Agent 免费推出并以五大 AI 代办功能与 Muse 对比，香港版本可能要等到明年。",
   "en_oneliner": "Gemini Agent has launched for free with five AI errand features compared against Muse, while a Hong Kong version may not arrive until next year.",
   "en_title": "Gemini Agent Launches for Free! Five AI Errand Features Take On Muse — Will Hong Kong Have to Wait Until Next Year?"
+ },
+ "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVS1CVElkWGF5OWVncml4ZEg5Tldnd29GVGlPdVdVWUlQeFRtWmJmWWpkR3loWTh2ajNkaXRXZHl2cGZhZTRFM1QydFNzcGlKbXZGT2htWV9yZk01Smo5ZmhxOGVCRzBZc3QxSndQTTFHUy0wbEpIVjdCcFJhNGc5Tm9UazRDVlI4czlkX0R2Nm1leUlWcktHSFJ0Vi1hZ2Y1eldaS3pLTFRNSHkyNl94X0ozVDNLaTdWTlJoRjBIeG5SeWlxTW91RThtNjZpeFdBNlJlRXNFY0JOcXhLWFA3ZU13SDkwa3F6dW1zc1JxU2JrUdIB9wFBVV95cUxQbUVBOUtEaE5pTnp4SGZNbVM3cEtQeDEzdU9WdkFvSHpPYmhwR1FmemN3aG03cW54ZC1FMWNxV1dFZzBhYnhSYk9DRG9ULVlvSTVVT18wVWJqMTJ2aGx2MTZ0eXFKbmpUT01aMlR2M2NNYTRWY3Fzd0FzR2pPQzl5Y2JhWHVGRTFsOXJQaG9ZdnVnRDc4dnhQMUJfd0x2b2d5VkJBeUtHdC14WFppSjM4aEFzemVTTWZyeWJCUkVFMkdyM2hHUmxQN3dYRnhZazhGU19ERVQwdDNjT3pXdWwyUlpkcVFTMVc5eElZRXM1NlF0OUQ1YVV3?oc=5": {
+  "zh_title": "Meta 的 Muse AI 智能体在印度登陆 iOS，扎克伯格称它被训练为会说……",
+  "zh_oneliner": "Muse AI 智能体已在印度上线 iOS 版，扎克伯格介绍了其训练方式，印度 iPhone 用户可开始体验这一智能体服务。",
+  "en_oneliner": "The Muse AI agent has arrived on iOS in India, with Zuckerberg describing how it was trained, giving Indian iPhone users access to the agent service."
+ },
+ "https://qiita.com/hiyoko1729/items/7341bc9c5aa4804250f2": {
+  "zh_title": "Muse 杂谈第 1 回：窥探 Glimmer 30B 的内部构造",
+  "zh_oneliner": "作者深入查看 Glimmer 30B 的内部细节，分享对这一模型构成与特点的观察。",
+  "en_oneliner": "The author looks inside Glimmer 30B and shares observations on the model's makeup and characteristics.",
+  "en_title": "Muse Miscellany Part 1: A Look Inside Glimmer 30B"
+ },
+ "https://qiita.com/hiyoko1729/items/053da1a230c7b8e9ae2f": {
+  "zh_title": "Muse 杂谈第 0 回：Llama 到底怎么样了？",
+  "zh_oneliner": "作者回顾 Llama 的现状与走向，探讨这一模型系列如今的发展情况。",
+  "en_oneliner": "The author reviews where Llama stands now and where the model series is heading.",
+  "en_title": "Muse Miscellany Part 0: Whatever Happened to Llama?"
  }
 }
