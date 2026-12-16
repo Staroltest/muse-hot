@@ -24310,5 +24310,65 @@
   "zh_oneliner": "一篇指南汇总 10 个技巧，帮助用户更充分地使用 Meta 的 Muse。",
   "en_oneliner": "A guide collects 10 tips to help users get more out of Meta's Muse.",
   "en_title": "Muse: 10 tips to do more with Meta's AI agent"
+ },
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zMTBIYkRFZmgwOE4tLUh3ZF8zQTBLQldJdExTa0p1NU80VmZ4VlhLeG1jR2l1SGg4d00zOWNEWndqRWVOSGtfUVd2TFhuVUs4eWo5QklVeldGYi1kTmFNV2luM1g5cmdOcGw3TklkMnNrQVl1aTFCb3VZNU83UQ?oc=5": {
+  "zh_title": "Sweetgreen 在 Meta Muse 上首推智能体 AI 点餐",
+  "zh_oneliner": "Sweetgreen 接入 Meta Muse 的智能体点餐，让用户可通过 Muse 直接下单。",
+  "en_oneliner": "Sweetgreen has added agentic AI ordering on Meta Muse, letting users place orders directly through Muse."
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFc4RGI4MTN1N0YwcEtVYkpqbW5IT1VCNHFVdDlfZFFZQkI2bFZ2NWlfZ003YjVkOEtlLUhjbHZlMWZIRWhka2d0QTBZdU1oTjJtdEdtTHhrN2hNVmdHNDRIUU83bzk2akxnVmZEYUpKNDFFY0MwZlNrX0gxdk4zMFRCMXUtTnY0X1c1SQ?oc=5": {
+  "zh_title": "美股讯号 | Meta 在印度市场推出自研 AI 智能体 Muse，股价上涨逾 2%",
+  "zh_oneliner": "Meta 在印度推出自研 AI 智能体 Muse 后股价涨逾 2%，投资者关注其智能体业务进展。",
+  "en_oneliner": "Meta shares rose over 2% after it launched its in-house AI agent Muse in India, drawing investor attention to its agent business.",
+  "en_title": "US stock signal | Meta launches in-house AI agent Muse in India, shares rise over 2%"
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE85R0hicGdtZnZIVmVmeWt2cFlyQnhUY3lxZWdfMVdQVDV4MzBvRWwtaVNQRU16cjY4dUh4T2Nla3lRdm5sS2lZVWV6bjE2WGhHUGJBRm8zZDRRQk1sQmZUMkhQOE9uOW9aMDFLWGhSMm4?oc=5": {
+  "zh_title": "美股异动 | Meta 涨逾 2%，Muse 在印度市场上线",
+  "zh_oneliner": "Muse 登陆印度市场后 Meta 股价涨逾 2%，其智能体出海步伐受到市场关注。",
+  "en_oneliner": "Meta shares gained over 2% after Muse arrived in India, as markets watched the agent's international rollout.",
+  "en_title": "US stocks move | Meta rises over 2% as Muse launches in India"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/f9e3532c402782132cd35b3d49ca4c5533a94376": {
+  "zh_title": "esp32：为文本字段添加可选的流式听写",
+  "zh_oneliner": "Muse gadget SDK 为 ESP32 文本输入加入可选流式听写，方便在设备上用语音填表。",
+  "en_oneliner": "The Muse gadget SDK adds optional streaming dictation for ESP32 text fields, making voice-based form entry easier on device."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/d23437d89bc91ede84981c18fda7e85f638ae3ff": {
+  "zh_title": "esp32：在语音通话自身的连接上注册设备（#796）",
+  "zh_oneliner": "Muse gadget SDK 调整 ESP32 设备注册方式，改走语音通话自身的连接。",
+  "en_oneliner": "The Muse gadget SDK changes ESP32 device registration to use the voice call's own connection."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/1688183f62f46a90d22e35888a12969583c2cc46": {
+  "zh_title": "esp32 与 web-flasher：添加可选的最低亮度下限",
+  "zh_oneliner": "Muse gadget SDK 为 ESP32 和网页刷机工具加入可选最低亮度设置，避免屏幕过暗。",
+  "en_oneliner": "The Muse gadget SDK adds an optional minimum brightness floor for ESP32 and the web flasher to keep screens from going too dim."
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWtZam5hWXVuRzY3ekcyNU4xT3psemVWWDhmem5ZY0F5cGV6ckVIdkp1N0w0SDhNVjVaNEJiWk9oMFNLLUhsOTNRM0lvbWlZWHA1RldtOUluYTZsOW5HX2JlZzJoVVdPTm11cjZYTzVXdklOM29jYTJWbmYzWl83aXFVU1V3M1FpbUhfTEdzYVYtZw?oc=5": {
+  "zh_title": "Meta 在印度推出 Muse AI 智能体，套餐 1099 卢比起",
+  "zh_oneliner": "Muse 在印度上线并公布起步套餐价格，显示其海外订阅扩张进入新市场。",
+  "en_oneliner": "Muse has launched in India with entry-level plan pricing, marking a new market in its overseas subscription expansion."
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MRGFxMFFEZmlzWlZ3YVNKdXlydTduUjN1b0ZqQjVHakF3NHJ6bUptTEpJYWQySEU4bWREMUhNRG1YWFE3dGFaZnNrOEQ?oc=5": {
+  "zh_title": "Muse 掌握了我多少信息？Meta 官方公布两条指令查清 AI 能访问哪些个人数据",
+  "zh_oneliner": "Meta 公布两条指令，帮助用户查看 Muse 能访问的个人数据范围。",
+  "en_oneliner": "Meta has shared two commands to help users see what personal data Muse can access.",
+  "en_title": "How much of my information does Muse hold? Meta reveals two commands to check what personal data the AI can access"
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xc1dtb0VlX0pQQUxuWVd3WjFoODBvc1Z2YmREejd0WFc3SkxoZWV3alV3ektKWk14MndLYkFyQnpmakE2eVJteGVzRVlaV1FPRDNlVi1Nb0Z2bk5ubzROa1VZVF85UXZMcWNIRjBOUmM?oc=5": {
+  "zh_title": "美股异动 | Meta 涨逾 2%，Muse 在印度市场上线",
+  "zh_oneliner": "Muse 在印度市场上线带动 Meta 股价上涨逾 2%，市场把其海外扩张视为利好。",
+  "en_oneliner": "Muse's launch in India lifted Meta shares by more than 2%, with markets treating its overseas expansion as a positive.",
+  "en_title": "US stocks move | Meta rises over 2% as Muse launches in India"
+ },
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SUjJwSFZCUDdfZWQwNUt4MVRxeGpwNWNKbzE1b3NvQ1psei1LMFJDbnBuR3lMV0FtUVBFSTVudTJwblNjeVE1YkpYSmVzNUxvOUJDTzd1dw?oc=5": {
+  "zh_title": "极星汽车与 Meta 达成合作，用户可在部分地区用 Muse AI 智能体安排购车试驾",
+  "zh_oneliner": "极星汽车与 Meta 合作，让部分地区用户通过 Muse 安排购车试驾。",
+  "en_oneliner": "Polestar has partnered with Meta to let users in some regions arrange car test drives through Muse.",
+  "en_title": "Polestar partners with Meta so users in some regions can arrange test drives with the Muse AI agent"
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFUN1VSM2ZzS0xkMkZlekVLLTNIMnk1RWkyOHVyd3hLOE5CcGVsY0dLc3RVeF9TZ2JhZ2lpWGtTaHVtcW4xbFVhNlozc2dOeWlPUG1uZ0RQUzRLMnRZZnMxenluVmJSTkJncHNFM2xsdDkyelhOT1VVc3JzT2YxVw?oc=5": {
+  "zh_title": "Meta Muse AI 智能体在印度上线，带购物与任务工具",
+  "zh_oneliner": "Muse 在印度上线并提供购物和任务处理工具，面向日常办事场景。",
+  "en_oneliner": "Muse has launched in India with shopping and task tools aimed at everyday errands."
  }
 }
