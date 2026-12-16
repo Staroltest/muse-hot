@@ -24390,5 +24390,38 @@
   "zh_title": "ESP32：新增可选的单次通话问候与超时钩子",
   "zh_oneliner": "Muse gadget SDK 为 ESP32 增加可按需启用的单次通话问候和超时处理钩子，方便开发者定制通话流程。",
   "en_oneliner": "The Muse gadget SDK adds opt-in per-call greeting and timeout hooks for ESP32, helping developers customize call flows."
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JdTFGcS1JSFVRUWZ0bzBrcnozS2duM19fZ0lUMlZwcVBUM0VPbERZa3RYbkJNTkNOMnR6OExNN2s2UEh2T256SzVfaldwLVBSakhR?oc=5": {
+  "zh_title": "受 Muse Charm 成功鼓舞，Meta 考虑进军智能手机领域",
+  "zh_oneliner": "据报道，Muse Charm 的受欢迎程度让 Meta 考虑推出自有智能手机，硬件布局可能进一步扩大。",
+  "en_oneliner": "Encouraged by Muse Charm's success, Meta is reportedly considering entering the smartphone market and expanding its hardware ambitions.",
+  "en_title": "Encouraged by Muse Charm's Success, Meta Considers Entering the Smartphone Market"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpM0VwVElHNG91ZzRxdmk3bUxaZ01OODdjc1pVYTBfTVdxQ1JfcTVfSEF0RkpneUt3dXd1emp0d2l6YmI3blFsVGkxNkZSUG1ySGhuR1FxN1hwMi1XOEdST0ZKX3Fwa2pQRDMtVVB3VUdRNjRS?oc=5": {
+  "zh_title": "Meta 将个人 AI 智能体 Muse 带到印度",
+  "zh_oneliner": "Meta 正在印度推出个人 AI 智能体 Muse，相关发布活动以直播形式进行报道。",
+  "en_oneliner": "Meta is bringing its personal AI agent Muse to India, with the launch covered live."
+ },
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qaWdva2hSemlCdk1XWnlEOUpqaXEyTTNPNWx1czRMRll4WFFQN1hDQnctYU5wVmlza3k5UmNOaGdObE1TbWExY3p1UnR0ZEd3a1ZTS0djbDJHMkJkNTh1aGRzemk?oc=5": {
+  "zh_title": "Kakao Pay 接入 Meta AI 智能体 Muse",
+  "zh_oneliner": "韩国支付服务 Kakao Pay 已接入 Meta 的 AI 智能体 Muse，用户可在支付场景中直接使用相关智能服务。",
+  "en_oneliner": "South Korea's Kakao Pay has integrated Meta's AI agent Muse, bringing agent services into its payment experience.",
+  "en_title": "Kakao Pay Integrates Meta's AI Agent Muse"
+ },
+ "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcGFZeFVKUGkzSC03bmQtQXJRbDNTeGJSeDlCX3B0aGtua1ZvLWx4R3pOb0hGUUZrUkI2cWFmUl9HVGFRNVAtS0YtUkltSS1NNU9jTENhNXNMR2sxSk1LUnFtSHphUGJGQ2l5UWJQd0NSNEc3Qk5Nd29jc0RHbEowODQ2WnFfUGVTYkMtY2Z0XzF0dDZtb1JJQUtNRFZaX0FYYm5ESDR3MHBxMTBrZlFaN1J6dDBzdk02ZDVGZTRKMm1ER2swZlE?oc=5": {
+  "zh_title": "Meta 将个人 AI 智能体 Muse 带到印度",
+  "zh_oneliner": "Meta 正在印度推出个人 AI 智能体 Muse，为当地用户带来新的智能助手服务。",
+  "en_oneliner": "Meta is bringing its personal AI agent Muse to India, offering local users a new AI assistant service."
+ },
+ "https://mastodon.social/@codorco/117797122034327542": {
+  "zh_title": "Meta 的新 AI 助手 Muse 正在获得好评",
+  "zh_oneliner": "一位 Mastodon 用户分享称，Meta 的新 AI 助手 Muse 正在收获用户好评。",
+  "en_oneliner": "A Mastodon user shared that Meta's new AI assistant Muse is receiving praise from users.",
+  "en_title": "Meta's New AI Assistant Muse Is Receiving Praise"
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUV6Q2FFbmdmY2piS3lSdVRFRm50d0tQUXhFeXlpYXFTU2hNMERVdW9sNkliY2RNWElNTlR1TlRFNkMwYUIxQU5TS0hEOTF5Q1BYMFdxOEJSSlkzNXFscTVjR0k1NjI2ckV6a1VERFBhZ3pBTzM0ZExSNEZneEU4bzdSdWo5NDhRcS0zOEVNZ09MVmRyVmVoUmFDcmp5b1dLb1Nhazl1SklQRDZDekhremFWMy1fdjQ?oc=5": {
+  "zh_title": "Meta 测试 Muse 如何推动广告后的用户行动",
+  "zh_oneliner": "Meta 正在测试 Muse 在广告曝光后如何影响用户的后续行动，探索智能体与广告转化的结合方式。",
+  "en_oneliner": "Meta is testing how Muse influences users' actions after ad exposure, exploring how agents can support ad conversion."
  }
 }
