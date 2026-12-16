@@ -23113,5 +23113,54 @@
   "zh_oneliner": "作者回顾 Llama 的现状与走向，探讨这一模型系列如今的发展情况。",
   "en_oneliner": "The author reviews where Llama stands now and where the model series is heading.",
   "en_title": "Muse Miscellany Part 0: Whatever Happened to Llama?"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/a1e2b4d55bc36787b2a6742215442906615e0fdf": {
+  "zh_title": "esp32：在 link.register 中说明每次运行的启动方式",
+  "zh_oneliner": "这次提交让 esp32 在 link.register 中说明每次运行是如何启动的，方便追踪设备运行状态。",
+  "en_oneliner": "This commit makes the esp32 state how each run started in link.register, making device run state easier to track."
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzRiY3phZ0dSa0JleDJhMmJLakJaY2FITjJhc3BQeVQzbFJsVzlSQ1FrbHU0WXJ5am9PUkt2LTdlNFNIdnRVNzlIY2dGcXcxcE85eEpiTTN0ZFc5dmM5dlpuRzR1anN1Q3FBTjRyNE9ReVM0ZVFSbUNxVkl6REdfZWtuX0d1T2lWaTUw?oc=5": {
+  "zh_title": "Meta 的 Muse AI 个人智能体终于登陆 Windows",
+  "zh_oneliner": "Muse 个人智能体正式推出 Windows 版，桌面用户也能在电脑上使用这款 AI 助手了。",
+  "en_oneliner": "The Muse personal agent has officially launched on Windows, so desktop users can now use the AI assistant on their PCs."
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVJMREVnZkx4STNkVG9tcEp5cGxkVURkRnZvV3UzWGZ1bC02bENqdGpFNEp4MlRBTnRXcmw0dU9SWG1ELVA4ZTZJbkNXS09lVEJCZ3cxUk1TX0dBdHJCWXBNdEE2TTk3Q2xObXRxVTBnU1Jwa3h6VEw4Mm9zdHNTQUFfY3dlYkJQQjFPamNxUWR6akpaaC02dUowbnA?oc=5": {
+  "zh_title": "Meta 把 Muse AI 智能体带到印度，先从 iPhone 开始",
+  "zh_oneliner": "Muse AI 智能体进入印度市场，首批先向 iPhone 用户开放。",
+  "en_oneliner": "The Muse AI agent is entering the Indian market, initially available to iPhone users first."
+ },
+ "https://news.google.com/rss/articles/CBMiakFVX3lxTE41b3RLLXNvQ1pGMUVld3BVZVBybVd4X0N6TXFLTUZXNllKMkVXb1pJMkJaWkJkN0p3X0Y5bm92Y1I2d2tyUWZHYVc2LVcxSllZS2dESkJhTUVCSG9RNGU0RE9wd3FER0xBTFE?oc=5": {
+  "zh_title": "Meta Muse 电脑版来了！Windows 用户在微软商店就能下载",
+  "zh_oneliner": "Muse 推出电脑版，Windows 用户可以直接在微软商店下载安装使用。",
+  "en_oneliner": "Muse has launched a desktop version that Windows users can download and install directly from the Microsoft Store.",
+  "en_title": "Meta Muse Desktop Is Here! Windows Users Can Download It from the Microsoft Store"
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGaVN3OEJoYXVhaGZycnpuaXRsMGsybHZPbHFFeFpVOXVBV19ZTld0TGxUUHp6TGtEbWt0eVQtb0tZVkx4NlJn?oc=5": {
+  "zh_title": "Meta Muse 台湾上线引爆资安争议、Google 推 Gemini Agent 跨界代打电话！2026 年底全球「AI 代理人」大爆发，揭密 82% 台企首重数据主权与合法合规三大防线",
+  "zh_oneliner": "Muse 在台湾上线引发信息安全争议，报道同时盘点 AI 代理人热潮下台湾企业对数据主权与合规的重视。",
+  "en_oneliner": "Muse's Taiwan launch has sparked information-security controversy, and the report also examines how Taiwanese companies prioritize data sovereignty and compliance amid the AI agent boom.",
+  "en_title": "Meta Muse's Taiwan Launch Sparks Security Controversy as Google's Gemini Agent Makes Calls for You: The Global AI Agent Boom at the End of 2026 and Why 82% of Taiwanese Firms Put Data Sovereignty and Compliance First"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNElNdDRNcVE2cXlIVUlfUlJ3VWUxS3R1SHFLWmhhVFIydG92enVXRml1Z3hjbEtWcXNIT3ZqRERqV21qVEduLTJKRF9pTEZsMTVGdnJLandYeEdDWENRZ2NtNVNieWp0NWl1TzlHWXVOYVlVUEE?oc=5": {
+  "zh_title": "Meta 的 AI 智能体 Muse 推出 Windows 原生版，可编辑电脑文件并控制应用",
+  "zh_oneliner": "Muse 的 Windows 原生版让它能直接在电脑上编辑文件、操作应用，桌面端能力进一步补齐。",
+  "en_oneliner": "Muse's native Windows version lets it edit files and control apps directly on the PC, further rounding out its desktop capabilities."
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY2pqQ0JzM0VGSG1tVjFKR1o2T3VITmkwd3I3X3ltSWQ3WWJsTmtHR0VMVldxMXNQX05aSThNaXg2N2VtM2VuaE5LQ3ZwLVBwOTJCMjRwY21NVHlNc3BxWDRlRnI3WUFMX3ZyYkduTDE4RTU2dVhSSTZORzRZWm94d0lmQmxCTHcxWlpJbW5XTjNlVnc5V3NYeEppMEk?oc=5": {
+  "zh_title": "Meta 在迫使 Instinct 退出 WhatsApp 后，把 Muse 带到印度",
+  "zh_oneliner": "Muse 正式进入印度市场，此前 Meta 曾迫使竞品 Instinct 离开 WhatsApp 平台。",
+  "en_oneliner": "Muse is officially entering the Indian market, after Meta previously forced rival Instinct off the WhatsApp platform."
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGF3V1gydnhwVkIzUy1FUUw2cE5rS2psRTdGME45RThzZTNmbXktS0ZzdVpEUTRheWRYb2ROWGJZOEFua1NfUUEwMFRscmtxczZja0pqWUw3M1k1T09VRkc2YXBIbDZ5UHVUdzdVdFFPTy1aOWFQN1F6cmRZRk1BcXRHbkpKal9hUHlZTzg1RHVqdFo5NE84QnV1Ym0zdlhDRjA0dVpteG5oc0h0RGhwZ3Y2WjlDQXFEWTMyR1p6cw?oc=5": {
+  "zh_title": "Meta AI 助手 Muse 登陆 Messenger 和 Facebook 聊天，无需单独下载应用",
+  "zh_oneliner": "Muse 已接入 Messenger 和 Facebook 聊天，用户不用单独下载应用就能在聊天里使用。",
+  "en_oneliner": "Muse is now available in Messenger and Facebook chats, so users can use it in chat without downloading a separate app.",
+  "en_title": "Meta AI Assistant Muse Arrives in Messenger and Facebook Chats, No Separate App Download Needed"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWTdLV0VpSmJuN0k4VmJPdlZxdklTVDVHUldHdDc2eWVRSy00RmNOTEFDRV96Y28tMmk0Y3dINFBOcTlyMjlvR3pDX0ViMkNBY3lyNWVTOTBJUGNXU2doVnNnQlV2U2FXb2VtckRycXpybDlOV2lGYU53?oc=5": {
+  "zh_title": "Meta 的 AI 智能体 Muse 推出 Windows 原生版，可编辑电脑内文件、直接操作应用程序",
+  "zh_oneliner": "Muse 的 Windows 原生版可以直接编辑电脑里的文件并操作应用程序，桌面使用场景更完整。",
+  "en_oneliner": "Muse's native Windows version can directly edit files on the PC and operate applications, making desktop use more complete.",
+  "en_title": "Meta's AI Agent Muse Launches a Native Windows Version That Can Edit PC Files and Operate Apps Directly"
  }
 }
