@@ -24370,5 +24370,25 @@
   "zh_title": "Meta Muse AI 智能体在印度上线，带购物与任务工具",
   "zh_oneliner": "Muse 在印度上线并提供购物和任务处理工具，面向日常办事场景。",
   "en_oneliner": "Muse has launched in India with shopping and task tools aimed at everyday errands."
+ },
+ "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdzJ0N0xIbGhPQl93WURNbVdLbE5MVFg2VHJCakJFbE9pN2FzZVhfdDY1Q3BZQ0ZScXJmSkZIWUFGUWZ2am1ySnVXa2RzbUdodS1qcmZHbV80ci0zVHM2MXlMclJYLWo5TGtTTFRrMjkycE0zcFpiclkyWG5XZVNVeGpXUndRTUx3S0pSekl0UUY5LVBfeXhEVGlVRnQ4QUZBOGpzenpBbVc1SlNaOXY2MGlCSENycGl2OFp1RVhyd01TWGNlMjItTmhQaUl1SGpIYWt2M1VZcWZnVjJVXzVB0gHkAUFVX3lxTFBHRFBUZmVnbzRqRUx2Y1NqRFlSZkNDZnJ4MjZ4NFRnQTU2UlcxNmE0ZmdIaUtyR003NFFqZWcxVVZBak5lZmtmdW5VbEFPRFZNTWRqQlBOazJtbHpGMWJTMkltSHduV2kyZ0E5UzlURWFTcFF4bU9pSDRKRDlJeXZ0NVhVWWxpMDBQLWtkWHpXTGliTUVvNkxaS3pGWjJtQ0NuZW1ZMTllakpyTWdVOEFGaENQUXNWMWNpSXV0cmo1Q09JdGVva08wWjNlZGd0T0tERUtDel93LVB4cjhodVprMFE0Yg?oc=5": {
+  "zh_title": "Meta AI 负责人重现《Kabhi Khushi Kabhie Gham》经典场景，为 Muse 在印度上线造势",
+  "zh_oneliner": "Meta AI 负责人借宝莱坞经典电影场景宣传 Muse 在印度推出，显示其本地化推广打法。",
+  "en_oneliner": "Meta's AI chief recreated a classic Bollywood film scene to promote Muse's launch in India, showing a localized marketing approach."
+ },
+ "https://www.youtube.com/shorts/LDxoCmpHmt4": {
+  "zh_title": "Muse AI 终于有了 Windows 应用——安装前先做 3 项检查",
+  "zh_oneliner": "这条短视频提醒用户在安装 Muse 的 Windows 应用前先核对来源，避免装到仿冒版本。",
+  "en_oneliner": "This short video reminds users to verify the source before installing Muse's Windows app to avoid imitation versions."
+ },
+ "https://www.youtube.com/watch?v=kyABN4F3cU4": {
+  "zh_title": "Muse AI 终于有了 Windows 应用——免费安装正版，避开仿冒应用",
+  "zh_oneliner": "这支视频介绍如何免费安装正版 Muse Windows 应用，并提醒避开外观相似的仿冒程序。",
+  "en_oneliner": "This video shows how to install the genuine Muse Windows app for free and warns against lookalike programs."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/ca619fbeaa57695b689c9ded5db3887c24167e1e": {
+  "zh_title": "ESP32：新增可选的单次通话问候与超时钩子",
+  "zh_oneliner": "Muse gadget SDK 为 ESP32 增加可按需启用的单次通话问候和超时处理钩子，方便开发者定制通话流程。",
+  "en_oneliner": "The Muse gadget SDK adds opt-in per-call greeting and timeout hooks for ESP32, helping developers customize call flows."
  }
 }
