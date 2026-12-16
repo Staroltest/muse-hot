@@ -24717,5 +24717,178 @@
   "zh_oneliner": "Meta 计划以 300 美元的价格出售其 AI 伙伴设备 Muse Charm。",
   "en_oneliner": "Meta plans to sell its AI companion device Muse Charm for 300 dollars.",
   "en_title": "Muse Charm: Meta wants to sell its AI companion for 300 dollars"
+ },
+ "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN3pXSC1jTVR6UzVYUUl1WUh1ZUctLWtqQnFsVG5XT254d2dETGNoTDlCVFM5aUcxWHVxNTFRcWJoeGJZZzBLYk90SzdpeWlVMjF5dC1MR0czYUJIek1sN1FnMGJxVC0xSjgzRVNQa1ppS3diUGJORl8tXzRXUXJPN254REFXX1VhSFhMNWFaVWZPY3E0aVA3ODNWNmRhSXVLQ0JCM1RPc1U3emEwT0k1MGh1MnZ2bnBkMFhBaWJGdlJlV3FpU0h4empFeUJHVDFsRVlOclQ0M3hmRDRpamcxSmxxaw?oc=5": {
+  "zh_title": "Meta称新款Muse Video 2模型可凭一条提示生成并剪辑多段视频",
+  "zh_oneliner": "Meta表示，Muse Video 2能根据一条提示词一次生成并编辑多个视频片段。",
+  "en_oneliner": "Meta says Muse Video 2 can generate and edit multiple video clips from a single prompt."
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbXdlbmRVMVE5WXFhNU5Mc3pQaGNMODJLRmhERndJdGhvNThMSm0wT21TSXVCWjJvUmhCYzZWUHhMSVV5X2NqZzEyV1dnY2NwVmVLdU4wWUE0RUJ6S0ZkRGM1cmJUdHdKUk1vellOOVhjdk84OWd6bHJCY1AyOEE0RXVJWG9naUxpX1M4WGtwNDZJNUk?oc=5": {
+  "zh_title": "Meta推出Muse Video 2与Muse Image 2模型",
+  "zh_oneliner": "Meta已发布新一代视频与图像模型Muse Video 2和Muse Image 2。",
+  "en_oneliner": "Meta has released its next-generation video and image models, Muse Video 2 and Muse Image 2."
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9femZIQmRhb19Za3M0S1VEelptcTlxVlBlWTQzbktuS1B3bWFIOEp4ck52aVRtVEVfQjkxa1g1cXQwY2hjSFczazRuRW4?oc=5": {
+  "zh_title": "Meta新模型Muse Video 2登顶Arena三大视频榜单，超越谷歌和阿里",
+  "zh_oneliner": "报道称Muse Video 2在Arena三大视频榜单登顶，排名超过谷歌与阿里的模型。",
+  "en_oneliner": "Muse Video 2 reportedly tops three Arena video leaderboards, ranking ahead of models from Google and Alibaba.",
+  "en_title": "Meta's new Muse Video 2 tops three Arena video leaderboards, ahead of Google and Alibaba"
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WdmVlOC1IeFZkNGJ6VXZ3M1p5TWk5UFk1SmpEZkp3N005THB2cnFBMWttRUVRenJUaTRNMU9GOV9kQ3BlQ0ViMHJnQ1U?oc=5": {
+  "zh_title": "Meta发布Muse Video 2与Muse Image 2模型，最长可生成30秒视频",
+  "zh_oneliner": "Meta发布Muse Video 2与Muse Image 2，其中视频最长可生成30秒。",
+  "en_oneliner": "Meta released Muse Video 2 and Muse Image 2, with video generation up to 30 seconds.",
+  "en_title": "Meta releases Muse Video 2 and Muse Image 2, generating videos up to 30 seconds"
+ },
+ "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOXNuRmlwM1NXTWVHUTlJS2Y4QzFxbzFEU3FWUExDLXh1SDFQWWJJM0JqdlFTdjFiSk5GbExCRjY1Ny00N3Q4Z2hMZnZsMWtCYlpRWXBDUVlGdEcwcEVlYVNsV3VNR2NJemRSZldhNG5LOGJDYzQtdWV1REJiZmF2NGlxUEdYOEc5a2JBa2pOaVNIdW5jdFg4aFp4b1A0MVVVWTZDOEl0a0FuWG1UUkVBb3FEV2l3NUhtMHFBT29LUlIxVUhyU0sw?oc=5": {
+  "zh_title": "Meta在印度推出Muse AI智能体，瞄准WhatsApp的5亿用户",
+  "zh_oneliner": "Meta在印度上线Muse AI智能体，希望触达WhatsApp在当地约5亿用户。",
+  "en_oneliner": "Meta launched its Muse AI agent in India, aiming to reach WhatsApp's roughly 500 million users there."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/f098646bd517dde99ceff70f033d36980bacce45": {
+  "zh_title": "ESP32为reSpeaker XVF3800新增可选的“Hey Muse”唤醒词",
+  "zh_oneliner": "Muse gadget SDK为reSpeaker XVF3800加入可选择开启的“Hey Muse”唤醒词支持。",
+  "en_oneliner": "The Muse gadget SDK adds opt-in “Hey Muse” wake-word support for the reSpeaker XVF3800."
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjVDUk1lUGdJaUxiSm1HaGg1S1BrU2pNcUdwblV2REdGNndLVnRCRzI2SWtVSUtlZmNSVWJmZk9RSnhBVXRJRWJfcENmRVBKam5yNDJ6NnJFNldfTUcyMXRsdWpKME45XzZ3Y25PR1FKZ09oV00xekEwbjJoZ3BZR21YVENPdw?oc=5": {
+  "zh_title": "Meta的Muse Video 2可生成带同步音频的30秒视频",
+  "zh_oneliner": "Muse Video 2能生成最长30秒、带同步音频的视频片段。",
+  "en_oneliner": "Muse Video 2 can create clips up to 30 seconds with synced audio."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-for-small-business": {
+  "zh_title": "Muse Video 2与Muse Image 2面向小企业：产品短片、广告与社交帖子",
+  "zh_oneliner": "文章介绍小企业如何用Muse Video 2和Muse Image 2制作产品短片、广告与社交内容。",
+  "en_oneliner": "A look at how small businesses can use Muse Video 2 and Muse Image 2 for product clips, ads, and social posts."
+ },
+ "https://www.allthingsmuse.com/articles/muse-image-2-vs-muse-image": {
+  "zh_title": "Muse Image 2对比Muse Image：第二代有哪些变化",
+  "zh_oneliner": "文章对比Muse Image 2与上一代Muse Image，梳理第二代的主要变化。",
+  "en_oneliner": "A comparison of Muse Image 2 with the original Muse Image and what the second generation changes."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-vs-muse-video": {
+  "zh_title": "Muse Video 2对比初代Muse Video：从10秒预览到正式发布",
+  "zh_oneliner": "文章对比Muse Video 2与初代版本，回顾其从10秒预览走向正式发布的变化。",
+  "en_oneliner": "A comparison of Muse Video 2 with the original, tracing the move from a 10-second preview to a public release."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-vs-runway-gen-4-5": {
+  "zh_title": "Muse Video 2对比Runway Gen-4.5：聊天式剪辑对决专业影人工作室",
+  "zh_oneliner": "文章将Muse Video 2的聊天式剪辑与Runway Gen-4.5的专业创作流程作对比。",
+  "en_oneliner": "A comparison of Muse Video 2's chat-based editing with Runway Gen-4.5's filmmaker-focused studio."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-vs-kling-4": {
+  "zh_title": "Muse Video 2对比Kling 4.0：两款30秒视频模型的不同押注",
+  "zh_oneliner": "文章对比同为30秒视频模型的Muse Video 2与Kling 4.0，分析两者的不同取向。",
+  "en_oneliner": "A comparison of Muse Video 2 and Kling 4.0, two 30-second video models taking different approaches."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-vs-veo-3-1": {
+  "zh_title": "Muse Video 2对比Veo 3.1：30秒叙事对决8秒真实感",
+  "zh_oneliner": "文章对比Muse Video 2的30秒叙事能力与Veo 3.1的8秒真实感表现。",
+  "en_oneliner": "A comparison of Muse Video 2's 30-second storytelling with Veo 3.1's 8-second realism."
+ },
+ "https://www.allthingsmuse.com/articles/muse-image-2-vs-chatgpt-images": {
+  "zh_title": "Muse Image 2对比ChatGPT Images 2.6：哪款图像模型更适合你的工作",
+  "zh_oneliner": "文章对比Muse Image 2与ChatGPT Images 2.6，帮助读者判断哪款更适合自己的工作。",
+  "en_oneliner": "A comparison of Muse Image 2 and ChatGPT Images 2.6 to help readers choose the image model that fits their work."
+ },
+ "https://www.allthingsmuse.com/articles/muse-image-2-vs-nano-banana-3": {
+  "zh_title": "Muse Image 2对比Nano Banana 3：Meta与谷歌新图像模型较量",
+  "zh_oneliner": "文章对比Meta的Muse Image 2与谷歌的Nano Banana 3两款新图像模型。",
+  "en_oneliner": "A comparison of Meta's Muse Image 2 and Google's Nano Banana 3 image models."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-prompt-guide": {
+  "zh_title": "Muse Video 2提示词指南：参考素材、关键帧与逐场景叙事",
+  "zh_oneliner": "这份指南讲解如何用参考素材、关键帧和逐场景设计写好Muse Video 2提示词。",
+  "en_oneliner": "A guide to Muse Video 2 prompts using references, keyframes, and scene-by-scene story design."
+ },
+ "https://www.allthingsmuse.com/articles/things-you-can-do-with-muse-video-2": {
+  "zh_title": "用Muse Video 2能做什么：故事、延展、关键帧剪辑与热门短片",
+  "zh_oneliner": "文章盘点Muse Video 2的玩法，包括讲故事、延展片段、关键帧剪辑与热门风格短片。",
+  "en_oneliner": "A roundup of Muse Video 2 uses, from stories and extensions to keyframe edits and trend clips."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-use-muse-image-2": {
+  "zh_title": "Muse Image 2上手指南：在Muse与Meta AI中生成逼真图像并精准编辑",
+  "zh_oneliner": "文章介绍如何在Muse与Meta AI中使用Muse Image 2生成逼真图像并做精准编辑。",
+  "en_oneliner": "A starter guide to using Muse Image 2 in Muse and Meta AI for realistic images and precise edits."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-use-muse-video-2": {
+  "zh_title": "Muse Video 2上手指南：制作你的第一支多场景视频",
+  "zh_oneliner": "文章带读者用Muse Video 2完成第一支多场景视频的制作。",
+  "en_oneliner": "A starter guide to making your first multi-scene video with Muse Video 2."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-muse-image-2-pricing": {
+  "zh_title": "Muse Video 2与Muse Image 2价格与可用性：API费率、上线节奏与未公布事项",
+  "zh_oneliner": "文章梳理两款新模型的API价格、在应用中的上线情况，以及Meta尚未公布的细节。",
+  "en_oneliner": "A summary of API pricing, app rollout, and still-unannounced details for Muse Video 2 and Muse Image 2."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-muse-image-2-explained": {
+  "zh_title": "Muse Video 2与Muse Image 2解读：Meta新模型能做什么、改了什么",
+  "zh_oneliner": "文章解读Meta两款新模型的功能，以及与上一代相比的主要变化。",
+  "en_oneliner": "An explainer on what Meta's new Muse Video 2 and Muse Image 2 do and what changed."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-muse-image-2-launch": {
+  "zh_title": "Meta发布Muse Video 2与Muse Image 2：30秒视频、原生音频与公开API",
+  "zh_oneliner": "Meta正式推出Muse Video 2与Muse Image 2，支持30秒视频、原生音频并提供公开API。",
+  "en_oneliner": "Meta introduced Muse Video 2 and Muse Image 2 with 30-second clips, native audio, and a public API."
+ },
+ "https://www.ithome.com/1/043/188.htm": {
+  "zh_title": "Meta发布Muse Video 2和Muse Image 2模型，支持生成最长30秒音画同步视频",
+  "zh_oneliner": "Meta发布Muse Video 2与Muse Image 2，支持生成最长30秒的音画同步视频。",
+  "en_oneliner": "Meta released Muse Video 2 and Muse Image 2, supporting audio-synced video up to 30 seconds.",
+  "en_title": "Meta releases Muse Video 2 and Muse Image 2 with up to 30 seconds of audio-synced video"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd29DUW9sUC1MR3pFTjZFd1JuVjB3MkE3YnhlN25wSEFEZnpFbVVOdml2X0wzQTB4WWlRLWlXV0dNb3BJUnFvbVlVeC0xbElUNVloeWJMR2ZBWGhxY2R4bWh2MUkxaWNaU3RUbFJ3WG5jUVhNdk5VT3RnWlFxMFFvazkxNA?oc=5": {
+  "zh_title": "Meta推出Muse Video 2与Muse Image 2，一键生成多场景30秒有声视频",
+  "zh_oneliner": "Meta推出两款新模型，可一键生成多场景、最长30秒的有声视频。",
+  "en_oneliner": "Meta launched two new models that can generate multi-scene videos with sound up to 30 seconds in one tap.",
+  "en_title": "Meta launches Muse Video 2 and Muse Image 2 for one-tap multi-scene 30-second videos with sound"
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84QW41WUhndDViTGRpb2Q3bWRFVmd0TzlZdDFaWFg3VUk1N2xnd2ZmcUdDTjdwTFpPWF9IcjhqcEhFRmdUenRfRFBEMNIBSkFVX3lxTFB5SFVKR0FjQzk3Yk03NHZBMUdhenRhMkJQWEtEeEdObWhfQXVDU1FyLTVIY2RxWWQyWWo2WlRPRkt5TXVlOFFmU0FB?oc=5": {
+  "zh_title": "AI照妖镜：Muse一键揪出“塑胶友情”",
+  "zh_oneliner": "报道介绍用Muse一键识别所谓“塑胶友情”的玩法。",
+  "en_oneliner": "A report on using Muse to spot so-called “plastic friendships” in one tap.",
+  "en_title": "AI truth mirror: Muse spots “plastic friendships” in one tap"
+ },
+ "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTZETzB0V19HRzVhRU53dmwzQUJsejg4ZVZmSWplZjVrM2xDeXdVaGxvdXVyaDY1aTdSN2NWU2lNdEpkTWFJVnhRbm8wc0ktb214T3NoRS01SjFJMGdDal9oS0FQSUw4S3dLNThmQ0QwT05oblpKY3dueGFfRTFOdXZ6UnVud0c2alFVN2pSTnIzMDgwMGZGTG9IajJDMmVqRzRMR1UtVVRUUlhHZkl6dEpqR0UxcDctM3BXVllYMUt2Y2hYbklDR1NsZmtpUEQyZG5HdmF4cWN5QQ?oc=5": {
+  "zh_title": "Meta推出Muse Video 2和Image 2模型",
+  "zh_oneliner": "Meta推出Muse Video 2与Image 2两款新模型。",
+  "en_oneliner": "Meta launched its new Muse Video 2 and Image 2 models.",
+  "en_title": "Meta launches Muse Video 2 and Image 2 models"
+ },
+ "https://gretatsai.com/ai-agent": {
+  "zh_title": "AI Agent代理人是什么？2026各家AI代理人比较：ChatGPT dot、Claude Duet、Meta Muse、Grok Bot一次看",
+  "zh_oneliner": "文章比较2026年多家AI代理人，包括ChatGPT dot、Claude Duet、Meta Muse与Grok Bot。",
+  "en_oneliner": "A comparison of 2026 AI agents including ChatGPT dot, Claude Duet, Meta Muse, and Grok Bot.",
+  "en_title": "What is an AI agent? Comparing 2026 AI agents: ChatGPT dot, Claude Duet, Meta Muse, and Grok Bot"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nUUZFdE5tVkV5d1BnQmlsZ0JUZzd6WXhqOFpMMXF2SlJocm5nZ05uRUVEdkJYV3dsVUJieU9neF9zeGZDOWVQX0U3OEJKNmswQkI0V1ZBSFpfSXRzczRvdUFhdExjRVRocVVBbi1BSF9EWGhINHc?oc=5": {
+  "zh_title": "Meta Muse个人AI智能体以完整应用形式登陆Windows 11",
+  "zh_oneliner": "Meta的Muse个人AI智能体已作为完整应用发布到Windows 11。",
+  "en_oneliner": "Meta's Muse personal AI agent has been released as a full application for Windows 11."
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rR3BGT1JhSXVyaDc4TnFKaE5kdEVSZkQwMEhDM05HdWJoZ1A1dHlIOUx5MWxHYm1ScE9KUmlUY2lydC14WmgySUF6MlNoLTRyUno1ak9Jc0doYVVobmx5VUNCZGxESG9XM3pGNF9WMlBkWUU?oc=5": {
+  "zh_title": "Meta的Muse Image 2以每张0.01美元登上三大Arena榜单前七",
+  "zh_oneliner": "Muse Image 2在三大Arena榜单进入前七，每张图片价格为0.01美元。",
+  "en_oneliner": "Muse Image 2 ranks in the top seven on three Arena leaderboards at $0.01 per image."
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFVlSDVyMjdOOG5vTXI2aFk3S0h6dmtJQlZkNWxqcXVLOFhzc3c1ZTJLOW0zcWwzZEhkU1gta1dBTkx0LVItTXRNMkpjQ1BwYloxZWpPdWgyalRkZFNOT2JqOUFsdmIyaUlETDVMNkhsRmhHTXNPdXNVX1QxTTllT1BoLVlBOE0xb1E?oc=5": {
+  "zh_title": "Meta的Muse Video 2 API为30秒视频定价2.40美元",
+  "zh_oneliner": "Muse Video 2的API价格为每支30秒视频2.40美元。",
+  "en_oneliner": "Muse Video 2's API prices a 30-second clip at $2.40."
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHNpZHZBQzlxQzFQVDRkU2pPaHdiOGFUNVhtOU8zaUlhVUN2akFscHQzWXNoMzdFdjBjeTJ3ZlpVYlo3LUZObU9xaHRYMnF1Y2pHb3hkeTNpTFpCalg1TVhITGRQSFhxSktDVUk1bkhJVXFQOTR1MXk0UHBkaTBYV05VbUg2ZGJnVjhfbjFhSG4?oc=5": {
+  "zh_title": "Meta的Muse Video 2登顶DesignArena视频排行榜",
+  "zh_oneliner": "Muse Video 2在DesignArena的视频排行榜中位列第一。",
+  "en_oneliner": "Muse Video 2 tops DesignArena's video rankings."
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VQ2Q3clUzT1pvbWdaX3ZGOGNubm5KQkJ0YkY5aTBZZVBtVEFmdHNsSnpXM0s0RFpfLWhOcTRiZWFTYUtkNmxjaUZubDA?oc=5": {
+  "zh_title": "Meta发布Muse Video 2模型，支持生成最长30秒音画同步视频",
+  "zh_oneliner": "Meta发布的Muse Video 2可生成最长30秒的音画同步视频。",
+  "en_oneliner": "Meta's Muse Video 2 can generate audio-synced video up to 30 seconds.",
+  "en_title": "Meta releases Muse Video 2 with up to 30 seconds of audio-synced video"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/3281d7cc4f9a6437d024e36cacbeaec1319d49c7": {
+  "zh_title": "ESP32新增可选的逐通话免提钩子",
+  "zh_oneliner": "Muse gadget SDK为ESP32加入可选择开启的逐通话免提钩子。",
+  "en_oneliner": "The Muse gadget SDK adds an opt-in per-call hands-free hook for ESP32."
  }
 }
