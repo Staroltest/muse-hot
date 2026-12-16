@@ -22972,5 +22972,33 @@
   "zh_oneliner": "佛罗里达州已就 Muse 的短信存取问题发出传票展开调查，围绕其数据权限的争议进一步升温。",
   "en_oneliner": "Florida has issued a subpoena to investigate Muse's access to text messages, escalating the controversy over its data permissions.",
   "en_title": "Meta's AI agent Muse faces Florida subpoena probe as text-message access controversy escalates"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjTTdoWjZLbFlveDBFenI5X2tfY1ZpRkV3c0xtM0RBY185Wjk4TDZZUnQ4Z0RBVGZtbTk1VXMzSnV6QTN5SUN5UGQwdjJrdU03aDdqOVlmNHlnTlNWaEtNYjBvZlpDcldJSzF1bmRqTko1NmhLc1E?oc=5": {
+  "zh_title": "Meta 的 AI 智能体 Muse 登陆 Windows：原生应用支持 x64 与 ARM64",
+  "zh_oneliner": "Muse 的 Windows 原生应用已经上线，同时支持 x64 与 ARM64 架构，Windows 用户可以直接安装使用。",
+  "en_oneliner": "Muse's native Windows app is now available for both x64 and ARM64, so Windows users can install and use it directly."
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGpQLWFuZExKUHlrbFNDSEhlNkZvTTdTZDBZekp5akhLWUtYQTJVYzVKcTB3dzlzWXd3YVhsUTRfdldyT19oTER0Slk0dFRtS1JSakF0a2xuTl9jaVZnYzVqOFdNT3pHTlpkZXNpTFlObDBsTURLa2d5SVhmQTJIQmUyUDVEWFlwLTg5NElvVzZ4T085TE5Qem15VW5mTW8yQzkwWk9EbGd3SjRTYkhncG1TaVJyZi1vZHBmd0syQQ?oc=5": {
+  "zh_title": "Meta 顶着内部隐私担忧推出 AI 智能体 Muse",
+  "zh_oneliner": "报道称 Meta 在内部仍有隐私方面的担忧时推出了 Muse，这让这款个人智能体的隐私设计再次成为关注焦点。",
+  "en_oneliner": "Meta launched Muse despite internal privacy concerns, putting the personal agent's privacy design back in the spotlight."
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DQzdqaUR0TVJ0TV9leGxNT1JuSzlvUXZXR2VrYUo3SHFtaGttZHFEWnlEVld3bHZ0OUZFRmlhMmM4SFRNUFAxNmp2TXdzRWVGMDlhU2NmWFFURHFnai1aNGFhSkxzWmNWWjV5QnVfeVV6cnVFdkZzTXR3?oc=5": {
+  "zh_title": "Meta 旗下 AI 代理 Muse 登陆 Windows，原生应用支持 x64 与 ARM64",
+  "zh_oneliner": "Muse 登陆 Windows 平台，原生应用同时支持 x64 与 ARM64 架构，扩大了桌面端的使用范围。",
+  "en_oneliner": "Muse has arrived on Windows with a native app supporting both x64 and ARM64, expanding its desktop reach.",
+  "en_title": "Meta's AI Agent Muse Lands on Windows, Native App Supports x64 and ARM64"
+ },
+ "https://gretatsai.com/chatgpt-dot": {
+  "zh_title": "ChatGPT dot 是什么？怎么用？Plus 就能用的全天候 AI 代理人，和 Claude Duet、Meta Muse 比一比",
+  "zh_oneliner": "作者介绍 ChatGPT dot 这款 Plus 用户可用的全天候 AI 代理人，并把它与 Claude Duet 和 Meta Muse 放在一起比较。",
+  "en_oneliner": "The author introduces ChatGPT dot, an always-on AI agent available to Plus users, and compares it with Claude Duet and Meta Muse.",
+  "en_title": "What Is ChatGPT dot and How Do You Use It? An Always-On AI Agent for Plus Users, Compared With Claude Duet and Meta Muse"
+ },
+ "https://gretatsai.com/claude-duet": {
+  "zh_title": "Claude Duet 是什么？怎么用？会主动传讯息给你的 AI 助理，台湾日本都能用了（设定教学＋方案）",
+  "zh_oneliner": "作者介绍会主动传讯息的 AI 助理 Claude Duet，说明台湾与日本用户如何设定使用以及有哪些方案可选。",
+  "en_oneliner": "The author introduces Claude Duet, an AI assistant that messages you proactively, and explains setup and plan options for users in Taiwan and Japan.",
+  "en_title": "What Is Claude Duet and How Do You Use It? An AI Assistant That Messages You Proactively, Now Available in Taiwan and Japan (Setup Guide and Plans)"
  }
 }
