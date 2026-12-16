@@ -23162,5 +23162,61 @@
   "zh_oneliner": "Muse 的 Windows 原生版可以直接编辑电脑里的文件并操作应用程序，桌面使用场景更完整。",
   "en_oneliner": "Muse's native Windows version can directly edit files on the PC and operate applications, making desktop use more complete.",
   "en_title": "Meta's AI Agent Muse Launches a Native Windows Version That Can Edit PC Files and Operate Apps Directly"
+ },
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTE84YlBGWXFSYVRpajFLX3Fhd3U1SjYxampXdzF6V0F3THVUR0NQTGlHa0FFUEU0UUZhNjYzSUFwS1NlemZOUUtESDFlRWlQazJIdkxwamktOFRPa1RRazFoZHVhcjQtempQOUNiYzhn?oc=5": {
+  "zh_title": "Meta 的 Muse 登陆印度 iPhone",
+  "zh_oneliner": "Meta 的 Muse 已在印度上线 iPhone，用户可通过 iOS 设备开始使用这款 AI 助手。",
+  "en_oneliner": "Meta's Muse has arrived on iPhone in India, letting users start using the AI assistant on iOS devices.",
+  "en_title": "Meta's Muse Arrives in India on iPhone"
+ },
+ "https://qiita.com/hisashi-ito/items/a35f3a000cb60fd25dcc": {
+  "zh_title": "OpenAI 与 Google 相继推出的“PC 操作 AI”似乎并未使用无障碍树",
+  "zh_oneliner": "文章探讨 OpenAI 与 Google 相继推出的电脑操作 AI 为何似乎不依赖无障碍树来理解界面。",
+  "en_oneliner": "The article explores why the computer-operating AI systems recently released by OpenAI and Google apparently do not rely on accessibility trees to understand interfaces.",
+  "en_title": "The PC-Operating AI Released in Succession by OpenAI and Google Apparently Does Not Use Accessibility Trees"
+ },
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LLW1kSFJBMXZYZWlwQ0V4emtjT0Y2RThuNER3SE85X3hHUlZGa0dWVXFsakp0WUR0Z2JUTm4tbFd6dHoyeElOVWl0WWZELUVPcUpJMFBVZGJGTHY5SHdlY3pKTHZ3SkpQWjFUSV9R?oc=5": {
+  "zh_title": "Meta 在将竞品智能体移出 WhatsApp 后不久在印度推出 AI 智能体 Muse",
+  "zh_oneliner": "Meta 在 WhatsApp 限制竞品智能体后不久把 AI 智能体 Muse 推向印度市场，引发对平台竞争的关注。",
+  "en_oneliner": "Meta has brought its AI agent Muse to India shortly after removing rival agents from WhatsApp, drawing attention to platform competition."
+ },
+ "https://www.allthingsmuse.com/articles/meta-code-proof-muse-wonder": {
+  "zh_title": "Meta 开源代码证明工具，让 Muse 模型能在 Lean 中证明代码",
+  "zh_oneliner": "Meta 开源了代码证明工具，使 Muse 模型能够在 Lean 中对代码进行形式化证明。",
+  "en_oneliner": "Meta has open-sourced code-proof tools that let Muse models formally prove code in Lean."
+ },
+ "https://www.allthingsmuse.com/articles/muse-launches-india": {
+  "zh_title": "Muse 在印度上线，先从 iOS 开始",
+  "zh_oneliner": "Muse 已在印度上线并率先登陆 iOS，当地用户可先在 iPhone 上体验。",
+  "en_oneliner": "Muse has launched in India starting on iOS, where local users can first try it on iPhone."
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sVTJDZG9XR25NSkZua3JzWWVVT2RSdmJLeEZSUDdhX1JIZGk0QU5jZEFhWEJ0Sm5XcjN3MTJJenJpVEJZR3pEMmV5c0R3SFU4N3R6NkZjVGw?oc=5": {
+  "zh_title": "Meta「Muse」登台不到一周，宣布推出 Windows 版并开放下载",
+  "zh_oneliner": "Muse 登陆台湾不到一周便推出 Windows 版并开放下载，桌面用户也能开始使用。",
+  "en_oneliner": "Less than a week after arriving in Taiwan, Muse has released a Windows version for download, bringing it to desktop users.",
+  "en_title": "Meta's Muse Launches a Windows Version for Download Less Than a Week After Arriving in Taiwan"
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1kaUNIMXFSS2t6SjdTVnMySW02YnNZTl9zQVFWdDVjSEdfNkxfaS11bFBrclNVRDdjM0pTVjEtTUxDQ2dYazhZ0gFMQVVfeXFMUEt2WnBKaFcwQWNCS2tybzg4TXp1Uy1ranNLRzNWVW15ZGc5WFBoUC1XTlF4b0NrXzZOOHRkS211dDZxM3NOVjdXUzNsSQ?oc=5": {
+  "zh_title": "Meta Muse 推出 Windows 版，最低系统需求曝光，Win10 也能用",
+  "zh_oneliner": "Muse Windows 版的最低系统需求已经公布，Windows 10 设备同样可以运行。",
+  "en_oneliner": "The minimum system requirements for Muse on Windows have been revealed, and Windows 10 devices can run it too.",
+  "en_title": "Meta Muse Launches a Windows Version, Minimum System Requirements Revealed and Windows 10 Supported"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxPejBWWWFLQm81aHdmTzladFhwalRKMmhJZ0xyS0tPN0g2QmFWRVZFTzBmbVBFNHZndGtIOHlqVVRmWlVnNDZSQWpYYml4ZmtoamY0RnZJSnVTdUFjRm1HYlJmLW45NDFNNk5BUWNYOGhmclpQRjJWYjBuMTZlT0F2aGZ4aUNKSDZNUlJyT0lVbEY2UjFac2FMS1NjNFlpMlJuWDdtUjNOVQ?oc=5": {
+  "zh_title": "Meta 在印度推出 Muse AI 智能体，Android 版尚待推出",
+  "zh_oneliner": "Meta 已在印度推出 Muse AI 智能体，Android 用户还需等待后续开放。",
+  "en_oneliner": "Meta has launched the Muse AI agent in India, while Android users still have to wait for access."
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tX1JuMWNtSXFpNHdiYzRvU3hPbVM1dmJERjR4WmdvVGl3cjNWa1h1STItSkRKM3RDSC03dEtvaWt3NFhrb1FuaA?oc=5": {
+  "zh_title": "Meta 个人 AI 智能体 Muse 推出 Windows 版",
+  "zh_oneliner": "Meta 的个人 AI 智能体 Muse 已推出 Windows 版，桌面端使用场景进一步扩展。",
+  "en_oneliner": "Meta's personal AI agent Muse has released a Windows version, expanding its use on desktop.",
+  "en_title": "Meta's Personal AI Agent Muse Launches a Windows Version"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UW9SZ2VYLUREcmo4T2YyVjRuNXo5SE0wSDN5Mm5jbWYyWFdxUFdUbzJ4TGx3bGhGeFViclk1cmRJU1B4NUNtZXk5NGJHeEpvUHp4dUZ1VndQYVVqT1g00gFfQVVfeXFMTTdRb1JnZVgtRERyajhPZjJWNG41ejlITTBIM3kybmNtZjJYV3FQV1RvMnhMbHdsaEZ4VWJyWTVyZElTUHg1Q21leTk0Ykd4Sm9Qenh1RnVWd1BhVWpPWDQ?oc=5": {
+  "zh_title": "【Muse 教学】不绑邮箱和日历也能用，官方 5 招隐私设置防泄密",
+  "zh_oneliner": "教程介绍 Muse 不绑定邮箱和日历的使用方式，并汇总官方五项隐私设置以减少信息泄露风险。",
+  "en_oneliner": "The tutorial explains how to use Muse without linking email and calendar, and rounds up five official privacy settings to reduce the risk of information leaks.",
+  "en_title": "Muse Tutorial: Use It Without Linking Email or Calendar, With Five Official Privacy Settings to Prevent Leaks"
  }
 }
