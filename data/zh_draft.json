@@ -23022,5 +23022,57 @@
   "zh_title": "我的 Meta Muse 能给朋友的 Meta Muse 发消息吗？如何连接两个 Muse 智能体",
   "zh_oneliner": "作者探讨两个用户的 Muse 智能体之间能否直接互发消息，并介绍把它们连接起来的做法。",
   "en_oneliner": "The author explores whether two users' Muse agents can message each other directly and how to connect them."
+ },
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqMEQ2SGdaUVdDNTNrV3N1eTN2Q2FrYjVLcGpMRmI5WFljdkdNS0pTQWJNZ09WSjQyR2lHWFdTN2U4ME13eUo0alMwQk96ckhpaXRweXZXUXZDQkZDMUFmN3RUSGdGeU4wZm5oR21SZw?oc=5": {
+  "zh_title": "Kakao Pay 将把支付服务接入 Meta AI 智能体 Muse",
+  "zh_oneliner": "Kakao Pay 计划将其支付服务与 Meta 的 AI 智能体 Muse 对接，探索在智能体场景中完成付款。",
+  "en_oneliner": "Kakao Pay plans to connect its payment service with Meta's AI agent Muse, exploring payments within agent scenarios.",
+  "en_title": "Kakao Pay to Link Its Payments to Meta AI Agent 'Muse'"
+ },
+ "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUi1LSDAwTWVRRTFSRjFYOHJpUXVha1lHc0k5bGs0b1NpVnFFQ1JTaFQ2d1N4NDIxbmw0VzEwcGJBQkc5aVhhT01DZGVWSXdmUUZFQ29MTWliUlYtWVRfUkdLLVpERGJiaUE2bG5WYTRiU2Q2RV9SMV93Ql9LcG1wajZBOTI0MGlJelF2X0kxSjk4bTB1UG1RVFVB?oc=5": {
+  "zh_title": "摩根大通看好 Meta 2027 年股票，Muse 或让它更具吸引力",
+  "zh_oneliner": "摩根大通看好 Meta 面向 2027 年的投资前景，并认为 Muse 可能进一步提升其吸引力。",
+  "en_oneliner": "JPMorgan is positive on Meta stock for 2027 and thinks Muse could make it even more attractive."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/d2d33affdc41d2bcb3bb5b61ada99e14687e0b33": {
+  "zh_title": "唤醒边缘无法触达的虚拟机（Linux 与 ESP32）",
+  "zh_oneliner": "Muse gadget SDK 新增一种方法，可通过 Linux 与 ESP32 唤醒边缘网络无法直接触达的虚拟机。",
+  "en_oneliner": "The Muse gadget SDK adds a way to wake a virtual machine that the edge cannot reach directly, using Linux and ESP32."
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jTnl0RENGcGgwTmw2b3l4LUxQam15cWFBQ2otXzZ6TkstVk0tMzVfdGpJWTV6bEQtSzl4bTNudl83WEZGMzdiakVDRWdvdw?oc=5": {
+  "zh_title": "Meta Muse 登场！使用 AI Agent 前，先做好这 5 个安全设置",
+  "zh_oneliner": "文章提醒用户在开始使用 Meta Muse 这类 AI Agent 前，先完成五项安全设置。",
+  "en_oneliner": "The article urges users to complete five security settings before starting to use an AI agent like Meta Muse.",
+  "en_title": "Meta Muse Arrives! Five Security Settings to Make Before Using an AI Agent"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQTNSVU95ZEZRcGpxSEROYzhjUVNsMW5IYm1WRWNIVWZyNjZYMDJ0cjdFVXpqajFzWHE5alVSbW5fcFh1VmRWRHpCZHpOaUh6NC1fa0NabXJlMmxiS3pzZG00VFhEc0lDUGY5Qnp4cUR6OUROdVNHRHNtNXEtN2U0dXYtWHo3ZUp6?oc=5": {
+  "zh_title": "还在自己比价、查餐厅空位？Meta 个人 AI「MUSE」4 大聪明用法一次看",
+  "zh_oneliner": "文章介绍了 Meta 个人 AI Muse 的四种聪明用法，包括比价和查询餐厅空位等日常任务。",
+  "en_oneliner": "The article introduces four smart uses of Meta's personal AI Muse, including price comparison and checking restaurant availability.",
+  "en_title": "Still Comparing Prices and Checking Restaurant Availability Yourself? Four Smart Uses of Meta's Personal AI Muse"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zVUM4bmxTWV9qdF9rXzdFWFRnR0UxT3ZPVnFJQnNGZ20zWkZweEtEbzVFYVUtNEdtRlgtZU51RnJ1N044Ti1XYkdXRHFCdw?oc=5": {
+  "zh_title": "Meta Muse 登陆 Windows 11：已上架微软应用商店",
+  "zh_oneliner": "Meta Muse 已登陆 Windows 11 并上架微软应用商店，用户可在该平台获取这一应用。",
+  "en_oneliner": "Meta Muse has arrived on Windows 11 and is now listed in the Microsoft Store, where users can get the app.",
+  "en_title": "Meta Muse Arrives on Windows 11, Now Listed in the Microsoft Store"
+ },
+ "https://news.google.com/rss/articles/CBMivgJBVV95cUxPNlFjSzA0RzQ4c1Rzbm1JMFZHMERObG9oaWRhQjQzOFB6d1RHUE9Yd2pyRjZ3ZURVLUZKQ2VTeWxrRFpxVkZTM2RfTVB1UERDeWFsRWh0dmFfTkhqTExudTNnX0laaDM5U0xrTTVRQUd1SkYyd0hZXzQxMFFpMGU1d2llZHZTTl9DQ1BhS1RWY0c1ZkRrWFJYVFh4Q1ZJMDV4XzBERDU5Q05JTVFBMDlaRjlqTW5nSlBURW1wVnVXMmktcVZBRXFlcmdmTW5DNm5WQ2xMVEpUQkpVYzJ2V1h5aUc1WkZkd05xaENia29odElDZ1hHaF9tNU90UGdqTWJCSmNENjZPTU8zWUxLbWM4aG5rZmVkUk5rVEdaaFZ0WUJFbDJPVTIwb1QtcnlmQlFjZlVqbGVPTHprTm1TTVE?oc=5": {
+  "zh_title": "AI 助理 Muse 登场掀热潮，专家分享十大实测观察与资安提醒",
+  "zh_oneliner": "AI 助理 Muse 登场后引发热潮，专家分享了十项实测观察以及信息安全方面的提醒。",
+  "en_oneliner": "The AI assistant Muse has sparked a wave of interest after its debut, and experts share ten hands-on observations and security reminders.",
+  "en_title": "AI Assistant Muse Sparks a Wave After Debut, Experts Share Ten Hands-On Observations and Security Reminders"
+ },
+ "https://zenn.dev/kurikinton/articles/e565cabbe5a76f": {
+  "zh_title": "用 Claude 和 Muse 搭建共享日报机制的故事",
+  "zh_oneliner": "作者分享了如何用 Claude 与 Muse 搭建一套共享日报的机制。",
+  "en_oneliner": "The author shares how they built a system for sharing daily reports with Claude and Muse.",
+  "en_title": "Building a System to Share Daily Reports with Claude and Muse"
+ },
+ "https://zenn.dev/y24be/articles/live2d-iphone-memory": {
+  "zh_title": "用 Muse 做主屏幕时，4MB 的 Live2D 占用 850MB 内存让 iPhone 黑屏的故事",
+  "zh_oneliner": "作者用 Muse 开发主屏幕时，一个 4MB 的 Live2D 模型占用了 850MB 内存，导致 iPhone 屏幕变暗。",
+  "en_oneliner": "While building a home screen with Muse, the author found a 4MB Live2D model using 850MB of memory and dimming the iPhone screen.",
+  "en_title": "Building a Home Screen with Muse, a 4MB Live2D Model Used 850MB of Memory and Dimmed the iPhone"
  }
 }
