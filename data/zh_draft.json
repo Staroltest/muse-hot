@@ -26241,5 +26241,21 @@
   "zh_oneliner": "报道称 Meta Muse 专属邮箱已开放免费抢注，优质邮箱名先到先得。",
   "en_oneliner": "Meta Muse email addresses are reportedly open for free claiming, with desirable names available first come, first served.",
   "en_title": "Meta Muse email addresses open for free claiming, desirable names first come, first served"
+ },
+ "https://medium.com/@filipereisuca/muse-video-2-e-image-2-testei-os-novos-modelos-da-meta-99333c0c42c8?source=rss------muse-5": {
+  "zh_title": "Muse Video 2 与 Image 2：我试了 Meta 的新模型",
+  "zh_oneliner": "作者实测 Meta 新发布的 Muse Video 2 与 Image 2，分享两个生成模型的上手体验。",
+  "en_oneliner": "The author tested Meta's newly released Muse Video 2 and Image 2, sharing hands-on impressions of both generation models.",
+  "en_title": "Muse Video 2 and Image 2: I Tested Meta's New Models"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/14c2f6119e762609823d58e32421cde3e34db584": {
+  "zh_title": "esp32：将头像画布与像素图读取上限设为 512 px",
+  "zh_oneliner": "Muse gadget SDK 的 esp32 提交将头像画布和像素图读取尺寸上限设为 512 像素。",
+  "en_oneliner": "An esp32 commit in the Muse gadget SDK caps avatar canvas and pixel map reads at 512 pixels."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/fcb88e355898388fa46ba571ebaf773aa1a39a74": {
+  "zh_title": "esp32：让 apps chat 与 reply-text-v1 的转录处理保持一致",
+  "zh_oneliner": "Muse gadget SDK 的 esp32 提交使应用聊天中的转录处理与 reply-text-v1 协议保持一致。",
+  "en_oneliner": "An esp32 commit in the Muse gadget SDK aligns transcript handling in the apps chat with the reply-text-v1 protocol."
  }
 }
