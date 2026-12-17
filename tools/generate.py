@@ -2892,6 +2892,58 @@ def _platform_launch(it):
     return plats, launch
 
 
+# 规则 (10) 用：眼镜上线与媒体模型发布事件，背景见 _same_topic 规则 (10)。
+# 眼镜只认 Meta/Ray-Ban 自家眼镜（第三方眼镜接入如 Even G2 是独立事件），
+# 且标题须含中文“眼镜”或 Ray-Ban（Charm 通稿里 “alternative to smart
+# glasses” 的陪衬提及不算）；未来/预计/稍后类预告不算已上线。
+_GLASS_LAUNCH_LAT = re.compile(
+    r"\b(launch\w*|brings?|arriv\w*|available|availability|debut\w*|rollout|"
+    r"comes to|land\w*|adds?|added|introduc\w*|push\w*|deploy\w*|test\w*|beta|talk to)\b")
+_GLASS_LAUNCH_CJK = ("推出", "发布", "登陆", "上架", "上线", "加入", "推送",
+                     "测试", "可用", "对话", "登上", "带上", "部署", "运行在",
+                     "接入", "有了")
+_GLASS_GUARD = _PLATFORM_GUARD + ("切换", "失去什么", "在哪里可用", "指南",
+                                  "guide", "未来", "预计", "计划", "稍后",
+                                  "planned", "due later", "within months")
+
+
+def _glasses_launch(it):
+    """是否为 Meta 眼镜上线报道：标题（去 outlet 后缀）判定。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    if "眼镜" not in t and "ray-ban" not in t:
+        return False
+    if "meta" not in t and "ray-ban" not in t:
+        return False
+    if any(w in t for w in _GLASS_GUARD):
+        return False
+    return bool(_GLASS_LAUNCH_LAT.search(t)) or any(w in t for w in _GLASS_LAUNCH_CJK)
+
+
+# 媒体模型版本号：Video 2 / Image 2 / muse-video-2.0 归一为 ('video', '2')。
+# 版本号后不能用 \b：中文标题里 “Video 2模型” 的 2 与“模”同为词字符。
+_MEDIA_VER = re.compile(r"\b(video|image)\s*-?\s*(\d+(?:\.\d+)?)(?![0-9])")
+_MEDIA_LAUNCH_LAT = re.compile(
+    r"\b(launch\w*|introduc\w*|releas\w*|unveil\w*|debut\w*|announc\w*|available|rollout)\b")
+_MEDIA_LAUNCH_CJK = ("推出", "发布", "上线", "生成")
+# 榜单/定价/对比/指南是发布后的独立角度，不并入发布事件（同规则 (8) 思路）。
+_MEDIA_GUARD = ("登顶", "榜单", "排行榜", "定价", "价格", "对比", "指南",
+                "上手", "提示词", "面向", "能做什么", "解读", "leaderboard",
+                "pricing", "arena", "guide", "tips", " vs ", "how to")
+
+
+def _media_model_launch(it):
+    """媒体模型发布报道的版本集合，如 {('video', '2'), ('image', '2')}；
+    非发布角度（榜单/定价/对比/指南）返回空集。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    vers = {(m.group(1), m.group(2)[:-2] if m.group(2).endswith(".0") else m.group(2))
+            for m in _MEDIA_VER.finditer(t)}
+    if not vers or any(w in t for w in _MEDIA_GUARD):
+        return set()
+    if _MEDIA_LAUNCH_LAT.search(t) or any(w in t for w in _MEDIA_LAUNCH_CJK):
+        return vers
+    return set()
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增；2026-11-19 加强；2026-11-20 再加强）：
     (1) 原规则：归一化标题一短一长、短者是长者的前缀且至少 10 字；
@@ -2927,7 +2979,10 @@ def _same_topic(a, b):
     (8) 2026-12-09 新增：同模型版本 + 同定价角度（版本号 + 定价词 + 3 天内），
     详见 _model_version/_has_price 与函数内注释；只并定价角度。
     (9) 2026-12-16 新增：同桌面平台上线（windows/macos + 上线标记 + 3 天内），
-    详见 _platform_launch 与函数内注释；教程/对比守卫不并。"""
+    详见 _platform_launch 与函数内注释；教程/对比守卫不并。
+    (10) 2026-12-17 新增：Meta 眼镜上线 / 媒体模型发布（同事件 + 3 天内），
+    详见 _glasses_launch/_media_model_launch 与函数内注释；指南/榜单/
+    定价/对比守卫不并。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -3011,6 +3066,18 @@ def _same_topic(a, b):
                     return True
         except TypeError:
             pass
+    # (7) 同地区上线事件——同地区组 + 双方都有上线标记 + 3 天内。
+    # 2026-12-17 把关恢复：本调用在 12-09 规则 (8) 提交（94055c93d0a）时
+    # 被误删，_regions/_has_launch 成了死代码，地区上线去重失效一周——
+    # 12-17 日报第 33 期印度上线占 3 席、热点印度占 2 席即由此而来。
+    # 原实测（12-08）：30 天库只并出 11 个同事件簇，误并 0。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                if _has_launch(a) and _has_launch(b) and (_regions(a) & _regions(b)):
+                    return True
+        except TypeError:
+            pass
     # (8) 2026-12-09 把关新增：同模型版本 + 同定价角度——两标题含同一模型
     # 版本号（如 Ember 1.1）且都含定价词，3 天内发布。只并定价角度：
     # 模型上线各角度信息不同（定价/基准/对比/可用性），全并会丢掉基准与
@@ -3042,6 +3109,23 @@ def _same_topic(a, b):
                 pla, la9 = _platform_launch(a)
                 plb, lb9 = _platform_launch(b)
                 if (pla & plb) and la9 and lb9:
+                    return True
+        except TypeError:
+            pass
+    # (10) 2026-12-17 把关新增：Meta 眼镜上线 / 媒体模型发布——同事件
+    # 报道措辞各异，规则 (2)(3) 全漏。背景：12-16 Muse 登陆 Meta AI
+    # 眼镜 22 条上线报道占热点 5 席，Muse Video 2/Image 2 发布报道
+    # 占热点前 6 席中的 3 席（另 3 席为榜单/定价独立角度）。30 天库
+    # 实测：眼镜命中只并出 12-16 一簇 22 条（另 12-02 单条在窗口外；
+    # Even G2 第三方接入、Charm 通稿陪衬提及、欧盟未来数月预告均被
+    # 守卫排除）；媒体模型命中 15 条全属 12-16 Video/Image 2 发布簇，
+    # 榜单/定价/对比/指南角度被守卫保留，误并 0。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                if _glasses_launch(a) and _glasses_launch(b):
+                    return True
+                if _media_model_launch(a) & _media_model_launch(b):
                     return True
         except TypeError:
             pass
