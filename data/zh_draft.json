@@ -25161,5 +25161,54 @@
   "zh_title": "Muse Video 2：30 秒片段、每秒 0.08 美元与 API 限制",
   "zh_oneliner": "本文介绍 Muse Video 2 的 30 秒片段规格、每秒 0.08 美元的价格以及 API 使用限制。",
   "en_oneliner": "This article covers Muse Video 2's 30-second clips, pricing at $0.08 per second, and its API limits."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/3f07d946ba664affcfbf9632326c5ef9c9b8d030": {
+  "zh_title": "esp32：修复链路回复追踪与 apps 消息 ID 键（#822）",
+  "zh_oneliner": "Muse gadget SDK 的一次提交修复了 esp32 上链路回复追踪与 apps 消息 ID 键的问题。",
+  "en_oneliner": "A Muse gadget SDK commit fixes link reply tracking and apps message-id keys on esp32."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/4d6730799b280a44b6c55ae295e59dfe646c717f": {
+  "zh_title": "CI：禁止代码与文件名以 Muse 令牌前缀开头（#…）",
+  "zh_oneliner": "Muse gadget SDK 的 CI 新增检查，禁止代码和文件名以 Muse 令牌前缀开头。",
+  "en_oneliner": "Muse gadget SDK CI now disallows code and file names starting with Muse token prefixes."
+ },
+ "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iamNGbzRmYWZtQ095NTVicFpaWHpMY1RzRFpqcWM2X05wSHc4WklKRFYzX2ZZMWxQaFJCSEpQOVZPZl9oc0ZiWG4xMnAxN2puYmpmTmotRTI2dWNIUkFCd09OVXVtV1pLT3c?oc=5": {
+  "zh_title": "Muse AI：Meta 发布 Windows 应用",
+  "zh_oneliner": "Meta 为 Muse AI 推出 Windows 应用，让用户可在桌面端使用该助手。",
+  "en_oneliner": "Meta has released a Windows app for Muse AI, bringing the assistant to the desktop."
+ },
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdXBhRFVBRHk3cE1Fc21FQ3FadU1yYWdUSXA3b2d6cVNHT3NhNkZYeS1SR1pxcFZEUVJTVDNsWFNKRTVFSDlQYndJaXlMM2w2cDd1ZjV6cWFycDZK?oc=5": {
+  "zh_title": "Meta 将 Muse 引入印度市场，此前迫使 Instinct 退出",
+  "zh_oneliner": "Meta 把 Muse 推向印度市场，此前其竞争已迫使 Instinct 退出。",
+  "en_oneliner": "Meta is bringing Muse to the Indian market after earlier forcing Instinct out.",
+  "en_title": "Meta brings Muse to the Indian market after forcing Instinct out"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HajNJbWlqdlV1aGk0UmRNTy1TQXRIcVBQd1VDZ2FzNWVGSzZYc2hhUGRuTzdvT0syaV96QS0ya3ZNWUJydmNuRVRfUHd0eGt3Q0E?oc=5": {
+  "zh_title": "评分超越 Seedance 2.5：Meta 推出 Muse Video 2 与 Muse Image 2",
+  "zh_oneliner": "Meta 发布 Muse Video 2 与 Muse Image 2，报道称其评分超越 Seedance 2.5。",
+  "en_oneliner": "Meta has launched Muse Video 2 and Muse Image 2, reportedly scoring above Seedance 2.5.",
+  "en_title": "Meta launches Muse Video 2 and Muse Image 2, scoring above Seedance 2.5"
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WaFlfN3UzWEprUmRnQXRRNWVldFFkRHdjZ3FnaDlMb0ExLVN0dVFIVno0VzlqMUlsc0VwQnc4b2VlZURsVV9udzUybDFkMTNDWDdiQWZ3SVVzd3JTdTBmdg?oc=5": {
+  "zh_title": "Muse Video 2 上线：Meta 新模型生成 30 秒有声影片",
+  "zh_oneliner": "Meta 新模型 Muse Video 2 上线，可生成 30 秒带声音的影片。",
+  "en_oneliner": "Meta’s new Muse Video 2 model is live and can generate 30-second videos with sound.",
+  "en_title": "Muse Video 2 launches: Meta’s new model generates 30-second videos with sound"
+ },
+ "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQWTA1YkFhT2tlUTZ2SFlNZjM0T2s1VEN5T0VKdGJxX0xvY2p0dTJUQlFvWmlQamJaTW9nSTdjR001RXNjRFB4MXlTOEhyZnBYdExpX3FnQUU1TWlDNDZGSlpvZ080czZ0NlkzUXA5anBXdGFSaDFYV2JRNGp1MjFMRzUzZU9Gd0dWSGZlZ2xHdV84ZmRsT2VGdFFlS2FiQVo2bDhFT2hzODRPUTdSUkFBZkhOQ0FVb1VRcDFRUmRjUDR3VVk5T29YMmV4ZFBROWRYWnFXZG54b1dxc3hGUGtfYUY2bTYycXBjbmh5Uk94MlpUQS1sMFpsZUVDNkFlSDFKUU9ZbE0zNHRwWEctOEYxUVlOdmdhbnFOcTJ4M0RvdGpOZXlISEo5TnNlUWVlbjBvanFYd0pWWHd2UlNfdXdGU1U4cmt1aEhwQVd5ZnNrQmNaY0Zfa3FkVkg5Y3JLMWtKU3c?oc=5": {
+  "zh_title": "Meta 新 AI 模型 Muse Video 2 登场：30 秒影片一键生成并自动配音",
+  "zh_oneliner": "Meta 新 AI 模型 Muse Video 2 登场，可一键生成 30 秒影片并自动配音。",
+  "en_oneliner": "Meta’s new Muse Video 2 AI model can generate a 30-second video in one click with automatic voiceover.",
+  "en_title": "Meta’s new Muse Video 2 AI model generates 30-second videos with automatic voiceover"
+ },
+ "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZi1JVjhodmZScE5Pb1dPTkxpVE1rbjU2bHpkYnBjYkx3eUh6STNZMXcydDdycVJ5dm1XLTdTR1lFSVVxb0g0UjV0YkZjaG05UF9kYVlrcDNKSTJCQWJRQWM5dEFFUTgyaVRzUGJuTnJsU1Q2RVloVVZ1T1RmRzJNRnJfVDY2X2JaV096SFNJelc4SjZNUHVOX0t0ZFJfTEJkNjhDdThkTE8zdF8taG8zSEZaMTY2b2o4cVh2VUd1Y3IzWEJ5Vm8xZw?oc=5": {
+  "zh_title": "Meta 在美国开始向智能眼镜推送 Muse AI Beta：14 家媒体对比",
+  "zh_oneliner": "Meta 已在美国开始向智能眼镜用户推送 Muse AI Beta 版，报道汇总了 14 家媒体的对比。",
+  "en_oneliner": "Meta has begun rolling out the Muse AI beta to smart glasses in the US, with 14 outlets compared in the report."
+ },
+ "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLURQdU4xdmxvZ3ZmcmpNVWxYRk5kTlF6WmhfWUZiMjhmWE9haklMTHlKdWJxYkxNUlpHY2JLLTAxc3NSV011ZHJ1a1dUYVhkdHNDZ08tWGprbkhsU2JMS2U2SUxIQm5vSjhmYnF3YzBjdkQzaDM0d2o3REh6blJ2YWhNQVlTUmtHaXJndkJra0pFUzFsZHZqRUc1QUM0VjQzWVJhY2NleWtFYzFsXzE0?oc=5": {
+  "zh_title": "Meta 在印度推出 Muse AI 智能体，拓展购物与旅行服务",
+  "zh_oneliner": "Meta 在印度推出 Muse AI 智能体，进一步拓展购物与旅行服务。",
+  "en_oneliner": "Meta has launched the Muse AI agent in India, expanding its push into shopping and travel services."
  }
 }
