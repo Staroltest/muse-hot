@@ -26350,5 +26350,40 @@
   "zh_title": "esp32：Muse 漏听时请按住说话的用户再说一遍",
   "zh_oneliner": "Muse gadget SDK 的一次提交让 esp32 设备在 Muse 没听清按住说话的内容时，提示用户再说一遍。",
   "en_oneliner": "A Muse gadget SDK commit makes the esp32 device ask push-to-talk users to say it again when Muse drops what they said."
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1Mxc2c5bmFQUDM5Qkd3OElYeVJJQVo0dTh2MlBreE1XOE92Z01rUnhZMkZYYlI3TG5sVkMyN056UHllM211S3NOcFZhdnhrQmpfQkpwNnVnU1FreHZDYWItOXY4UkxGS0ctRFhnc3dRR3J2YTg5R3A5QkptSDZsRGFqNFJTZw?oc=5": {
+  "zh_title": "Meta 的 Muse 想成为你应用里的声音",
+  "zh_oneliner": "TechCrunch 报道 Meta 正把 Muse 定位为应用的语音层，面向希望为产品加入语音交互的开发者。",
+  "en_oneliner": "TechCrunch reports Meta is positioning Muse as the voice layer for apps, aimed at developers adding voice interaction to their products."
+ },
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTnRvZXEzcnJVMTRBcjlLVDdqT1NuRHdPeTJETDF4NTJiUDRWaWdqNjBXV21oOHZfTmZLZ3VEM1dxb1RYdXJiSmhicl9wMEVGTkRtNTRKNmtpX094?oc=5": {
+  "zh_title": "Meta 向开发者开放驱动 Muse 的语音模型",
+  "zh_oneliner": "The New Stack 称 Meta 已向开发者开放 Muse 背后的语音模型，便于将其接入自有应用。",
+  "en_oneliner": "The New Stack says Meta has opened the voice model behind Muse to developers so they can integrate it into their own apps."
+ },
+ "https://research.meta.ai/blog/muse-realtime-voice": {
+  "zh_title": "Muse Realtime Voice 实时语音",
+  "zh_oneliner": "Hacker News 上出现 Muse Realtime Voice 相关讨论，关注其实时语音能力与接入方式。",
+  "en_oneliner": "A Hacker News discussion covers Muse Realtime Voice, focusing on its real-time voice capabilities and how to integrate it."
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JY044YlRPQzhOaXgxS0pUYVhBcGh4SDJoVTloSU5oUmtUbFlrVGJhbEZZaTB4UHliZ3J1SEFuSEJPSmYzV1psa1lWcTFHaGpVMXJvUUNlVmk5VjMxUkFYUnZZY0RwZTB3UjNLc3lBcV9EOHc?oc=5": {
+  "zh_title": "据报 Meta 将 Muse Realtime Voice 带入开发者 API",
+  "zh_oneliner": "Crypto Briefing 称 Meta 已把 Muse Realtime Voice 加入开发者 API，供外部应用调用实时语音。",
+  "en_oneliner": "Crypto Briefing says Meta has added Muse Realtime Voice to its developer API for external apps to call real-time voice."
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMFlWR1FnanhXdG90S002eHhobHh2aTBLZUt0Vkx1Qm5NenJBWDFCTUliUjRMbWZxcUdDWGplQWhhRzVUVmxUX3RBT0JtcDk1c2pfY2MxRmVEbERudTh6dk9CRzdqVlNqeDg2M1lxaGI2bHN3b1dKOF9KNDhadUJ5dTZ1VjFCQQ?oc=5": {
+  "zh_title": "Muse 以 Beta 形式登陆 Meta 眼镜，覆盖除伊利诺伊与得州外的美国各州",
+  "zh_oneliner": "报道称 Muse 已在 Meta 眼镜上开启 Beta，除伊利诺伊州和得克萨斯州外美国各州均可使用。",
+  "en_oneliner": "A report says Muse has launched in beta on Meta glasses, available in every US state except Illinois and Texas."
+ },
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IT3JMZlVyNVZNS2FZYXNWbXpPWGpvS1J3cmtibXR1dW51VDZaLV9UNDJ0bE5mRmVmSWtWUEZuVmZzcXgwVmlodEpLdS1RbElFVlR4a3JCT2ltMDlTNEE?oc=5": {
+  "zh_title": "Meta AI 推出 Muse Realtime Voice",
+  "zh_oneliner": "Meta AI 正式介绍 Muse Realtime Voice，展示其面向开发者的实时语音能力。",
+  "en_oneliner": "Meta AI introduces Muse Realtime Voice, showcasing its real-time voice capabilities for developers."
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxOclV3Q2Y5MnN5X1dzWm5RTHlXeWZHOE5ySmpBRzRvNDZFXzl3TWpVZXY5ajQyc2VYemNlZU9iV0xJcFEzenZ5QUp4cDVSTXpmcW5CNmZnQlZZRXZrZFlPS0ZaOTBOX2RESTlvZEttQnFYQ29MZDhRRHYwakVaTFBBbnpPbTNpcjQ?oc=5": {
+  "zh_title": "Meta 为开发者发布 Muse Realtime Voice",
+  "zh_oneliner": "TestingCatalog 报道 Meta 已面向开发者发布 Muse Realtime Voice，可用于构建实时语音体验。",
+  "en_oneliner": "TestingCatalog reports Meta has released Muse Realtime Voice for developers to build real-time voice experiences."
  }
 }
