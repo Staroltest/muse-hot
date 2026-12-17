@@ -26725,5 +26725,32 @@
   "zh_oneliner": "报道称 Meta 眼镜接入 Muse 助理后，用户看一眼商品就能让 AI 帮忙比价。",
   "en_oneliner": "The report says that with the Muse assistant on Meta glasses, users can have AI compare prices just by looking at a product.",
   "en_title": "Just look to have AI compare prices: Meta glasses get the Muse assistant"
+ },
+ "https://medium.com/@agentyak/muse%E5%90%8C%E5%A3%AB%E3%81%A7%E4%BC%9A%E8%A9%B1%E3%81%A7%E3%81%8D%E3%82%8B-%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%82%82%E5%90%AB%E3%82%81%E3%81%A65%E3%81%A4%E3%81%AE%E6%96%B9%E6%B3%95%E3%82%92%E6%AF%94%E8%BC%83-0a35a56d7f6e?source=rss------muse-5": {
+  "zh_title": "Muse 之间能互相对话吗？含群聊在内的 5 种方法对比",
+  "zh_oneliner": "作者比较了让多个 Muse 智能体互相沟通的五种办法，包括群聊形式，帮助用户判断哪种连接方式更适合协作。",
+  "en_oneliner": "The author compares five ways for multiple Muse agents to communicate with each other, including group chat, to help users judge which connection approach suits collaboration.",
+  "en_title": "Can Muse agents talk to each other? Five ways compared, including group chat"
+ },
+ "https://medium.com/@agentyak/can-muse-agents-talk-to-each-other-5-ways-to-connect-them-compared-41b43d591579?source=rss------meta_muse-5": {
+  "zh_title": "Muse 智能体能互相对话吗？5 种连接方式对比",
+  "zh_oneliner": "作者对比五种让 Muse 智能体彼此连接沟通的方法，帮助用户了解不同协作方式的特点。",
+  "en_oneliner": "The author compares five ways to connect Muse agents so they can communicate, helping users understand how the collaboration approaches differ."
+ },
+ "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUQ3NC11dmtuMzNiU1R0NW1EZGZYamlkOUZZT2xxdjV5Y0VnRHd5blJKdUVFVWFMZVIwNlhWdlRVMHNYSHZZNXN1OWdiQmpJWGJDZ2Jra0pkYmxpcjRWM3NYTXNYc1lVSWxkdHFURTYtWk82bFVCY0lod0hZNER1RUdqV0psRTl3d2NRdERUMldZV1ZMRGhueHVkaw?oc=5": {
+  "zh_title": "Meta 通过 Muse 推出新的 AI 图像与视频生成工具",
+  "zh_oneliner": "Meta 借助 Muse 上线新的 AI 图像和视频生成工具，扩展用户用对话创作多媒体内容的能力。",
+  "en_oneliner": "Meta has launched new AI image and video generation tools through Muse, expanding what users can create through conversation."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/debc9eb1abb67a93655575a47e7c92c54ec25376": {
+  "zh_title": "esp32：在 muse_chat_start 中允许保留宿主的 cJSON 钩子",
+  "zh_oneliner": "Muse gadget SDK 的一次提交让 ESP32 在启动聊天时可以保留宿主设置的 cJSON 钩子，方便开发者沿用自己的 JSON 处理逻辑。",
+  "en_oneliner": "A Muse gadget SDK commit lets ESP32 preserve host-set cJSON hooks when starting a chat, so developers can keep their own JSON handling logic."
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtT3djWUUwRE12UmY0aklXV2tBVFo1dl92QkhvVlBya3JHNUhSd2c5OFo3c0pEelNWTktBLXY1TE5JZllvZUdQWE9qaFB1QUNnTDgyR2hpY2Rvc0Q1YV81Z0w4c3RZNGJIcl9SNXlsZFpPMzlEdjl1RXhB?oc=5": {
+  "zh_title": "Meta AI 代理 Muse 新功能“空间”引热议，靠对话就能生成专属应用",
+  "zh_oneliner": "Muse 的新功能“空间”受到关注，用户只需通过对话就能生成属于自己的应用程式。",
+  "en_oneliner": "Muse's new Spaces feature is drawing attention, letting users generate their own apps simply through conversation.",
+  "en_title": "Meta AI agent Muse's new Spaces feature draws buzz, generating custom apps through conversation"
  }
 }
