@@ -26095,5 +26095,61 @@
   "zh_title": "Meta 为 Muse 新增视频与图像生成 AI 模型",
   "zh_oneliner": "Mezha 报道 Meta 为 Muse 加入了新的视频与图像生成模型，扩展其多媒体创作能力。",
   "en_oneliner": "Mezha reports that Meta has added new video and image generation models to Muse, expanding its multimedia creation capabilities."
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFg4LXE0dGFjSWt6MU5xaVJCWjdTZmYxVU9CM1I0M0lYWTJ1SDhFNGVaVEstR0VRbXBjX0xpRUdFeDVCSkFUckdrZmVwN1NZd0Y2NDNQNmNjbWZnMjZUakNEU2h3aTIwUDhRN3g4aExiRWxNd2h6eU9FMVNiVjZOcnNsOFE5ODdwa2dWM0hmbGdydw?oc=5": {
+  "zh_title": "Meta 发布 Muse Video 2 与 Muse Image 2",
+  "zh_oneliner": "Meta 推出新一代 Muse Video 2 和 Muse Image 2，继续扩展其多模态生成能力。",
+  "en_oneliner": "Meta has launched Muse Video 2 and Muse Image 2, expanding its multimodal generation capabilities."
+ },
+ "https://github.com/bryanhull/muse-for-3ds": {
+  "zh_title": "为 3DS 打造的 Muse",
+  "zh_oneliner": "一个把 Muse 带到任天堂 3DS 掌机上的开源项目，展示了智能体在复古硬件上的另类用法。",
+  "en_oneliner": "An open-source project brings Muse to the Nintendo 3DS handheld, showing an unusual use of the agent on retro hardware."
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5": {
+  "zh_title": "300 美元的 Muse Charm：好玩但大多没用的 AI 设备",
+  "zh_oneliner": "《纽约时报》评测 Meta 售价 300 美元的 Muse Charm，认为它有趣却实用价值有限。",
+  "en_oneliner": "The New York Times reviews Meta's $300 Muse Charm and finds it fun but of limited practical value."
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxOODR4eThoQjlXY2NkN2tMdFhRT21HVGtFWjhoN2Y5SU9SME1DTlNTd1h1NVo1bnRJRHpoVnpaY3lBZHZvakpjWk5uT1NmM0hqbVJCWlZtMXRCZTJNRTNnbFRkQnVnR0hGMFVHWmt4b3dydWxUeEdRMHptOWtXTzJQMVNtdjM1ZmhsOFd0MEVRcHdxOVQ1UDkxTTVWYXk?oc=5": {
+  "zh_title": "Meta 发布 Muse Video 2：可生成最长 30 秒带声音的 AI 视频",
+  "zh_oneliner": "Meta 的 Muse Video 2 能生成最长 30 秒、带声音的 AI 视频，进一步提升生成式视频的表现力。",
+  "en_oneliner": "Meta's Muse Video 2 can generate AI video with sound lasting up to 30 seconds, further improving generative video expressiveness."
+ },
+ "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzlFa2N3SlZldUNIN1lqTmVMTnBMdzdVTTI1XzRRZ29fM1hwcjBSZXJVRDEzdnF6cXVqU0dwVVZzNW9hRnhJSWptTS1sTzF2TG5GUXJ1dF9zaGhJbm0zVmc4OGFQZHYwNXI0eXFyWmFubGhxYWFsMjlzTllEZXk1Zm5yR3Z3ZFUtckFCRDR6MGhFT2VzZ0JJemtUY3hDMUI4SjdXVFdpWjg3VjNRc2toY01vWkZSb0FHeHZvOGVVcDJmZmho?oc=5": {
+  "zh_title": "Meta 在 Windows 上部署 Muse AI 智能体，处理日常任务",
+  "zh_oneliner": "Meta 把 Muse AI 智能体带到 Windows，帮助用户处理日常事务。",
+  "en_oneliner": "Meta has brought the Muse AI agent to Windows to help users handle everyday tasks.",
+  "en_title": "Meta deploys its Muse AI agent on Windows to handle everyday tasks"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1dMQjlTVUxmZnBIVjVBUE1CNldnN093OXoyMmVqdzJpeW5lX2pxY2pzb3hsZjNtaklpTDFRZzY1VUJTV2VVQnRyQXc3eG9HYXZjRFVObU1tY1U3UW5xMF9Kb0xSRjhWZENkZkVTYVBld0hRVkJBMHAtRlJXQUdab0swREVSRVNldG51ekRTVlVpNDVW?oc=5": {
+  "zh_title": "Meta 发布 Muse Video 2：带声音的视频最长 30 秒",
+  "zh_oneliner": "Meta 的 Muse Video 2 可生成最长 30 秒带声音的视频，强化了生成式视频能力。",
+  "en_oneliner": "Meta's Muse Video 2 can generate videos with sound lasting up to 30 seconds, strengthening its generative video capabilities.",
+  "en_title": "Meta launches Muse Video 2, videos with sound up to 30 seconds"
+ },
+ "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0hOQUpfZUtvSDZOb2dMalM3aFJyazMwT2JCbDZuYmlxWE9JV2FHTkdmcDByenVaa2VYSUF2QlZiQTY1d0czVGMwQjJORVZMZGNwd0UtQUdVTENncGM1N0EwUjB4MmhqaU1ZNHVQU1EtQ1B1VXNiaHYzLXdaV080bVZKN25OTlhPLUd0LWpYTEFhWXZ6aU80MnlB?oc=5": {
+  "zh_title": "Muse Video 2 与 Image 2：Meta 的新 AI 瞄准电影制作",
+  "zh_oneliner": "Meta 的 Muse Video 2 和 Image 2 被视为向电影级影像生成迈进的新尝试。",
+  "en_oneliner": "Meta's Muse Video 2 and Image 2 are seen as a new push toward cinema-level image and video generation.",
+  "en_title": "Muse Video 2 and Image 2: Meta's new AIs take on cinema"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0hPdUdTcjZHQ2Vkb2dKcDdCYzRvVTMtRmlubnRZZDBKMWg5ZVlFdm12dWVKTXViUWRsSWlrUFBCWUJxSkVHVnM1YlNhYkJFMXRoaGtqTVg1d2NfR0pQRUVESVM1ekt5cTF1aklVcVlZZXlSc01NS3dJTnludFc5WGNlSHQwd0VXLUF5ZVhZeFY3ZjdSaFNZTjBJNC0wbWdYd0ZQZ1QwOG5PQQ?oc=5": {
+  "zh_title": "两款新的 Muse 模型登陆 Instagram、WhatsApp 和 Messenger",
+  "zh_oneliner": "两款新的 Muse 模型将进入 Instagram、WhatsApp 和 Messenger，扩大在 Meta 社交应用中的覆盖。",
+  "en_oneliner": "Two new Muse models are arriving on Instagram, WhatsApp and Messenger, expanding coverage across Meta's social apps.",
+  "en_title": "Two new Muse models arrive on Instagram, WhatsApp and Messenger"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWdDdEZyN3BnaU16ZUhiVGNQQm00c1ZiMjdaUHB5ZmFsYkN0RVp5ZFJVUEJoVDVfQmxka2Y4eHFmUnlVOWhhVlF4QnYtNHBJX2FMTWpTX2t5dHhTWlBRTGV1OE9EdDg3Wlp3VGVHd3c4S0N6OEkyU1RPNGxzOVd2WHFRZGlubUNCZE13RFF3?oc=5": {
+  "zh_title": "Meta 股价劲扬 5% 站上 711.8 美元，受 AI 服务器与 Muse 成长题材激励",
+  "zh_oneliner": "Meta 股价上涨 5% 至 711.8 美元，市场受到 AI 服务器需求与 Muse 成长前景的提振。",
+  "en_oneliner": "Meta shares rose 5% to $711.8, boosted by AI server demand and Muse growth prospects.",
+  "en_title": "Meta Platforms (META) jumps 5% to $711.8 on AI server and Muse growth themes"
+ },
+ "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUndoLVlvM2V6dVpTOVBsb3ktMk5HZnhtUHkyQ3B3dDc0VUs0cm5qUmREX1lpTmtBQ2xmd0JTWGQzVjF4cmgzTGRnLV80WGNEekRtNEwxY0pZSGJVTW1FQTdvQW5IV0RGMHJMa3RMZXFfa0ZNaGwyRlZRZGEtX2FkWkZoVS1ZdFo5MUREOHUxanVoNWc4alJRY3N3?oc=5": {
+  "zh_title": "Meta 发布 Muse Video 2 和 Muse Image 2",
+  "zh_oneliner": "Meta 发布 Muse Video 2 和 Muse Image 2，更新其图像与视频生成模型阵容。",
+  "en_oneliner": "Meta has released Muse Video 2 and Muse Image 2, updating its image and video generation model lineup.",
+  "en_title": "Meta launches Muse Video 2 and Muse Image 2"
  }
 }
