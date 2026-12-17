@@ -25283,5 +25283,74 @@
   "zh_oneliner": "Muse 现在能用文字指令生成 30 秒视频，用户还可以在预览过程中边看边修改。",
   "en_oneliner": "Muse can now generate 30-second videos from text prompts, with edits possible while previewing.",
   "en_title": "Meta Muse can now generate 30-second videos, editable by text while you watch"
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41M2RwTUhJdk9qelRFXzQ0REY3bXZjZDhTNkhydHcweldpMWhGOWhReENRTzJVcExaclEyQ2JoYm9qc3c3azZHNW9IMW5mZWg1RDVF?oc=5": {
+  "zh_title": "Meta 突发发布 Muse Video 2 与 Muse Image 2，登顶 Arena 视频榜单第一",
+  "zh_oneliner": "Meta 发布 Muse Video 2 与 Muse Image 2，其中视频模型登上 Arena 视频榜单首位。",
+  "en_oneliner": "Meta released Muse Video 2 and Muse Image 2, with the video model topping the Arena video leaderboard.",
+  "en_title": "Meta suddenly releases Muse Video 2 and Muse Image 2, topping the Arena video leaderboard"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZZExpcl95X3psOXYzU3FWZE5NVmRQdlkyYTg2VGxwNHZ4Z21XTU5ZeXhOcTZ2VUM0enhWVlB4U3Rjem1HSXU4T3ltR0RFdw?oc=5": {
+  "zh_title": "Meta 持续加码 Muse 生态：添加视频和图像生成能力",
+  "zh_oneliner": "Meta 继续扩充 Muse 生态，为其新增视频与图像生成能力。",
+  "en_oneliner": "Meta continues expanding the Muse ecosystem by adding video and image generation capabilities.",
+  "en_title": "Meta continues expanding the Muse ecosystem with video and image generation"
+ },
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NN0JSR0JoVGg0Y2hjSzF4RENHMjYyR2dGTGR0TGJjYk5iSE00b1NXdnpQVVdBM0ZmdGdrcXJVMFZOWF9fbGlJNF9jWVpHZmZRQXg1YXliSWRVQWM1ZWc?oc=5": {
+  "zh_title": "Meta AI 智能体 Muse 上线智能眼镜，美区测试启动",
+  "zh_oneliner": "Meta 的 AI 智能体 Muse 登陆智能眼镜，并在美国地区启动测试。",
+  "en_oneliner": "Meta's AI agent Muse arrives on smart glasses, with testing starting in the US.",
+  "en_title": "Meta AI agent Muse arrives on smart glasses, testing begins in the US"
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWS1JMTBTNzAxWDAtZGtXUGV0WlRHVTQ0OGxnbkpFdUFHX3Q2eFFYYmhuUUd2OEdtYjBwb3g0blpveHp5N0tJVWhDR0NwM2V4Mnpic3c0bUlkYnBNMGtkX3FoQ3laZy1iNDZjQVdWQnZjWGRLM3pPc3lLenQ5RF9mVlplVGZXTDNOakM5MDNsNEM0RzN3ekk0dDV6U2JTLUNYSW9qNkN6c0swZ1RZMlRaWldtNGpHUmdlSVg4dlB3?oc=5": {
+  "zh_title": "Meta Muse 新增图像与视频生成",
+  "zh_oneliner": "Meta Muse 新增图像和视频生成功能，扩展其创作能力。",
+  "en_oneliner": "Meta Muse adds image and video generation, expanding its creative capabilities.",
+  "en_title": "Meta Muse adds image and video generation"
+ },
+ "https://zenn.dev/kurikinton/articles/a85050b2f233dc": {
+  "zh_title": "为 Muse 挑选并导入三个技能的经历",
+  "zh_oneliner": "作者分享为 Muse 挑选三个技能并完成导入的实际过程。",
+  "en_oneliner": "The author shares the process of choosing three skills for Muse and installing them.",
+  "en_title": "Choosing and installing three skills for Muse"
+ },
+ "https://zenn.dev/kterui9019/articles/d97ff4bf9f71fd": {
+  "zh_title": "让 Muse 做出美味饭菜的技术",
+  "zh_oneliner": "作者探讨如何让 Muse 帮忙做出美味饭菜的方法与技巧。",
+  "en_oneliner": "The author explores techniques for getting Muse to help cook delicious meals.",
+  "en_title": "Techniques for getting Muse to cook delicious meals"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/093f53098a6398d9d3f86f32864978ea59cb2f6c": {
+  "zh_title": "ESP32：从设置 API 与界面中移除旧的 Hatch 名称",
+  "zh_oneliner": "Muse gadget SDK 的 ESP32 部分移除了设置 API 与界面中旧的 Hatch 名称。",
+  "en_oneliner": "The ESP32 part of the Muse gadget SDK removes the old Hatch name from its settings API and UI."
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2hPYzVfVzhxVDlqX3c4SUhGRm9pOTBXZEdZYWtOMlB0Wmw1aWxEQXF1eTdlTlpiMEk4UE1PSmppTjBRTnRsMW5tZkttOVBaVTlPRXUtR1lwOHJ6cWZwSENtVExNMnlpV21FV0k3SGY1cTBvUWdQNG0xNlh1MEwzd1hyd0N1ZUZCMlVkTEtKb0FfVzJCSmtBUjlRWjlpczlTUEI3dVZaejlDZ1NqRkpRN1N1cTU2Z3JfMWVkUU5R?oc=5": {
+  "zh_title": "Meta Muse 新增 AI 图像与视频生成",
+  "zh_oneliner": "Meta Muse 新增 AI 图像和视频生成功能。",
+  "en_oneliner": "Meta Muse adds AI image and video generation."
+ },
+ "https://www.ithome.com/1/043/311.htm": {
+  "zh_title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+  "zh_oneliner": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒并可连接第三方服务。",
+  "en_oneliner": "The Muse AI agent arrives on Meta smart glasses with voice wake-up and third-party service connections.",
+  "en_title": "Muse AI agent arrives on Meta smart glasses with voice wake-up and third-party services"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxOakRSNkFQbFpGMmxHR3h1T0M5WDJCMS0weXM3aEl6eS1tOUloWTZMNjBSLXJxX3RQcWZJUE0xd2lZNUxoU1RpQ3BYLUh0cUVtVm85R05qb1RMd2tJcGEtNVdsaW5ya29tcWRWRHR3TlhjanE4RTlLdHNhOGJNWHFkSWtQckdxR09ER19adm55elBxZGhF?oc=5": {
+  "zh_title": "Muse 登陆 Meta 智能眼镜，在美国推出",
+  "zh_oneliner": "Muse 登陆 Meta 的智能眼镜，并已在美国推出。",
+  "en_oneliner": "Muse arrives on Meta's smart glasses and launches in the United States.",
+  "en_title": "Muse arrives on Meta smart glasses in the United States"
+ },
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzWDRfVVpCTmduNWtvMVF2bmtsRm1UMS1rX1I1aG1oV2dORVV0S0lOc0lQQlhlN3lwb25SVnR4ejktRDhBcTZqcF9NRkxvWExzbzBRZjR1MzZYTTExLWZzTkpTV1JPT1k?oc=5": {
+  "zh_title": "Meta 的 Muse AI 智能体在英国推出两周后登陆欧盟",
+  "zh_oneliner": "Meta 的 Muse AI 智能体在英国推出两周后，正式登陆欧盟。",
+  "en_oneliner": "Meta's Muse AI agent launches across the EU, two weeks after its UK debut."
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CbTlmdDhPMlVlUGV5dVJGYTFLQTRmQ1VCRDBDWGdGd2swT2pPWGhSWVBhQTVobjJ3d0M3bm5UX0kzTE9wR2t3cHY1cVc?oc=5": {
+  "zh_title": "Meta 推出 Muse Video 2 及 Muse Image 2",
+  "zh_oneliner": "Meta 推出 Muse Video 2 与 Muse Image 2 两款新模型。",
+  "en_oneliner": "Meta launches the Muse Video 2 and Muse Image 2 models.",
+  "en_title": "Meta launches Muse Video 2 and Muse Image 2"
  }
 }
