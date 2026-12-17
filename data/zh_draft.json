@@ -25998,5 +25998,27 @@
   "zh_oneliner": "Muse Video 2 强化影音生成能力，可生成最长 30 秒的有声影片。",
   "en_oneliner": "Muse Video 2 strengthens audio-video generation and can create sound-on videos up to 30 seconds long.",
   "en_title": "Muse Video 2 strengthens audio-video generation, creating sound-on videos up to 30 seconds"
+ },
+ "https://qiita.com/y1uda/items/ebb2232246dc9253e88f": {
+  "zh_title": "做了款让 Muse 出海钓鱼的 Remote MCP 游戏，顺便学了面向 AI 的工具设计",
+  "zh_oneliner": "作者做了一款名为「沖便り」的免费游戏，以 Remote MCP 服务器运行，接入 Muse 后它会自己选船、琢磨钓法并向主人汇报战果，作者也借此总结了面向 AI 的工具设计心得。",
+  "en_oneliner": "The author built a free game called \"Oki Dayori\" that runs as a Remote MCP server; connected to Muse, it picks its own boat, plans its fishing rig, and reports the catch back, and the author shares lessons on designing tools for AI.",
+  "en_title": "I built a Remote MCP game where Muse goes boat fishing, and learned about tool design for AI"
+ },
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93RjFTcGxxUkNUaG82UkNZc2xYM0lsaDZGWkcxNm93Yk05clRzQXVWV0FBeE1RcGZhVC10M3hkR3NaNWFadWFtal9DeVlUZUhFWEhaRzVYRXJ0dDV5?oc=5": {
+  "zh_title": "Meta 眼镜上的 Muse：如何切换，以及会失去什么",
+  "zh_oneliner": "文章讲解如何在 Meta 智能眼镜上切换到 Muse，并说明切换后会失去哪些原有功能。",
+  "en_oneliner": "The article explains how to switch Meta smart glasses over to Muse and what existing features you give up in the process."
+ },
+ "https://news.google.com/rss/articles/CBMixgFBVV95cUxPenNnYWxmczRvbFJvM3VkbUUwT2JWcDZLRGdOelZldDJ3SkhWSjU3TTZ3VlllVVRFU3UzVjZYanQ4WlBCRVc0eDV0ZW9kOU1GTU05cDBsRExEUnVMNlo2S0ZMc2diMmRyMm9lNk9PSEp3d3BoaWVZSXdOcVFPaG1JbGFjSnJtQXlyTUJuRlRjWVBLR2VKV3h4YXBZVkVFNUVkYjNVMVZlMDlhN192SUNGYVk0REFrdHNNNy10WVd4Ql9JNzRxMEE?oc=5": {
+  "zh_title": "Meta 把 Muse 推向智能眼镜，法国却莫名被挡在门外",
+  "zh_oneliner": "Meta 正在把 Muse 部署到自家智能眼镜上，但法国用户却奇怪地无法使用，文章梳理了这一地区限制的情况。",
+  "en_oneliner": "Meta is rolling Muse out to its smart glasses, yet users in France are oddly blocked, and the article looks into this regional restriction.",
+  "en_title": "Meta rolls Muse out to its smart glasses, but France is strangely blocked"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamk3ZkstRnBTc3VKb2VrNkdJb0xicjZvUDRtVTduUVNpbzQtSmhfc0otRFBISzdLc184WXhydnFzcVRWQXBscXpwV2FoTzBtYzRFMjY3RTQweC1qaEVBS3MtZXBiVnRwWEkzdF9OOEtPNzV0VHVRck5WRGZ6cWs3NGtRVVJLN3p2cWJwTXhIeVlwbnpoRWxvUQ?oc=5": {
+  "zh_title": "Meta 的 AI 智能体 Muse 学会了生成照片和视频，用户将迎来「创意工作室」",
+  "zh_oneliner": "Muse 新增了生成照片和视频的能力，Meta 承诺为用户打造一个「创意工作室」式的创作空间。",
+  "en_oneliner": "Muse can now generate photos and videos, with Meta promising users a \"creative studio\" for making content."
  }
 }
