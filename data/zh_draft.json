@@ -26298,5 +26298,57 @@
   "zh_title": "智能眼镜用户现可从 Meta AI 切换到 Muse 并续接已有任务",
   "zh_oneliner": "这条 Mastodon 分享介绍了 Meta 智能眼镜用户切换到 Muse 并续接已有任务的新选项。",
   "en_oneliner": "This Mastodon post highlights the new option for Meta smart glasses owners to switch to Muse and resume existing tasks."
+ },
+ "https://keptdrive.com/try": {
+  "zh_title": "Keptdrive 让 Muse 能打电话（约医生、订位）",
+  "zh_oneliner": "Keptdrive 让 Muse 代为拨打电话，可用于预约医生和订位等日常事务。",
+  "en_oneliner": "Keptdrive lets Muse make phone calls on your behalf for tasks like booking doctors and reservations."
+ },
+ "https://shipwithmuse.live/builds/muse-ai-quote-selected-text-partial-reply": {
+  "zh_title": "Muse.ai 选中文本引用（部分回复）",
+  "zh_oneliner": "有用户为 Muse.ai 做了选中文本引用功能，方便只针对部分内容进行回复。",
+  "en_oneliner": "A user built a selected-text quoting feature for Muse.ai, making it easy to reply to only part of a response."
+ },
+ "https://shipwithmuse.live/builds/warm-quotes-with-kittens": {
+  "zh_title": "小猫暖心语录",
+  "zh_oneliner": "这是用户用 Muse 做出的暖心语录小作品，主题围绕小猫。",
+  "en_oneliner": "This is a small warm-quotes project about kittens, built by a user with Muse."
+ },
+ "https://shipwithmuse.live/builds/learn-languages-with-isztar": {
+  "zh_title": "跟 Isztar 学语言",
+  "zh_oneliner": "这款用 Muse 做的应用陪用户跟 Isztar 一起学习语言。",
+  "en_oneliner": "This app built with Muse helps users learn languages with Isztar."
+ },
+ "https://shipwithmuse.live/builds/learn-programming-with-isztar": {
+  "zh_title": "跟 Isztar 学编程",
+  "zh_oneliner": "这款用 Muse 做的应用陪用户跟 Isztar 一起学习编程。",
+  "en_oneliner": "This app built with Muse helps users learn programming with Isztar."
+ },
+ "https://shipwithmuse.live/builds/jumpy-man": {
+  "zh_title": "「Jumpy Man」：一款用 Muse 做的小作品",
+  "zh_oneliner": "这是用户用 Muse 做出的名为 Jumpy Man 的小作品。",
+  "en_oneliner": "This is a small project called Jumpy Man, built by a user with Muse."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/0d641ce06638e7a2b8a784b947c4db575215da02": {
+  "zh_title": "esp32：将应用 PNG 解压上限收紧到文件头的扫描行数",
+  "zh_oneliner": "Muse gadget SDK 的一次提交收紧了 esp32 上应用 PNG 的解压上限，使其与文件头声明的扫描行数一致。",
+  "en_oneliner": "A Muse gadget SDK commit tightens the app PNG inflate cap on esp32 to match the scanlines declared in the header."
+ },
+ "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oRkxhYXRaWktYV25Hdnl1WmR3YUZXM3BkaVFTLXIySWhraUlDbndvQTBJVkVBQjZ5bUtHdmVnYjZjSGxWWU9mQWlMYUd1OG9NSkx3b3BIeUxudFNRRS1RakhpUHV4Z2ly?oc=5": {
+  "zh_title": "Meta 发售全新 Muse Charm 智能装置，具备虚拟助手及双镜头功能",
+  "zh_oneliner": "Meta 推出 Muse Charm 智能装置，配备虚拟助手与双镜头。",
+  "en_oneliner": "Meta has launched the Muse Charm smart device, equipped with a virtual assistant and dual cameras.",
+  "en_title": "Meta launches new Muse Charm smart device with virtual assistant and dual cameras"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SMWt3UjRjUmdOaXB1alN1ZHlNXzdFMHBvODJENk5iVExadXV5emxzUFlKYlRNaEloTGNVOGJGUUZXc1RQdlBtUWVtRGpJVEJKVUVpT0ZrYTNack12X0ZJ?oc=5": {
+  "zh_title": "Meta Muse 云端 AI 助手：Token 成本、注册流程与登录报错排查",
+  "zh_oneliner": "这篇教程梳理 Meta Muse 云端 AI 助手的 Token 成本、注册流程与登录报错排查方法。",
+  "en_oneliner": "This tutorial walks through the token costs, signup process, and login error troubleshooting for Meta's Muse cloud AI assistant.",
+  "en_title": "Meta Muse cloud AI assistant: token costs, signup process, and login error troubleshooting"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/f74e4f0c1aa9b4aaa6d04ffcdf66e4f87a977dfa": {
+  "zh_title": "esp32：Muse 漏听时请按住说话的用户再说一遍",
+  "zh_oneliner": "Muse gadget SDK 的一次提交让 esp32 设备在 Muse 没听清按住说话的内容时，提示用户再说一遍。",
+  "en_oneliner": "A Muse gadget SDK commit makes the esp32 device ask push-to-talk users to say it again when Muse drops what they said."
  }
 }
