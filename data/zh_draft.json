@@ -25749,5 +25749,44 @@
   "zh_title": "我如何把 Gemini 变成我的下属智能体——靠邮件沟通（Muse 教程 #6）",
   "zh_oneliner": "这期 Muse 教程演示如何让 Gemini 作为下属智能体工作，并用邮件在智能体之间传递任务与结果。",
   "en_oneliner": "This Muse tutorial shows how to make Gemini work as a subordinate agent, using email to pass tasks and results between agents."
+ },
+ "https://medium.com/@hotdanton08/%E7%95%B6%E6%96%87%E4%BB%B6%E5%81%B7%E5%81%B7%E5%B0%8D-meta-muse-%E4%B8%8B%E6%8C%87%E4%BB%A4-ai-%E6%9C%83%E8%81%BD%E8%AA%B0%E7%9A%84-ebd28dab082d?source=rss------meta_muse-5": {
+  "zh_title": "当文件偷偷对 Meta Muse 下指令，AI 会听谁的？",
+  "zh_oneliner": "文章探讨文件里暗藏的指令会不会让 Muse 听从外部命令，指向提示注入的安全风险。",
+  "en_oneliner": "The article explores whether hidden instructions in files could make Muse obey outside commands, pointing to prompt-injection risks.",
+  "en_title": "When a File Secretly Gives Orders to Meta Muse, Who Does the AI Listen To?"
+ },
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BR2lpSlNYeExJQjB4WWdDckluMmRmOE52YXNGeERlazNDODhPWFFzOHhnUDYzYVpHT0VWNXRjalh4TVN4bWloYmtEbzBUY0lOZnJ1bVB2MUhtUFo2?oc=5": {
+  "zh_title": "Meta 的 Muse 现在能生成视频了",
+  "zh_oneliner": "Muse 新增视频生成能力，用户可以直接用它创作动态影像内容。",
+  "en_oneliner": "Muse has added video generation, letting users create moving-image content directly with it."
+ },
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1JCMEFEdmhsek9KTHdUMC1OdHlrdEZIUWVYSE96V0JGMjhpMzlHR3lUWEJWTlRtTDNkai1CQzByRGdDSWNoYnhDWE1NSFdjZDVrejRpNENtYVBJU2hsRlVTVUlEZGZETnlzaWFNbXFFVllnS2RXMnlDZkhtNGJHR01NYndjNklxRHh0TGk4V25aUVRIdFJBZkFUM2lFS0tm?oc=5": {
+  "zh_title": "Meta 拒绝韩国使用顶级 Muse AI 模型，每月 200 美元也不行",
+  "zh_oneliner": "韩国即便愿意付每月 200 美元，也被 Meta 挡在顶级 Muse 模型之外，区域准入限制引发关注。",
+  "en_oneliner": "Korea is being kept from Meta's top Muse models even at $200 a month, drawing attention to regional access limits."
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2h5YS0yRW9oQnhkOGdCSnk3Sk05bmMxT0lqaFg5RnlfS0VZQm9MT2EzYjhtNHkxNUdXUFVldHRSUnFnampNQVRzdERnbFZ0VHdhR3dtUGdhV2U5S1F5T1E4TXJsaHJIVXp3N2FiSnZYbGs2bmRCZVIxckVlNUpDNUtjNmt0dUVWdlhkbA?oc=5": {
+  "zh_title": "Meta 把 AI 智能体 Muse 部署到 Ray-Ban 和 Oakley 眼镜上",
+  "zh_oneliner": "Muse 登上 Ray-Ban 与 Oakley 智能眼镜，智能体开始进入随身佩戴设备。",
+  "en_oneliner": "Muse is arriving on Ray-Ban and Oakley smart glasses, bringing the agent into wearable devices.",
+  "en_title": "Meta Deploys Its Muse AI Agent on Ray-Ban and Oakley Glasses"
+ },
+ "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS190NGZ4ck9WTS02bDdISFY3RmpSQkxIY0dYRk55aHJCdXNvREROU2NXZ3BBNkxhU1N3em85SHk4aWNWNUhvZXU1NmNkZmFxTW53N3NBX2RsaXI1OVlhMUlfc0xBVDhxRGJuRkltN3FXaDRQRTRKSFZCSFpWc0tFcnRGOHR0bE1STWZyOFFQVWtTX0lKSUtzQzNwLXFKSmVxZnlnUkFiV1lETjUyTlhORnUweWJ3QUh5bHFxdmNJWGljYWJVRGhSVnk4UWNPNkNqdnFSVzJheC1YbE9uMjNJNDVYQWpWNXpfS1dWUQ?oc=5": {
+  "zh_title": "Meta Platforms 为 Muse AI 新增图像和视频创作功能",
+  "zh_oneliner": "Muse AI 新增图像与视频创作功能，用户能在一个入口里完成两种视觉内容的生成。",
+  "en_oneliner": "Muse AI has added image and video creation features, letting users generate both kinds of visual content in one place.",
+  "en_title": "Meta Platforms Adds New Image and Video Creation Features to Muse AI"
+ },
+ "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models": {
+  "zh_title": "Meta 推出 Muse Video 2 和 Muse Image 2 AI 模型",
+  "zh_oneliner": "Meta 发布新一代视频与图像模型 Muse Video 2 和 Muse Image 2，继续扩充 Muse 的创作能力。",
+  "en_oneliner": "Meta has released its new video and image models, Muse Video 2 and Muse Image 2, further expanding Muse's creative capabilities."
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekt5WnU1R3RseWRhMkZMZFB0M1N2c0xJRUoxcmpMOVdTMFhEenh4dVdja3hacDdDM1NESVJCWVZudXNwNkNsU1FYaVhJSTl6cVd2bEx4SVFMSEVCYUdKa2ZOdWlqcjBRVWNpZUhjSW5tV19vUldDN1ZpRkpidDF3aWNIRW1kSENIbTJJ?oc=5": {
+  "zh_title": "Meta Platforms 为 Muse AI 新增图像及影片创作功能",
+  "zh_oneliner": "Muse AI 加入图像和影片创作功能，视觉生成成了这次更新的重点。",
+  "en_oneliner": "Muse AI has added image and video creation features, making visual generation the focus of this update.",
+  "en_title": "Meta Platforms Adds Image and Video Creation Features to Muse AI"
  }
 }
