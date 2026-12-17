@@ -26385,5 +26385,40 @@
   "zh_title": "Meta 为开发者发布 Muse Realtime Voice",
   "zh_oneliner": "TestingCatalog 报道 Meta 已面向开发者发布 Muse Realtime Voice，可用于构建实时语音体验。",
   "en_oneliner": "TestingCatalog reports Meta has released Muse Realtime Voice for developers to build real-time voice experiences."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE92UjhUZnNWd2piX1FtM3JrcW02aW1BWUpRVjlvWTVzNzlQcmtEMFBnTWR4cFpTZFI1Y0NZc2hVR3R3UkYxZlh6YlZYRkMwM1JSYkxvcG1wWUpSOWJCOXo4VFhYWXd5X09reWtmUmNUa21ZVVl0eUE?oc=5": {
+  "zh_title": "Meta 向开发者开放 Muse Realtime Voice",
+  "zh_oneliner": "Meta 将 Muse 背后的实时语音模型开放给开发者，可接入自有应用。",
+  "en_oneliner": "Meta is opening the realtime voice model behind Muse to developers for use in their own apps."
+ },
+ "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUnRPUjFhOUFUWERNdVhDN2phZ3NoSWtGLXRYNmQwN2pWS21YTXFqZmZKQndEQWdNanllWTJJMjFvRDhCRkVNQzRXNHJ0WTNka1B2NXMwMVk0bm5PUkI4NEdtdmhucXFFbjB1NFk0U3VkVXFFY25pR0ZzVFJBejNsQTNjSHg0SWt4WHpDcThGTQ?oc=5": {
+  "zh_title": "Meta 向开发者开放 Muse 实时语音模型",
+  "zh_oneliner": "开发者现可调用 Muse 的实时语音模型，为智能体加入语音交互能力。",
+  "en_oneliner": "Developers can now call Muse's realtime voice model to add voice interaction to their agents."
+ },
+ "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM0cxc0NISWdBTXVLcFNEUTc4ZzRFMXNpTWdNNXdRVVpua3BGNmZKN196b0cwQ3kwVFZrZXBTWjljb2JCY29fcFZiSWhmU0lEUUNWdmRNalQwSUIxZkpvYkttdU5INmxvdjNWaDVDUzFfeVR1akdqaGdBUnZrbVNxVzRzYmtvel93alFYYmNQeGlZdXNURXg2NnpRWjJnN3AxN2E4?oc=5": {
+  "zh_title": "母亲已故儿子照片被用于 Muse AI 广告，Meta 受到警告",
+  "zh_oneliner": "一位母亲已故儿子的照片出现在 Muse AI 广告中后，Meta 遭到警告，引发对广告素材使用的质疑。",
+  "en_oneliner": "Meta has been warned after a photo of a mother's late son appeared in a Muse AI advert, raising questions over the use of advertising material."
+ },
+ "https://www.unite.ai/meta-opens-muse-realtime-voice-to-developers-through-model-api": {
+  "zh_title": "Meta 通过 Model API 向开发者开放 Muse Realtime Voice",
+  "zh_oneliner": "开发者可通过 Meta Model API 接入 Muse Realtime Voice，为智能体提供语音界面。",
+  "en_oneliner": "Developers can access Muse Realtime Voice through the Meta Model API to give agents a spoken interface."
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkJLT2F4T3BmMFpOMlpUMzZaaElhbW1BNlpYTmlRVkphTlRRTUgzQ3BxM1RpeXRyeEppX1licDNPOWlTaFJGSHNHN0w3bnQwVl9Kc2FiZWxRZlJRWEk0eWY5QlFBNlNnanhmRUhhRGxxdDUxZzJhb0NMMjRHbGlpYTJVcE5SZkNVOHpVTEhmNmJ4WWZXaXc?oc=5": {
+  "zh_title": "Meta 向开发者开放 Muse Realtime Voice API，每分钟 2 美分",
+  "zh_oneliner": "Muse Realtime Voice API 已向开发者开放，定价为每分钟 2 美分。",
+  "en_oneliner": "The Muse Realtime Voice API is now open to developers at 2 cents per minute."
+ },
+ "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55RlNRYjhJZWFmVVJVRks1TWVXbEJMaTdKV3RSN05yQ3F3RDhPZVJBNkpkT1FIdG9SRUkw?oc=5": {
+  "zh_title": "Deepwater 智能体基准发布：实测 Muse、Grok Bot、Siri 等产品",
+  "zh_oneliner": "新发布的 Deepwater 智能体基准对 Muse、Grok Bot、Siri 等智能体进行了对比测试。",
+  "en_oneliner": "The new Deepwater Agent Benchmark compares Muse, Grok Bot, Siri and other agents in testing."
+ },
+ "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers": {
+  "zh_title": "Meta 将 Muse 背后的语音能力开放给其他应用",
+  "zh_oneliner": "其他应用的开发者现可使用与 Muse 相同的语音到语音模型。",
+  "en_oneliner": "Developers of other apps can now use the same speech-to-speech model as Muse."
  }
 }
