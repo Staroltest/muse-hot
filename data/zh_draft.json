@@ -25210,5 +25210,32 @@
   "zh_title": "Meta 在印度推出 Muse AI 智能体，拓展购物与旅行服务",
   "zh_oneliner": "Meta 在印度推出 Muse AI 智能体，进一步拓展购物与旅行服务。",
   "en_oneliner": "Meta has launched the Muse AI agent in India, expanding its push into shopping and travel services."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YSnVWLVh5eDZLMjVNRXR2cmZFVkhmaVhGcHZHZ3pMRERwZ2dBYkhLMERxbUh1Um5tdEV4QURRRkNwUmxCenRUZk1uVjZ0dnR3b3E1aHpxTWNDSzJTQjYtbQ?oc=5": {
+  "zh_title": "Meta Muse 在印度上线，携手多个品牌合作",
+  "zh_oneliner": "Meta Muse 正式在印度推出，并与多个品牌开展整合合作。",
+  "en_oneliner": "Meta Muse has launched in India with a set of brand integrations."
+ },
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1maWszZTBSdGk1eVdzWlhSS1lvTWUxX29YbEdmeFBkZWk1NXFpY2xfN3ZzMVl3ZmRqY2o5YnQ1MG5MazNrSFNYUGk0ZnMtbGgyTDIzbmgwZzRRNjZBc0E?oc=5": {
+  "zh_title": "Meta 新视频生成模型 Muse Video 2 登顶 Arena.ai 三大榜单",
+  "zh_oneliner": "Meta 新推出的视频生成模型 Muse Video 2 在 Arena.ai 三个榜单上均排名第一。",
+  "en_oneliner": "Meta's new video generation model Muse Video 2 tops three Arena.ai leaderboards.",
+  "en_title": "Meta's new video generation model Muse Video 2 tops three Arena.ai leaderboards"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/9e1198cd9946c1e1d7c7e80c1f84136279fd4b1f": {
+  "zh_title": "CI：仅从上游公开仓库部署网页刷机工具的 Pages 站点",
+  "zh_oneliner": "Muse gadget SDK 调整持续集成配置，只从上游公开仓库部署网页刷机工具页面。",
+  "en_oneliner": "The Muse gadget SDK CI now deploys the web flasher Pages site only from the upstream public repository."
+ },
+ "https://mastodon.social/@newisty/117799303884009543": {
+  "zh_title": "AI 智能体正变得更主动，一位作者谈其意义",
+  "zh_oneliner": "一位作者讨论 AI 智能体日益主动化的趋势及其带来的变化。",
+  "en_oneliner": "A writer discusses how AI agents are becoming more proactive and what that shift means."
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GRENNSkJzSVlWbGVhYXRwaXBLSm1uMlFISkd1TS1ZWWJsV0NnTGtEcGRaeDI4eThOZ0U4cV9kWGFMOHNYNV9J0gFMQVVfeXFMUFlZMG5lRWZFQmtnT3JsX3o5bnFycEdGOFRQTjRtOVRkbnp0UWF0RDBYcGI1cmFZMmR4MkUxYVN2N0pUUUQway1mTWZwNA?oc=5": {
+  "zh_title": "Meta 智能眼镜大升级，Muse 助理登场，看一眼就能让 AI 比价",
+  "zh_oneliner": "Meta 智能眼镜升级加入 Muse 助理，用户看一眼商品即可请 AI 帮忙比价。",
+  "en_oneliner": "Meta's smart glasses get a major upgrade with the Muse assistant, letting users glance at a product and have AI compare prices.",
+  "en_title": "Meta smart glasses get a major upgrade as the Muse assistant arrives, enabling glance-and-compare AI price checks"
  }
 }
