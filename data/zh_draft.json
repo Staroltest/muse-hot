@@ -25516,5 +25516,27 @@
   "zh_oneliner": "Meta 发布 Muse Video 2 和 Muse Image 2，其中视频模型生成的 30 秒片段可同步配上台词与音效。",
   "en_oneliner": "Meta has released Muse Video 2 and Muse Image 2, with the video model able to generate 30-second clips complete with synchronized dialogue and sound effects.",
   "en_title": "Meta releases Muse Video 2 and Muse Image 2: 30-second videos with synchronized dialogue and sound effects"
+ },
+ "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX21WUFBKRW9ha1dYSnp2eGpSVmo0Z0ExelVWT21GTm41S19kTGI4WVVDWW5oV2RaNHkwYjhxV05BR19vSEJDWVl0ZnNKTHpTcU44dmdCLUJyVlJibGZ6ZGtEZkZGcDBlejFJMlYxVWVjT0xZSG42WmNoY1RlT2hzbi11VlVWV1RBamlIbmpQR01FUFpqV1dmZXM0d2RVMjJmTHNTLUJxaDJKT3pLeUc4REJBSERRUGVZN3lRT3hhazhoUnYyQm5OZFFJS1h1VDM1bnliUUhmRjVvTldoQ2ZMQ3FOc1VKalHSAewBQVVfeXFMTk42a2Zfd1pJLXA5bVpKclo2VjkwVE1ka1VHZkkzajgzTWdjSHQzOE92NXVIRXF2Z1NWUG8waG1qbmJaTWhvbUpCUFIyeGVrb09tTTZrak5DZ0JFeDRBN1NaTFNnWnNUd1NpZ2Y2RHdoc1VmRlRxUjBsU3pDV25zOEJTSUI5OEVNMVVrOENvTkkzRzVxeXhfVzhpSmZPcHFaY3lVckg4aUhBMFd1bVB3UTkzZ01OTU13TWJnLTZ5bWYzYUJzVEltUFY0VUs4X3VYaG9aY29FaDctZUFoYk5CQlJDUEVuRXlpRE5VdU4?oc=5": {
+  "zh_title": "Meta 的 Muse 可生成 30 秒 AI 视频、编辑视频并配合智能眼镜：关键功能解读",
+  "zh_oneliner": "文章梳理 Muse 的视频生成与编辑能力，以及它与智能眼镜配合使用的关键功能。",
+  "en_oneliner": "The article outlines Muse's video generation and editing capabilities and its key features for use with smart glasses."
+ },
+ "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNak9vOEpGN0lVUE83anRzZGE1dmJGNHo1Z3VPV05HdnNRSVpzd0VidEFhRVRGajhrQVlBaG91ZXc1ZTZ5ZGtRQUQ0eTFvOER2dEl6c3ROY0Q4dVBlOUEzcWI0dFl6aXBoNUtHOWdCNzR6cUlsdVZXbHI0TDFGakl0NzkxOGJpd3U2cXU2ZE5mQk1lYkl0MXJjR2xPWmxtcF9yQUJEZWd2dkMyYlBJcUZUYnZmdE1rcHE2aUxPMWpmbUptUUtQT2R4cjJfSlpuYjJ6SkZnVHlfRFN6dDRSZEc40gHkAUFVX3lxTE9CdGpGaENpYW4xWHZFYk1KNzc2YnM5SjBlRjBWaEJsa2k2ZlE2eVl2WGItZTZkOHBzb0g4ZE9LTzBSUHIydG8zb2dmc25mdkdOM3FaT0xTY2g2dWxycS1yOGZTekJNcHh4ZldMTE1ZOTRDN0VUTUNUV3M2czJsbmFWZzBBX1lSWkdmUHF6SHh4LWpxOWpwcEE0RzFvZHd5WE1FWXg5SllqS0kyeWp2MkRTSEgxbnVuczhjaVVHTzZHUmZVcGE3ZmJoNzJYQllIci1kWDRDVU1MaWlOcld2TjhoZVMzTA?oc=5": {
+  "zh_title": "Meta 推出 Muse Video 2 与 Muse Image 2：要点一览",
+  "zh_oneliner": "Meta 发布新一代 Muse 视频与图像模型，文章汇总此次更新的主要看点。",
+  "en_oneliner": "Meta has released new-generation Muse video and image models, and the article sums up the main highlights of the update."
+ },
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQQUpSTmlGSEt2MVRMb0NXWEpRd3RyTVlyNlZVcEhUaG1PcTZXRFBRaG1TengzZVB0Rk1fRU56anhDZjRDc2lmbnhxYmdPRHRqWW9CUFU1dDZQWkRUV3NFdXVuVFlZaXVFQ3BrTGVyQmhuNHlzWV9KS3ZhWkhsQQ?oc=5": {
+  "zh_title": "Meta 发布 Muse Video 2 与 Muse Image 2",
+  "zh_oneliner": "Meta 推出 Muse Video 2 和 Muse Image 2，带来新一代视频与图像生成能力。",
+  "en_oneliner": "Meta has launched Muse Video 2 and Muse Image 2, bringing a new generation of video and image generation capabilities.",
+  "en_title": "Meta unveils Muse Video 2 and Muse Image 2"
+ },
+ "https://qiita.com/iorin/items/d7152c6dfd7b559f7a72": {
+  "zh_title": "在 Muse 指引下于 FPGA 上的 RISC-V 运行 Linux（其7：TFTP 启动与 NFS 挂载迁移至 WSL 篇）",
+  "zh_oneliner": "作者在 Muse 协助下将 TFTP 启动与 NFS 挂载流程迁移到 WSL，继续在 FPGA 的 RISC-V 上运行 Linux。",
+  "en_oneliner": "With Muse's help, the author migrates the TFTP boot and NFS mount workflow to WSL to keep running Linux on RISC-V on an FPGA.",
+  "en_title": "Running Linux on RISC-V on an FPGA guided by Muse (Part 7: Moving TFTP boot and NFS mount to WSL)"
  }
 }
