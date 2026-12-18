@@ -27304,5 +27304,33 @@
   "zh_oneliner": "Meta 公布 2027 年 AI 路线图，包括上线企业版 Muse、冲刺前沿大模型，以及在 WhatsApp 开放竞品 AI 智能体。",
   "en_oneliner": "Meta unveiled its 2027 AI roadmap, including an enterprise version of Muse, a push for frontier large models, and opening WhatsApp to rival AI agents.",
   "en_title": "Meta unveils 2027 AI roadmap: enterprise Muse, frontier models, and WhatsApp opening to rival AI agents"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXdRMmo0TkRNanB4SG5qMzR2YzN6RHlJaGt2bEItTEZMN0x1S05qTjF5eWd6SGw0enViMkZHbnlYbnA5aVVWNFp0S2VQbHRXUmxFakNWMEY2U0ZtYXgyMzJfVUNTZkxOQkRuYVNoOXJnZFptMVI5alhjOG9RSFFma0VjNA?oc=5": {
+  "zh_title": "Meta 的 Muse AI 智能体能为小企业做什么",
+  "zh_oneliner": "文章探讨 Muse 作为 AI 智能体可为小企业承担的实际工作与应用场景。",
+  "en_oneliner": "The article explores the practical work and use cases Muse can handle for small businesses as an AI agent."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wR3o1WkFTeXJCeFlJQS04UHR6eWRIR25jUXdYdGVndWlncl90dm1fOVJDWHNJeWh3Z0lib3FubW00Smw1cmxqRGxiMnVvRDYwNmZyeXRQRURRQy1waGw2Zw?oc=5": {
+  "zh_title": "Meta 2027 AI 扩张蓝图曝光：拟上半年推企业版 Muse，拓展 WhatsApp 商业服务",
+  "zh_oneliner": "报道称 Meta 计划在 2027 年上半年推出企业版 Muse，并进一步拓展 WhatsApp 商业服务。",
+  "en_oneliner": "The report says Meta plans to launch an enterprise version of Muse in the first half of 2027 and further expand WhatsApp business services.",
+  "en_title": "Meta's 2027 AI expansion blueprint revealed: enterprise Muse planned for first half, WhatsApp business services to expand"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OXzU3NUY2R0ZUMnpNQlpya0VDcVNoQVBXdmpUeWF1eThMYVRsbUZPOHNROFdmV3o0bjB4Y2g1amNORjc5Zm1UMDF4R3JucDFVTTNsMUFn?oc=5": {
+  "zh_title": "Meta Muse 登陆印度，5 亿 WhatsApp 用户成全球扩张重要支点",
+  "zh_oneliner": "Muse 在印度上线后可代办购物与旅行预订，当地庞大的 WhatsApp 用户群成为其全球扩张的重要支点。",
+  "en_oneliner": "After launching in India, Muse can handle shopping and travel bookings, with the country's huge WhatsApp user base serving as a key foothold for its global expansion.",
+  "en_title": "Meta Muse launches in India, with 500 million WhatsApp users a key foothold for global expansion"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/1ac9c405169f719d8cea52755c2105275df2a38e": {
+  "zh_title": "skills：将 muse-mijia 固定到 d446ede，修复 cli.py 错误与确认问题",
+  "zh_oneliner": "Muse gadget SDK 的一次提交将 muse-mijia 技能固定到指定版本，并修复命令行工具的错误与确认流程。",
+  "en_oneliner": "A Muse gadget SDK commit pins the muse-mijia skill to a specified version and fixes command-line errors and the confirmation flow."
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YQ1dIMjI0SFBvSEpad0dSdlJRcUEwU3hMYUE4cm1ZMFNydngzRmsxdTNnMXl2c0NNbDZxRGVrblFPUzNvU05xa2R4SThTXzBoVGc0YjBMbmlrQlpTLXNYODNTeUwxYTYzdlhBN1FCU1k?oc=5": {
+  "zh_title": "Meta 2027 AI 扩张蓝图曝光：拟上半年推企业版 Muse，拓展 WhatsApp 商业服务",
+  "zh_oneliner": "报道称 Meta 计划在 2027 年上半年推出企业版 Muse，并进一步拓展 WhatsApp 商业服务。",
+  "en_oneliner": "The report says Meta plans to launch an enterprise version of Muse in the first half of 2027 and further expand WhatsApp business services.",
+  "en_title": "Meta's 2027 AI expansion blueprint revealed: enterprise Muse planned for first half, WhatsApp business services to expand"
  }
 }
