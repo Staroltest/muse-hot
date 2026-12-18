@@ -27161,5 +27161,29 @@
   "zh_oneliner": "Meta 推出 Muse 实时语音模型，意在抢占 AI 语音助手市场的份额。",
   "en_oneliner": "Meta has launched a Muse real-time voice model in a bid to capture share in the AI voice assistant market.",
   "en_title": "Meta Launches Muse Real-Time Voice Model to Compete in AI Voice Assistant Market"
+ },
+ "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNnpHN1NiT0VidE5wa1g0OHJheE95cDJVaVUxSUMyMkQ2SFpWaFBBaXFsbjhBN0dIVGZ0UnBRMkoxcFNuOWhHaVdCMG90RnV5MjQ5bHdWOHhtOFh0T1FManRQblpzdFFyczRpR0tKWU9xTW9hT1VfWGRjYTJmNWoxTGZsaUd2a2pYbV9tNW5kazhxUnI2Zl9uSnR6TTB3YlRSSlczNjV1TTdNVTNyeG5jR0VCM1BEM1d1NnpGclctcTk0VWVqbFozQ0MtRm1BUGx6cWRnNUk5bUxuQjZMTXZBZE1iNWFlQmVrTEJiM1cwcG1lQlNGWjRyRWVHZXM1d1NTbTFGVDktNDRxWV9IejZVeGlsMjhCZw?oc=5": {
+  "zh_title": "The Information：Meta 计划明年上半年推出企业版 Muse",
+  "zh_oneliner": "据 The Information 报道，Meta 计划在明年上半年推出面向企业的 Muse 版本。",
+  "en_oneliner": "According to The Information, Meta plans to launch an enterprise version of Muse in the first half of next year.",
+  "en_title": "The Information: Meta Plans Enterprise Version of Muse for First Half of Next Year"
+ },
+ "https://zenn.dev/toridelaw/articles/muse-3d-room-claudecode": {
+  "zh_title": "让 Muse 做 3D 房间、Claude Code 用 Blender 做角色，结果满是订正与踩坑",
+  "zh_oneliner": "作者让 Muse 搭建 3D 房间、Claude Code 在 Blender 里制作角色，记录了过程中的反复订正与踩坑。",
+  "en_oneliner": "The author had Muse build a 3D room and Claude Code create a character in Blender, documenting repeated corrections and pitfalls along the way.",
+  "en_title": "Having Muse Build a 3D Room and Claude Code Make a Blender Character Was Full of Corrections and Pitfalls"
+ },
+ "https://zenn.dev/kurikinton/articles/a136988acccc45": {
+  "zh_title": "用手机摄像头感知动体、让 AI 打招呼的实验",
+  "zh_oneliner": "作者做了一个实验，用手机摄像头感知移动物体，并让 AI 主动打招呼。",
+  "en_oneliner": "The author ran an experiment using a smartphone camera to detect moving objects and have an AI greet them.",
+  "en_title": "An Experiment Using a Smartphone Camera to Detect Movement and Have AI Say Hello"
+ },
+ "https://zenn.dev/ytuaro/articles/dcf0aa0155603a": {
+  "zh_title": "做了一个赖床就会被 AI 骂的房间（云摄像头 × AI 智能体）",
+  "zh_oneliner": "作者用云摄像头和 AI 智能体做了一个房间，睡回笼觉时会被 AI 提醒责备。",
+  "en_oneliner": "The author built a room with a cloud camera and an AI agent that scolds them for going back to sleep.",
+  "en_title": "I Built a Room Where an AI Scolds Me for Going Back to Sleep (Cloud Camera × AI Agent)"
  }
 }
