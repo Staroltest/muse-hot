@@ -27902,5 +27902,40 @@
   "zh_title": "据报 Meta 的 Muse Glimmer 1.5 已登陆 Meta API",
   "zh_oneliner": "有报道称 Muse Glimmer 1.5 已出现在 Meta 的 API 服务中，开发者或可通过接口调用。",
   "en_oneliner": "Muse Glimmer 1.5 has reportedly appeared in Meta's API services, where developers may be able to call it via the interface."
+ },
+ "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvX19hSEpkOE1kQklndTdEUjhUankycWRINnlfbE10eTQzN2hPQkcySGRtWkNIa3RCS2FQS29wZGtSWTVZWHlmZ0lYZ0hTNURvOG5reGJxTUdhQQ?oc=5": {
+  "zh_title": "Muse Glimmer 1.5：推进本地智能体模型的前沿",
+  "zh_oneliner": "Meta AI 发布 Muse Glimmer 1.5，主打在本地运行的智能体模型能力，面向希望离线使用 AI 智能体的开发者。",
+  "en_oneliner": "Meta AI released Muse Glimmer 1.5, focused on locally running agentic model capabilities for developers who want to use AI agents offline."
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjhfb21mSVRuZUtFNU8wWjc0RHJfQTBLWmdqc0ZxeTAxb082ZDB2WERESVJJMmNodGZVMDBLa0NZZG5seTVsM2ZoQS01eG1IWFhtTlc5aXUxVFpDT0lpWWt3RzhldnVSTWpEY2RSb2twTWtQZjZ2Uy1qTnFvQ0NVcjVvclc5SVR0d2R3b3RKLThaaWhZZHR4bA?oc=5": {
+  "zh_title": "Meta 发布 Muse Glimmer 1.5，面向本地编程与 AI 智能体",
+  "zh_oneliner": "Meta 推出 Muse Glimmer 1.5，可在本地用于编程辅助与 AI 智能体任务，减少对云端服务的依赖。",
+  "en_oneliner": "Meta launched Muse Glimmer 1.5 for local coding assistance and AI agent tasks, reducing reliance on cloud services."
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQXVmYUdSNm9JandxWkJSdVZva1JKMTUyNlFIZVlxU0l1MENNNFZlS2ROeWVPUDBBVXluUjg0aFljZzdtWW95ZWNmQWV3bG5fN3dnd3I2NUVVNDRWdXVmZkd1OXdjTXpCTW9FbmIzVjVzNWZmMVhiMXl5Ml9VN2c2SDBEbGFNazFacEE?oc=5": {
+  "zh_title": "Meta 的 Muse Spark Open 以 74.0 分登顶 Mercor 安全指数",
+  "zh_oneliner": "Meta 的 Muse Spark Open 在 Mercor 安全指数中以 74.0 分排名第一，显示其在安全评测中的领先表现。",
+  "en_oneliner": "Meta's Muse Spark Open ranked first on the Mercor Safety Index with a score of 74.0, showing a leading performance in safety evaluations."
+ },
+ "https://bloodynora.ai": {
+  "zh_title": "Show HN：Niblings——一款类似 Muse Charm 的语音 AI 智能体，运行在 29 美元的小设备上",
+  "zh_oneliner": "开发者在 Hacker News 展示 Niblings，一款类似 Muse Charm 的语音 AI 智能体，可运行在售价 29 美元的小型设备上。",
+  "en_oneliner": "A developer showcased Niblings on Hacker News, a voice AI agent similar to Muse Charm that runs on a $29 puck device."
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvVFdpUGRMUWxma3YxWWRKZ3gyRUFPRHZlNjYxX2xNN1VzSFEyNmg5cGlNVG9OU2JFZmtYYkRacmZhblZKQlRnNmhyMVFMSUsxMlo2SEFYNmpqaGcxVWlXeDMwaHVvVGVoNERtSUg4U1MwMkVEZnVV?oc=5": {
+  "zh_title": "Meta 的 Muse Glimmer 1.5 在 Artificial Analysis 智能指数上领先所有 400 亿参数以下模型",
+  "zh_oneliner": "Meta 的 Muse Glimmer 1.5 在 Artificial Analysis 智能指数中超过所有 400 亿参数以下的模型，显示其在同规模模型中的领先表现。",
+  "en_oneliner": "Meta's Muse Glimmer 1.5 surpassed all models under 40 billion parameters on the Artificial Analysis Intelligence Index, showing a leading performance among models of its size."
+ },
+ "https://dev.meta.ai/models/muse-glimmer": {
+  "zh_title": "Muse Glimmer 30B",
+  "zh_oneliner": "Hacker News 上出现 Muse Glimmer 30B 相关讨论，关注这一 300 亿参数规模的 Muse 模型。",
+  "en_oneliner": "Hacker News featured discussion of Muse Glimmer 30B, focusing on this 30-billion-parameter Muse model."
+ },
+ "https://research.meta.ai/blog/muse-glimmer-1-5": {
+  "zh_title": "Muse Glimmer 1.5",
+  "zh_oneliner": "Hacker News 上出现 Muse Glimmer 1.5 相关讨论，关注这一新版 Muse 模型。",
+  "en_oneliner": "Hacker News featured discussion of Muse Glimmer 1.5, focusing on this new version of the Muse model."
  }
 }
