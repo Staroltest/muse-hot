@@ -27832,5 +27832,10 @@
   "zh_oneliner": "作者随口请 Muse 做端到端测试，结果它还顺带完成了 UX 评审，分享这次意外体验。",
   "en_oneliner": "The author casually asked Muse to run end-to-end tests and it ended up doing a UX review too, sharing the unexpected experience.",
   "en_title": "I Casually Asked Muse for E2E Tests and It Did a UX Review Too"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxONms0YW00bDRIeXpGMHJnckdPZEE3UXQ2dGJpV3hkelBrRjcxemwtbFFVYXY5aU00Sk9vNWlNRFhtQmZfNVJ6eE9heDFMcXhKR0N6UmZ4WEVDeGxfQWdhbFQyYkpfWFRFYnhRNTg3ZUsyNUcwdHVxa3dSM3pZZlhOYXd5Ykk3NVdvQzZySFNB?oc=5": {
+  "zh_title": "Meta 的 Muse AI 现在可创建带同步音频的 30 秒视频并进行编辑",
+  "zh_oneliner": "Meta 为 Muse AI 新增了生成带同步音频的 30 秒视频并对其进行编辑的能力。",
+  "en_oneliner": "Meta has added to Muse AI the ability to create 30-second videos with synced audio and edit them."
  }
 }
