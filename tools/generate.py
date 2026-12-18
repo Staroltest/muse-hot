@@ -2847,7 +2847,10 @@ def _has_launch(it):
 
 # 规则 (8) 用：同模型版本 + 同定价角度——模型名 + 版本号 + 定价词 + 3 天内。
 # 背景见 _same_topic 规则 (8)。
-_MODEL_VER = re.compile(r"\b(ember|wonder|spark)\s*-?\s*(\d+(?:\.\d+)?)\b")
+# 2026-12-19 把关加 glimmer（新模型代号）并把结尾 \b 改 (?![0-9])：
+# 中文标题 "Ember 1.1今日…" 里 1.1 与“今”同为词字符，\b 会让版本号
+# 只捕获到 "1"，与英文版 "1.1" 对不上（同 _MEDIA_VER 的已知问题）。
+_MODEL_VER = re.compile(r"\b(ember|wonder|spark|glimmer)\s*-?\s*(\d+(?:\.\d+)?)(?![0-9])")
 _PRICE_LAT = ("price", "pricing", "priced", "cheaper", "cheapest", "cost", "fee", "surcharge", "rate")
 _PRICE_CJK = ("定价", "降价", "价格", "便宜", "费用", "费率", "下调", "免费", "成本")
 # 2026-12-10 把关补“成本”：DoNews/富途牛牛“成本降30%”与英文 Cheaper 定价对未并上，
@@ -2974,6 +2977,31 @@ def _media_launch_overlap(a, b):
                for ka, va in a for kb, vb in b)
 
 
+# 规则 (10) 补（2026-12-19 把关）：媒体模型榜单角度彼此同事件——榜单
+# 守卫让榜单文不并入发布事件是对的，但多家同报同一份榜单数据
+# （12-19 热点 Video 2 榜单占 2 席：dukagjini 与 TechRadar 同报
+# Artificial Analysis 榜单）彼此应只留一席。指南/定价/规格类守卫保留。
+_MEDIA_RANK_LAT = re.compile(
+    r"\b(leaderboards?|rankings?|tops?|topping|benchmarks?|beats?|overtak\w*|"
+    r"top-scoring|preference tests?|first place)\b")
+_MEDIA_RANK_CJK = ("登顶", "榜单", "排行榜", "第一", "超越", "屠榜", "杀疯")
+_MEDIA_RANK_GUARD = ("指南", "定价", "价格", "规格", "教程", "如何", "提示词",
+                     "从头到尾", "上手", "$",
+                     "guide", "pricing", "specs", "how to", "tips", "your first")
+
+
+def _media_model_ranking(it):
+    """媒体模型榜单报道的版本集合，如 {('video', '2')}；非榜单角度返回空集。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    if any(w in t for w in _MEDIA_RANK_GUARD):
+        return set()
+    vers = {(m.group(1), m.group(2)[:-2] if m.group(2).endswith(".0") else m.group(2))
+            for m in _MEDIA_VER.finditer(t)}
+    if vers and (_MEDIA_RANK_LAT.search(t) or any(w in t for w in _MEDIA_RANK_CJK)):
+        return vers
+    return set()
+
+
 # 规则 (11) 用：实时语音模型发布事件，背景见 _same_topic 规则 (11)。
 # 只认 realtime voice / 实时语音专名 + 发布标记；对比/定价/榜单/指南守卫
 # 保留独立角度（OrcaRouter 对比系列、每分钟定价文不并入发布事件）。
@@ -2993,6 +3021,44 @@ def _voice_model_launch(it):
     if any(w in t for w in _VOICE_GUARD):
         return False
     return bool(_VOICE_LAUNCH_LAT.search(t)) or any(w in t for w in _VOICE_LAUNCH_CJK)
+
+
+# 规则 (12) 用：具名模型版本发布事件，背景见 _same_topic 规则 (12)。
+# 只认带小数点的版本号（Glimmer 30B 的 30 是参数量不是版本，裸标题
+# 会把 Qiita 内部构造解析与 HF 上架误并）；裸标题（"Muse Glimmer 1.5"，
+# HN 官方博客帖）本身即发布信号。基准/定价/对比/指南/安全/排名守卫
+# 保留独立角度（同规则 (8)(10)(11) 思路）。
+_NAMED_MODEL_VER = re.compile(
+    r"\b(ember|wonder|spark|glimmer)\s*-?\s*(\d+\.\d+)(?![0-9])")
+_NAMED_LAUNCH_LAT = re.compile(
+    r"\b(launch\w*|introduc\w*|releas\w*|unveil\w*|debut\w*|announc\w*|"
+    r"lands?|landed|available|rollout|opens?|api|locally|"
+    r"open[- ]weights?|lance\w*|publie)\b")
+_NAMED_LAUNCH_CJK = ("发布", "推出", "上线", "登陆", "登上", "开放",
+                     "开源", "本地运行", "可用", "发表")
+_NAMED_GUARD = ("benchmark", "leaderboard", "pricing", "price", "cheaper",
+                "cost", "guide", "how to", " vs ", "review", "hands-on",
+                "safety", "score", "ranking", "reaches no", "openrouter",
+                "free", "$", "efficient", "efficiency", "faster",
+                "定价", "价格", "成本", "降价", "榜单", "排行榜", "对比",
+                "指南", "评测", "实测", "体验", "基准", "指数", "得分",
+                "效率", "风险", "阈值", "安全", "排名", "登顶", "免费")
+
+
+def _named_model_launch(it):
+    """具名模型版本发布报道的 (代号, 版本)，如 ('glimmer', '1.5')；
+    非发布角度返回 None。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    m = _NAMED_MODEL_VER.search(t)
+    if not m:
+        return None
+    if any(w in t for w in _NAMED_GUARD):
+        return None
+    bare = len(re.sub(r"[^a-z0-9. ]", "",
+                      _strip_outlet(it.get("title") or "").lower()).split()) <= 5
+    if _NAMED_LAUNCH_LAT.search(t) or any(w in t for w in _NAMED_LAUNCH_CJK) or bare:
+        return (m.group(1), m.group(2))
+    return None
 
 
 def _same_topic(a, b):
@@ -3181,6 +3247,11 @@ def _same_topic(a, b):
                 if _media_launch_overlap(_media_model_launch(a),
                                          _media_model_launch(b)):
                     return True
+                # 2026-12-19 补：榜单角度彼此同事件（同版本 + 双方榜单
+                # 标记）。30 天库实测命中 22 条全属 12-17/18 Video 2
+                # 榜单簇，指南/定价/规格守卫保留，误并 0。
+                if _media_model_ranking(a) & _media_model_ranking(b):
+                    return True
         except TypeError:
             pass
     # (11) 2026-12-18 把关新增：Muse Realtime Voice 发布——12-17 晚
@@ -3196,6 +3267,22 @@ def _same_topic(a, b):
         try:
             if abs((pa - pb).total_seconds()) <= 3 * 86400:
                 if _voice_model_launch(a) and _voice_model_launch(b):
+                    return True
+        except TypeError:
+            pass
+    # (12) 2026-12-19 把关新增：具名模型版本发布——12-18 晚 Glimmer 1.5
+    # 发布，热点前 11 占 4 席（Unite 发布版 + AA 基准 + HN 裸标题官方帖
+    # + API 登陆），发布版彼此靠规则 (2)(3) 只并掉一部分。30 天库实测：
+    # 命中 19 条（Ember 1.1 发布簇 9 条 12-08/09、Glimmer 1.5 发布簇
+    # 9 条 12-18、Spark 1.3 裸标题 1 条），同版本同簇、误并 0；基准/
+    # 定价/安全/排名等独立角度被守卫保留，官方博客长标题版无发布标记
+    # 单独保留。茉莉花新闻网 Ember+Dots 组合标题会并入 Ember 簇，
+    # 该条未进过任何列表，可接受。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                na12, nb12 = _named_model_launch(a), _named_model_launch(b)
+                if na12 is not None and na12 == nb12:
                     return True
         except TypeError:
             pass
