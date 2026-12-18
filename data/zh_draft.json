@@ -27686,5 +27686,29 @@
   "zh_oneliner": "Meta 开放 Muse 实时语音模型，定价为每分钟 0.02 美元，并支持中文。",
   "en_oneliner": "Meta has opened its Muse realtime voice model at $0.02 per minute, with support for Chinese.",
   "en_title": "Meta opens the Muse realtime voice model at $0.02 per minute with Chinese support"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWNMaVpxenZpcVFudE5KMmJTMWlwVGNNZWs3R0RwLThuUVhYUHM2TUtlVTlpWkRoWm1uakpOZElMem02RnhxdVN6U3ZoaGdpVW9WdW02c21YTlUwZ0JFN2JUMEZxdjJWUTFxdXphdUd6TThtVF9iems2M1FWa1lwXzFFekQ0WGxC?oc=5": {
+  "zh_title": "Meta在印度上线智能体Muse并关闭Instinct接入通道",
+  "zh_oneliner": "Meta 在印度推出智能体 Muse，同时关闭 Instinct 的接入通道，印度用户的使用方式随之调整。",
+  "en_oneliner": "Meta has launched the Muse agent in India while closing Instinct access, changing how Indian users can use the service.",
+  "en_title": "Meta launches agent Muse in India and closes Instinct access"
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB1TkJFRU5MZ3FtajQ5aTE0YkpHOTY4aDAwM3hDNEVmUExrcU5VdzFNbWZhTm1UdVdiZWU2XzdrLTdVNW1iSWZiag?oc=5": {
+  "zh_title": "Meta拟2027年上半年推出企业版Muse，为巨额AI投入寻找回报",
+  "zh_oneliner": "Meta 计划在 2027 年上半年推出企业版 Muse，希望借此为其巨额 AI 投入找到回报路径。",
+  "en_oneliner": "Meta plans to launch an enterprise version of Muse in the first half of 2027, hoping to find a return on its huge AI investment.",
+  "en_title": "Meta plans enterprise Muse in first half of 2027 to seek return on huge AI investment"
+ },
+ "https://qiita.com/snowdrops89/items/627893de0359d3dec438": {
+  "zh_title": "用 Muse + gonako 自动化每月日历制作，试遍 gonako 的 CSV 与 AJAX",
+  "zh_oneliner": "作者用 Muse 搭配 gonako 自动生成每月日历，并尝试其 CSV 与 AJAX 等功能。",
+  "en_oneliner": "The author uses Muse with gonako to automate monthly calendar creation and tries out its CSV and AJAX features.",
+  "en_title": "Automating monthly calendar creation with Muse + gonako, trying its CSV and AJAX features"
+ },
+ "https://qiita.com/mamono210/items/f6d94393c90e2a4a5828": {
+  "zh_title": "Muse 停住时先怀疑「权限」「认证」「指示」三件事：按症状速查表",
+  "zh_oneliner": "Muse 停止工作时，可先从权限、认证与指示三方面排查，本文按症状整理成速查表。",
+  "en_oneliner": "When Muse stops working, check permissions, authentication, and instructions first, with this symptom-based quick reference.",
+  "en_title": "When Muse stops, first suspect permissions, authentication, and instructions: a symptom-based quick reference"
  }
 }
