@@ -26770,5 +26770,15 @@
   "zh_oneliner": "据报道 Meta 计划在 2027 年上半年推出 Muse 的企业版本。",
   "en_oneliner": "Meta reportedly plans to launch an enterprise version of Muse in the first half of 2027.",
   "en_title": "Meta Plans Enterprise Muse AI Assistant for First Half of 2027"
+ },
+ "https://www.allthingsmuse.com/articles/uber-eats-now-on-muse": {
+  "zh_title": "Uber Eats 现已接入 Muse",
+  "zh_oneliner": "Muse 用户现在可以直接在对话中点 Uber Eats 外卖，无需切换到其他应用。",
+  "en_oneliner": "Muse users can now order Uber Eats food delivery directly in conversation without switching to another app."
+ },
+ "https://www.allthingsmuse.com/articles/meta-plans-muse-for-enterprise-2027": {
+  "zh_title": "Meta 计划 2027 年上半年推出面向大企业的 Muse for Enterprise",
+  "zh_oneliner": "Meta 计划在 2027 年上半年推出面向大型企业的 Muse 企业版，把智能体服务带进企业工作场景。",
+  "en_oneliner": "Meta plans to launch an enterprise version of Muse for large companies in the first half of 2027, bringing its agent service into workplace settings."
  }
 }
