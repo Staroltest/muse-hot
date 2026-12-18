@@ -2931,17 +2931,68 @@ _MEDIA_GUARD = ("登顶", "榜单", "排行榜", "定价", "价格", "对比", "
                 "pricing", "arena", "guide", "tips", " vs ", "how to")
 
 
+# 无版本号的媒体发布报道（2026-12-18 把关补）：标题只说“添加视频和图像
+# 生成能力 / adds AI image and video generation”，不带 Video 2/Image 2
+# 版本号，规则 (10) 原版漏并——12-18 日报 EXPREVIEW 版与东方财富发布版
+# 同占两席。双媒体（视频+图像）+ 生成/创作 + 发布标记才算，版本记为
+# 通配 '*'，与同媒体任意版本发布报道同事件；单媒体无版本号不算（太泛）。
+_MEDIA_BOTH_LAT = re.compile(
+    r"\b(adds?|added|expand\w*|announc\w*|launch\w*|introduc\w*|new|features?|"
+    r"generation|ajoute\w*|nouve\w*|génération|creation|création)\b")
+_MEDIA_BOTH_CJK = ("添加", "新增", "加码", "推出", "发布", "上线", "生成",
+                   "创作", "功能", "能力", "升級", "升级")
+
+
 def _media_model_launch(it):
     """媒体模型发布报道的版本集合，如 {('video', '2'), ('image', '2')}；
+    无版本号的双媒体生成发布记通配 {('video', '*'), ('image', '*')}；
     非发布角度（榜单/定价/对比/指南）返回空集。"""
     t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    if any(w in t for w in _MEDIA_GUARD):
+        return set()
     vers = {(m.group(1), m.group(2)[:-2] if m.group(2).endswith(".0") else m.group(2))
             for m in _MEDIA_VER.finditer(t)}
-    if not vers or any(w in t for w in _MEDIA_GUARD):
+    if vers:
+        if _MEDIA_LAUNCH_LAT.search(t) or any(w in t for w in _MEDIA_LAUNCH_CJK):
+            return vers
         return set()
-    if _MEDIA_LAUNCH_LAT.search(t) or any(w in t for w in _MEDIA_LAUNCH_CJK):
-        return vers
+    has_video = "video" in t or "视频" in t or "影片" in t or "vidéo" in t
+    has_image = "image" in t or "图像" in t or "图片" in t or "生图" in t
+    # 须含 Meta：Qiita 真实用法帖标题也含视频+图像+生成（12-01/12-13
+    # 两条），不加限定会把用法帖并进发布簇；官方 Newsroom 版标题无
+    # Meta 字样、不走通配，单独保留正合 T1 定位。实测通配命中 18 条
+    # 全属 12-17 Video/Image 2 发布簇，误并 0。
+    if "meta" in t and has_video and has_image and (
+            _MEDIA_BOTH_LAT.search(t) or any(w in t for w in _MEDIA_BOTH_CJK)):
+        return {("video", "*"), ("image", "*")}
     return set()
+
+
+def _media_launch_overlap(a, b):
+    """两组媒体发布版本是否同事件：同媒体且版本相同或任一为通配。"""
+    return any(ka == kb and (va == vb or va == "*" or vb == "*")
+               for ka, va in a for kb, vb in b)
+
+
+# 规则 (11) 用：实时语音模型发布事件，背景见 _same_topic 规则 (11)。
+# 只认 realtime voice / 实时语音专名 + 发布标记；对比/定价/榜单/指南守卫
+# 保留独立角度（OrcaRouter 对比系列、每分钟定价文不并入发布事件）。
+_VOICE_LAUNCH_LAT = re.compile(
+    r"\b(launch\w*|introduc\w*|releas\w*|opens?|opened|bring\w*|available|"
+    r"developer\w*|api|ouvre\w*|lance\w*)\b")
+_VOICE_LAUNCH_CJK = ("开放", "发布", "推出", "上线", "开发者")
+_VOICE_GUARD = ("对比", "定价", "价格", "每分钟", "榜单", "排行榜", "指南",
+                "如何", "pricing", "leaderboard", "guide", "how to", " vs ")
+
+
+def _voice_model_launch(it):
+    """是否为 Muse Realtime Voice 发布报道：标题（去 outlet 后缀）判定。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    if "realtime voice" not in t and "real-time voice" not in t and "实时语音" not in t:
+        return False
+    if any(w in t for w in _VOICE_GUARD):
+        return False
+    return bool(_VOICE_LAUNCH_LAT.search(t)) or any(w in t for w in _VOICE_LAUNCH_CJK)
 
 
 def _same_topic(a, b):
@@ -2982,7 +3033,9 @@ def _same_topic(a, b):
     详见 _platform_launch 与函数内注释；教程/对比守卫不并。
     (10) 2026-12-17 新增：Meta 眼镜上线 / 媒体模型发布（同事件 + 3 天内），
     详见 _glasses_launch/_media_model_launch 与函数内注释；指南/榜单/
-    定价/对比守卫不并。"""
+    定价/对比守卫不并。2026-12-18 补无版本号双媒体生成发布（通配版本）。
+    (11) 2026-12-18 新增：Muse Realtime Voice 发布（专名 + 发布标记 +
+    3 天内），详见 _voice_model_launch；对比/定价/榜单守卫不并。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -3125,7 +3178,24 @@ def _same_topic(a, b):
             if abs((pa - pb).total_seconds()) <= 3 * 86400:
                 if _glasses_launch(a) and _glasses_launch(b):
                     return True
-                if _media_model_launch(a) & _media_model_launch(b):
+                if _media_launch_overlap(_media_model_launch(a),
+                                         _media_model_launch(b)):
+                    return True
+        except TypeError:
+            pass
+    # (11) 2026-12-18 把关新增：Muse Realtime Voice 发布——12-17 晚
+    # 实时语音 API 开放，十余家媒体同报（opens/releases/introducing/
+    # 开放……API），措辞各异。背景：12-18 日报实时语音占 3 席（发布版
+    # itsdw + OrcaRouter 对比 + TechCrunch 定位文，后两者为独立角度
+    # 保留），发布版彼此靠规则 (2)(3) 只并掉一部分，热点/时间线仍有
+    # 多条同发布变体。30 天库实测：realtime voice/实时语音标题全部
+    # 出现在 12-17 这一波（此前 0 条），命中发布簇 10 条全属同一事件，
+    # 对比/定价/榜单 10 条被守卫保留（另 HN 裸标题 1 条无发布标记），
+    # 误并 0。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                if _voice_model_launch(a) and _voice_model_launch(b):
                     return True
         except TypeError:
             pass
