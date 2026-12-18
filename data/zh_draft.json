@@ -27127,5 +27127,39 @@
   "zh_oneliner": "Meta 被报道拟推出企业版 Muse，并拓展 WhatsApp 的 AI 功能。",
   "en_oneliner": "Meta is reported to plan an enterprise version of Muse and expand WhatsApp AI features.",
   "en_title": "Meta plans enterprise Muse to expand WhatsApp AI features"
+ },
+ "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUllSGNXbGVPbnlxM003QmYxLTNnZnVKc2hBek5lZ1BVNkVHMVo5NDRQOThBaDVQd1JxQkI5aFBWd0ZSVjVUMjZ2OG01UFhOZFp2MkpxX3M5YkJLanhDLTNOVHFodmJ2VkNZWHZLSWpJczFRTElEcVlzVFRQY2NJem9IUXhvbjZ2MDQtdkZ3YUhMQXAxb3pMakxaa2xCY2dfYmFQOVV2Vzg2QzJMRXgtU3ZzNGczN2NtZW4tMDcyTGNYQmJpQ0hDTFhuRG5QaXc1TDNRbWlKYw?oc=5": {
+  "zh_title": "Google 新 Gemini AI 智能体获得购物能力，与 Meta Muse 和 OpenAI Dots 竞争",
+  "zh_oneliner": "Google 为其 Gemini AI 智能体加入代为购物的能力，正面迎战 Meta Muse 与 OpenAI Dots 等个人智能体产品。",
+  "en_oneliner": "Google is giving its Gemini AI agent the ability to make purchases, taking on personal agent products such as Meta Muse and OpenAI Dots."
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclVCeEUxMkJYNGVxTnlYU2dYNk41Q2JDN09XWEJfYzVlenk0akdQcUVJcHRHY2ZRbFJGdWVBdFhhY25xV19qWjFEODRXTkxMMzEwNnV0VmVscWJCSGV5TlFuaHhKMHd1UzBXSW9YMUZjVEhyeE93Sklyak0xbjRFUXoxRGRRWmk0?oc=5": {
+  "zh_title": "Meta 开放 Muse 实时语音模型：每分钟 0.02 美元，支持中文",
+  "zh_oneliner": "Meta 开放 Muse 实时语音模型，按每分钟 0.02 美元计费，并支持中文语音交互。",
+  "en_oneliner": "Meta is opening its Muse real-time voice model at $0.02 per minute, with support for Chinese voice interactions.",
+  "en_title": "Meta Opens Muse Real-Time Voice Model at $0.02 per Minute, with Chinese Support"
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tYjh3Q0JOckotejRsX1lIcEk5RFdISENnMUJGcFJ2U2JtTmdyYzVSdTFhQXZ0QVdPVWhSSTJwOEpJZXh6dmtWeWxoWlY4djdnTXlZZkVOYzk?oc=5": {
+  "zh_title": "Meta 拟明年上半年推出企业版 Muse AI 助手",
+  "zh_oneliner": "Meta 计划在明年上半年推出面向企业的 Muse AI 助手版本，拓展其智能体产品线。",
+  "en_oneliner": "Meta plans to launch an enterprise edition of its Muse AI assistant in the first half of next year, expanding its agent product line.",
+  "en_title": "Meta Plans Enterprise Edition of Muse AI Assistant for First Half of Next Year"
+ },
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqakxDRDQ0R1NpODhjMzdRc25tZDFiTENUSzhxUjltZVVmU2dyQjNYUmJsMk1FMkMwSlRKOTZpX3pnT0cxLXcwbUhYcDdaWEdCRkpVQ0RLQW40elFh?oc=5": {
+  "zh_title": "Meta 拟推企业版 Muse，拓展 AI 功能",
+  "zh_oneliner": "Meta 计划推出企业版 Muse，以进一步扩展其 AI 助手的功能与应用场景。",
+  "en_oneliner": "Meta plans to launch an enterprise edition of Muse to further expand its AI assistant's features and use cases.",
+  "en_title": "Meta Plans Enterprise Muse to Expand AI Features"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/295ead1f5c793efd6d635f5ded5f2fdfd4230099": {
+  "zh_title": "ESP32：在头像下方显示研究活动（#849）",
+  "zh_oneliner": "Muse gadget SDK 的一次提交让 ESP32 设备在头像下方展示当前的研究活动状态。",
+  "en_oneliner": "A Muse gadget SDK commit makes the ESP32 device show its current research activity below the avatar."
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5c1B3R2Qza3N4ZkNEdHU2cFAyeTlORlA0X2NxNE54eUZuRjlodUxzWVlOTW53S1oyVXc2Y2pVbHRuZnFvbGFXNjlIUWlBTml3eTQyR0VhNTU?oc=5": {
+  "zh_title": "Meta 推出 Muse 实时语音模型，抢攻 AI 语音助手市场",
+  "zh_oneliner": "Meta 推出 Muse 实时语音模型，意在抢占 AI 语音助手市场的份额。",
+  "en_oneliner": "Meta has launched a Muse real-time voice model in a bid to capture share in the AI voice assistant market.",
+  "en_title": "Meta Launches Muse Real-Time Voice Model to Compete in AI Voice Assistant Market"
  }
 }
