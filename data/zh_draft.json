@@ -26780,5 +26780,54 @@
   "zh_title": "Meta 计划 2027 年上半年推出面向大企业的 Muse for Enterprise",
   "zh_oneliner": "Meta 计划在 2027 年上半年推出面向大型企业的 Muse 企业版，把智能体服务带进企业工作场景。",
   "en_oneliner": "Meta plans to launch an enterprise version of Muse for large companies in the first half of 2027, bringing its agent service into workplace settings."
+ },
+ "https://medium.com/@agentyak/muse-%E6%80%8E%E4%B9%88%E6%8B%89%E7%BE%A4-%E8%AE%A9%E4%B8%A4%E4%B8%AA-muse-%E4%BA%92%E7%9B%B8%E8%81%8A%E5%A4%A9-%E8%BF%98%E8%83%BD%E5%8A%A0%E4%B8%8A-claude-code-%E5%92%8C-codex-e5aaa3f35fb4?source=rss------meta_muse-5": {
+  "zh_title": "Muse 怎么拉群？让两个 Muse 互相聊天，还能加上 Claude Code 和 Codex",
+  "zh_oneliner": "作者演示如何把两个 Muse 拉进同一群聊互相对话，并接入 Claude Code 与 Codex 一起协作。",
+  "en_oneliner": "The author shows how to put two Muses in one group chat to talk to each other, with Claude Code and Codex joining the collaboration.",
+  "en_title": "How to Group-Chat Muse: Let Two Muses Talk to Each Other, Plus Claude Code and Codex"
+ },
+ "https://qiita.com/offhandapp/items/1ea83bddcca91fe74630": {
+  "zh_title": "如何用 MCP 把 Muse 与 Claude / ChatGPT 连起来——用 Offhand 互交任务",
+  "zh_oneliner": "文章介绍通过 MCP 连接 Muse 与 Claude、ChatGPT，并用 Offhand 在它们之间传递任务的方法。",
+  "en_oneliner": "The article explains how to connect Muse with Claude and ChatGPT via MCP and pass tasks between them using Offhand.",
+  "en_title": "How to Connect Muse with Claude / ChatGPT via MCP — Passing Tasks with Offhand"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/018f7ccdb0c6a337b6b05d8f56c27509c41e4f28": {
+  "zh_title": "esp32：通话注册改为 Kconfig 开关控制，并传入服务器主机（#839）",
+  "zh_oneliner": "这次提交把 esp32 的通话注册置于 Kconfig 配置开关之后，并新增传入服务器主机参数。",
+  "en_oneliner": "This commit gates esp32 call registration behind a Kconfig option and adds passing the server host."
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE95WEtsZFZHeU9yUDlVNFR5cjEtREpsUlUtMjJEZmpkNVZEY0tNVjVUaFlyZzJtM0dHQjREZDJ1VmZkZC01T3lnVDlsMWl3My1QSHRpQUs5S2JUTm5GbzBEZG9KME9iNHBOcU5jcG1ieEdzWFlBcEFnVEpB?oc=5": {
+  "zh_title": "Meta 企业版 AI 助理「Muse」2027 年上半年推出，急于回收巨额投资",
+  "zh_oneliner": "Meta 计划在 2027 年上半年推出企业版 Muse，外界关注其能否回收巨额 AI 投资。",
+  "en_oneliner": "Meta plans to launch an enterprise version of Muse in the first half of 2027, with attention on whether it can recoup its huge AI investment.",
+  "en_title": "Meta's Enterprise AI Assistant \"Muse\" to Launch in First Half of 2027 as It Seeks Return on Huge Investment"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnhTZGp2TmY4bWxVQVFKNHVoMW9KRl8zVFBVR1k2ZVZhbVptZkN1QktpNmlMQkYyb3VYOFlsNVFaaXU0VlJhc0dnRUJEUzFRMHpSWjB3Q0dtOEFQMUZyUGs4THllOXh6QjZFdFNlMEV6Q3Awb2prNFJPak9LVnA4VGRidlBkVW1CNndhZ1V4R1VpTURwRXc?oc=5": {
+  "zh_title": "Meta Muse 上线引发英国餐厅 AI 订位机器人乱象",
+  "zh_oneliner": "Muse 上线后，AI 订位机器人给英国餐厅带来了订位混乱。",
+  "en_oneliner": "After Muse launched, AI booking bots caused reservation chaos at UK restaurants."
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/22e0900cc9954a30d601553cf47a87a14f516e50": {
+  "zh_title": "esp32：让应用通过文字转语音服务朗读回复（#828）",
+  "zh_oneliner": "这次提交让 esp32 上的应用能通过文字转语音服务把回复朗读出来。",
+  "en_oneliner": "This commit lets an app on esp32 speak replies through a text-to-speech provider."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZDZTWl9ZbzhsV2w1NmM2b3dqX0szZldDVGE5Zkh3ZFZyZ1FOUGVrbTBSTi1PTEJwaWttQl9JcWZ0NFF0bTM2aV85eTlZYkhQMFFqNUZucXNVWnNFd2J5cVBOTXkxcTZXdUl4MDFnUmw1YVp6T2c?oc=5": {
+  "zh_title": "Meta 将于 2027 年上半年推出企业版 AI 助理「Muse」，急于回收巨额投资",
+  "zh_oneliner": "Meta 计划在 2027 年上半年推出企业版 Muse，希望借此回收巨额 AI 投入。",
+  "en_oneliner": "Meta plans to launch an enterprise version of Muse in the first half of 2027, hoping to recoup its massive AI investment."
+ },
+ "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSU5Yc0tLQmt0X2FzZm1ZLTdfZEFyRjgwSXRNQ0UwZTRXRG00aVZvb2J5cTVzX3piTEl5bjFtNWdnalN1TmFISms5cWpsajF5aFdLWVFFQmNLYVg1RVB2VU53NnlQQlppUkRtU0N4SXNORGowRnRoQjUycm9teW45NGhuZ2hYRFJkYTBoM0E2MmQ1NzZvYV9UYVdmaHRtMmRjZzBSN3BEUWp5aGdVTktBY3M0cVFwWDNFMkx1R3ZxVTJkQmVZa0JHRVdxWHhIWmo2c1RBRFNsSTU?oc=5": {
+  "zh_title": "Meta 向开发者开放 Muse 实时语音模型：API 每分钟 2 美分，静默时段也计费",
+  "zh_oneliner": "Meta 向开发者开放 Muse 实时语音模型 API，按每分钟 2 美分计费，静默时段也收费。",
+  "en_oneliner": "Meta opened the Muse real-time voice model API to developers at 2 cents per minute, with silent periods billed too.",
+  "en_title": "Meta Opens Muse Real-Time Voice Model to Developers: API at 2 Cents per Minute, Silence Billed Too"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/16d5371ab58f4e793f4bbc5eeb0b28b78d0f88f5": {
+  "zh_title": "esp32：从 ~/.config 加载 SDK 令牌并掩盖构建输出",
+  "zh_oneliner": "这次提交改为从 ~/.config 加载 SDK 令牌，并在构建输出中将其掩盖。",
+  "en_oneliner": "This commit loads the SDK token from ~/.config and masks it in build output."
  }
 }
