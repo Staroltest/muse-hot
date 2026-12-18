@@ -27246,5 +27246,28 @@
   "zh_oneliner": "实测显示 Muse 可将单张图片生成 30 秒带声音的短片，连橘猫的叫声也被补了出来。",
   "en_oneliner": "A hands-on test shows Muse turning a single image into a 30-second video with sound, even adding an extra meow from the orange cat.",
   "en_title": "Meta Muse Turns One Image Into a 30-Second Video With Sound, Orange Cat Meows Extra in Test"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/f138b236992ffae65474e9e46a37f8a59dbbf047": {
+  "zh_title": "ESP32：语音通话时可选择播放头像短片",
+  "zh_oneliner": "Muse gadget SDK 为 ESP32 设备新增可选功能，语音通话期间可播放头像短片。",
+  "en_oneliner": "The Muse gadget SDK adds an opt-in feature for ESP32 devices to play avatar clips during voice calls."
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlkzUnhYOU9Mcnpfa25DTVZNd1o4eXlwd3RGNlNzclRUNk5PTS0xb2Exc3dhSlZKNXlMU3doM04yWmppRVlXYUdTMlJnSjljb0lsSmlkalI1cUZYSWhpVUFTQnRZcXFQM1UtTlJGTnM0X0JxSlp0MHhDNUd5WGZMdU1ta0ZPdmFSM1pJMnNrSExmSTg?oc=5": {
+  "zh_title": "Meta AI 眼镜测试开放 Muse 助理，可自定义唤醒但功能有局限",
+  "zh_oneliner": "Meta AI 眼镜正测试开放 Muse 助理，支持自定义唤醒词，但可用功能仍有局限。",
+  "en_oneliner": "Meta AI glasses are testing access to the Muse assistant with custom wake words, though available features remain limited.",
+  "en_title": "Meta AI glasses test Muse assistant access with custom wake word but limited features"
+ },
+ "https://news.google.com/rss/articles/CBMixwJBVV95cUxNX05CZFUyZXhpeVQ1WVd4dzNiakMtQnNXZGFsNVFJZGZqY2VENFRoQlJPOTI4QWdubkVtbjJmWDh3WkRPYWdkcVN3elpzWVVkOVdvbm85Ym5IQ2JRYjViMm1fRDhHTjlzeWdLUkVvMUxNY19yby1zQVlzWXB3amZWZWNNcEZFOEtjTnd0RUFRel84Q2puY2U4dzFXUkxVVndVcjRYYUVtekNfZFhOaUJXdGdyLXQ4bkNXZWFGb3A5TnI3QzZHNnF6UnpwOGhQQ1RqUXNrUXQ0NjdoMkdxaUJ0THJtVFEtRXVpZGFqd19CYU9EN1JQbmdyeDMzMHJ5V2lIR2xVQUgycEVBNzQzb1otWHBVOW1KU25jVlBvcHc5ODZGVjA5UmswZlU2amhlNHp3QjZGYkkteHNuVFY4MDRGVlkwMzliQ2s?oc=5": {
+  "zh_title": "Meta：Muse AI 登陆智能眼镜，解放双手在后台处理任务",
+  "zh_oneliner": "Muse AI 登陆 Meta 智能眼镜，可在后台处理任务，让用户解放双手。",
+  "en_oneliner": "Muse AI arrives on Meta smart glasses, handling tasks in the background to keep users' hands free.",
+  "en_title": "Meta: Muse AI lands on smart glasses, handling tasks hands-free in the background"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82NnhPekQ0Si1RMXpPZUpKN2VObW9QbW9peDNJQVpyZDVZVkhGYmRKeF9JMDloYnBLdEhmMHBCVGN3RDNJVTlpSEloU3BXQQ?oc=5": {
+  "zh_title": "Meta 大当机！IG、FB、Muse、WhatsApp 故障，逾 3.2 万用户通报异常",
+  "zh_oneliner": "Meta 服务出现大范围故障，Instagram、Facebook、Muse 与 WhatsApp 受影响，逾 3.2 万用户通报异常。",
+  "en_oneliner": "Meta services suffered a major outage affecting Instagram, Facebook, Muse and WhatsApp, with over 32,000 users reporting problems.",
+  "en_title": "Meta major outage: Instagram, Facebook, Muse and WhatsApp down, over 32,000 users report issues"
  }
 }
