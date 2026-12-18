@@ -27589,5 +27589,54 @@
   "zh_oneliner": "Meta 为消费端 AI 智能体 Muse 新增图像与视频生成能力，推出 Muse Image 2 与 Muse Video 2。",
   "en_oneliner": "Meta has added image and video generation to its consumer AI agent Muse, launching Muse Image 2 and Muse Video 2.",
   "en_title": "Meta Adds Image and Video Generation to Consumer AI Agent Muse with Muse Image 2 and Muse Video 2"
+ },
+ "https://medium.com/the-science-tech-frontier/metas-muse-is-a-salesperson-with-a-pet-s-face-here-s-why-it-ll-reach-your-wallet-576dbcda2fb0?source=rss------muse-5": {
+  "zh_title": "Meta 的 Muse 是长着宠物脸的推销员，迟早会掏到你的钱包",
+  "zh_oneliner": "文章剖析 Muse 以宠物形象切入消费场景的打法，认为这种亲和力包装最终会转化为购买转化。",
+  "en_oneliner": "The piece dissects how Muse uses a pet persona to enter consumer scenarios, arguing the friendly packaging will eventually convert into purchases."
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12NFRNR1gwZi14d1d4c2E3TU9HYVh6bFZHbkxRZ09rZmhMS1NBMTZLMG1nU0EtaXlrcU9tTk5MM3hFUGhEU2NCR09LcENMSTNDb1Y0bEdB?oc=5": {
+  "zh_title": "Muse 新模型空降第一，AI 视频模型竞争白热化",
+  "zh_oneliner": "36氪视频盘点 Muse 新模型登顶榜单后，AI 视频模型赛道的激烈竞争态势。",
+  "en_oneliner": "A 36Kr video reviews the heated AI video model race after Muse's new model shot to the top of the rankings.",
+  "en_title": "Muse's New Model Debuts at No. 1 as AI Video Models Heat Up"
+ },
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUU9IRHhQTEtxeVJMTkF4ZVdFSnhRRWVVTlE3QTd0Y3duSVQ5LVlIYnlteHBad3JkZy1Qd3k5WktZNGc0aGNyTExzSHoxVEhLcnVCNl94NVJuSlA1N3VCV2laaTdzelQ4Sk1VczNCTjNXdEJDTG91dEZZMW13eE9HdWFzVXFGYkNGUV9ESElMLWktUjgzT0xyLThsME9hdHkyUXAtbUEzaC1JT2U1U3p5b0xR?oc=5": {
+  "zh_title": "Meta 筹备 Muse for Enterprise，剑指大型企业客户",
+  "zh_oneliner": "报道称 Meta 正准备推出面向企业的 Muse 版本，目标是拿下大型企业账户。",
+  "en_oneliner": "Meta is reportedly preparing an enterprise version of Muse aimed at winning large corporate accounts.",
+  "en_title": "Meta Prepares Muse for Enterprise to Win Large Accounts"
+ },
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVS1A1Z2RrQTRBVFJuT25PVEpINVlJdmlwNFZSLXNRVnpvMlBBemxCODMtQ2R0NnlBMG5FTEFTM29mTl84dzhCMVVVR25zYTFNRTcxcDJoR3VFSVAwTXBlcG1lT1lOSHhBa0s5X0hR?oc=5": {
+  "zh_title": "Muse Realtime Voice：将 Meta 语音能力接入音频项目",
+  "zh_oneliner": "教程介绍如何把 Muse 的实时语音能力集成进音频项目，适合想做语音交互的开发者参考。",
+  "en_oneliner": "A tutorial shows how to integrate Muse's realtime voice capabilities into an audio project, aimed at developers building voice interactions.",
+  "en_title": "Muse Realtime Voice: Integrating Meta's Voice into an Audio Project"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vWS1sMHZscDc3RnZhZUFTbTZJSEJNRVNIVkZvMlhFWnN1YlFpcXEtbU1UTDlpRmxNZmlrOGpBelhfTHJQVjNHbk01NnpzYzZPNWczRUpn?oc=5": {
+  "zh_title": "Meta AI 眼镜测试开放 Muse 助理，可自定义唤醒但功能有限",
+  "zh_oneliner": "Meta AI 眼镜开始测试 Muse 助理，支持自定义唤醒词，但目前可用功能仍有不少限制。",
+  "en_oneliner": "Meta AI glasses have begun testing the Muse assistant with customizable wake words, though available features remain limited for now.",
+  "en_title": "Meta AI Glasses Open Muse Assistant Testing With Custom Wake Word but Limited Features"
+ },
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xUmNWTlZlOTBVMDZtWFZZZWllQ3o3aERTcnlGX0d1X0xhUW1wbWxyNXNzY1kwc1d2d19lUmhSb2JBdGhEeVh2dlJzMFU2UzgzSE9ENF9WZmllVHVDWFE5LVJXNjlIUHc?oc=5": {
+  "zh_title": "Meta 向开发者开放 Muse 实时语音 API，每分钟 2 美分",
+  "zh_oneliner": "Meta 开放 Muse Realtime Voice API 供开发者接入，定价为每分钟 2 美分，主打低成本实时语音交互。",
+  "en_oneliner": "Meta has opened the Muse Realtime Voice API to developers at 2 cents per minute, pitching low-cost realtime voice interaction."
+ },
+ "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONmUzX193TlZvZXd0WkpmZXZ4VHdVRjBzOV81SjFOZHk1SUZ4MzUxcW1Cd1BTd3ltSHV3Q0hTaFFhOFFsNjJ4dDkyYVFqOTVwZUV5ODRxdFd2YXR0aG8tQ2ExaW13dFJNNG0xaFoxYUlIY2J2X0RrU0Z1RlFPMmdzUjE1R1NycW9nT1pYc0Nta2pLTVBNa0x2eUN2VFRDaVZ2bkxqRm9yTFFIOE1scTZndW03eEd2b3BC0gG-AUFVX3lxTE5oNXphWDlSU2JhMzhBcm1Qdm8wWjhsXzZnejFxb25xQ3YyZlJuemhvMVNadG40SWUwY19xYldFRlRObV9WbW5RckoxazA4cmg3alBsWFpoUHQ2cWYtc1hEYkszSkdzSDUtR3p0ZndVR1ZPamh5eEoxVFl2T1RYMlpjSl8yZkpwQ3VQSFdldGJVX2FMS3pLcFZKLVc2ZHZwekFPLXc4UzVvTXZLUkhnQkEtckUyVm12R2FlQjhiVGc?oc=5": {
+  "zh_title": "印度政府拟传唤 Meta，质询 WhatsApp AI 限制与 Muse 助理在印推出",
+  "zh_oneliner": "印度政府计划就 WhatsApp 对第三方 AI 的限制传唤 Meta，此时 Meta 正把自家 Muse 助理推向印度市场。",
+  "en_oneliner": "India's government plans to summon Meta over WhatsApp's restrictions on third-party AI as Meta rolls out its own Muse assistant in India."
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjNXbGhlSHpNTU5TU1V2TW1yRXF4NnNiVGM0ZlVwQjBXNHFxRGZqRnlvd1JENTVaSEVqVG5hRXVaVjVCaWdwcVpabmRaZ2VuWnBBaG02T0NlQWdRcDA3anc4YTVqRkdlUHlwcFlBdl9YWmVfTDQ5emx1SlQyN0dNWm9jcVB1Q1o0R1BncDcwU0tvZ1JK?oc=5": {
+  "zh_title": "Muse Image 2.0 与 Muse Video 2.0 已上线 Vercel AI Gateway",
+  "zh_oneliner": "Vercel 宣布 Muse Image 2.0 与 Muse Video 2.0 已接入其 AI Gateway，开发者可通过统一接口调用。",
+  "en_oneliner": "Vercel says Muse Image 2.0 and Muse Video 2.0 are now available on its AI Gateway for developers to call through a unified interface."
+ },
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zSHhGSWhQeDBTcEVvMlAzRHI3MHpoYmRaeTl5MVFjbmRKb3IyUEJwdHZyRjUyT0pNYTRYNzBoZHRJaFlnRlhZZmdGUV9iSnRoTUNuZEw3VQ?oc=5": {
+  "zh_title": "Meta 推出 Muse AI 智能体 Windows 应用",
+  "zh_oneliner": "Meta 发布 Muse AI 智能体的 Windows 版应用，让桌面用户也能直接使用 Muse 助理。",
+  "en_oneliner": "Meta has launched a Windows app for its Muse AI agent, bringing the Muse assistant to desktop users."
  }
 }
