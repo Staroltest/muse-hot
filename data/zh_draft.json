@@ -27269,5 +27269,28 @@
   "zh_oneliner": "Meta 服务出现大范围故障，Instagram、Facebook、Muse 与 WhatsApp 受影响，逾 3.2 万用户通报异常。",
   "en_oneliner": "Meta services suffered a major outage affecting Instagram, Facebook, Muse and WhatsApp, with over 32,000 users reporting problems.",
   "en_title": "Meta major outage: Instagram, Facebook, Muse and WhatsApp down, over 32,000 users report issues"
+ },
+ "https://qiita.com/maebahesioru/items/28972b5b65e84b83bc87": {
+  "zh_title": "为 Muse 做了个专属 SNS「musetter」",
+  "zh_oneliner": "作者为 Muse 打造了专属社交网络 musetter，探索智能体之间的社交玩法。",
+  "en_oneliner": "The author built musetter, a social network made specifically for Muse, exploring social interactions between agents.",
+  "en_title": "I built musetter, a social network just for Muse"
+ },
+ "https://github.com/facebookincubator/muse-gadget-sdk/commit/520f8b8fea345504399895b97b0ddd9cf2c7d18c": {
+  "zh_title": "skills：新增小米米家云设备技能（#632）",
+  "zh_oneliner": "Muse gadget SDK 新增小米米家云设备技能，让智能体可通过云端控制米家设备。",
+  "en_oneliner": "The Muse gadget SDK adds a Xiaomi Mijia cloud devices skill, letting agents control Mijia devices via the cloud."
+ },
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nNklNVEx4bEVTYUpEelJGOGo3V3plTV9wTlg4cVFxT1Bqc1hVUUxuTVVtTURoWnRGSUdsQjF2UWVwS1VEN2xZYkpwT2xrRmV1LU55eWRqcUkwaG93a2wwMjIwdjlkdlE?oc=5": {
+  "zh_title": "Meta 开放 Muse 实时语音 API，既有客服助理可接语音并沿用查单工具",
+  "zh_oneliner": "Meta 开放 Muse 实时语音 API，已有的客服助理可接入语音对话并继续使用查单等工具。",
+  "en_oneliner": "Meta opened the Muse real-time voice API, so existing customer-service assistants can take voice calls while reusing order-lookup tools.",
+  "en_title": "Meta opens Muse real-time voice API; existing support assistants can take voice and reuse order-lookup tools"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQWl6a2NvcVNiaGdyWWYtcVFnYlhaa3J6dUNaY05jRkdKVER6N3FFNjgzZmpJVGIzelBZSmtKbDJRLVVaNGltdmhoSXFZNnZENnFYSUs4SGRnR3VQY3dqc2xiZHpvMllDalNpcFV6MXc1X0l3ZlhfM2RDSnN4aU5wRlRZVQ?oc=5": {
+  "zh_title": "Meta 发表 Muse Video 2 与 Muse Image 2，影片最长 30 秒并原生同步音频",
+  "zh_oneliner": "Meta 发布 Muse Video 2 与 Muse Image 2，生成影片最长 30 秒且原生同步音频。",
+  "en_oneliner": "Meta unveiled Muse Video 2 and Muse Image 2, with videos up to 30 seconds and native synchronized audio.",
+  "en_title": "Meta unveils Muse Video 2 and Muse Image 2, videos up to 30 seconds with native synced audio"
  }
 }
