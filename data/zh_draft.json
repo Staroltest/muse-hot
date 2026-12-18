@@ -27458,5 +27458,32 @@
   "zh_oneliner": "作者记录用 H200 显卡以 BF16 精度做 LoRA 微调的实测过程，全程只用了约六分半钟。",
   "en_oneliner": "The author documents a BF16 LoRA fine-tuning run on an H200 GPU that finished in about six and a half minutes.",
   "en_title": "Muse Notes No. 6: BF16 LoRA Training in Six and a Half Minutes on an H200"
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDhYVlBHdGc5aFFCQkdrbmtCTjlpZVhILW9GT2R4YnJOYmFfeEhtVGRkR0l0U0hyeHBLdEY2RmM4ZkFtd0pDdi1aMGU4anl0bUNiZ1BVY1c0VnhWeVJzbTNQMDdCdFFsOE0zTkFJbHNaelcwRl9IM2IzVG1GU0dobHhBZ3FVODAwV1E?oc=5": {
+  "zh_title": "Meta Muse 实时语音在语音指数中排名第五",
+  "zh_oneliner": "一项语音指数排名显示，Meta Muse 的实时语音功能位列第五，供关注语音智能体表现的用户参考。",
+  "en_oneliner": "A speech index ranking places Meta Muse's realtime voice feature fifth, a reference point for users tracking voice agent performance."
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zUk5BSml1LWVFQkNuODVob3hER1VCcUw5aHY0WGlYbDI4MUFndDcyWERMclVBRlZYdjlmWkNFa2FjTnIxN2VmRngyaEc5RlVhTGVoTHRsWGZBT3RRSlRxWWROSzVvZw?oc=5": {
+  "zh_title": "Claude Duet 是什么？与 Meta Muse 有何不同？功能、费用与使用教程",
+  "zh_oneliner": "一篇对比文章介绍 Claude Duet 的功能与费用，并说明它与 Meta Muse 的差异和使用方法。",
+  "en_oneliner": "A comparison article introduces Claude Duet's features and pricing, and explains how it differs from Meta Muse and how to use it.",
+  "en_title": "What Is Claude Duet? How It Differs From Meta Muse: Features, Pricing and a How-To Guide"
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTY2R1ZJV0kxQ3dwVGprNjVjby1XY1p6VEt6QnhybTJ5WXlEM1F6MVY5WE93T0dmbHZfeVcwcE9VWkEtcGNHUUQyVlNiZ0k1VmplMExPTEZNSmU3MmpZT1h1T2RIQkVsZW1JZDBlbFhEaUJscHZnUThlcEhGQ25lRy1jT0kwb2FZbk1JRVBYbXBtbklxMlZHQ0pDRjh2N3JrOG1EVGpvSVk2M0FObi00dlJMNkxDSm8?oc=5": {
+  "zh_title": "Meta 推出 Muse Realtime Voice：AI 有了边说话边工作的“第二大脑”",
+  "zh_oneliner": "Meta 推出 Muse Realtime Voice，报道称其能在对话的同时在后台处理任务，如同拥有第二个大脑。",
+  "en_oneliner": "Meta has launched Muse Realtime Voice, reported to process tasks in the background while conversing, like having a second brain.",
+  "en_title": "Meta Launches Muse Realtime Voice: The AI Has a Second Brain That Works While It Talks"
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnlxSXdOMHktRDlvVFNRVmc4aUVIdWdDUS01ckFuNDdxdUtyUzhFeXhQLVJLSmF1cjJ0bnQzcHhzWkgtdFV2bHpaV0FFUllLZFdKdUx3TUVqdFpIMXFfMWJrelZKNExqQzQ0SmVmNE1hRV9NOGtWWFdQcXdNeDBWOXI4eHBOdHNSNHFlNjA0c0ZaQmdZQ0FFbEgzd2lWdE82MU9vWmdrSDlSS3lBQTZMbWM1ZHpqeEVqaUJ2VkNB0gHDAUFVX3lxTFBkRzR0c0xEbi1oZVEzYzJkMGgzcEx3dGZ5VjJlOHdKRzRpSTZlWHV4MUlqeDlhMmNWdDdGYVhWS0RSN0J3Z01jVUdFbW1wejRFMXRxOVRVeTlNeGpjUjU0VVJvZHV1VFFGejJycjBBRDJoUnBtY0ZzMnl3U254U2tGMWR3UWlGMjZtNUpHeVM4XzFmVGc3Nk1qQmRfQUNFWkVDZVcwb1dIc2Y2bW1lVUJZdmpWMFp4Z1k1ZHJsM1prbl9rNA?oc=5": {
+  "zh_title": "Meta 计划在 2027 年推出 Muse AI 助手的企业版",
+  "zh_oneliner": "报道称 Meta 计划于 2027 年推出 Muse AI 助手的企业版本，面向企业用户场景。",
+  "en_oneliner": "Meta reportedly plans to launch an enterprise version of its Muse AI assistant in 2027 for business users."
+ },
+ "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0xqSUJieW9tWXJhMGREZFljUlF5ZGoxTl90cUZESmFRX0JEMDhuc1BmTWpkOFZEdGxkSG9OSHpXNmoydkd3RUUwZkpRVzhSXzFmY3BCN0I2d1o2TllYNXpRQnJUOXhWeHl0WDdlNmV4LWxYUV8wamdaNmktUmNSSmw3dk9seWRJRTM0aXdNR2lKN1p0a2U3d1h5RWhLcGI2RnpzcmpZRTRhdVJidGYxbzZGWjNXLWUyckZTNnRNcnJoMXBzM3pCTXQ1ODFUUdIB0wFBVV95cUxPajd1OTh4a3lQRGNjcFRNMTd0WjFQTWxsd0tQdzVxeHNMNGxnVGRLdUNZaDJ0N3FDX25MQ1dUTVhYS0FPdnpoM2RMVlBaWWctSHZUX1JORzQybVg2TXV5bEVyTFRyaDdZM0hjZnNQSUROQWZXZEhMdmFVc2RTc0hpSHVHcG5DbVZRTnNLMGRrSnhtSm1rLTN1TlJUd2s0VXVsREJqUFZDZ0NpT0NMeHl1OFZXZDdjbG5YV2NycFFiV3NxUGNIdHFpakhJWjZiaVV2VnZF?oc=5": {
+  "zh_title": "Meta 计划为 2027 年推出 Muse AI 助手企业版",
+  "zh_oneliner": "另一则报道称，Meta 正筹备 Muse AI 助手的企业版，目标在 2027 年推出。",
+  "en_oneliner": "Another report says Meta is preparing an enterprise version of its Muse AI assistant, targeted for launch in 2027."
  }
 }
