@@ -26829,5 +26829,240 @@
   "zh_title": "esp32：从 ~/.config 加载 SDK 令牌并掩盖构建输出",
   "zh_oneliner": "这次提交改为从 ~/.config 加载 SDK 令牌，并在构建输出中将其掩盖。",
   "en_oneliner": "This commit loads the SDK token from ~/.config and masks it in build output."
+ },
+ "https://medium.com/@agentyak/connecter-deux-muse-ou-cr%C3%A9er-un-groupe-avec-plusieurs-ia-5-solutions-compar%C3%A9es-e64fd41d1092?source=rss------meta_muse-5": {
+  "zh_title": "连接两个 Muse 还是组建多 AI 群组：5 种方案对比",
+  "zh_oneliner": "文章对比五种让两个 Muse 协作或组建多 AI 群组的做法，帮助用户挑选适合自己的连接方式。",
+  "en_oneliner": "The article compares five ways to connect two Muse agents or build a multi-AI group, helping users pick the setup that fits them.",
+  "en_title": "Connect Two Muse Agents or Create a Multi-AI Group: 5 Solutions Compared"
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVJRUVhPbENLUEwwbU1mWDBxdFV0NXNDLVVld2cydElhX2ZYbVV4bUJLV3R0U1FKcXl0ak1HOW1GMFY1NmY4S3RqOXJZaVpVdHItbFhhdFMtc0tPdzFKZmhfb1YwZng3Wk5kb1NRSElMQzNOeHU2RzBDUDZkVWVMaTNPRGlZN3RVQjF6RjhBM3drdWJScDJBTUFpMnFoemNTcUUyNlJ0eGUybndXTU12SzZMQW90VW8?oc=5": {
+  "zh_title": "Meta 将于 2027 年推出 AI 助手 Muse 的企业版——The Information 报道",
+  "zh_oneliner": "据 The Information 报道，Meta 计划在 2027 年推出 Muse 企业版，把个人 AI 助手带进工作场景。",
+  "en_oneliner": "Meta reportedly plans to launch a business version of its Muse AI assistant in 2027, bringing the personal assistant into work settings."
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TcmV2OGh1VC1sYWRQcVpWT0tvTjFwSzRuZkFpQlpGTUFxamZlSHRrMTRrSGhCbFM3d2RfVW84OENLS3FYX2tKSklCRmRnd3ZQcGRIZGpBdzJpYllhaHQ2cTF6ZlpCUXlzb3hsN2pUNjLSAXhBVV95cUxQell1bktlN3FLQW1CdXJWcG9xMUNBTjBDU3Z5TlNvRVlZbzFOaVZEdHRqLVJrWE95bVliOS00bWhBRGllS1lUaGVuWmlaLTQ2VUI4ekdWRXJfWDlxMVRBUlJrYmVyc0pCdENOSkhwMkk4VnVjTFp2b1I?oc=5": {
+  "zh_title": "Muse Video 2 延长到 30 秒，挑战从第二个镜头开始",
+  "zh_oneliner": "Muse Video 2 的生成时长提升到 30 秒，文章指出真正的难点在于第二个镜头之后如何保持连贯。",
+  "en_oneliner": "Muse Video 2 now generates up to 30 seconds, and the article notes the real challenge is keeping coherence beyond the second shot.",
+  "en_title": "Muse Video 2 Reaches 30 Seconds, and the Challenge Starts at the Second Shot"
+ },
+ "https://shipwithmuse.live/builds/ugc-ad-from-one-prompt-no-character-sheet": {
+  "zh_title": "一条提示词生成 UGC 广告，无需角色设定表",
+  "zh_oneliner": "创作者只用一条提示词就生成了一支 UGC 风格广告，连角色设定表都不用准备。",
+  "en_oneliner": "A creator generated a UGC-style ad from a single prompt, without even preparing a character sheet."
+ },
+ "https://shipwithmuse.live/builds/dark-butterfly-a-short-film-made-through-higgsfield-mcp": {
+  "zh_title": "《Dark Butterfly》：通过 Higgsfield MCP 制作的短片",
+  "zh_oneliner": "这部名为《Dark Butterfly》的短片通过 Higgsfield MCP 完成，展示了 Muse 调用外部工具做视频的流程。",
+  "en_oneliner": "The short film Dark Butterfly was made through Higgsfield MCP, showing how Muse can call external tools for video work."
+ },
+ "https://shipwithmuse.live/builds/a-facelove-ad-in-one-prompt": {
+  "zh_title": "一条提示词做出 Facelove 广告",
+  "zh_oneliner": "一支 Facelove 广告仅凭一条提示词生成，展示了 Muse 做品牌短视频的速度。",
+  "en_oneliner": "A Facelove ad was generated from a single prompt, showing how fast Muse can produce branded short videos."
+ },
+ "https://shipwithmuse.live/builds/a-close-up-a-low-angle-and-a-wide-sunset-shot": {
+  "zh_title": "特写、低角度与日落全景三个镜头",
+  "zh_oneliner": "同一场景被拆成特写、低角度和日落全景三个镜头，测试 Muse 的多机位叙事能力。",
+  "en_oneliner": "One scene is broken into a close-up, a low angle and a wide sunset shot, testing Muse's multi-camera storytelling."
+ },
+ "https://shipwithmuse.live/builds/a-30-second-realism-test": {
+  "zh_title": "一次 30 秒写实感测试",
+  "zh_oneliner": "这次测试把生成时长拉满到 30 秒，检验 Muse Video 2 的写实画面能否全程稳住。",
+  "en_oneliner": "This test pushes generation to the full 30 seconds to see whether Muse Video 2's realistic visuals hold up throughout."
+ },
+ "https://shipwithmuse.live/builds/a-20-second-spice-meme": {
+  "zh_title": "一支 20 秒的香料梗视频",
+  "zh_oneliner": "一支 20 秒的香料主题梗视频，看看 Muse 做轻松搞笑短内容的效果如何。",
+  "en_oneliner": "A 20-second spice-themed meme video shows how Muse handles light, funny short-form content."
+ },
+ "https://shipwithmuse.live/builds/a-1990s-rave-with-a-personal-agent": {
+  "zh_title": "和个人智能体一起回到 1990 年代锐舞派对",
+  "zh_oneliner": "创作者让个人智能体带自己穿越回 1990 年代的锐舞派对，生成了一段复古氛围视频。",
+  "en_oneliner": "A creator had a personal agent take them back to a 1990s rave, generating a retro-styled video."
+ },
+ "https://shipwithmuse.live/builds/twenty-cuts-in-a-30-second-video-for-1-20": {
+  "zh_title": "1.20 美元做出 30 秒视频里的 20 个剪辑点",
+  "zh_oneliner": "这支 30 秒视频包含 20 个剪辑点，总成本只要 1.20 美元，展示了 Muse 视频生成的性价比。",
+  "en_oneliner": "This 30-second video packs in twenty cuts for just $1.20, showing the cost efficiency of Muse video generation."
+ },
+ "https://shipwithmuse.live/builds/turn-a-photo-into-an-instagram-story-with-restyle": {
+  "zh_title": "用 Restyle 把照片变成 Instagram 快拍",
+  "zh_oneliner": "Restyle 功能可以把一张普通照片改造成 Instagram 快拍风格，适合快速做社交内容。",
+  "en_oneliner": "The Restyle feature turns an ordinary photo into an Instagram Story-style post for quick social content."
+ },
+ "https://shipwithmuse.live/builds/the-keepers-of-odds-and-ends-a-9-minute-fable": {
+  "zh_title": "《The Keepers of Odds and Ends》：一则 9 分钟寓言",
+  "zh_oneliner": "这部 9 分钟的寓言短片由 Muse 参与制作，展示了长篇叙事视频的生成效果。",
+  "en_oneliner": "This 9-minute fable short was made with Muse, showing how it handles longer narrative video."
+ },
+ "https://shipwithmuse.live/builds/music-video-workflow-with-muse-video-2": {
+  "zh_title": "用 Muse Video 2 做音乐视频的工作流",
+  "zh_oneliner": "创作者分享了用 Muse Video 2 制作音乐视频的完整流程，从分镜到成片一步步拆解。",
+  "en_oneliner": "A creator shares the full workflow for making a music video with Muse Video 2, from storyboarding to the final cut."
+ },
+ "https://shipwithmuse.live/builds/muses-chaill-be-there-soon-india-teaser": {
+  "zh_title": "Muse 的“印度，茶马上就到”预告",
+  "zh_oneliner": "Muse 用一句“茶马上就到”的俏皮预告为登陆印度造势，引发当地用户关注。",
+  "en_oneliner": "Muse teased its India arrival with a playful 'chai'll be there soon' message that drew local attention."
+ },
+ "https://shipwithmuse.live/builds/muse-video-2-tests-from-short-dramas-to-commercials": {
+  "zh_title": "Muse Video 2 测试：从短剧到广告",
+  "zh_oneliner": "一组 Muse Video 2 的实测涵盖短剧和广告两种场景，对比它在不同题材下的表现。",
+  "en_oneliner": "A set of Muse Video 2 tests spans short dramas and commercials, comparing its performance across genres."
+ },
+ "https://shipwithmuse.live/builds/muse-video-2-on-higgsfield": {
+  "zh_title": "Higgsfield 上线 Muse Video 2",
+  "zh_oneliner": "Muse Video 2 已接入 Higgsfield 平台，用户可以在熟悉的创作工具里直接调用它。",
+  "en_oneliner": "Muse Video 2 is now available on Higgsfield, letting users call it from a familiar creative platform."
+ },
+ "https://shipwithmuse.live/builds/muse-video-2-and-muse-image-2-launch": {
+  "zh_title": "Muse Video 2 与 Muse Image 2 发布",
+  "zh_oneliner": "Muse Video 2 和 Muse Image 2 同步发布，图像与视频生成能力一起升级。",
+  "en_oneliner": "Muse Video 2 and Muse Image 2 launched together, upgrading image and video generation at once."
+ },
+ "https://shipwithmuse.live/builds/muse-touches-down-in-india": {
+  "zh_title": "Muse 正式登陆印度",
+  "zh_oneliner": "Muse 已在印度上线，当地用户现在可以直接使用这款个人 AI 助手。",
+  "en_oneliner": "Muse has launched in India, and local users can now use the personal AI assistant directly."
+ },
+ "https://shipwithmuse.live/builds/muse-india-launch-tutorial-in-hindi": {
+  "zh_title": "印地语版 Muse 印度上线教程",
+  "zh_oneliner": "这份印地语教程手把手教印度用户如何开通和使用 Muse。",
+  "en_oneliner": "This Hindi-language tutorial walks Indian users through getting started with Muse."
+ },
+ "https://shipwithmuse.live/builds/muse-in-india-setup-pricing-and-7-use-cases": {
+  "zh_title": "Muse 在印度：开通、定价与 7 个用例",
+  "zh_oneliner": "文章汇总了 Muse 在印度的开通方式、定价信息和 7 个实用场景。",
+  "en_oneliner": "The article rounds up Muse's setup, pricing and seven practical use cases in India."
+ },
+ "https://shipwithmuse.live/builds/installing-muse-in-india-no-vpn-needed": {
+  "zh_title": "在印度安装 Muse，无需 VPN",
+  "zh_oneliner": "印度用户现在可以直接安装 Muse，不再需要借助 VPN 绕行。",
+  "en_oneliner": "Users in India can now install Muse directly, with no VPN workaround needed."
+ },
+ "https://shipwithmuse.live/builds/india-launch-explainer-thread-platforms-and-pricing": {
+  "zh_title": "印度上线解读帖：平台与定价",
+  "zh_oneliner": "这条解读帖梳理了 Muse 在印度支持的平台和定价细节，方便新用户快速上手。",
+  "en_oneliner": "This explainer thread breaks down Muse's supported platforms and pricing in India for new users."
+ },
+ "https://shipwithmuse.live/builds/eight-animation-scenes-with-muse-video-2": {
+  "zh_title": "用 Muse Video 2 做八个动画场景",
+  "zh_oneliner": "创作者用 Muse Video 2 一口气生成了八个动画场景，测试它的风格一致性。",
+  "en_oneliner": "A creator generated eight animation scenes with Muse Video 2 to test its style consistency."
+ },
+ "https://shipwithmuse.live/builds/direct-an-image-with-references-before-animating-it": {
+  "zh_title": "先用参考图导演画面，再让它动起来",
+  "zh_oneliner": "先用参考图把静态画面导演到位，再转成动画，是控制 Muse 视频效果的实用技巧。",
+  "en_oneliner": "Directing a still image with references before animating it is a practical trick for controlling Muse video results."
+ },
+ "https://shipwithmuse.live/builds/digit-how-to-use-muse-on-whatsapp-in-india": {
+  "zh_title": "Digit 教你在印度通过 WhatsApp 使用 Muse",
+  "zh_oneliner": "Digit 出了一份指南，教印度用户如何在 WhatsApp 里直接使用 Muse。",
+  "en_oneliner": "Digit published a guide on how users in India can use Muse right inside WhatsApp."
+ },
+ "https://shipwithmuse.live/builds/continue-existing-footage-with-sound": {
+  "zh_title": "带着声音续接已有素材",
+  "zh_oneliner": "Muse 可以接续已有视频素材继续生成，并同时带上声音，让长镜头更容易做。",
+  "en_oneliner": "Muse can continue existing footage while adding sound, making longer shots easier to produce."
+ },
+ "https://shipwithmuse.live/builds/census-a-two-act-short-film": {
+  "zh_title": "《CENSUS》：一部两幕短片",
+  "zh_oneliner": "《CENSUS》是一部两幕结构的短片，展示了 Muse 参与完整叙事创作的能力。",
+  "en_oneliner": "CENSUS is a two-act short film showing how Muse can take part in complete narrative creation."
+ },
+ "https://shipwithmuse.live/builds/census-a-sci-fi-short-made-with-muse-video-2": {
+  "zh_title": "《CENSUS》：用 Muse Video 2 制作的科幻短片",
+  "zh_oneliner": "科幻短片《CENSUS》由 Muse Video 2 制作完成，是新模型叙事能力的又一例证。",
+  "en_oneliner": "The sci-fi short CENSUS was made with Muse Video 2, another example of the new model's storytelling ability."
+ },
+ "https://shipwithmuse.live/builds/before-nine-a-british-crime-drama": {
+  "zh_title": "《Before Nine》：一部英式犯罪剧",
+  "zh_oneliner": "《Before Nine》是一部英式犯罪题材短剧，用 Muse 生成了完整的剧情片段。",
+  "en_oneliner": "Before Nine is a British crime drama short with full story scenes generated by Muse."
+ },
+ "https://shipwithmuse.live/builds/an-edited-still-as-the-reference-for-a-video-with-sound": {
+  "zh_title": "用修好的静帧做带声音视频的参考",
+  "zh_oneliner": "先把静帧修好再当作参考图，生成的带声音视频会更贴合预期画面。",
+  "en_oneliner": "Editing a still first and using it as the reference makes the resulting video with sound match the intended frame more closely."
+ },
+ "https://shipwithmuse.live/builds/an-acting-test-with-reflections-and-readable-text": {
+  "zh_title": "带反光与可读文字的表演测试",
+  "zh_oneliner": "这次表演测试特意加入反光和可读文字两个难点，检验 Muse Video 2 的细节处理。",
+  "en_oneliner": "This acting test deliberately adds reflections and readable text to probe Muse Video 2's handling of detail."
+ },
+ "https://shipwithmuse.live/builds/a-cinematic-sample-alongside-the-higgsfield-arena-rankings": {
+  "zh_title": "Higgsfield Arena 排名旁的电影感样片",
+  "zh_oneliner": "一支电影感样片与 Higgsfield Arena 的排名一起放出，方便对照 Muse 的实际水平。",
+  "en_oneliner": "A cinematic sample is shown alongside the Higgsfield Arena rankings, making it easy to gauge Muse's actual level."
+ },
+ "https://shipwithmuse.live/builds/a-30-second-edit-from-a-single-text-prompt": {
+  "zh_title": "一条文字提示词剪出 30 秒成片",
+  "zh_oneliner": "只用一条文字提示词就剪出了一支 30 秒成片，展示 Muse 的一键成片能力。",
+  "en_oneliner": "A single text prompt produced a finished 30-second edit, showing Muse's one-shot video ability."
+ },
+ "https://shipwithmuse.live/builds/a-2-40-test-of-spatial-continuity": {
+  "zh_title": "一次 2.40 美元的空间连续性测试",
+  "zh_oneliner": "这次只花 2.40 美元的测试专门检验 Muse 生成视频的空间连续性是否靠谱。",
+  "en_oneliner": "This $2.40 test specifically checks whether Muse's generated video keeps spatial continuity intact."
+ },
+ "https://shipwithmuse.live/builds/meta-announces-muse-in-india-with-zomato-swiggy-and-17-brands": {
+  "zh_title": "Meta 宣布 Muse 登陆印度，携手 Zomato、Swiggy 等 17 个品牌",
+  "zh_oneliner": "Meta 宣布 Muse 在印度上线，并与 Zomato、Swiggy 等 17 个品牌合作落地本地场景。",
+  "en_oneliner": "Meta announced Muse's India launch with Zomato, Swiggy and 17 brands partnering on local use cases."
+ },
+ "https://shipwithmuse.live/builds/a-spare-mac-for-muse-to-run-claude-code": {
+  "zh_title": "拿一台闲置 Mac 让 Muse 跑 Claude Code",
+  "zh_oneliner": "用户拿一台闲置 Mac 专门给 Muse 跑 Claude Code，把个人智能体变成编程助手。",
+  "en_oneliner": "A user dedicated a spare Mac to Muse running Claude Code, turning the personal agent into a coding assistant."
+ },
+ "https://shipwithmuse.live/builds/muse2grid-parallel-muse-workers-over-mcp": {
+  "zh_title": "Muse2Grid：通过 MCP 并行调度多个 Muse 工人",
+  "zh_oneliner": "Muse2Grid 通过 MCP 并行调度多个 Muse 工人，让复杂任务可以拆开同时推进。",
+  "en_oneliner": "Muse2Grid runs parallel Muse workers over MCP so complex tasks can be split and advanced at once."
+ },
+ "https://shipwithmuse.live/builds/a-skate-game-and-a-text-editor-with-muse-ember-1-1": {
+  "zh_title": "用 Muse Ember 1.1 做的滑板游戏和文本编辑器",
+  "zh_oneliner": "开发者用 Muse Ember 1.1 做出了一个滑板游戏和一个文本编辑器，展示小模型的动手能力。",
+  "en_oneliner": "A developer built a skate game and a text editor with Muse Ember 1.1, showing what the small model can do."
+ },
+ "https://shipwithmuse.live/builds/reverse-engineered-muse-into-an-iphone-agent-app": {
+  "zh_title": "逆向 Muse 做成 iPhone 智能体应用",
+  "zh_oneliner": "有人逆向了 Muse 并把它做成 iPhone 上的智能体应用，探索手机端个人智能体的可能。",
+  "en_oneliner": "Someone reverse-engineered Muse into an iPhone agent app, exploring personal agents on the phone."
+ },
+ "https://shipwithmuse.live/builds/museconnect-muse-in-qq-telegram-and-chat-groups": {
+  "zh_title": "MuseConnect：把 Muse 接进 QQ、Telegram 和聊天群",
+  "zh_oneliner": "MuseConnect 让 Muse 进入 QQ、Telegram 和各类聊天群，在群聊里直接帮忙。",
+  "en_oneliner": "MuseConnect brings Muse into QQ, Telegram and chat groups so it can help right inside conversations."
+ },
+ "https://shipwithmuse.live/builds/muse-mcp-bridge-task-inbox-for-claude-gemini-and-muse": {
+  "zh_title": "muse-mcp-bridge：给 Claude、Gemini 和 Muse 的任务收件箱",
+  "zh_oneliner": "muse-mcp-bridge 为 Claude、Gemini 和 Muse 提供统一的任务收件箱，方便多智能体协作。",
+  "en_oneliner": "muse-mcp-bridge provides a shared task inbox for Claude, Gemini and Muse to support multi-agent collaboration."
+ },
+ "https://shipwithmuse.live/builds/muse-charm-against-iphone-shortcuts": {
+  "zh_title": "Muse Charm 对比 iPhone 快捷指令",
+  "zh_oneliner": "这篇对比把 Muse Charm 和 iPhone 快捷指令放在一起，看谁更适合日常自动化。",
+  "en_oneliner": "This comparison pits Muse Charm against iPhone Shortcuts to see which fits everyday automation better."
+ },
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oc1R4YzljdEN4cjhNYVZEQlBHQnJfTlNUMXJ1NC1QTTVPdWJCOEp4VS1NU0IzclRPbnQ2c3BXV2tDVGlSSXRHYWlxT2tSVEE?oc=5": {
+  "zh_title": "Cox 备忘录曝光：Meta Muse 企业版 2027 年上半年推出，对决微软 Copilot",
+  "zh_oneliner": "曝光的 Cox 备忘录显示，Meta 计划 2027 年上半年推出 Muse 企业版，正面竞争微软 Copilot。",
+  "en_oneliner": "A leaked Cox memo shows Meta plans to launch Muse for business in the first half of 2027, taking on Microsoft Copilot.",
+  "en_title": "Cox Memo Leaks: Meta’s Muse for Business Arrives in H1 2027 to Rival Microsoft Copilot"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVRyRjMwZjVfSDVobmJzOHdqcGRxelQ3am1wRm9hektfZWk2TjE3UTR5Y1VtOVcxTzFyRHhGV3dUWmRCdElsVGxoZHlhWE54NkNFci03RkZnU21HM0EzZ3R1bUpzdmZGZ1Z5Z1p5WHd5UkVwRmlWRWJvYWRoVHZXMUJBRFNUajlQbWpOaURDbnJMcGpYQ1BpbnJQalVOeTQ?oc=5": {
+  "zh_title": "Meta 2027 AI 蓝图曝光：推企业版 Muse，拓展 WhatsApp AI",
+  "zh_oneliner": "曝光的 Meta 2027 年 AI 蓝图包括推出企业版 Muse，并把 AI 能力进一步带进 WhatsApp。",
+  "en_oneliner": "Meta's leaked 2027 AI blueprint includes launching Muse for business and expanding AI inside WhatsApp.",
+  "en_title": "Meta’s 2027 AI Blueprint Leaks: Muse for Business and More WhatsApp AI"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3B2djM3WWdEeFltZ2JkM1h4UDNZLWhaLXlGY2N3ZmJ6Vm1sTHVCSkZ3aUgxMElGYXc2eTFGenF3TWNSMjJtLTBZOG9Vemt2aDRONmlMNm4wYzVDMkFfdHlrZWk5REJrc2JuVXhLN3hBNW9Qc1R0TEVZeV9yelBOcnktMGRfRGtk?oc=5": {
+  "zh_title": "Meta 传明年上半年推出企业版 Muse AI 助理，周四股价涨 3.82% 重返 700 美元",
+  "zh_oneliner": "消息称 Meta 明年上半年将推出企业版 Muse AI 助理，周四股价上涨 3.82%，重返 700 美元。",
+  "en_oneliner": "Meta reportedly plans a business version of its Muse AI assistant in the first half of next year, and its shares rose 3.82% on Thursday back above $700.",
+  "en_title": "Meta Reportedly Launching Muse for Business in H1 Next Year; Shares Jump 3.82% Back Above $700"
  }
 }
