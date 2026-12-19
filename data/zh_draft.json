@@ -28291,5 +28291,34 @@
   "zh_oneliner": "Meta 扩大 AI 硬件整合，推出个人助理 Muse 并结合智能眼镜，试图抢占 AI 生态系入口。",
   "en_oneliner": "Meta is expanding its AI hardware integration, pairing the Muse personal assistant with smart glasses to compete for the AI ecosystem.",
   "en_title": "Meta expands AI hardware integration, pushing Muse personal assistant and smart glasses to capture the ecosystem"
+ },
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXJVUFFZSnVSdmlCV3BzNGZoZjIwdXFIVGppN0xzVTNsWV92VzlNRW94ZWFBd1E0clItejhJZXlYTTdpOHZORXR4QndITDRNUjhyM2JfYkE0dHE4ZXlaWE5UYmtEUWlHUUV3b2I3NnhHS0w5bUxDd2hwRi11TWtQakVn?oc=5": {
+  "zh_title": "Meta Muse Video 2 在五项视频榜单中居首",
+  "zh_oneliner": "remio 报道称，Meta 的 Muse Video 2 在五项视频类排行榜中位列第一，显示其视频生成能力获得榜单认可。",
+  "en_oneliner": "remio reports that Meta's Muse Video 2 ranks first in five video leaderboards, indicating recognition of its video generation capabilities.",
+  "en_title": "Meta Muse Video 2 leads five video rankings"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjZCb1FiZHpIR2t6QUZXOXRJVnBlemYwbTBKcXk5YjFwSl9UVUpCb3lxaW01OTY2TTZMaDhmeDBiMExCOEYzMTRRODdWUzBaVHI0STIxakNHcDh1aGJWYjRBeHNEZFJBRm5DWERUbEt4THNHWE1DTGZHcEdNamJSQ2psS3ZYTzZxVWNwVG5R?oc=5": {
+  "zh_title": "Meta Muse Realtime Voice 在语音到语音指数中排名第五",
+  "zh_oneliner": "remio 报道称，Meta 的 Muse Realtime Voice 在 Speech to Speech Index 中位列第五，展现其实时语音交互表现。",
+  "en_oneliner": "remio reports that Meta's Muse Realtime Voice ranks fifth in the Speech to Speech Index, showing its real-time voice interaction performance.",
+  "en_title": "Meta Muse Realtime Voice ranks fifth in the Speech to Speech Index"
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2pqUW11dllRNXdnUHFJZTBNZXNLYXdHQ1BZMTZWQjM5QUpTLXdPb2RDWDA3cEJDOEQ2NXliTU42dGdHa2FKb1hwZm1aN0J0ajcwTFZ1SUpBaWN1SXo2TU54cF9vbDRiSlJsNWJ0RjNzVGc2elA2TkZtZnpaYmRpblNWMW5SWlE?oc=5": {
+  "zh_title": "Meta Muse Glimmer 1.5 在一项 AI 基准测试中获得 31 分",
+  "zh_oneliner": "remio 报道称，Meta 的 Muse Glimmer 1.5 在一项 AI 基准测试中取得 31 分，为评估该模型能力提供了新的参考。",
+  "en_oneliner": "remio reports that Meta's Muse Glimmer 1.5 scored 31 points in an AI benchmark, offering a new reference for assessing the model's capabilities.",
+  "en_title": "Meta Muse Glimmer 1.5 scores 31 points in an AI benchmark"
+ },
+ "https://www.ithome.com/1/044/486.htm": {
+  "zh_title": "Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文",
+  "zh_oneliner": "IT之家报道称，Meta 发布 Muse Glimmer 1.5 本地 AI 模型，可在 32GB 显存下支持 100 万词元上下文。",
+  "en_oneliner": "IT Home reports that Meta has released Muse Glimmer 1.5, a local AI model that supports a one-million-token context with 32GB of video memory.",
+  "en_title": "Meta's strongest local AI model: Muse Glimmer 1.5 launches with a one-million-token context fitting in 32GB of VRAM"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVFrVDd6S2NDaTIwYlc5VFdvb3AyMTJnanZmZkxIU0UyeFdMSlQwRkoxaEg1MDNqVHFxY21YRmVDcDFDb3Uyd3ctZER0Vl9UTnlEVnZ0V19MRm95NG1GajZlSkVJV0ZQamd6TGJyUjZjTWU2eURVNXF4OUxESzN5Y214aE5pUWZsZDJYMEVZYkM2MzduX0N5eGNnTmlEOFZBSmNZLU5ZSQ?oc=5": {
+  "zh_title": "Meta 推出 Muse Glimmer 1.5：300 亿参数开放权重模型，支持本地运行",
+  "zh_oneliner": "Dealroom 报道称，Meta 已推出 Muse Glimmer 1.5，这是一款 300 亿参数的开放权重模型，并支持本地运行环境。",
+  "en_oneliner": "Dealroom reports that Meta has shipped Muse Glimmer 1.5, a 30-billion-parameter open-weight model with a local runtime."
  }
 }
