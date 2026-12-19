@@ -459,7 +459,7 @@ function computeMeta(it){
   var score=0,reason='';
   if(IH_CFG){
     var pub=new Date(it.published);
-    var ageH=(Date.now()-pub.getTime())/3600000;
+    var ageH=Math.max(0,(Date.now()-pub.getTime())/3600000);
     score=IH_CFG.base;
     for(var i=0;i<IH_CFG.recency.length;i++){
       var r=IH_CFG.recency[i];
