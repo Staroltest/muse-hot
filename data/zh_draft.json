@@ -28568,5 +28568,23 @@
   "zh_title": "Unsloth v0.1.939-beta 新增 Meta Muse Glimmer 1.5 与 Mistral 5 Nano 支持",
   "zh_oneliner": "Unsloth 发布 v0.1.939-beta 版本，新增对 Meta Muse Glimmer 1.5 和 Mistral 5 Nano 的支持，方便开发者在本地工具链中试用这些模型。",
   "en_oneliner": "Unsloth released v0.1.939-beta adding support for Meta Muse Glimmer 1.5 and Mistral 5 Nano, making it easier for developers to try these models in local toolchains."
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CQ3ZYeDB6ekp3TVVOb1Jtdk5ZckZUTFJPY3A4Q0NiWDJFeHlUbG1EaGV2bDM3LW5ZMml5Y1ZJOVY4RkZjZXlTQnR2OHM?oc=5": {
+  "zh_title": "Meta拟明年上半年推出企业版Muse AI助手",
+  "zh_oneliner": "据报道Meta计划在明年上半年推出面向企业的Muse AI助手版本，瞄准企业级智能体应用场景。",
+  "en_oneliner": "Meta reportedly plans to launch an enterprise edition of its Muse AI assistant in the first half of next year, targeting enterprise agent use cases.",
+  "en_title": "Meta Reportedly Plans Enterprise Edition of Muse AI Assistant for First Half of Next Year"
+ },
+ "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkU0a2s5Ni12enRIUXJZNi1pNS1ORy1FNHVaYkdHcUlPa1E4TDRjdFJ1dTlWWmV6VGNIVXJwd3k2WFRwZkRBR0xOMDBJUmNsSW9QNGZLclZ5RDhYVWFiUFFXUzhZcllOekJtWHJuUHRsTEZocFpDbjFmMTFNMW9PTHZjYmFmemJQZDRkLWo0LTE2aWNxcFAyOVl6ay1PTzNCOFEzT3dwU3BQcUdjSFFqcG1xNUZTWUFv?oc=5": {
+  "zh_title": "Meta的Muse Glimmer 1.5只需一张24GB显卡就能离线写代码",
+  "zh_oneliner": "Meta的Muse Glimmer 1.5模型可在单张24GB显卡上离线运行并编写代码，降低了本地部署智能体的硬件门槛。",
+  "en_oneliner": "Meta's Muse Glimmer 1.5 can run offline and write code on a single 24GB graphics card, lowering the hardware bar for local agent deployment.",
+  "en_title": "Meta's Muse Glimmer 1.5 Codes Offline on a Single 24GB Graphics Card"
+ },
+ "https://news.google.com/rss/articles/CBMiswJBVV95cUxQOHp4NFNtakRXNXV0dEJaNy1QY3gtb2Z6OGxYN1JTYVRudFRrVVVXZ1RreTRya0t6ZXQ3NUd5YnZHcXdpUWEwZWRPMWZpY2VCZUpIWmlhUUNnS3lPYXVCN05xSGhxcV9ubmxGd2l1NmU3TWZueGYtUnpfdktzTkJzUTFVekZYQ0dmTzktZEpUZy1FXzJTUi1fWHdqU0tvTW9nVVUyNk9kN3U5ZGQyQmtQTG50TVJ1b1FsbEtZanc3RnNwNDZHRTZXbTN4U2tkT1UwSGxFV3p0Szc4MklUMTJreEZUVXhTOGw1Smk1N3Z6QmZUbFUwUmhVcWtGU1BMTUtMdExGdHNwaG1DYjR5OEl6U0p4bFFfV0pZVnRZMTg5T2t0WEJsY3NJUVJTaGNEenJTV05r?oc=5": {
+  "zh_title": "Meta的Muse Glimmer 1.5只需一张24GB显卡就能离线写代码",
+  "zh_oneliner": "Meta的Muse Glimmer 1.5只需一张24GB显卡即可离线编写程序，让本地运行AI智能体变得更易实现。",
+  "en_oneliner": "Meta's Muse Glimmer 1.5 needs only a single 24GB graphics card to code offline, making local AI agent deployment easier to achieve.",
+  "en_title": "Meta's Muse Glimmer 1.5 Can Code Offline on a Single 24GB Graphics Card"
  }
 }
