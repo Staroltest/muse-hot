@@ -28148,5 +28148,25 @@
   "zh_oneliner": "Muse 进入台湾市场成为 AI 购物入口，文章探讨卖家官网应如何优化，才能被 AI 正确理解与推荐。",
   "en_oneliner": "As Muse enters Taiwan as an AI shopping gateway, the article explores how seller websites should optimize so AI can understand and recommend them correctly.",
   "en_title": "AI shopping gateway: Muse arrives in Taiwan, and how seller websites can make themselves readable to AI"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaTJiQjZILTRaRmdjU1U2Ulh3allnel96OE5PRldLaThBNEJ1Qjk1U0lOd3loelJZQjFTQzR3c19SQVAyaE9NbDY1SEVhNFlUdHJjLVVqZURZTC1ySzdITEp0NHpXUFpVLUY2TnVlc0ptY015MlNSeW1KMTI1aVprWmZPWmRFT1JuY2YxamdVTFB0aW5iV1NsY3BCVWktYVhFTmJ4SmlWdEFZdw?oc=5": {
+  "zh_title": "Meta 或将用 Muse 对话摘要影响 Facebook 与 Instagram 广告",
+  "zh_oneliner": "报道称 Meta 可能把 Muse 对话摘要用于塑造 Facebook 与 Instagram 上的广告投放。",
+  "en_oneliner": "A report says Meta may use Muse conversation summaries to shape ads on Facebook and Instagram."
+ },
+ "https://www.allthingsmuse.com/articles/muse-interests-connector-facebook-instagram": {
+  "zh_title": "Meta 将允许 Muse 与 Facebook、Instagram 共享兴趣摘要，广告用途推迟至 2027 年 3 月 31 日",
+  "zh_oneliner": "Muse 将可向 Facebook 与 Instagram 提供用户兴趣摘要，但相关信息用于广告的时间被推迟到 2027 年 3 月 31 日。",
+  "en_oneliner": "Muse will be able to share an interests summary with Facebook and Instagram, while use of that information for ads is held until March 31, 2027."
+ },
+ "https://www.allthingsmuse.com/articles/meta-releases-muse-glimmer-1-5": {
+  "zh_title": "Meta 发布 Muse Glimmer 1.5：可在单张消费级 GPU 上本地运行编程智能体的 30B 模型",
+  "zh_oneliner": "Meta 推出的 Muse Glimmer 1.5 是 30B 模型，主打在单张消费级 GPU 上本地运行编程智能体。",
+  "en_oneliner": "Meta's Muse Glimmer 1.5 is a 30B model designed to run coding agents locally on a single consumer GPU."
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT1l5ZWdZdFJrTUlaeDIyTU1lWEpsVnc0NXBYMUowSXBSaXZCS0I4TmVlU18yeTFWU2txNXdiWGZCdkdpcGR6VXBNaFRmWURzaTFieVdzR3ppQjNCdTdoR3JTZ1JaQ2tzX2tMYW1iSjlOdzI5QkFZTWxDZDJicGV3cWdibFFXMFhZbjNjZDcyT3I?oc=5": {
+  "zh_title": "Meta 可用你的 Muse 对话为 Facebook 与 Instagram 个性化广告",
+  "zh_oneliner": "Engadget 报道称，Meta 可利用用户与 Muse 的对话内容来个性化 Facebook 与 Instagram 上的广告。",
+  "en_oneliner": "Engadget reports that Meta can use your Muse conversations to personalize ads on Facebook and Instagram."
  }
 }
