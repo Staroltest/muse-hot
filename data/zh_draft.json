@@ -28735,5 +28735,21 @@
   "zh_oneliner": "pro-gamer.fr 称 Meta 的 Muse Glimmer 1.5 在单张 GPU 上运行时表现超过 Qwen4。",
   "en_oneliner": "pro-gamer.fr says Meta's Muse Glimmer 1.5 outperforms Qwen4 while running on a single GPU.",
   "en_title": "Muse Glimmer 1.5: Meta's AI Beats Qwen4 on a Single GPU"
+ },
+ "https://medium.com/@379.montazeri/the-new-wave-of-ai-wearables-meta-muse-charm-ray-ban-meta-gen-3-and-htc-ai-pendant-compared-cd0aca621711?source=rss------muse-5": {
+  "zh_title": "AI 可穿戴设备新浪潮：Meta Muse Charm、Ray-Ban Meta Gen 3 与 HTC AI 吊坠横评",
+  "zh_oneliner": "文章横向对比 Meta Muse Charm、Ray-Ban Meta Gen 3 与 HTC AI 吊坠，梳理新一代 AI 可穿戴设备的形态与定位差异。",
+  "en_oneliner": "The article compares the Meta Muse Charm, Ray-Ban Meta Gen 3 and HTC AI Pendant, outlining how the new wave of AI wearables differ in form and positioning."
+ },
+ "https://qiita.com/mamono210/items/d3876ed6c630f6592ad6": {
+  "zh_title": "输入 Muse 的密码，设计上 Muse 本身也看不到",
+  "zh_oneliner": "文章说明输入 Muse 的密码在设计上不会让 Muse 本身看到，介绍这套凭据隔离机制。",
+  "en_oneliner": "The article explains that passwords entered into Muse are designed so Muse itself cannot see them, describing the credential isolation mechanism.",
+  "en_title": "Passwords Entered Into Muse Are Designed So Muse Itself Cannot See Them"
+ },
+ "https://www.youtube.com/shorts/Ir-loVH9N3I": {
+  "zh_title": "就说是报佳音的人（其实是 Muse）",
+  "zh_oneliner": "Muse 官方频道发布一支短视频，借节日报佳音的场景展示 Muse 的趣味用法。",
+  "en_oneliner": "The official Muse channel posted a Short that playfully shows Muse in a holiday caroling scene."
  }
 }
