@@ -5,9 +5,9 @@
  "date": "2026年12月19日",
  "date_iso": "2026-12-19",
  "issue": 35,
- "generated_at": "2026-12-18T22:22:20.799418+00:00",
- "summary": "过去 24 小时共收录 167 条动态，精选 10 条（模型与技术 4 条、新闻动态 4 条、观点与争议 1 条、教程指南 1 条）。头条：“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice。",
- "summary_en": "In the past 24 hours, 167 items collected, 10 featured (Models & tech 4, News 4, Opinion & controversy 1, Guides & tutorials 1). Headline: 'Most cost-effective speech-to-speech model': Meta releases Muse Realtime Voice.",
+ "generated_at": "2026-12-19T00:00:30.006109+00:00",
+ "summary": "过去 24 小时共收录 168 条动态，精选 10 条（模型与技术 5 条、新闻动态 3 条、观点与争议 1 条、教程指南 1 条）。头条：“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice。",
+ "summary_en": "In the past 24 hours, 168 items collected, 10 featured (Models & tech 5, News 3, Opinion & controversy 1, Guides & tutorials 1). Headline: 'Most cost-effective speech-to-speech model': Meta releases Muse Realtime Voice.",
  "items": [
   {
    "id": "8008e7ae54587c00cf3d964e39887331ed6e986c",
@@ -33,36 +33,9 @@
    "reason_en": "About Model and Voice · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 70.4,
-   "prev_rank": 19,
-   "prev_hot_score": 70.4
-  },
-  {
-   "id": "d4cc702699025fc289188eee544c072822913d65",
-   "title": "What Are Muse Spaces?",
-   "link": "https://medium.com/@myuchan_owner/what-are-muse-spaces-6ce90d7f896a?source=rss------muse-5",
-   "source": "Medium：Muse 标签",
-   "source_id": "medium-muse",
-   "published": "2026-12-18T17:19:00+00:00",
-   "zh_title": "Muse Spaces 是什么？",
-   "zh_oneliner": "文章介绍 Muse Spaces 的概念与用途，帮助读者理解这一功能如何组织个人使用场景。",
-   "en_title": "",
-   "en_oneliner": "The article introduces what Muse Spaces are and how they can organize personal use cases.",
-   "category": "news",
-   "category_label": "新闻动态",
-   "tier": "T2",
-   "tags": [
-    "call",
-    "Spaces"
-   ],
-   "score": 85,
-   "reason": "涉及call与Spaces · 6 小时内发布",
-   "reason_en": "About call and Spaces · Published within 6 hours",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 81.1,
-   "prev_rank": 2,
-   "prev_hot_score": 81.2
+   "hot_score": 69.3,
+   "prev_rank": 15,
+   "prev_hot_score": 69.3
   },
   {
    "id": "2d45cb4228140f28e2781953db727422dcedc4d1",
@@ -84,36 +57,36 @@
    "reason_en": "Official source · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 83.2,
+   "hot_score": 81.9,
    "prev_rank": 1,
-   "prev_hot_score": 83.2
+   "prev_hot_score": 82.0
   },
   {
-   "id": "b09f88363358f8a68fb7da92ff8ac3e89135df5e",
-   "title": "Meta's AI \"Muse\" Lets You Build Your Own App Just by Talking; How a ¥2,799 Monthly Subscription Changes Your Work Tools - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCTEFnNTNNMDdUa2lucXBqRjRIdHVHNWRlNUs4d3VfNmlGOEdYMWVTU2swMEVhYU9ydTBFWmlIOVBqUmFyWUwzaTVGZVNkcU04SWRGWmJnbEhBaWhZbTgybzhRdzBpOVJNV0RyV29fdFJTcXVqNlE?oc=5",
-   "source": "Google 新闻：Muse Meta AI（英文）",
-   "source_id": "googlenews-muse-meta-en",
-   "published": "2026-12-17T22:36:00+00:00",
-   "zh_title": "Meta 的 AI「Muse」开口就能做出专属 App，月付 2,799 日元改变工作工具",
-   "zh_oneliner": "报道介绍 Muse 让用户靠说话就能搭建自己的应用，并讨论每月 2,799 日元订阅对日常工作工具的影响。",
+   "id": "d4cc702699025fc289188eee544c072822913d65",
+   "title": "What Are Muse Spaces?",
+   "link": "https://medium.com/@myuchan_owner/what-are-muse-spaces-6ce90d7f896a?source=rss------muse-5",
+   "source": "Medium：Muse 标签",
+   "source_id": "medium-muse",
+   "published": "2026-12-18T17:19:00+00:00",
+   "zh_title": "Muse Spaces 是什么？",
+   "zh_oneliner": "文章介绍 Muse Spaces 的概念与用途，帮助读者理解这一功能如何组织个人使用场景。",
    "en_title": "",
-   "en_oneliner": "The report describes Muse letting users build their own apps by talking and discusses how a ¥2,799 monthly subscription could change everyday work tools.",
+   "en_oneliner": "The article introduces what Muse Spaces are and how they can organize personal use cases.",
    "category": "news",
    "category_label": "新闻动态",
    "tier": "T2",
    "tags": [
-    "工具",
-    "subscription"
+    "call",
+    "Spaces"
    ],
    "score": 80,
-   "reason": "涉及工具与subscription · 24 小时内发布",
-   "reason_en": "About Tools and subscription · Published within 24 hours",
-   "is_new": false,
+   "reason": "涉及call与Spaces · 24 小时内发布",
+   "reason_en": "About call and Spaces · Published within 24 hours",
+   "is_new": true,
    "trend": "same",
-   "hot_score": 64.1,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "hot_score": 75.2,
+   "prev_rank": 5,
+   "prev_hot_score": 75.2
   },
   {
    "id": "59e6c73f093aa58a7e27b634a4d4a01fcf79238e",
@@ -138,9 +111,36 @@
    "reason_en": "About review and model · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 78.9,
-   "prev_rank": 5,
-   "prev_hot_score": 78.9
+   "hot_score": 77.7,
+   "prev_rank": 4,
+   "prev_hot_score": 77.7
+  },
+  {
+   "id": "bb594887d0464da9ecb7f41a0bf49971c153f3e2",
+   "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac - The New Stack",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96WFV3MG9kQ1RMTzd2cTFuQUk1bURvOTJzb2tGMHRtT01uLWdMYzQzYWhCMXU5ZEh6Z0NlSk9CN2tPcGRQbHRVZ1NCc2UyUEdIV3k3ODhfMnJJWTF5a2Izag?oc=5",
+   "source": "Google 新闻：Meta Muse（英文）",
+   "source_id": "googlenews-meta-muse-en",
+   "published": "2026-12-18T21:01:46+00:00",
+   "zh_title": "Meta 的 Muse Glimmer 1.5 让你在 Mac 本地运行 Haiku 级别的编程模型",
+   "zh_oneliner": "Muse Glimmer 1.5 主打本地运行，编程能力对标 Haiku 级别，可直接在 Mac 上使用。",
+   "en_title": "",
+   "en_oneliner": "Muse Glimmer 1.5 is built for local use, offering Haiku-level coding ability that can run directly on a Mac.",
+   "category": "model",
+   "category_label": "模型与技术",
+   "tier": "T2",
+   "tags": [
+    "model",
+    "call"
+   ],
+   "score": 80,
+   "reason": "涉及model与call · 6 小时内发布",
+   "reason_en": "About model and call · Published within 6 hours",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 77.8,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "bab7676f343a284e4d210925d7b79d9a0b1341a4",
@@ -164,9 +164,9 @@
    "reason_en": "About voice · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 79.2,
+   "hot_score": 78.0,
    "prev_rank": 3,
-   "prev_hot_score": 79.3
+   "prev_hot_score": 78.1
   },
   {
    "id": "23acfccb861ba58f8c754614d564acd5dbec91f8",
@@ -190,7 +190,7 @@
    "reason_en": "About Model · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.9,
+   "hot_score": 60.9,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -216,7 +216,7 @@
    "reason_en": "About review · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.3,
+   "hot_score": 64.3,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -242,7 +242,7 @@
    "reason_en": "About Model · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.4,
+   "hot_score": 64.5,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -268,7 +268,7 @@
    "reason_en": "About Guides · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.6,
+   "hot_score": 64.6,
    "prev_rank": null,
    "prev_hot_score": null
   }

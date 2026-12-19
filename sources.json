@@ -385,6 +385,13 @@
       "name": "蔡明淳：Greta Tsai 部落格",
       "tier": "T3",
       "url": "https://gretatsai.com/feed/"
+    },
+    {
+      "category_hint": "model",
+      "id": "googlenews-muse-glimmer-en",
+      "name": "Google 新闻：Muse Glimmer（英文）",
+      "tier": "T3",
+      "url": "https://news.google.com/rss/search?q=%22Muse%20Glimmer%22&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }
