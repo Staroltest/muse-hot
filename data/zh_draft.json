@@ -28497,5 +28497,44 @@
   "zh_oneliner": "作者介绍用非官方 WebSocket API 从外部向 Muse 的 VM 发送消息，以减少轮询并提高即时性。",
   "en_oneliner": "The author introduces using an unofficial WebSocket API to send messages into Muse's VM from outside, reducing polling and improving immediacy.",
   "en_title": "Sending into Muse's VM from Outside — An Unofficial WebSocket API Reduces Polling and Improves Immediacy"
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkdDUVJtel9pbUNiS2tBOUhQRmw4d2VKOU0welUxdjYyd0g5dUgtWEJ5ejdmd0E5YkVCSmU0U2FsZWZaYVBOVHBlS3NPcGZDdnZWbUx4ZlFDRV9XWi12cFI5clNNa0E3emtPXzU4VWxLUmJneDh1Y2U1eVRJbFRfVVpJdXhqdVdYaTZTSVFOcFYwOUU5NTM0RHBHNGZpZw?oc=5": {
+  "zh_title": "微软在 Foundry 上公开预览三款 Meta Muse AI 模型",
+  "zh_oneliner": "微软已在其 Foundry 平台公开预览三款 Meta Muse AI 模型，开发者可开始试用这些模型。",
+  "en_oneliner": "Microsoft has opened a public preview of three Meta Muse AI models on its Foundry platform, letting developers start trying them out."
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1hJaWY4ODN6YUtOZ2x1dVc4WmdsYlJkNGxldDZ2cnJ1b1ZGUzFKTC1iV3VBbE93R2FiSndER1FTcGhNb2s2YUVfNk1kc1l3VFlpeWI3bGJmWkgwRVc5a01hRVlGU3d6dWpJNHhMOW1CQ1BzcVN4MFd1VkpCNEh3UVFWSTc3RzVLNzk3VlQ1b0ZqSXRzT3JjWHdaNmpvcHg4c0lqZXF3RFphdw?oc=5": {
+  "zh_title": "Meta 的 Muse Glimmer 1.5 可在单张 24GB 显存显卡上本地运行",
+  "zh_oneliner": "Meta 的 Muse Glimmer 1.5 能在单张 24GB 显存的显卡上本地运行，降低了本地部署 Muse 模型的硬件门槛。",
+  "en_oneliner": "Meta's Muse Glimmer 1.5 can run locally on a single graphics card with 24GB of memory, lowering the hardware bar for local Muse deployment."
+ },
+ "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUkpIaXNiRGd4ZHpmUjR5d0hEUnRScHQzcFU3ZUhhZFRiTUxHVzVDcVd3S1U1V1NFdGVoNmdzc2FVbGx3ZWNyTzFveDNOUHhfeUxRWlF6aVA1clI0RnhOT1N4MlpkZ0VfN09JMlpITlRHNTd5T29VRjc5dHZKY3ZxSTlDNXl1WkNHNHREY0U1Z2t5M2tjLUVYUDh3c0J2d291ZEVvQmh3WWFTLUJBYmlmY2ZrT2t4cDFTcUN1aWtoYzAySTFtMTAxSlhpYm4zTjlyS0tyZ2tjWTBhZExGTG9VaHBjc1hqT05feUdya2htYTdWclk0M3loTlBn?oc=5": {
+  "zh_title": "苹果 App Store 上五款伪造的 Meta Muse 应用绕过双重身份验证劫持 Facebook 账户",
+  "zh_oneliner": "苹果 App Store 上出现五款伪造的 Meta Muse 应用，能绕过双重身份验证劫持用户的 Facebook 账户，下载 Muse 应用时需认准官方来源。",
+  "en_oneliner": "Five fake Meta Muse apps on Apple's App Store can bypass two-factor authentication to hijack Facebook accounts, so users should get Muse apps only from official sources.",
+  "en_title": "Five fake Meta Muse apps on Apple's App Store bypass two-factor authentication to hijack Facebook accounts"
+ },
+ "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeTVKempNZ1Bsb3UwbXM1UFpBeUxsSlgtcUhFLTk1dkd0WUQ1YXZ6aFdaMUVRN05oeE9PcXFpM2pFQ0hxekstNVlsa01SckhRUHh1bnpVQUtvX0FSWG5YNjJxOVRmUS1oeDJ5bnVtY1Z3VHppYmtyaTJiTXlHVjhyVzB0MFFNd2VXbXo0VWRuUktld0dqYVg0ekVJVC1SYlV5TkRtbXVfekVrMmNJV3hab0FwcFdwVjV2RWtOc3A1bHc1QXU5cWZPS3R6Z21rVXp4UDlRbF9tZVhfX19qRlo5MlNZRDhQLUxtbW9Td1VXN29IMDV2dHpkOA?oc=5": {
+  "zh_title": "苹果 App Store 上五款伪造的 Meta Muse 应用绕过双重身份验证劫持 Facebook 账户",
+  "zh_oneliner": "苹果 App Store 上出现五款伪造的 Meta Muse 应用，能绕过双重身份验证劫持用户的 Facebook 账户，下载 Muse 应用时需认准官方来源。",
+  "en_oneliner": "Five fake Meta Muse apps on Apple's App Store can bypass two-factor authentication to hijack Facebook accounts, so users should get Muse apps only from official sources.",
+  "en_title": "Five fake Meta Muse apps on Apple's App Store bypass two-factor authentication to hijack Facebook accounts"
+ },
+ "https://shipwithmuse.live/builds/isztars-game-arcade-3d": {
+  "zh_title": "Isztar 的游戏街机——3D 版",
+  "zh_oneliner": "一位用户用 Muse 打造了 Isztar 游戏街机的 3D 版本并公开展示。",
+  "en_oneliner": "A user built and showcased a 3D version of Isztar's Game Arcade with Muse."
+ },
+ "https://shipwithmuse.live/builds/generador-de-hooks-hooks-generator-in-spanish": {
+  "zh_title": "西班牙语钩子文案生成器",
+  "zh_oneliner": "一位用户用 Muse 做了西班牙语的钩子文案生成工具，帮助创作者快速生成开头文案。",
+  "en_oneliner": "A user built a Spanish-language hooks generator with Muse to help creators quickly draft opening lines.",
+  "en_title": "Hooks Generator (in Spanish)"
+ },
+ "https://shipwithmuse.live/builds/crea-tu-primera-herramienta-con-muse": {
+  "zh_title": "用 Muse 创建你的第一个工具",
+  "zh_oneliner": "一位用户分享了用 Muse 创建第一个工具的作品，面向刚入门的新手。",
+  "en_oneliner": "A user shared a beginner-oriented build about creating your first tool with Muse.",
+  "en_title": "Create your first tool with Muse"
  }
 }
