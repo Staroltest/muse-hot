@@ -28868,5 +28868,11 @@
   "zh_oneliner": "法文媒体报道 Meta 向移动应用开放 Muse Realtime Voice 实时语音功能，展示其在手机端语音交互上的布局。",
   "en_oneliner": "French media reports Meta is opening Muse Realtime Voice real-time voice features to mobile apps, showing its push into phone-based voice interaction.",
   "en_title": "Meta opens Muse Realtime Voice, its voice bet for mobile apps"
+ },
+ "https://zenn.dev/kkc/articles/tk-muse-gadget-s3": {
+  "zh_title": "把闲置的 ESP32-S3 做成了 Muse Gadget 的语音终端",
+  "zh_oneliner": "作者把一块闲置的 ESP32-S3 开发板改造成 Muse Gadget 的语音终端，并分享了具体的实现过程。",
+  "en_oneliner": "The author turned a spare ESP32-S3 board into a voice terminal for Muse Gadget and shares how it was built.",
+  "en_title": "Turning a Spare ESP32-S3 into a Voice Terminal for Muse Gadget"
  }
 }
