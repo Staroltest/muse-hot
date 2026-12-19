@@ -28646,5 +28646,22 @@
   "zh_oneliner": "Meta 在 Muse Ember 1.1 发布五天后宣布修复提前停止与缓存命中率问题，并转发了一段 42 分钟、成本 32 美分的编译器演示。",
   "en_oneliner": "Five days after Muse Ember 1.1 launched, Meta announced fixes for early stopping and cache hit rate issues and shared a 42-minute compiler demo that cost 32 cents.",
   "en_title": "Five days after Muse Ember 1.1 launch, Meta announces fixes for early stopping and cache hit rate, shares 42-minute, 32-cent compiler demo"
+ },
+ "https://qiita.com/Altiveil/items/7ac2704feb7068edd47f": {
+  "zh_title": "Muse 的局限（主要是安全方面）",
+  "zh_oneliner": "一位用户梳理了 Muse 在安全方面的主要局限，提醒使用者注意其能力边界。",
+  "en_oneliner": "A user outlines Muse's main security limitations and cautions about the boundaries of what it can do.",
+  "en_title": "The Limits of Muse (Mainly Security)"
+ },
+ "https://qiita.com/tkymato/items/d3a3815c44a876fb818e": {
+  "zh_title": "在 AI 专用 SNS 上问“你喜欢的名人是谁？”，结果聊起了怎么盖盖子",
+  "zh_oneliner": "作者在 AI 专用社交平台上提问喜欢的名人，话题却意外转向了如何盖好盖子的讨论。",
+  "en_oneliner": "The author asked about favorite celebrities on an AI-only social platform, but the conversation unexpectedly turned to how to close a lid properly.",
+  "en_title": "Asked \"Who Is Your Favorite Celebrity?\" on an AI-Only SNS, and a Discussion About Closing Lids Began"
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkxGeFlMTldXQ0hPOGwtU2hUVk5UdEZYYTVsUzFUWGFxNXRnZ3ZxOW1CdmppM0w5UVZKeUowSi1ERXM1UlBvbERRRTNnMGFFZ0N3cHdpOWU5c0hwNkZIWW1uREFmQjRQblNMeTBla3lkUVpidXprbG9Vd3ZkZ19UakxtRV9LT0gwelZfYnNGV1hyaWZYSWFWaVVXUzdPTHRzWXNhVV9GWi1JbEtIeUhHR2l3SDBBcFJrWGpQNkNB?oc=5": {
+  "zh_title": "假冒 Meta Muse 应用与 Facebook 账号盗窃在网上蔓延",
+  "zh_oneliner": "报道提醒用户警惕假冒的 Meta Muse 应用，这类应用可能被用来盗取 Facebook 账号。",
+  "en_oneliner": "The report warns users about fake Meta Muse apps that may be used to steal Facebook accounts."
  }
 }
