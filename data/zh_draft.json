@@ -28207,5 +28207,51 @@
   "zh_oneliner": "消息称 Meta 正进军企业 AI 市场，计划于 2027 年上半年推出企业版 Muse。",
   "en_oneliner": "Meta is reportedly entering the enterprise AI market with an enterprise version of Muse planned for the first half of 2027.",
   "en_title": "Meta Enters Enterprise AI Market, Reportedly to Launch Enterprise Muse in H1 2027"
+ },
+ "https://news.google.com/rss/articles/CBMiREFVX3lxTE43Zkg0Sk1fOFBCc2lSM29OSzNKMkU0Wk1PcHVCOUFDWVBPNWxjUmpMekE3YnlHQzI3QlZxX1ZsQVd5SHJ5?oc=5": {
+  "zh_title": "Meta 发布 Muse Glimmer 1.5，称其 300 亿参数模型可与 Haiku 5.5 竞争",
+  "zh_oneliner": "Meta 推出 Muse Glimmer 1.5，并表示这款 300 亿参数模型在能力上可与 Haiku 5.5 相抗衡。",
+  "en_oneliner": "Meta has launched Muse Glimmer 1.5, saying the 30B-parameter model can rival Haiku 5.5 in capability."
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTNGLUtKNXdPb0JpWGRJTGNDT080U09rd1NuRnlidjBpcERLMHZHamY2cXhXZU1aOU1JR0tBWmhsdDhSb0NkTkFXSnptOHJ6S0xQTGktVmxnZFl0eF8yaXkwdVY4c0VYTHRUZkFITEFFeVQzNmFZN1lNcGVQcXFwbk03QUloZGt5VVdGeg?oc=5": {
+  "zh_title": "Meta 的 Muse Interests 连接器将共享偏好摘要",
+  "zh_oneliner": "Meta 计划通过 Muse Interests 连接器共享用户偏好摘要，引发外界对跨应用数据使用的关注。",
+  "en_oneliner": "Meta plans to share user preference summaries through its Muse Interests connector, drawing attention to cross-app data use."
+ },
+ "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15N1pkczBnWnFFajlTZFFZSjBVNHg1eXZrbHdxMUR0WXNIYVloaURpSUNyUy1jSGlmdE5RblRJekhFQTJuUERnZmc4RkpWeGNLODViZWhiTjNCOGRq?oc=5": {
+  "zh_title": "Meta 拟跨应用共享 Muse 数据，改进广告定向",
+  "zh_oneliner": "Meta 拟在旗下应用之间共享 Muse 相关数据，以改进广告定向投放。",
+  "en_oneliner": "Meta plans to share Muse-related data across its apps to improve ad targeting.",
+  "en_title": "Meta plans to share Muse data across apps to improve ad targeting"
+ },
+ "https://qiita.com/tkymato/items/eaa4c4d48f3567d2d616": {
+  "zh_title": "对照政府官方 AI 开发指南，复盘一个月的失败经历",
+  "zh_oneliner": "作者将政府官方的 AI 开发指南与自己一个月的失败经历对照，梳理实践中的差距与教训。",
+  "en_oneliner": "The author compares an official government AI development guide with a month of their own failures to identify gaps and lessons in practice.",
+  "en_title": "Comparing the official government AI development guide with a month of failures"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEJnQWRQZGotZG5pbWthZ2l5RkxiT29taVc0NUhoWnhMdDJCV1g2ZmxnM2p0N1VmNGJtRldlRXpNZ1R6VkZWMHZ2YUdZWmJ5a3Z6VDE5NjJEZ1IzaDFVeGNXWHVjbTVFQUFHeW13MTVVLWI2Mk83SjNWRmp0LWlqbWcySzIzU0VYLVR0YnRqUmRVc0pG?oc=5": {
+  "zh_title": "Meta 的 Muse 兴趣连接器将分享偏好摘要",
+  "zh_oneliner": "Meta 的 Muse 兴趣连接器将分享用户偏好摘要，引发外界对跨应用数据使用的关注。",
+  "en_oneliner": "Meta's Muse Interests connector will share user preference summaries, drawing attention to cross-app data use.",
+  "en_title": "Meta's Muse Interests connector will share preference summaries"
+ },
+ "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV3BSUGdLd29KU2Y5THVXdkMzTllMcXAtbFBEVm0zSE05Sm16c0dGUVdRU2dxdl8zbHdLVU1ycUtzT3RaVXYzVW9mejB5SXVPaDdqMTRWZnVqZF9vOU9rN0hKeWlBcVUtYmhaLUlNSmdrSHR6M3B4STc5bEhSMjVLbTdKZTBISGUwZ0NrVHkyMDhHYWxlMFk5VHNobWZYSE1jS0JtM0U5X1VFQzFoQm8wbmdnczRkOGxROVI0TU9HSEJrbUF6MEctbnp2NldaX1lQNVQ5dw?oc=5": {
+  "zh_title": "Meta 推出 Muse Realtime Voice，复杂任务交由文本模型处理",
+  "zh_oneliner": "Meta 发布语音模型 Muse Realtime Voice，遇到复杂任务时将转交文本模型处理。",
+  "en_oneliner": "Meta has launched the Muse Realtime Voice speech model, which hands complex tasks over to a text model.",
+  "en_title": "Meta launches Muse Realtime Voice, a speech model that hands complex tasks to a text model"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoYlluSEozN3lYYmpZRWhfcm5JMV9zdkJPRFlBZV9kOWoxdHIxVzBuT3Z2ME9fTDB0WERnTGstMnFwTldHaEdsVDJ3NjNYd1pEZnE4bGZYWTh0VXIxeVdENjRkSnIzbVhJbkoxYUl4R3ZNaW5JRXR0M2p3?oc=5": {
+  "zh_title": "Meta 语音 AI 支援华语！Muse Realtime Voice 每小时约 1.4 美元",
+  "zh_oneliner": "Meta 的 Muse Realtime Voice 语音 AI 支持华语，使用成本约为每小时 1.4 美元。",
+  "en_oneliner": "Meta's Muse Realtime Voice speech AI supports Chinese, at a cost of about $1.4 per hour.",
+  "en_title": "Meta's voice AI supports Chinese: Muse Realtime Voice at about $1.4 per hour"
+ },
+ "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2czX2w1S0pTOXZLNXJGTjZweGg1LVppcXF3SklNc2ljX1F3c1BVd3hiWHl1RWMzZlljbkx4bjh4Uy1zNXo5ZThidnhsbVZOX1M3RWFsWmpFcmRZNzBGSm1EWnNoVTBJcUpZaGFnX3Vqb0ZHdndpaEt4UEptbnF6U2EyNldfZWMxNVB5Z3pMbVVwcDdldkRhdi01T3BPeDh5T01MTWRDUGdZUXg0MWl6MjhqUWE?oc=5": {
+  "zh_title": "智能眼镜上的 Muse：Meta 宠美国、忘法国",
+  "zh_oneliner": "Meta 为美国智能眼镜用户带来 Muse 功能，法国用户却被落下，引发当地媒体吐槽。",
+  "en_oneliner": "Meta is bringing Muse to smart glasses users in the United States while leaving France out, drawing complaints from local media.",
+  "en_title": "Muse on smart glasses: Meta spoils the United States and forgets France"
  }
 }
