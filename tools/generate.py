@@ -291,7 +291,7 @@ def classify(item, categories, fallback):
 def score(item, cfg, now):
     sc = cfg["scoring"]
     total = sc["base"]
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 未来日期年龄下限 0，防负年龄放大
     for rule in sc["recency"]:
         if age_h <= rule["max_hours"]:
             total += rule["bonus"]
@@ -439,7 +439,7 @@ def reason_for(item, cfg, now):
     labels = labels_for(item, cfg)
     if labels:
         parts.append("涉及" + "与".join(labels[:2]))
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 未来日期年龄下限 0，防负年龄放大
     if age_h <= 6:
         parts.append("6 小时内发布")
     elif age_h <= 24:
@@ -458,7 +458,7 @@ def reason_for_en(item, cfg, now):
     if labels:
         en_labels = [LABEL_EN.get(l, l) for l in labels[:2]]
         parts.append("About " + " and ".join(en_labels))
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 未来日期年龄下限 0，防负年龄放大
     if age_h <= 6:
         parts.append("Published within 6 hours")
     elif age_h <= 24:
@@ -1867,7 +1867,7 @@ function computeMeta(it){
   var score=0,reason='';
   if(IH_CFG){
     var pub=new Date(it.published);
-    var ageH=(Date.now()-pub.getTime())/3600000;
+    var ageH=Math.max(0,(Date.now()-pub.getTime())/3600000);
     score=IH_CFG.base;
     for(var i=0;i<IH_CFG.recency.length;i++){
       var r=IH_CFG.recency[i];
@@ -4880,6 +4880,11 @@ def main():
         fetched += len(new_items)
         for it in new_items:
             pub = it["published"] or now
+            if pub > now:
+                # 未来日期钳制（2026-12-19 muse-4 同步的 bug）：源站把日期标到
+                # 未来时负年龄会让热度衰减变成放大（0.8^-5≈3 倍）霸榜；
+                # 入库钳到抓取时刻。
+                pub = now
             it["published"] = pub.astimezone(timezone.utc).isoformat()
             it["id"] = hashlib.sha1(norm_link(it["link"]).encode()).hexdigest()
             if it["id"] in history:
@@ -4924,6 +4929,16 @@ def main():
         if pub.tzinfo is None:
             pub = pub.replace(tzinfo=timezone.utc)
         item = dict(it)
+        if pub > now:
+            # 存量未来日期条目：锚到首次抓取时刻（无则现在），防负年龄放大热度
+            try:
+                _fa = datetime.fromisoformat(it.get("fetched_at") or "")
+                if _fa.tzinfo is None:
+                    _fa = _fa.replace(tzinfo=timezone.utc)
+                pub = min(_fa, now)
+            except ValueError:
+                pub = now
+            item["published"] = pub.astimezone(timezone.utc).isoformat()
         item["_pub"] = pub
         item["_tier"] = it.get("tier") or src_by_id.get(it["source_id"], {}).get("tier", "T2")
         item["category"] = it.get("category") or classify(
@@ -4965,7 +4980,7 @@ def main():
 
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
     for it in last_7d:
-        age_days = (now - (it["_stale_first"] or it["_pub"])).total_seconds() / 86400.0
+        age_days = max(0.0, (now - (it["_stale_first"] or it["_pub"])).total_seconds() / 86400.0)
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
     hot = cap_families(dedup_topics(sorted(last_7d, key=lambda x: x["hot_score"], reverse=True)))[:sc["hot_top"]]
     # 2026-12-02：全部动态推送前去重——时间线也按同事件去重（此前只去精选/热点），
