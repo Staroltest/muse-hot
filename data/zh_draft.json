@@ -28821,5 +28821,25 @@
   "zh_title": "Meta 在智能眼镜上推出 Muse AI 助理测试版，带来多项新功能但仍有限制",
   "zh_oneliner": "Meta 在智能眼镜上推出 Muse AI 助理测试版，新增多项功能的同时仍存在使用限制。",
   "en_oneliner": "Meta has launched a Muse AI assistant beta on smart glasses, adding several new features while some limitations remain."
+ },
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwYzNybzR6cnFnaTQ1UXc4LTRfYm9GbzVRWWFOcVFPUzRYVkg5S2dYV3pPWWVEd3p2U2RwaHE2UXNhOUJ4TlpxWG1rV19xMGNxMWM3M1Jac3JpOWcwbmQ1bmNodlNxTlFHTWpiUExiWmF5UWFXcFh1QlIydy0?oc=5": {
+  "zh_title": "Dot 与 Muse 互看不顺眼",
+  "zh_oneliner": "一篇通讯文章讲述 Dot 与 Muse 两者之间格格不入的关系与体验。",
+  "en_oneliner": "A newsletter piece describes how Dot and Muse do not get along with each other."
+ },
+ "https://www.youtube.com/shorts/flgKqotl-jU": {
+  "zh_title": "Muse AI Video 2 实测：在应用里现场制作 4 段真实短片",
+  "zh_oneliner": "一段短视频演示在 Muse 应用中用 AI Video 2 实际生成四段视频片段。",
+  "en_oneliner": "A short video demonstrates actually generating four video clips with AI Video 2 in the Muse app."
+ },
+ "https://infosec.exchange/@0daychronicles/117814044369147481": {
+  "zh_title": "五款假冒 Meta Muse 应用在双重验证后窃取 Facebook 会话",
+  "zh_oneliner": "一则安全动态称五款假冒 Meta Muse 应用在用户完成双重验证后窃取了 Facebook 会话。",
+  "en_oneliner": "A security post says five fake Meta Muse apps stole Facebook sessions after users completed two-factor authentication."
+ },
+ "https://doug.sh/posts/glimmer-prompt-cache-midnight": {
+  "zh_title": "Muse Glimmer 1.5 的对话模板会在午夜让提示缓存失效",
+  "zh_oneliner": "一篇文章指出 Muse Glimmer 1.5 的对话模板会在午夜使提示缓存失效。",
+  "en_oneliner": "An article points out that Muse Glimmer 1.5's chat template invalidates the prompt cache at midnight."
  }
 }
