@@ -28486,5 +28486,16 @@
   "zh_title": "本地运行 Muse Glimmer 1.5 30B：哪种 GGUF 适合你的内存",
   "zh_oneliner": "梳理本地部署 Muse Glimmer 1.5 30B 时不同 GGUF 量化版本对内存的要求。",
   "en_oneliner": "A rundown of how much RAM different GGUF quantizations need to run Muse Glimmer 1.5 30B locally."
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMTIyTDlUcmxYT1BDMVdWMlNJMzhMaEhnSFFsc3NzVlVKLVFjMlc5ZENSeF9HbkhmbFN1MUphOEpVdVVlbXRQNW81d2hLVkpsMGV1ckRJR283WURucFRucndpbDk5LWJIZTl3ak9qS3lucUJYaWxlV3h0RHpZZDZLVVRIaw?oc=5": {
+  "zh_title": "Meta Muse Glimmer 1.5 在 AI 基准测试中得分 31",
+  "zh_oneliner": "一篇报道称 Meta Muse Glimmer 1.5 在 AI 基准测试中获得 31 分，反映其当前模型能力表现。",
+  "en_oneliner": "A report says Meta Muse Glimmer 1.5 scored 31 in an AI benchmark, reflecting its current model capability."
+ },
+ "https://qiita.com/pitaspot/items/572fd564531c1f17dbc7": {
+  "zh_title": "向 Muse 的 VM 外部发送——非官方 WebSocket API 可减少轮询并提升即时性",
+  "zh_oneliner": "作者介绍用非官方 WebSocket API 从外部向 Muse 的 VM 发送消息，以减少轮询并提高即时性。",
+  "en_oneliner": "The author introduces using an unofficial WebSocket API to send messages into Muse's VM from outside, reducing polling and improving immediacy.",
+  "en_title": "Sending into Muse's VM from Outside — An Unofficial WebSocket API Reduces Polling and Improves Immediacy"
  }
 }
