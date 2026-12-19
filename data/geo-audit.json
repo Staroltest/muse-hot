@@ -18,7 +18,7 @@
    "key": "sitemap",
    "label": "sitemap.xml 条数与漏页",
    "status": "pass",
-   "detail": "共 10594 条 URL，磁盘 10593 个 HTML 页全部在列"
+   "detail": "共 10602 条 URL，磁盘 10601 个 HTML 页全部在列"
   },
   {
    "key": "llms",
