@@ -29217,5 +29217,48 @@
   "zh_oneliner": "Meta 推出 Interests 功能，把 Muse 对话与 Facebook、Instagram 的广告业务连接起来。",
   "en_oneliner": "Meta launched an Interests feature connecting Muse conversations with its Facebook and Instagram advertising business.",
   "en_title": "Meta Lets Muse Conversations Feed Its Ad Business, Launching Interests to Connect Facebook and Instagram"
+ },
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1VGZW1BcHIxRE1lczNmTHY0cVo2dXM2dHVmWnIyMXl4TUN3ekU2WG5BRUh6Mjc1bkJrTGZoUUpoTzk0cXN3cnVlOFVscEt3RUFjQkNmcTlNWDRhNUJoXzRhLVdsMm1kMmluTGpHZFE3cHNrQWs2S2tnZ0hqeENLLVlDUXJaOVM4NDBtOWtDcERoZXpNRWYtMU1iQXJSMXFsR2U1X3REdlFUckJXYm1LRmxB?oc=5": {
+  "zh_title": "Meta 的 Muse 将用你的聊天内容投 Instagram 广告：欧盟怎么办",
+  "zh_oneliner": "报道探讨 Muse 聊天数据用于 Instagram 广告投放的做法在欧盟隐私规则下会面临哪些限制。",
+  "en_oneliner": "The report examines what limits EU privacy rules would place on using Muse chat data for Instagram ad targeting."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ld2Qtb25VRmtvQ3QyakVkREJ3UkxXSk9vMlpFVThhUHJYWWVEMG1QZ2tWcG5weURGVGZZZXI2THRpRFRDQUxIb2dkczBMTl9vcG9JOVIyMWpjRGlkQmphXw?oc=5": {
+  "zh_title": "如何使用 Meta Muse：我用这款免费 AI 助手尝试的 17 件事",
+  "zh_oneliner": "作者实测 Meta 免费 AI 助手 Muse 的 17 种用法，分享哪些场景真正好用、哪些还差点意思。",
+  "en_oneliner": "The author tried 17 uses of Meta's free AI assistant Muse and shares which scenarios genuinely work well and which still fall short."
+ },
+ "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzRjdIQTNna2xpX0VtRmUzaFBvUjU4YWFNa2NmR2NtZF9SbVg3SkRXX2xGVktrTzhFVXdn?oc=5": {
+  "zh_title": "无需 MPTCP 的 Linux TCP 漏洞、Acronis cPanel 漏洞被利用、绕过双重验证的假 Meta Muse 应用",
+  "zh_oneliner": "安全周报汇总多起事件，其中包括能绕过双重验证的仿冒 Meta Muse 应用，提醒用户认准官方渠道下载。",
+  "en_oneliner": "A security roundup covering several incidents, including fake Meta Muse apps that bypass two-factor authentication, urging users to download only from official channels."
+ },
+ "https://zenn.dev/trivialobjects/articles/8bf2b918aa2db4": {
+  "zh_title": "在 M5StickC Plus2 上用 muse-gadget 驱动红外线",
+  "zh_oneliner": "开发者记录如何让 muse-gadget 在 M5StickC Plus2 上跑起来并控制红外发射，做成一个可编程的遥控小玩意。",
+  "en_oneliner": "A developer documents getting muse-gadget running on an M5StickC Plus2 to drive infrared output as a programmable remote-control gadget.",
+  "en_title": "Driving Infrared with muse-gadget on the M5StickC Plus2"
+ },
+ "https://zenn.dev/hiouchiy/articles/32bdc63488d9a3": {
+  "zh_title": "在 Databricks 上运行 Muse Glimmer 1.5：代码生成与日语评测、Model Serving 部署",
+  "zh_oneliner": "作者把 Muse Glimmer 1.5 部署到 Databricks Model Serving，并评测它的代码生成和日语能力。",
+  "en_oneliner": "The author deploys Muse Glimmer 1.5 on Databricks Model Serving and evaluates its code generation and Japanese language ability.",
+  "en_title": "Running Muse Glimmer 1.5 on Databricks: Code Generation and Japanese Evaluation with Model Serving"
+ },
+ "https://qiita.com/tamasub/items/483377bde2a094231607": {
+  "zh_title": "FRB 研究所：FRB Forger——让人类与 AI 共同培育共享资产的可操作文档基盘",
+  "zh_oneliner": "项目介绍一种可操作的文档基底，让人类与 AI 能在同一份共享资产上协作并持续迭代。",
+  "en_oneliner": "The project introduces an operable document foundation that lets humans and AI collaborate on and continuously grow a shared asset.",
+  "en_title": "FRB Institute: FRB Forger, an Operable Document Foundation for Humans and AI to Grow Shared Assets"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2FlRzNlRXJfcXBsZVk3T3ZqeExtMnUwZEZHRFVQUWtiSXhBSHlBRjZpMDlZY19lckg4OGQtQU1jaW1EbDhFWGlueEtRTEw0SEhWQ29SVmtJNWlzVHI3TXVrV08tdjRVQWJRdFRuWXRBbWhPNFpZLVdXeFpob2tPWHNkUHc4UkFoSzd1NWYxWC1oWjFiSTlSekFTMVUxZkk?oc=5": {
+  "zh_title": "把 Meta 的 Muse 从 WhatsApp 解绑后，聊天记录仍会被保存",
+  "zh_oneliner": "报道提醒即便解除 Muse 与 WhatsApp 的关联，之前的聊天记录仍会留存在 Meta 服务器上。",
+  "en_oneliner": "The report warns that even after unlinking Muse from WhatsApp, previous chat history remains stored on Meta's servers."
+ },
+ "https://www.allthingsmuse.com/articles/muse-glimmer-1-5-vercel-ai-gateway": {
+  "zh_title": "Muse Glimmer 1.5 现已上线 Vercel AI Gateway",
+  "zh_oneliner": "开发者现在可以通过 Vercel AI Gateway 直接调用 Muse Glimmer 1.5，无需自己托管模型。",
+  "en_oneliner": "Developers can now call Muse Glimmer 1.5 directly through Vercel AI Gateway without hosting the model themselves."
  }
 }
