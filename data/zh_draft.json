@@ -29326,5 +29326,28 @@
   "zh_oneliner": "Meta计划为Muse智能体推出兴趣连接器，基于聊天内容在Facebook和Instagram投放个性化广告。",
   "en_oneliner": "Meta plans to launch an interests connector for its Muse agent, using chat content to deliver personalized ads on Facebook and Instagram.",
   "en_title": "Meta to Launch an Interests Connector for Its Muse Agent, Using Chat Content for Personalized Facebook and Instagram Ads"
+ },
+ "https://medium.com/@srivastavasuryansh2019/my-reading-list-was-a-graveyard-muse-turns-saved-links-into-a-brief-i-actually-read-5edf686e5f3e?source=rss------muse-5": {
+  "zh_title": "我的阅读清单曾是一片墓地，Muse 把收藏链接变成我真的会读的简报",
+  "zh_oneliner": "作者分享用 Muse 把积压的收藏链接整理成简短简报，让原本只存不读的清单真正被读完。",
+  "en_oneliner": "The author shares how Muse turns a backlog of saved links into a short brief, so a reading list that was only saved finally gets read."
+ },
+ "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZmhTblZKQ18xc0JwYzBReDgtWEFDVTNOOTZ3UEMxcnFlTmJ0M2d5QUVfUnl0MU1ydDBSOHVLVzN6enFrWGRaeW1PaWVFOXo3ZUtoSG1lVVNrb2RwVEpmNlRYOEdBNU4wMDJ6SVdEUUd4cnVKWGJ1aHpnZ0JWRWZXSlFDV1FxMDdlZ0pGTnZkb2xGMjRRTGVtRUhtWHZLbEU3VTZSR3NZc0s2N2NFYUZGdFlkTGdEcmpWeHltTDZoRF81R1Y3ZFB2M1VuekJMMnFiZFNXdnNNNA?oc=5": {
+  "zh_title": "Meta 的 Muse 将用你的对话投放 Instagram 广告：欧盟情况如何",
+  "zh_oneliner": "文章关注 Meta 计划用 Muse 对话数据支持 Instagram 广告，并探讨这一做法在欧盟面临的规则问题。",
+  "en_oneliner": "The article looks at Meta's plan to use Muse conversation data for Instagram ads and the regulatory questions it raises in the EU.",
+  "en_title": "Meta's Muse Will Use Your Conversations for Instagram Ads: What About the EU"
+ },
+ "https://qiita.com/hiyoko1729/items/5ed9299ae6267184a11c": {
+  "zh_title": "Muse 杂谈第 10 期：AI 三体问题的陷阱",
+  "zh_oneliner": "这是 Muse 杂谈系列第 10 期，讨论多个 AI 协同中容易出现的“三体问题”式陷阱。",
+  "en_oneliner": "The tenth installment in a Muse series discusses the \"three-body problem\" trap that can arise when multiple AIs work together.",
+  "en_title": "Muse Miscellany #10: The Trap of the AI Three-Body Problem"
+ },
+ "https://qiita.com/hiyoko1729/items/8ad02a14f359b3997a5d": {
+  "zh_title": "Muse 杂谈第 9 期：CPT、SFT、DPO 哪个有效？六组对比",
+  "zh_oneliner": "这是 Muse 杂谈系列第 9 期，用六组实验对比 CPT、SFT 与 DPO 三种训练方法各自的效果。",
+  "en_oneliner": "The ninth installment in a Muse series compares CPT, SFT and DPO across six experimental arms to see which training method works.",
+  "en_title": "Muse Miscellany #9: CPT, SFT or DPO — Which Works? A Six-Arm Comparison"
  }
 }
