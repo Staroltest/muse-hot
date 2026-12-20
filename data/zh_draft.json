@@ -29283,5 +29283,25 @@
   "zh_oneliner": "文章说明 Muse 聊天兴趣摘要将分享给 Facebook 与 Instagram 用于广告，并提供关闭该分享的设置教程。",
   "en_oneliner": "The article explains that Muse chat interest summaries will be shared with Facebook and Instagram for ads, and shows how to turn the sharing off.",
   "en_title": "Meta Muse Chat Interest Summaries to Be Shared With FB and IG for Ads, and How to Turn It Off"
+ },
+ "https://medium.com/@srivastavasuryansh2019/i-forget-follow-ups-muse-keeps-the-list-and-nudges-me-e9097748cf54?source=rss------muse-5": {
+  "zh_title": "我总忘跟进，Muse 帮我记清单并提醒",
+  "zh_oneliner": "一位用户分享如何让 Muse 维护待跟进事项清单，并在需要时主动提醒，避免遗漏后续联系。",
+  "en_oneliner": "A user shares how Muse maintains a follow-up list and nudges them when needed, so nothing slips through."
+ },
+ "https://medium.com/@srivastavasuryansh2019/i-almost-bought-the-first-option-muse-compared-three-first-e3537fc2d454?source=rss------muse-5": {
+  "zh_title": "我差点直接买第一个选项，Muse 先帮我比了三个",
+  "zh_oneliner": "一位用户分享购物决策时让 Muse 先对比三个选项，再决定买哪一个，避免冲动下单。",
+  "en_oneliner": "A user shares letting Muse compare three options before a purchase decision, instead of buying the first one on impulse."
+ },
+ "https://medium.com/@srivastavasuryansh2019/i-gave-muse-my-flight-details-it-built-the-whole-trip-around-them-f932474d2f39?source=rss------muse-5": {
+  "zh_title": "我把航班信息给了 Muse，它围绕航班搭好了整个行程",
+  "zh_oneliner": "一位用户分享把航班细节交给 Muse 后，由它围绕航班安排完整旅行计划的体验。",
+  "en_oneliner": "A user shares giving Muse their flight details and having it build the whole trip plan around those flights."
+ },
+ "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDVTcEV0NExwazNuZURaU0tBTWp2UEVLVU1FUkFxaFBXV0pvQVJmX3lZMVpXVHpJY0oxR2owVWh2QU8xVzBoSUJMVVJhbTFXVllBMzVyeWNhMVdoYUNYSUdNYzYxd01saDdPeUpQYXB4M19CWFprZGstY3lHSm1RZjNMNDhyel9FT0tmUFM5dzVFZk5jSm9GeVlMU2lteUszUXV6ZA?oc=5": {
+  "zh_title": "Meta 发布 Muse Glimmer 1.5：300 亿参数开放权重模型，单块 GPU 即可运行",
+  "zh_oneliner": "Meta 推出 Muse Glimmer 1.5 开放权重模型，参数规模 300 亿，可在单块 GPU 上运行。",
+  "en_oneliner": "Meta released Muse Glimmer 1.5, a 30-billion-parameter open-weight model that can run on a single GPU."
  }
 }
