@@ -29314,5 +29314,17 @@
   "zh_oneliner": "BlogNT 介绍 Meta 的 Muse Realtime Voice 语音模型以 API 形式开放，方便开发者接入实时语音能力。",
   "en_oneliner": "BlogNT introduces Meta's Muse Realtime Voice model becoming available via API for developers to add real-time voice capabilities.",
   "en_title": "Muse Realtime Voice: Meta's voice model now available via API"
+ },
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YODFLMk1pcjByN0tnek5tUUlZa3JVbVg3YmFPV09NQW5MRUZNSTlUUk1EYjNGeG5aZG4zZnNDS3B3czhOdGhSdnhuN1dSYTJ4dEo1QnBJUDhEc1c4b2c?oc=5": {
+  "zh_title": "Meta为Muse智能体推兴趣连接器，用于广告定向",
+  "zh_oneliner": "Meta正为Muse智能体推出兴趣连接器，拟利用用户兴趣信息辅助广告定向。",
+  "en_oneliner": "Meta is introducing an interests connector for its Muse agent to help with ad targeting.",
+  "en_title": "Meta to Launch Interests Connector for Muse Agent for Ad Targeting"
+ },
+ "https://www.ithome.com/1/044/796.htm": {
+  "zh_title": "Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告",
+  "zh_oneliner": "Meta计划为Muse智能体推出兴趣连接器，基于聊天内容在Facebook和Instagram投放个性化广告。",
+  "en_oneliner": "Meta plans to launch an interests connector for its Muse agent, using chat content to deliver personalized ads on Facebook and Instagram.",
+  "en_title": "Meta to Launch an Interests Connector for Its Muse Agent, Using Chat Content for Personalized Facebook and Instagram Ads"
  }
 }
