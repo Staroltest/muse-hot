@@ -29470,5 +29470,26 @@
   "zh_oneliner": "文章说明 Muse 的 Interests 功能默认开启、聊天兴趣可能用于广告，并介绍如何关闭这一设置。",
   "en_title": "Will Meta Muse Chats Become Ads? How to Turn Off the Default-On Interests Setting",
   "en_oneliner": "The article explains that Muse's Interests feature is on by default, chat interests may be used for ads, and how to turn the setting off."
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjhIN0JsZ1NuOHNxWmxmVVNjVTRaOW45M29hQ0ZhS3gxRXIwWm42RWUta0pPZjZId2hfMDZwTnRUZVZTS0J6T0FUV05nZVlQMEtUUmJxMHVlNmk3eVdKQlYydjN1RlJfRkJzUjEtWHBBempPSWpaT0dndGRlNnZDLTNocUtuWnkybEo3UVU0bVdpRk5vZjR5azdRakN2Q1ItX1E?oc=5": {
+  "zh_title": "Muse 将收割你的兴趣，为 Meta 的广告机器供能",
+  "zh_oneliner": "文章批评 Muse 会收集用户兴趣并用于 Meta 的广告投放，引发对隐私与数据用途的担忧。",
+  "en_oneliner": "The article criticizes Muse for collecting user interests to power Meta's ad targeting, raising concerns about privacy and how the data is used."
+ },
+ "https://news.google.com/rss/articles/CBMickFVX3lxTE1iQVZ6R2JxUzJJajlyWXlKNjRSSE8yUjl5RjJzcEJhVHFOTFVVRnhzYWNMNjlaME5pTXliNjcxWXpmSzk3dUdiOFdSdk1JbDdUMVpudHVDZmFLMzFQZy0zUkhENDBKM0dRWU9YOHctaFVhQQ?oc=5": {
+  "zh_title": "Meta Muse Glimmer 1.5 发布，消费级显卡可部署",
+  "zh_oneliner": "Meta 发布 Muse Glimmer 1.5，称其可在消费级显卡上部署运行。",
+  "en_oneliner": "Meta released Muse Glimmer 1.5, which can reportedly be deployed on consumer-grade graphics cards.",
+  "en_title": "Meta Releases Muse Glimmer 1.5, Deployable on Consumer Graphics Cards"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BeWtCcTR6a1phUXJrNjVKRzdxUVUzaDFVVVNfTFd3bE91WGZLd0RFV3V0VnJacWdrUTB6M3lNbFdXNloxUmFzQVIydEVNaGNJcnNESTdEODVaS2xtbG4ySldDZVBEWG4wRTdLY013dlBkOVVN?oc=5": {
+  "zh_title": "Meta Muse AI 智能体登陆 Meta 智能眼镜，美国开启 Beta 测试",
+  "zh_oneliner": "Meta 的 Muse AI 智能体开始在美国向 Meta 智能眼镜用户以 Beta 形式推出。",
+  "en_oneliner": "Meta's Muse AI agent is rolling out in beta to Meta Glasses users in the US."
+ },
+ "https://www.allthingsmuse.com/articles/fake-muse-apps-app-store-facebook-sessions": {
+  "zh_title": "App Store 上五款假冒 Muse 应用绕过双重验证窃取 Facebook 会话",
+  "zh_oneliner": "报道称 App Store 上五款假冒 Muse 应用能绕过双重验证，窃取用户的 Facebook 登录会话。",
+  "en_oneliner": "Five fake Muse apps on the App Store reportedly bypassed two-factor authentication to steal users' Facebook sessions."
  }
 }
