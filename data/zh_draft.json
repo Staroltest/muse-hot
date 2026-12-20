@@ -29626,5 +29626,22 @@
   "zh_oneliner": "BigGo 财经报道 Meta 公开可生成最长 30 秒音画同步视频的 Muse Video 2，并同步搭载广告制作工具。",
   "en_oneliner": "BigGo Finance reports Meta unveiled Muse Video 2, generating up to 30 seconds of audio-synced video, with ad-creation tools included.",
   "en_title": "Meta unveils Muse Video 2, generating up to 30 seconds of audio-synced video with ad tools"
+ },
+ "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Sb0NtbXFjRlZBYnFVTFdiMWlNR1I5Mm5FUG9hMnV5aDE2bjJRaFZ5bURlOHYxTThycGNVSHlzd0RnME44NV9GaGVPTXVnbFhqemg2T050OVN4c3M?oc=5": {
+  "zh_title": "Meta 的 Muse 凭分发优势赢得智能体竞赛，AI“货架”掌控 6 万亿美元商业",
+  "zh_oneliner": "分析指出，Meta 凭借 Muse 的分发优势在智能体竞争中领先，而掌控 AI 推荐入口意味着影响规模达 6 万亿美元的商业交易。",
+  "en_oneliner": "Analysis says Meta is leading the agent race thanks to Muse's distribution advantage, and controlling the AI recommendation shelf means influencing commerce worth $6 trillion."
+ },
+ "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBreVo5dGNwZnlzNWdVa1BUZjgtUnN4RFBPa3FXdGlXU0xXV1pueUpnd0hQWUZpRENYRWNSMmlBdnNaamhSNkhKeHNCdWtSTTJLYlZKSDZFRDJUNzczeXJFZXhrOW1adEI2?oc=5": {
+  "zh_title": "Meta 开放 Muse Glimmer 1.5 权重，哪些工作能交给 Mac 或 PC 离线做？",
+  "zh_oneliner": "文章探讨 Meta 开放 Muse Glimmer 1.5 权重后，哪些任务可以在 Mac 或 PC 上离线运行处理。",
+  "en_oneliner": "The article explores which tasks can be run offline on a Mac or PC after Meta released the Muse Glimmer 1.5 weights.",
+  "en_title": "Meta releases Muse Glimmer 1.5 weights: what work can you hand off to a Mac or PC offline?"
+ },
+ "https://qiita.com/hamham/items/48800dd60e91e643726f": {
+  "zh_title": "Muse 在 Mac 上点点点操作，搭建 Hermes Agent × Discord × 本地 LLM 环境的记录",
+  "zh_oneliner": "作者记录了让 Muse 操作 Mac，搭建 Hermes Agent、Discord 与本地 LLM 组合环境的过程。",
+  "en_oneliner": "The author documents having Muse operate a Mac to set up an environment combining Hermes Agent, Discord, and a local LLM.",
+  "en_title": "Muse clicking around a Mac to build a Hermes Agent, Discord, and local LLM environment"
  }
 }
