@@ -29013,5 +29013,10 @@
   "zh_oneliner": "官方食谱仓库新增 Muse Ember 1.1 示例，开发者可照着调用新模型。",
   "en_title": "Meta Model Cookbook adds Muse Ember 1.1 recipes",
   "en_oneliner": "The official cookbook repository added Muse Ember 1.1 examples developers can follow to call the new model."
+ },
+ "https://www.allthingsmuse.com/articles/muse-models-microsoft-foundry-public-preview": {
+  "zh_title": "Muse Wonder、Spark 1.3 与 Ember 1.1 登陆 Microsoft Foundry 公开预览",
+  "zh_oneliner": "Muse Wonder、Spark 1.3 和 Ember 1.1 现已在 Microsoft Foundry 以公开预览形式提供，开发者可在该平台上调用这些模型。",
+  "en_oneliner": "Muse Wonder, Spark 1.3 and Ember 1.1 are now available in public preview on Microsoft Foundry for developers to call on the platform."
  }
 }
