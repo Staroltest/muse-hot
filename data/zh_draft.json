@@ -29582,5 +29582,22 @@
   "zh_oneliner": "荷兰消费者协会提醒用户留意一项新功能可能带来的隐私风险。",
   "en_oneliner": "The Dutch Consumers' Association is warning users about privacy risks that a new feature may pose.",
   "en_title": "Dutch Consumers' Association warns of privacy risks from new feature"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSFFjSklsYjdxVjlwV0xfaEtPekhDTkFaSzN2SGpJQndSa3lCbWFNemZ6VTAwZnUySXRpa3Q3Wmo3TUhrc0RCakttV0NxX0dUNGxJM2F3YjNaN1JmRzhlY3VWbVFTWHhwb0FmN0lKRUtnWGh3ZlZsd281WkVwcXJVRHU3WnBWNElxREs3ZWtCVlk3ZG9YX3c?oc=5": {
+  "zh_title": "Meta Muse 模型登陆 Foundry 并开启公开预览",
+  "zh_oneliner": "NeoTeo 报道 Meta 的 Muse 模型已进入 Foundry 公开预览阶段，开发者可开始试用。",
+  "en_oneliner": "NeoTeo reports that Meta's Muse models have entered public preview in Foundry, letting developers start trying them out."
+ },
+ "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcUhGSkJoUGx4c01mYWp0SXBKdUtiUWRqSjQzN2NGOFRyQTY1TXRIWkpFT3lZZHkxbWZNRHRkRE1uekl2MTVMU1pMWTd3SDRSSkx0S2NQU2FEbkhWSTZfaktNVS14MTl6MFNhdm95V0hUdDhCVFViT0lJZWlLOUJvMkw3SnNmN05RT01DeHZnN29xTkViZXdiaFRtajQ2R1R5dW9iODUxNVExWllDVlVLbXRLTTJvbkFfTmQzS204RXpUN1dTOXAzaDln?oc=5": {
+  "zh_title": "Meta 将 Muse 智能体接入 Instagram 与 Facebook，用于个性化内容与广告",
+  "zh_oneliner": "报道称 Meta 把 Muse 智能体与 Instagram、Facebook 打通，以更贴合用户偏好地定制内容和广告投放。",
+  "en_oneliner": "Meta is linking its Muse agent to Instagram and Facebook to personalize content and advertising to user preferences.",
+  "en_title": "Meta links its Muse agent to Instagram and Facebook to personalize content and ads"
+ },
+ "https://zenn.dev/k_motoki/articles/873f1e2daa2c63": {
+  "zh_title": "把 SenseCAP Watcher 作为 Muse 配套小工具引入的实录",
+  "zh_oneliner": "作者记录了将 SenseCAP Watcher 引入作为 Muse 使用配套设备的过程与体验。",
+  "en_oneliner": "The author documents introducing the SenseCAP Watcher as a companion gadget for using Muse.",
+  "en_title": "A record of introducing the SenseCAP Watcher as a gadget for Muse"
  }
 }
