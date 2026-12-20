@@ -3345,8 +3345,11 @@ def _reject_hit(kw, text):
     2026-12-02 把关：以非字母数字开头的排除词（如 "% off"）跳过左侧词边界，
     否则 "25% off" 里 % 前是数字、左侧断言恒失败，折扣词永远拦不住。"""
     kw = kw.lower()
-    head = r"(?<![a-z0-9])" if kw[:1].isalnum() else ""
-    pat = head + re.escape(kw) + r"s?(?![a-z0-9])"
+    # 2026-12-20: CJK 排除词（如紹介コード）常紧贴英文/邀请码，ASCII 词边界
+    # 会让其恒不命中；仅首/尾为 ASCII 字母数字时才加对应侧边界。
+    head = r"(?<![a-z0-9])" if kw[:1].isascii() and kw[:1].isalnum() else ""
+    tail = r"s?(?![a-z0-9])" if kw[-1:].isascii() and kw[-1:].isalnum() else ""
+    pat = head + re.escape(kw) + tail
     return re.search(pat, (text or "").lower()) is not None
 
 
