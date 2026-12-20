@@ -29162,5 +29162,16 @@
   "zh_oneliner": "Meta 推出 Muse Realtime Voice 实时语音模型，能将复杂任务转交后端智能体处理。",
   "en_oneliner": "Meta has launched Muse Realtime Voice, a voice model that can hand tasks off to a backend agent.",
   "en_title": "Meta launches Muse Realtime Voice, a voice model that hands tasks to a backend agent"
+ },
+ "https://medium.com/@myuchan_owner/muses-self-improvement-jobs-explained-465cd78aa1dc?source=rss------muse-5": {
+  "zh_title": "Muse 的自我改进任务详解",
+  "zh_oneliner": "本文详解 Muse 的自我改进任务如何运作，帮助用户理解它怎样在后台持续优化自身表现。",
+  "en_oneliner": "This article explains how Muse's self-improvement jobs work, helping users understand how it continuously optimizes its own performance in the background."
+ },
+ "https://medium.com/@hotdanton08/meta-muse-%E5%9C%A8%E4%BD%A0%E7%9D%A1%E8%A6%BA%E7%9A%84%E6%99%82%E5%80%99%E5%81%9A%E4%BA%86%E4%BB%80%E9%BA%BC-da148d74c448?source=rss------meta_muse-5": {
+  "zh_title": "Meta Muse 在你睡觉的时候做了什么？",
+  "zh_oneliner": "本文记录 Meta Muse 在用户睡觉期间默默完成的工作，展示它作为全天候个人智能体的实际用途。",
+  "en_oneliner": "This article records what Meta Muse quietly got done while its user slept, showing its practical value as an always-on personal agent.",
+  "en_title": "What Did Meta Muse Do While You Were Sleeping?"
  }
 }
