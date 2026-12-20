@@ -29366,5 +29366,11 @@
   "zh_oneliner": "实测称 Muse Glimmer 1.5 可在 16GB 游戏显卡上运行，繁体中文输出未混入简体，但速度约为 Qwen4 的六成。",
   "en_oneliner": "A hands-on test says Muse Glimmer 1.5 fits on a 16GB gaming graphics card and produces Traditional Chinese without Simplified characters, but runs at about 60% of Qwen4's speed.",
   "en_title": "Testing Meta Muse Glimmer 1.5: fits on a 16GB gaming GPU with clean Traditional Chinese, but only 60% as fast as Qwen4"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ueFV1SXJqWUZNbFktalZwYU1veTZfMTJhYnpZMHlNYzE3Q3ptWFlfN0FXNmtEbTlKSjh4TW80MzV6c2FYenppMlpQUnRyMEI1dURmVEJlMjNkcGtMbm9tTDNETXhNd01vWlljaENuZGt6bzRP?oc=5": {
+  "zh_title": "【教程】免费开通 Muse 150GB 云端硬盘 一条提示词即用",
+  "zh_oneliner": "教程介绍如何用一条提示词免费开通 Muse 的 150GB 云端硬盘空间。",
+  "en_oneliner": "A tutorial shows how to use a single prompt to get 150GB of free Muse cloud storage.",
+  "en_title": "[Tutorial] Get 150GB of Free Muse Cloud Storage With a Single Prompt"
  }
 }
