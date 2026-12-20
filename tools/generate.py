@@ -3061,6 +3061,34 @@ def _named_model_launch(it):
     return None
 
 
+# 规则 (13) 用：Muse 对话/数据用于广告定向事件，背景见 _same_topic
+# 规则 (13)。标题须同时有广告标记与对话/数据/共享/定向类上下文标记，
+# 单有广告词的电商封锁、广告转化类报道不算；指南/关闭方法/隐私角度
+# 守卫保留独立角度。法文 publicités/pubs、西文 publicidad/anuncios、
+# 德文 Werbung 一并认（zh_title 未补时也能判定）。
+_ADS_MARK_LAT = re.compile(
+    r"\b(ads?|advertis\w*|publicit\w*|pubs?|publicidad|anuncios?|werbung)\b")
+_ADS_MARK_CJK = ("广告", "廣告", "広告", "광고")
+_ADS_CTX_LAT = re.compile(
+    r"\b(chats?|conversations?|discussions?|data|shar\w*|personali[sz]\w*|"
+    r"target\w*|summar\w*|interests?)\b")
+_ADS_CTX_CJK = ("对话", "對話", "数据", "數據", "共享", "定向", "个性化",
+                "個性化", "摘要", "聊天", "兴趣", "興趣")
+_ADS_GUARD = ("how to", "guide", "tutorial", "opt out", "opt-out",
+              "turn off", "disable", "privacy",
+              "指南", "教程", "如何关闭", "如何關閉", "怎么关闭", "隐私", "隱私")
+
+
+def _chat_ads_event(it):
+    """是否为「Muse 对话/数据用于广告定向」报道：标题（去 outlet 后缀）判定。"""
+    t = (_strip_outlet(it.get("title") or "") + " " + _strip_outlet(it.get("zh_title") or "")).lower()
+    if any(w in t for w in _ADS_GUARD):
+        return False
+    has_ads = bool(_ADS_MARK_LAT.search(t)) or any(w in t for w in _ADS_MARK_CJK)
+    has_ctx = bool(_ADS_CTX_LAT.search(t)) or any(w in t for w in _ADS_CTX_CJK)
+    return has_ads and has_ctx
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增；2026-11-19 加强；2026-11-20 再加强）：
     (1) 原规则：归一化标题一短一长、短者是长者的前缀且至少 10 字；
@@ -3101,7 +3129,12 @@ def _same_topic(a, b):
     详见 _glasses_launch/_media_model_launch 与函数内注释；指南/榜单/
     定价/对比守卫不并。2026-12-18 补无版本号双媒体生成发布（通配版本）。
     (11) 2026-12-18 新增：Muse Realtime Voice 发布（专名 + 发布标记 +
-    3 天内），详见 _voice_model_launch；对比/定价/榜单守卫不并。"""
+    3 天内），详见 _voice_model_launch；对比/定价/榜单守卫不并。
+    (12) 2026-12-19 新增：具名模型版本发布（代号 + 小数版本号 + 发布
+    标记 + 3 天内），详见 _named_model_launch；基准/定价等守卫不并。
+    (13) 2026-12-20 新增：Muse 对话/数据用于广告定向（广告标记 +
+    对话/数据/共享/定向上下文 + 3 天内），详见 _chat_ads_event；
+    指南/关闭方法/隐私角度守卫不并。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -3283,6 +3316,22 @@ def _same_topic(a, b):
             if abs((pa - pb).total_seconds()) <= 3 * 86400:
                 na12, nb12 = _named_model_launch(a), _named_model_launch(b)
                 if na12 is not None and na12 == nb12:
+                    return True
+        except TypeError:
+            pass
+    # (13) 2026-12-20 把关新增：Muse 对话/数据用于广告定向——12-18/19
+    # Meta 宣布跨应用共享 Muse 对话摘要/兴趣用于 Facebook/Instagram
+    # 广告定向（Interests 功能），近 30 家媒体同报，措辞各异（share
+    # data / personalize ads / chats feed ads / 对话摘要辅助广告定向），
+    # 规则 (2)(3) 只并掉一部分：12-20 日报第 36 期占 2 席、热点占 3 席。
+    # 30 天库实测：命中 30 条，29 条全属 12-18/19 这一簇，另 1 条为
+    # 11-25 Instagram 广告转化文（share 命中上下文），与簇相隔三周、
+    # 3 天窗口外不误并；单有广告词的亚马逊封锁/广告转化报道无对话/
+    # 数据上下文，不命中。指南/关闭方法/隐私角度被守卫保留。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                if _chat_ads_event(a) and _chat_ads_event(b):
                     return True
         except TypeError:
             pass

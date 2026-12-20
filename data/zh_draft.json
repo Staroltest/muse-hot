@@ -28930,5 +28930,10 @@
   "zh_oneliner": "一支视频演示与 Muse 通话配合手机自动操作，展示这种用法的便利之处。",
   "en_oneliner": "A video shows pairing a phone call with Muse with automated smartphone operation and how handy that can be.",
   "en_title": "Calling Muse Makes Automated Smartphone Operation Even More Fun — and Handy"
+ },
+ "https://medium.com/@ali.shahed/three-open-weight-models-on-one-workstation-which-one-to-use-for-what-56bebbb81e2f?source=rss------muse-5": {
+  "zh_title": "三个开放权重模型装在一台工作站上：各自适合做什么",
+  "zh_oneliner": "作者在一台工作站上对比三个开放权重模型，梳理不同任务分别该选用哪一个。",
+  "en_oneliner": "The author compares three open-weight models on one workstation and outlines which one suits each kind of task."
  }
 }
