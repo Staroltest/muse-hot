@@ -29173,5 +29173,11 @@
   "zh_oneliner": "本文记录 Meta Muse 在用户睡觉期间默默完成的工作，展示它作为全天候个人智能体的实际用途。",
   "en_oneliner": "This article records what Meta Muse quietly got done while its user slept, showing its practical value as an always-on personal agent.",
   "en_title": "What Did Meta Muse Do While You Were Sleeping?"
+ },
+ "https://www.ithome.com/1/044/716.htm": {
+  "zh_title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+  "zh_oneliner": "美国券商 Robinhood 推出智能体交易功能，可接入 ChatGPT、Muse 与 Grok Bot 等 AI 工具协助交易。",
+  "en_oneliner": "US broker Robinhood has launched agentic trading that can connect with AI tools including ChatGPT, Muse and Grok Bot to assist with trades.",
+  "en_title": "US broker Robinhood launches agentic trading with support for ChatGPT, Muse, Grok Bot and more"
  }
 }
