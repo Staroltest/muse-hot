@@ -29127,5 +29127,17 @@
   "zh_oneliner": "科技新报报道，Muse 的「兴趣」功能会分享对话摘要，并与 Instagram、Facebook 的个性化广告串联。",
   "en_oneliner": "TechNews reports that Muse's Interests feature shares conversation summaries and connects with personalized ads on Instagram and Facebook.",
   "en_title": "Muse Interests shares conversation summaries, linking to personalized ads on Instagram and Facebook"
+ },
+ "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4dTlPZUhHR1U3Vl8zR0JLWG9mVWhicW0xcjluT1NWQjZyVzBlbWpwN3pjSkFZc282YjZab0FCTGZIWDBPTnhJ0gFMQVVfeXFMTkFJaThDMzBJMUZKOUtzZm9tNTF3VUJvTEEyelNpSk1KcVZaYTU5SmJCY1pQcVp3OExfMGlsQzg1UV95Y2xPT0gzR2FGcg?oc=5": {
+  "zh_title": "以后跟 Meta Muse 聊天小心了，内容恐被用来投放 FB、IG 广告",
+  "zh_oneliner": "报道提醒用户，与 Meta Muse 的聊天内容可能被用于 Facebook 和 Instagram 的广告投放。",
+  "en_oneliner": "A report warns that conversations with Meta Muse may be used for ad targeting on Facebook and Instagram.",
+  "en_title": "Be Careful Chatting With Meta Muse: Content May Be Used for Facebook and Instagram Ads"
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGpPeVdpQWgzUWpoTHhob0JVNmQ1ZkwzOTlpUEpDUm1vVUVBU2haakxneS1PM3YtX2VXWWJJR0pBbWVDYWh6Vjd5UmtRYThQMkV1S0NNRFJvZGdGRmNYNk9WcVRTbTlab2tyQmNia1RFZE5fdGhqSE9NUW1QM3hfN3JmNFctalBrbG42TUFyejVuZ2s?oc=5": {
+  "zh_title": "Meta 开源 30B 本地模型 Muse Glimmer 1.5，单显卡跑分胜 Qwen4-35B",
+  "zh_oneliner": "Meta 开源了 30B 本地模型 Muse Glimmer 1.5，报道称其单显卡跑分超过 Qwen4-35B。",
+  "en_oneliner": "Meta has open-sourced the 30B local model Muse Glimmer 1.5, reported to outperform Qwen4-35B in single-GPU benchmarks.",
+  "en_title": "Meta Open-Sources 30B Local Model Muse Glimmer 1.5, Beating Qwen4-35B in Single-GPU Benchmarks"
  }
 }
