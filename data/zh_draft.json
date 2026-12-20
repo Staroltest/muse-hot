@@ -29372,5 +29372,17 @@
   "zh_oneliner": "教程介绍如何用一条提示词免费开通 Muse 的 150GB 云端硬盘空间。",
   "en_oneliner": "A tutorial shows how to use a single prompt to get 150GB of free Muse cloud storage.",
   "en_title": "[Tutorial] Get 150GB of Free Muse Cloud Storage With a Single Prompt"
+ },
+ "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sVi1JSDNCRVJ5OTNucFlaODgwS3ZkczBROHN3WjQ3UWpKMWRRQURtcWpWTmFiZHdVdzF0aVd4Q2lUV3g5VjZuLW11TVYwUUZ4WkpNeC1UNF8yTGZIMHBjdjlB?oc=5": {
+  "zh_title": "耐用消费产业行业研究：Muse 正式上线 Meta 智能眼镜，两轮车降幅收窄底部修复",
+  "zh_oneliner": "一篇耐用消费产业行业研究报告提到 Muse 已正式上线 Meta 智能眼镜，并分析两轮车市场降幅收窄与底部修复情况。",
+  "en_oneliner": "A consumer-durables industry research report notes that Muse has officially launched on Meta smart glasses and analyzes narrowing declines and bottoming repair in the two-wheeler market.",
+  "en_title": "Consumer Durables Industry Research: Muse Officially Launches on Meta Smart Glasses as Two-Wheeler Declines Narrow"
+ },
+ "https://zenn.dev/numachang/articles/line-mcp-worker-introduction": {
+  "zh_title": "因家族旅行商量时成了复制粘贴员，我用 Muse 做了连接家人 LINE 的 MCP 服务器",
+  "zh_oneliner": "作者分享自己因在家族旅行商量中负责复制粘贴信息，便构建了一个把 Muse 与家人 LINE 连接起来的 MCP 服务器。",
+  "en_oneliner": "The author shares building an MCP server connecting Muse with the family's LINE after becoming the copy-and-paste person in family trip planning chats.",
+  "en_title": "I Became the Copy-Paste Person for Family Trip Planning, So I Built an MCP Server Connecting Muse to My Family's LINE"
  }
 }
