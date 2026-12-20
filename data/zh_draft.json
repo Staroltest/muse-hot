@@ -29432,5 +29432,37 @@
   "zh_oneliner": "法文报道称 Muse Glimmer 1.5 主打在本地运行编程 AI，让代码任务可以在设备端完成。",
   "en_oneliner": "The French report says Muse Glimmer 1.5 focuses on running programming AI locally, so coding tasks can be done on-device.",
   "en_title": "Muse Glimmer 1.5: Meta Bets on Locally Run Programming AI"
+ },
+ "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTZMUFZSbTNOejQ5UDFnRWtPSGVCUkFjWE9oWlhUQ2htT0NTXzczMnc1RTBuNElWdGJFNEJpN1NPTHNPLW42QUFpdHJ0cENSRXpITmJZem9XT3I1RmpqbUE5SE1jQ0oyVGxEZ3VwVG5VOXZsRmNPNzBlZ3B3TDlXQW5qcktkb1RWWGFTVTBGODllRnVTZ085NnJn?oc=5": {
+  "zh_title": "微软将 Meta 最新 Muse AI 模型引入 Microsoft Foundry",
+  "zh_oneliner": "Meta 的 Muse 模型进入微软的 Foundry 平台，开发者可在微软生态里调用这些模型。",
+  "en_oneliner": "Meta's Muse models are coming to Microsoft's Foundry platform, letting developers call them within the Microsoft ecosystem."
+ },
+ "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNblhsakFreDRXbHF6Mk5EdzdPcVVfa24yaVgtZmw4a1I5Q1hpVWhtUFBPVFY0T3o4YzBUUmJjNjJlTlNkYXZobktPLWh4NjVxcTJkRFY0NnlUODNuajB0el85YjlfN2lGZ01aSHBYTGxaQVhTc01Ga3FHbnd4UlJNOUZCTXZHUDJtZURiVzFxbVVVRUZQSlpnS1dGYnNfVnBjczVLQ0dmZTl4U2FSYWk0bEN6S2VmMlZWMDZQVHE0Unc5eTZQbjJKR0JxOVpjbWZFYXlJSjUwc0hSQ2s4Smw2cEpZazh2WllvVDhqdEZxSlVlNXJqcHNpelZDNDFnNXhUZkxGZjg1MjE0aknSAZACQVVfeXFMTzBwYVhSUVpuQ3FmUDhHV2lFRjZjYWZpeHhjZXRjRVRtVmFhLU90UGFfaFhrTkZRa29IUWZaMUhiVG9pbXhFbnhOTWhlcm5MeU81M1FmYmpUY1M2QU45cHppYzNnQ2U0cXg2U2tMY0V1OURDYUYtMFlfeE5USjFQeXRfVTlUUW04ZElDUERmZk9UT0lNSWFIOFlabU5ickUyNGxLbVh0eVpJM2lfQ0xuS2MycGJTVGZnU29BaHJQcm9oQTl6dXpBRDJNQWlfUHBEeWwxUDVTY0VYenhwWE1nR2RObFpxMHA2azZkYVVHOUFxN3ZSSnotdUMyWEpOTHlreXJrZFlHY2Mwc1RKV19RQ2w?oc=5": {
+  "zh_title": "Meta 发布 Muse Glimmer 1.5：可在游戏 PC 或 Mac 上离线运行的免费开源 AI 模型",
+  "zh_oneliner": "Muse Glimmer 1.5 是免费开源模型，可在游戏电脑或 Mac 上离线运行，无需联网调用。",
+  "en_oneliner": "Muse Glimmer 1.5 is a free, open-source model that can run offline on a gaming PC or Mac without an internet connection."
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05X0pham85U1FBOXl5czVxdTNnRFRVblJoelJ5ZEw5aUE4blpxcFZRZHM4MEpmVUtpSm5pT1BtaHlMc25rcnZSb1FHbUk?oc=5": {
+  "zh_title": "Meta 将利用 Muse AI 聊天内容为 Facebook 和 Instagram 投放个性化广告",
+  "zh_oneliner": "Meta 计划把 Muse 的聊天内容用于 Facebook 与 Instagram 的个性化广告投放。",
+  "en_oneliner": "Meta plans to use Muse chat content to deliver personalized ads on Facebook and Instagram.",
+  "en_title": "Meta to Use Muse AI Chat Content for Personalized Ads on Facebook and Instagram"
+ },
+ "https://qiita.com/mamono210/items/ede7ba7599113ea71fa6": {
+  "zh_title": "给 Muse 的请求文只需四种模板，每种都留有“不做事项”一栏",
+  "zh_oneliner": "作者把给 Muse 的请求归纳为四种模板，并强调每种都要写清不让它做的事。",
+  "en_oneliner": "The author boils requests to Muse down to four templates, each with a section spelling out what not to do.",
+  "en_title": "Four Templates Are Enough for Requests to Muse, Each With a \"What Not to Do\" Section"
+ },
+ "https://www.youtube.com/shorts/mUQSGqysW6M": {
+  "zh_title": "少搜索、多省钱：让 Muse 帮忙比价并找优惠码",
+  "zh_oneliner": "官方短片演示让 Muse 比较购物选项并寻找优惠码，减少自己逐个搜索的时间。",
+  "en_oneliner": "An official short shows Muse comparing shopping options and hunting for promo codes, cutting down manual searching."
+ },
+ "https://lilt.work": {
+  "zh_title": "Show HN：Muse 与 Claude Cowork 的自托管替代方案",
+  "zh_oneliner": "一位开发者在 Hacker News 分享自托管工具，定位为 Muse 与 Claude Cowork 的替代选择。",
+  "en_oneliner": "A developer shared a self-hosted tool on Hacker News, positioned as an alternative to Muse and Claude Cowork."
  }
 }
