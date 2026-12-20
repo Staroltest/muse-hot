@@ -29139,5 +29139,28 @@
   "zh_oneliner": "Meta 开源了 30B 本地模型 Muse Glimmer 1.5，报道称其单显卡跑分超过 Qwen4-35B。",
   "en_oneliner": "Meta has open-sourced the 30B local model Muse Glimmer 1.5, reported to outperform Qwen4-35B in single-GPU benchmarks.",
   "en_title": "Meta Open-Sources 30B Local Model Muse Glimmer 1.5, Beating Qwen4-35B in Single-GPU Benchmarks"
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREhWZVZwYmtCUE85VUtPMVRzVXl0MzlyNWJSRmJhMzdtRGVsQU15T0lxLVR0LVFnNF9Uem82TXhGWVJaSEViMFN4SXBQN0lSN2gzMGkzUDgzUld3Wm40NDI5VjdoWC0zMXdCTUZ4X1NWUzZOZ0FPSGhlYkNla0ZlMXE5UTlSa1RlZGhRdWRDMzNITWZLRTBUelA0bmdCN3llLXRIZ0xuNnhZSTY5QV9yM1o1Ry1XOHZ3dlRmZXp3?oc=5": {
+  "zh_title": "Muse 是什么，Meta 那位定位还不太清楚的“管家”？",
+  "zh_oneliner": "意大利《Il Foglio》发文探讨 Meta 的 Muse 到底是什么，称其像一位角色尚不明确的管家。",
+  "en_oneliner": "Italy's Il Foglio explores what Meta's Muse actually is, likening it to a butler whose role is still unclear."
+ },
+ "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRFY0NzNMdVRVNG5tUmtkb2gzYUcyYy1CVHpIRnpoRHAteDlkTi15LWdjZ2gyM0tPb0hTbkVOVHlNQ29lOWZkQXBBQWRiQVJnd0xoMmNjekRndkdtYnQ4dlNsM2dQYTktV2JZS3JwSU1RNEFPYW1jeHVGd21kb1F5WGRGU2xJbm11akR6UjRUMDREVjItY0xNVUJZWE9oQUNtdU5hbkRVRjZKbTB6LTFNUExCVFROdXhOSWpRVHQwS1VhMHRa?oc=5": {
+  "zh_title": "Muse Charm：当人工智能想走出我们的智能手机",
+  "zh_oneliner": "法国媒体关注 Muse Charm，探讨人工智能正试图从智能手机中走出来、进入实体设备。",
+  "en_oneliner": "French media looks at Muse Charm and how AI is trying to move out of smartphones into physical devices.",
+  "en_title": "Muse Charm, or when artificial intelligence wants to leave our smartphones"
+ },
+ "https://qiita.com/tkymato/items/8f2c8947f05920013425": {
+  "zh_title": "让 Muse 来教育暂定版的“弟弟”Qwen3.5",
+  "zh_oneliner": "一位 Qiita 作者记录了让 Muse 来调教暂定版 Qwen3.5 模型的尝试过程。",
+  "en_oneliner": "A Qiita author documents an experiment having Muse train a provisional version of Qwen3.5.",
+  "en_title": "Having Muse educate its provisional younger brother, Qwen3.5"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iZlRKVnNHYVAtamFreDNleE1mRUJkbXNWU010TzJWR3lmd1FSdVNhUzdPa242S1lzdFFNOElwM0lCUmU3R1hDVnlwR2laM1N5QWc?oc=5": {
+  "zh_title": "Meta 发布 Muse Realtime Voice，语音模型可把任务交给后端 Agent 处理",
+  "zh_oneliner": "Meta 推出 Muse Realtime Voice 实时语音模型，能将复杂任务转交后端智能体处理。",
+  "en_oneliner": "Meta has launched Muse Realtime Voice, a voice model that can hand tasks off to a backend agent.",
+  "en_title": "Meta launches Muse Realtime Voice, a voice model that hands tasks to a backend agent"
  }
 }
