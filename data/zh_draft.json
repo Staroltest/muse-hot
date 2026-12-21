@@ -29949,5 +29949,17 @@
   "zh_title": "住在美国：IHOP 结账让我重输 5 张礼品卡，Muse 帮我搞定了",
   "zh_oneliner": "作者在 IHOP 结账时被要求重新输入 5 张礼品卡，最后靠 Muse 解决了问题。",
   "en_oneliner": "The author was asked to re-enter five gift cards at IHOP checkout and finally solved the problem with Muse."
+ },
+ "https://qiita.com/hiyoko1729/items/1f41b98db263059a12ea": {
+  "zh_title": "Muse 杂谈第 12 回：制作包含 3,000 道问题与 4,977 个解答的正式数据",
+  "zh_oneliner": "作者分享用 Muse 制作包含三千道问题和近五千个解答的正式数据集的实践过程。",
+  "en_oneliner": "The author shares the process of using Muse to build a production dataset with 3,000 questions and 4,977 answers.",
+  "en_title": "Muse Miscellany #12: Building Production Data with 3,000 Questions and 4,977 Answers"
+ },
+ "https://qiita.com/hiyoko1729/items/55cca365ffe6edb02aff": {
+  "zh_title": "Muse 杂谈第 11 回：试用 4-bit QLoRA 后的发现",
+  "zh_oneliner": "作者记录试用 4-bit QLoRA 后观察到的效果与经验。",
+  "en_oneliner": "The author records the effects and lessons observed after trying 4-bit QLoRA.",
+  "en_title": "Muse Miscellany #11: What Trying 4-bit QLoRA Revealed"
  }
 }
