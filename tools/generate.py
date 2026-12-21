@@ -279,11 +279,31 @@ def parse_feed(body, source):
 
 # ---------------------------------------------------------------- 分类与打分
 
+# 分类关键词里的专名（模型代号/功能名）：必须大小写敏感整词匹配，
+# 否则 wonder（动词）/spark（火花、sparkle）/ember（December、remember
+# 子串）会把大量新闻/用法误判为模型与技术（2026-12-21 把关：30 天库
+# 4021 条实测，旧子串匹配误判 47 条进 model，如年终总结文因摘要里
+# "I sometimes wonder" 被判 model）。
+_CLASSIFY_PROPER = {"Wonder", "Spark", "Ember", "Spaces"}
+
+
 def classify(item, categories, fallback):
-    text = (item["title"] + " " + item["summary"]).lower()
+    # 2026-12-21 把关：ASCII 关键词改词边界匹配（可带 s/es/ed/ing 后缀），
+    # 防 watch 命中 Watcher（SenseCAP Watcher 实录被判新闻）、security
+    # 命中 eSecurity（来源名冒充主题）等子串误判；专名大小写敏感整词。
+    # 30 天库实测 74 条分类变化，绝大多数是误判修正，official 无一丢失。
+    raw = item["title"] + " " + item["summary"]
+    text = raw.lower()
     for cat in categories:
         for kw in cat["keywords"]:
-            if kw.lower() in text:
+            if kw in _CLASSIFY_PROPER:
+                if re.search(r"\b" + re.escape(kw) + r"\b", raw):
+                    return cat["key"]
+            elif kw.isascii():
+                if re.search(r"\b" + re.escape(kw.lower())
+                             + r"(?:s|es|ed|ing)?\b", text):
+                    return cat["key"]
+            elif kw.lower() in text:
                 return cat["key"]
     return fallback
 
@@ -3089,6 +3109,28 @@ def _chat_ads_event(it):
     return has_ads and has_ctx
 
 
+# 规则 (14) 用：同源连载续篇——续篇标记 + 共享引号内中文专名。
+_SERIES_MARK = re.compile(r"[（(]续[）)]|续篇|续集|[（(][二三四五][）)]"
+                          r"|part\s*[2-9]\b", re.I)
+_QUOTED_CJK = re.compile(r"[「『“\"]([一-鿿]{2,8})[」』”\"]")
+
+
+def _series_sequel(a, b):
+    """同源连载的续篇与前篇是否同系列：一方标题带续篇标记，且双方
+    zh_title 共享一个引号内的中文专名（如「方言」），或续篇标题含
+    前篇引号专名。背景见 _same_topic 规则 (14)。"""
+    if not a.get("source_id") or a.get("source_id") != b.get("source_id"):
+        return False
+    za, zb = a.get("zh_title") or "", b.get("zh_title") or ""
+    if not (_SERIES_MARK.search(za + " " + (a.get("title") or ""))
+            or _SERIES_MARK.search(zb + " " + (b.get("title") or ""))):
+        return False
+    qa, qb = set(_QUOTED_CJK.findall(za)), set(_QUOTED_CJK.findall(zb))
+    if qa & qb:
+        return True
+    return any(w in zb for w in qa) or any(w in za for w in qb)
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增；2026-11-19 加强；2026-11-20 再加强）：
     (1) 原规则：归一化标题一短一长、短者是长者的前缀且至少 10 字；
@@ -3134,7 +3176,9 @@ def _same_topic(a, b):
     标记 + 3 天内），详见 _named_model_launch；基准/定价等守卫不并。
     (13) 2026-12-20 新增：Muse 对话/数据用于广告定向（广告标记 +
     对话/数据/共享/定向上下文 + 3 天内），详见 _chat_ads_event；
-    指南/关闭方法/隐私角度守卫不并。"""
+    指南/关闭方法/隐私角度守卫不并。
+    (14) 2026-12-21 新增：同源连载续篇（续篇标记 + 共享引号内中文
+    专名 + 3 天内），详见 _series_sequel。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -3332,6 +3376,19 @@ def _same_topic(a, b):
         try:
             if abs((pa - pb).total_seconds()) <= 3 * 86400:
                 if _chat_ads_event(a) and _chat_ads_event(b):
+                    return True
+        except TypeError:
+            pass
+    # (14) 2026-12-21 把关新增：同源连载续篇——12-21 日报第 37 期
+    # Qiita 同作者「方言」系列两篇（统计篇 + （续）打听篇）占 2 席，
+    # 标题措辞几乎不重叠，规则 (2)(3) 全漏。判定：同 source_id +
+    # 一方带续篇标记（（续）/续篇/（二）/Part N）+ 共享引号内中文
+    # 专名，3 天内。30 天库实测只命中该系列 1 对，误并 0（引号专名
+    # 限定防「Muse」类泛词误并，续篇标记限定防同源不同文误并）。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                if _series_sequel(a, b):
                     return True
         except TypeError:
             pass
@@ -4860,6 +4917,12 @@ def main():
         # 分级跟随 sources.json 实时刷新：改了某源的 tier，历史条目下一轮立即生效，
         # 否则旧条目会一直沿用首次收录时的分级（2026-11-11 把关发现 T3 改完旧条目仍按 T2 打分）
         _it["tier"] = src_by_id.get(_it.get("source_id", ""), {}).get("tier", "T2")
+        # 分类同样每轮重算（2026-12-21 把关）：classify 规则修正后历史
+        # 条目立即生效，否则误判分类会一直留在库里（如 ember 子串误判）。
+        _it["category"] = classify(_it, cats,
+                                   src_by_id.get(_it.get("source_id", ""), {}).get(
+                                       "category_hint", "industry"))
+        _it["category_label"] = cat_label.get(_it["category"], _it["category"])
 
     fetched, failed = 0, []
     # 中文翻译（data/zh_draft.json，按规范化链接匹配；每日精选把关时更新草稿，
