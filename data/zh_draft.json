@@ -29884,5 +29884,32 @@
   "zh_oneliner": "这份指南整理了 Meta 官方的五项隐私与权限设置，帮助用户避免 Muse 误发邮件或误付款。",
   "en_oneliner": "This guide walks through Meta's five official privacy and permission settings to help users avoid Muse sending emails or making payments by mistake.",
   "en_title": "Muse AI Safety Guide: Meta's Five Official Privacy Permission Settings to Prevent Accidental Emails and Payments"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZVkdYWElJZkg4aWFFVlNWQzBNUWJISllNMi1mWk83emZvVmhpTjI3NjlfVVdvZTYwTldlT1phV0h5WGNhdmQ2NGZ2VzJXYjQ3ckJsMjJKdE1xZWZaYVR1WHM1QkJ2a0xuTHJGaWFua3ItZUppMHRSb3p3?oc=5": {
+  "zh_title": "Meta 智慧眼镜迎来 Muse AI 代理：支持自定义语音唤醒与跨设备对话，可联动第三方服务",
+  "zh_oneliner": "Meta 智慧眼镜接入 Muse AI 代理后，可用自定义语音唤醒并跨设备延续对话，还能联动第三方服务完成日常操作。",
+  "en_oneliner": "With the Muse AI agent on Meta smart glasses, users can wake it with a custom voice phrase, continue conversations across devices, and connect third-party services for everyday tasks.",
+  "en_title": "Meta Smart Glasses Get Muse AI Agent with Custom Voice Wake and Cross-Device Conversations, Plus Third-Party Service Integration"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VRW1tb2dNcm5sNDBxM3VfaGdybzlOeS0xWG9sek5XbW5EMTZCWkZGdXcwb2hESy1XVWFSQno2NHVWOWZkb0R1VWppV0dSTXA4THdlXzUxY1YzcDdibkVN?oc=5": {
+  "zh_title": "Meta Muse 实测：10 亿 Token 背后的 AI Agent 与浏览器自动化",
+  "zh_oneliner": "这篇实测记录了消耗 10 亿 Token 的 Muse 使用过程，重点看 AI Agent 如何配合浏览器自动化完成任务。",
+  "en_oneliner": "This hands-on test records a Muse session that used 1 billion tokens, focusing on how the AI agent works with browser automation to complete tasks.",
+  "en_title": "Meta Muse Hands-On: The AI Agent and Browser Automation Behind 1 Billion Tokens"
+ },
+ "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWFVVEN2anUwS29PSkQweXVvTW5MZkcwWkV4amx3em9Db1p1VjBlQUhrYWptcF9iMzZLS2pjNmNmTzhseFNRYXA3MmdfWVUtbUI3dlo2UUQzQVVSMW5XMFNfdTctR0xaOHRldDJlV0c3eFdIbXZCejFOVzBPQkNCS2tPUmg4WkV6QU93QU4wclJsN1Bpd2Z3OUtGRFc1d01HNktLVS1SeEhlS0NvWlZ4d2NDMnJ1R0stcjJBQUlSQmJhaW1DN0E?oc=5": {
+  "zh_title": "报道称 Meta 将用用户的 Muse AI 对话在 Facebook 和 Instagram 上定向投放广告",
+  "zh_oneliner": "据报道，Meta 计划把 Muse AI 对话内容用于 Facebook 与 Instagram 的广告定向，引发用户对隐私边界的讨论。",
+  "en_oneliner": "Meta reportedly plans to use Muse AI chat content for ad targeting on Facebook and Instagram, raising discussion about privacy boundaries."
+ },
+ "https://news.google.com/rss/articles/CBMickFVX3lxTFBMdW9rRWVWdGRXbDVndG9KZl9ULUJJTEVUWjV1aEVKTG1Ia0RXamNFUE9RTGJibm9zT2FBak1jSWZCM3JJSXBIaDU1UWJ2eXVIbGZkeW8xVDVLdGRSRmIyM3NURGpYck5uTmpPRWxobUhGQQ?oc=5": {
+  "zh_title": "高性能 AI 模型 Muse Glimmer 1.5 免费发布，表现超过同级 30B 模型",
+  "zh_oneliner": "Muse Glimmer 1.5 已免费发布，报道称其性能超过同为 30B 级别的其他模型。",
+  "en_oneliner": "Muse Glimmer 1.5 has been released free of charge, with reports saying it outperforms other models in the 30B class."
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb0Q1MFJMQndOOEtiZHVmYzJzS290bzFPUGM3Z2Vjb3gzTEVQTk9IMkRadmxOMVJ1OG1EVHpoampMREIzVk9lRlFOLXdoRXZ1TjcxUDRPaEd0RjB3ZG9N?oc=5": {
+  "zh_title": "Muse 实时语音功能",
+  "zh_oneliner": "这篇报道介绍了 Muse 的实时语音功能，关注其语音交互体验。",
+  "en_oneliner": "This report introduces Muse's realtime voice feature, focusing on its voice interaction experience."
  }
 }
