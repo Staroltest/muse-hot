@@ -30458,5 +30458,32 @@
   "zh_oneliner": "法文报道称 Meta 的 Muse Glimmer 1.5 在 24GB 显卡上运行并胜过 Qwen4。",
   "en_oneliner": "A French report says Meta's Muse Glimmer 1.5 beats Qwen4 while running on a 24GB GPU.",
   "en_title": "Muse Glimmer 1.5: Meta beats Qwen4 with a 24GB GPU"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXJ1VVJJczB1Ymc2Q1Q5d0pKVzVVLW5pZURzQWhJRHpqQ2hCcS02ZmxtVE1waEtnUWlpWWRyRmNoSXNWMS1uNHRDaUtuNkIwQ3Z3VHRaV1BGUEFwV3hEdXRxanJQcmN2MXNfdlRTWHVrQ0N4RUl0UmVrVVcwM0VOM0JoaHQ5SHE0?oc=5": {
+  "zh_title": "Meta的Muse可生成图像和视频，假期AI垃圾内容或增多",
+  "zh_oneliner": "Muse能生成图像和视频，节日期间低质AI内容可能随之增多，引发内容泛滥担忧。",
+  "en_oneliner": "Muse can generate images and video, raising concerns that low-quality AI content may surge over the holidays.",
+  "en_title": "Meta's Muse Can Generate Images and Video, Holiday AI Slop May Increase"
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcDh6aDdzeDQwRTdNbk9kLUQtSGVVSXdfb2xTa3FSd1pvTGhOUktFVHhvZGp2X0tlQUJTNnNVckM1eVlrQUFuNFJac2txaWFoY1RINnBLc0VDQ1JVTHNsTk9aWUxIMjFUUHdPUTBYM3UzY1Ewa0FHQ0hzNVUzNWhUSmtnZ2t0NG9vdGNKcmJHY1R3dw?oc=5": {
+  "zh_title": "Meta的Muse Glimmer 1.5 30B：Apache 2.0开源，可本地运行",
+  "zh_oneliner": "Meta的Muse Glimmer 1.5 30B以Apache 2.0协议开源，支持在本地设备上运行。",
+  "en_oneliner": "Meta's Muse Glimmer 1.5 30B is open-sourced under Apache 2.0 and can run locally.",
+  "en_title": "Meta's Muse Glimmer 1.5 30B, Apache 2.0 and Local"
+ },
+ "https://www.allthingsmuse.com/articles/building-with-muse-dhh-daytona-24-travel": {
+  "zh_title": "DHH让Muse全程预订了他的Daytona 24之旅",
+  "zh_oneliner": "DHH把Daytona 24观赛之旅的预订全程交给了Muse处理。",
+  "en_oneliner": "DHH handed the entire booking of his Daytona 24 trip over to Muse."
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxOREVMYmd0UUp1MTZyTHowUF9oSjlfYUZVUkg5UTRxU2Y5dEhfSW1NNjJORFdCZGwtczRhOFBEMHVCaFBZd1NhR3BRWHJSYUVsbWlBclU3WHNVY0NqQ3Zxc3E1UW5lT2VONlV4c2lhcm9SanNnS1dNVWlqcFZwNHlaVU1aeER3UGJsZGRCMGNLbHpLdkk?oc=5": {
+  "zh_title": "Meta将用Muse个性化Facebook和Instagram广告",
+  "zh_oneliner": "Meta计划用Muse来个性化Facebook和Instagram上的广告投放。",
+  "en_oneliner": "Meta plans to use Muse to personalize ads on Facebook and Instagram."
+ },
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nQU1xWTVDbGp4cUhDOFlCcldTaGd3MHpRS1lKWXBSYkpQb0FrMy0xS3pGZWhvTWg3aHdWd3IxbnJBcnJURFNtVm5TbkFSckEtQW9HZnlWMVgwZjlaRldPWG1zaWl6c1JZbzB0cHN5NEExRDVOVjlTaUZBVQ?oc=5": {
+  "zh_title": "Apple审核通过了可窃取Facebook会话的假Meta Muse应用",
+  "zh_oneliner": "冒充Meta Muse的假应用通过了Apple审核，可能窃取用户的Facebook登录会话。",
+  "en_oneliner": "Fake Meta Muse apps passed Apple's review and could steal users' Facebook sessions."
  }
 }
