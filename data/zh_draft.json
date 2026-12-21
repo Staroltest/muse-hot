@@ -30534,5 +30534,45 @@
   "zh_title": "专家警告：Apple App Store 上的假冒 Meta Muse 应用正在窃取 Facebook 账号",
   "zh_oneliner": "专家提醒用户警惕 App Store 中冒充 Meta Muse 的应用，这类应用被指会窃取 Facebook 账号。",
   "en_oneliner": "An expert warns users to watch out for fake Meta Muse apps on the App Store that are said to steal Facebook accounts."
+ },
+ "https://medium.com/@srivastavasuryansh2019/my-best-ideas-died-in-voice-notes-muse-turns-them-into-tasks-now-f895cf9eea42?source=rss------muse-5": {
+  "zh_title": "我的好点子总死在语音备忘里，现在 Muse 把它们变成任务",
+  "zh_oneliner": "作者分享用 Muse 把语音备忘里零散的想法整理成可执行任务清单的日常用法。",
+  "en_oneliner": "The author shares how Muse turns scattered ideas in voice notes into an actionable task list."
+ },
+ "https://medium.com/@srivastavasuryansh2019/i-never-knew-if-it-was-still-under-warranty-muse-tracks-the-receipts-now-a6d2813394fa?source=rss------muse-5": {
+  "zh_title": "我总记不清东西还在不在保修期，现在 Muse 帮我管收据",
+  "zh_oneliner": "作者让 Muse 归档购物收据，以便随时查清物品是否仍在保修期内。",
+  "en_oneliner": "The author has Muse file purchase receipts so warranty status can be checked anytime."
+ },
+ "https://medium.com/@srivastavasuryansh2019/i-kept-forgetting-what-we-were-out-of-muse-keeps-the-running-list-now-bc264ca22031?source=rss------muse-5": {
+  "zh_title": "我总忘家里缺什么，现在 Muse 帮我维护常备清单",
+  "zh_oneliner": "作者用 Muse 持续记录家中快用完的物品，免得采购时漏买。",
+  "en_oneliner": "The author uses Muse to keep a running list of household items that are running out, so shopping trips miss nothing."
+ },
+ "https://medium.com/@srivastavasuryansh2019/my-files-were-a-mess-i-avoided-muse-sorted-them-into-folders-i-understand-66ddc827a45e?source=rss------muse-5": {
+  "zh_title": "我一直躲着整理乱糟糟的文件，Muse 把它们分进了看得懂的文件夹",
+  "zh_oneliner": "作者让 Muse 把杂乱文件按自己能理解的方式归入文件夹。",
+  "en_oneliner": "The author had Muse sort messy files into folders organized in a way that makes sense to them."
+ },
+ "https://medium.com/@srivastavasuryansh2019/i-had-no-idea-what-i-was-paying-for-muse-audited-my-subscriptions-9410b9f8e742?source=rss------muse-5": {
+  "zh_title": "我根本不知道自己在为什么付费，Muse 帮我审计了订阅",
+  "zh_oneliner": "作者用 Muse 盘点各项订阅支出，弄清每笔钱到底花在了哪里。",
+  "en_oneliner": "The author used Muse to audit their subscriptions and see what each payment is actually for."
+ },
+ "https://github.com/meta-models/meta-model-cookbook/commit/4fddf303753176e3a0c9a345770ff8b42e3a69ca": {
+  "zh_title": "合并拉取请求 #97：Muse Video 文档内嵌占位符相关改动",
+  "zh_oneliner": "Meta Model Cookbook 仓库合并了一项与 Muse Video 文档内嵌播放占位符有关的拉取请求。",
+  "en_oneliner": "The Meta Model Cookbook repository merged a pull request related to inline playback placeholders for Muse Video docs."
+ },
+ "https://github.com/meta-models/meta-model-cookbook/commit/b1252c066eee89fef8048ff63bc34a2d981cf421": {
+  "zh_title": "修复 Muse Video 的 MP4 链接以适配文档导入器",
+  "zh_oneliner": "Meta Model Cookbook 仓库修正了 Muse Video 的 MP4 链接，确保文档导入器能正确处理。",
+  "en_oneliner": "The Meta Model Cookbook repository fixed Muse Video MP4 links so the docs importer handles them correctly."
+ },
+ "https://github.com/meta-models/meta-model-cookbook/commit/4776590121e15e5e20186e619f5e522c94286221": {
+  "zh_title": "为 Muse Video 的 README 做内嵌播放准备",
+  "zh_oneliner": "Meta Model Cookbook 仓库调整了 Muse Video 的 README，为视频内嵌播放做准备。",
+  "en_oneliner": "The Meta Model Cookbook repository prepared Muse Video READMEs for inline video playback."
  }
 }
