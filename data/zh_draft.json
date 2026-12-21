@@ -30642,5 +30642,20 @@
   "zh_oneliner": "报道介绍 Meta 的开放模型 Muse Glimmer 1.5，称它可以在一张 24GB 显卡上运行。",
   "en_oneliner": "The report introduces Meta's open model Muse Glimmer 1.5, saying it can run on a single 24GB graphics card.",
   "en_title": "Muse Glimmer 1.5: Meta's Open Model That Fits on a 24GB Card"
+ },
+ "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0UyN2loanRpUl8taGZ1alRFcWEzaXhGTjRfdGd6eDdRM2pxSW82akRvOENvbFYzSHZzRDk3SEpaeHlCOFJrZmswWXlpVmVUSFd3WDFlZ2FESmJfNGxWeXlrTHFjLU5MRjJOSThSX0tOUm5qNnpZcHRKbXdnekZnYW1lMlk3eHZlcjZIbDFsemUxY3VJN3IxZjJMem1LM1JMX2FUeTF3bXFJc2Y1WEtpUFlMZGFwdw?oc=5": {
+  "zh_title": "Muse AI 智能体访问 Signal 应用后，Meta Platforms 遭起诉",
+  "zh_oneliner": "一起诉讼指称 Muse AI 智能体曾访问 Signal 应用，Meta Platforms 因此被诉，智能体的权限边界再成焦点。",
+  "en_oneliner": "A lawsuit alleges that the Muse AI agent accessed the Signal app, putting Meta Platforms in court and agent permission boundaries back in focus."
+ },
+ "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PaEUzVHJSSDEtMHBTSXllX3RBeGRfSG9tSmVQblRVQU0ta21CZ3ctb0dobC1MOVVJUnNYQmwybGdoVm5NaXNKQjNGM1FlYmpFSC1MODAtUjdoV1ZUMWVRV2J3?oc=5": {
+  "zh_title": "Meta AI 推出 Muse Video 2 与 Muse Image 2",
+  "zh_oneliner": "Meta AI 发布 Muse Video 2 和 Muse Image 2，继续扩展 Muse 的视频与图像生成能力。",
+  "en_oneliner": "Meta AI has introduced Muse Video 2 and Muse Image 2, further expanding Muse's video and image generation capabilities."
+ },
+ "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTVpnTEk3NEN3cDVNZzYyT3EtVlpXbG9QVUJiUjVhSHNXYTFqV0Y0ZGI2NTdKSHF1U2NkY2w4VFUxLXRCcnlzaUVlbnRMUUltV3J2MmQtVnJxdTlTYlZ6UnRLaDhnSHlLdVRSTVQ0TDRVdkN0MmZ4c0NOTXo4Rlhyb2FncmhhdHh0TGdCdElnWXpWa2hldDB0QzBORW11bEJWOGliLWhMZm10VDN3OHdPUE9YRlhCRjlBMF9CVFdYbHIyWWtlcEJ1NUNRb0xxMVNkaXZSVkRCM3c3anpPdmFWSkNyX240U2NK?oc=5": {
+  "zh_title": "Amazon 封锁 Meta 的 Muse、Meta 在 WhatsApp 封锁 Instinct 数周后，Instinct 获官方 Amazon 购物整合",
+  "zh_oneliner": "在 Amazon 与 Meta 先后封锁彼此智能体的数周后，Instinct 拿到了官方 Amazon 购物整合，平台间的智能体准入之争出现新进展。",
+  "en_oneliner": "Weeks after Amazon blocked Meta's Muse and Meta blocked Instinct on WhatsApp, Instinct has gained official Amazon shopping integration, marking a new turn in platform disputes over agent access."
  }
 }
