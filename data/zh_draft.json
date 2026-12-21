@@ -29917,5 +29917,27 @@
   "zh_oneliner": "香港01整理Meta官方给出的五项隐私与权限设定，帮助用户避免Muse误发电邮或误操作付款。",
   "en_oneliner": "HK01 rounds up five privacy and permission settings from Meta to help users avoid Muse sending emails or making payments by mistake.",
   "en_title": "Muse AI safety guide: Meta's five official privacy and permission settings to prevent accidental emails and payments"
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJ3aE5yZU5MSG43dXp1SXg2RHpDQklVTVJkX01DSVVnR2FOaTFrUUpsdlJsMTRhXzNaT2JNNXZvMTh3dFNjcV8yU3hncjJkc3hMNkJHTlNuTzJWRWJpaDRKMUx4M0JXMVVmZDNOZW1KbThLRXRUVXM3QV9EZm9xaWlkZDJuMlVNYWk1SDhCTWVjaVdaU0ZCSVpocVVHVndJd19DZ05TbkI0STY3SDA5OUpFT0xNR0VUZ1RYMA?oc=5": {
+  "zh_title": "Meta发布开源模型Muse Glimmer 1.5，主打编程与AI Agent",
+  "zh_oneliner": "Meta 推出开源模型 Muse Glimmer 1.5，面向编程与 AI Agent 场景。",
+  "en_oneliner": "Meta has released the open-source Muse Glimmer 1.5 model, aimed at coding and AI agent use cases.",
+  "en_title": "Meta releases open-source model Muse Glimmer 1.5, focused on coding and AI agents"
+ },
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNnB5bHU1bzBXLUJMTVpRM0xwaEF2anhvZ2NFOUFrVHFUSEc3OGxVekpLRjl2QklIRTF6VkRzSG9OUVhUanp0ck1wYm1WbU14OEhCdlFWS196ZEtvZHRDVTNCc2hDTjF2eXNXdTRGcEc0a05QS1J1TDFFdHZTOFVFT19TNW1PbWRmOVJpRk5nYjRXMGpHazJfU1lGaENpVU4waHI0alpFS0s3ZjQ?oc=5": {
+  "zh_title": "Meta 升级 Muse：其 AI 现可创作并剪辑 30 秒视频",
+  "zh_oneliner": "Meta 升级后的 Muse 现在可以创作并剪辑 30 秒视频。",
+  "en_oneliner": "Meta's upgraded Muse can now create and edit 30-second videos.",
+  "en_title": "Meta upgrades Muse: its AI can now create and edit 30-second videos"
+ },
+ "https://dev.to/sandra_yang/ihop-checkout-made-me-enter-5-gift-cards-twice-muse-fixed-it-2ei9": {
+  "zh_title": "IHOP 结账让我把 5 张礼品卡输了两遍，Muse 把它修好了",
+  "zh_oneliner": "作者讲述 IHOP 结账时被要求重复输入 5 张礼品卡，并用 Muse 解决了这一问题。",
+  "en_oneliner": "The author recounts being made to enter five gift cards twice at IHOP checkout and using Muse to fix the problem."
+ },
+ "https://www.allthingsmuse.com/articles/muse-realtime-voice-vercel-ai-gateway": {
+  "zh_title": "Muse Realtime Voice 1.0 现已上线 Vercel AI Gateway",
+  "zh_oneliner": "Muse Realtime Voice 1.0 现可通过 Vercel AI Gateway 使用。",
+  "en_oneliner": "Muse Realtime Voice 1.0 is now available through Vercel AI Gateway."
  }
 }
