@@ -29675,5 +29675,23 @@
   "zh_oneliner": "Meta 为 Muse 新增 Interests 功能用于分享兴趣与购物偏好，且启用前的对话也会被纳入取材范围。",
   "en_oneliner": "Meta has added an Interests feature to Muse for sharing interests and shopping preferences, with conversations from before it is enabled also included.",
   "en_title": "Meta adds Interests to Muse for sharing interests and shopping preferences, with earlier conversations also used"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90cFVmeFBtVlBIM3VXTktuVlQ4eURYazg0T2RMWGNEc3NHZlBwUzZiZFE2bGlyQXpRU3NsamNyakkwS0N2dUZTYUtGZGg2dw?oc=5": {
+  "zh_title": "Meta 开放 Muse 即时语音模型，语音评测与 Gemini 4 Live 同分且成本低 66%",
+  "zh_oneliner": "Muse 即时语音模型已开放，语音评测表现追平 Gemini 4 Live，成本却低了 66%。",
+  "en_oneliner": "The Muse real-time voice model is now available, matching Gemini 4 Live in voice evaluations at 66% lower cost.",
+  "en_title": "Meta Opens Muse Real-Time Voice Model, Matching Gemini 4 Live in Voice Tests at 66% Lower Cost"
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SWUprd2p1VVhWdEVaNWFNWnBEek0zZl85SGZXaVQyU3B5ekwybzRzLW1vSUhnbnNZSXF2R09ZNnJUbTNRMXNfZ21TcW5BQQ?oc=5": {
+  "zh_title": "免费使用 Muse 150GB 云端硬盘！输入 1 句提示词秒开通，3 步骤曝光",
+  "zh_oneliner": "有报道称只需输入一句提示词，就能免费开通 Muse 的 150GB 云端硬盘空间。",
+  "en_oneliner": "A report says entering a single prompt can activate 150GB of free Muse cloud storage.",
+  "en_title": "Use 150GB of Muse Cloud Storage for Free: One Prompt to Activate It in 3 Steps"
+ },
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PWG00WG5SNXRfMHNUcU4yQ2tVOFhQeExxRVZuaUszTjdkaVhQal9KTGI1MzZYRWFFS2tZWm1hWV9UaGlVTEZsSlRDYTdXcWVlSmVNTE5vR3JWWFdZSXM4aVNJMm9XNGZ2M2dmR1ZBRQ?oc=5": {
+  "zh_title": "科技浪｜Muse 登台啦！真的安全吗？GPT-6.3 Astra 重磅发表！为什么这么强？",
+  "zh_oneliner": "节目讨论 Muse 登陆台湾后的安全性，并介绍新发布的 GPT-6.3 Astra 及其强劲表现。",
+  "en_oneliner": "The show discusses Muse's safety as it arrives in Taiwan and introduces the newly released GPT-6.3 Astra and its strong performance.",
+  "en_title": "Tech Wave: Muse Arrives in Taiwan — Is It Really Safe? GPT-6.3 Astra Launches"
  }
 }
