@@ -29848,5 +29848,17 @@
   "zh_title": "Meta 的 Muse：扎克伯格认为单用户经济效益将超过 Facebook，分析师提示巨额亏损",
   "zh_oneliner": "扎克伯格看好 Muse 的单用户经济效益，认为有望超过 Facebook，但分析师警告其亏损依然沉重。",
   "en_oneliner": "Zuckerberg sees Muse's per-user economics potentially beating Facebook's, but an analyst warns that its losses remain steep."
+ },
+ "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFdkc3FHWE9qancxUFNHYmpuMUVzNmJ2dzg3ZTFKQjRBbjh1LWNGQUZkVHFzS2hTbzhjNVd0S3FiUGR1Z1lDWWs5Qy0zY2F2UERvdENqendyRy10c2daeEU5bWlLaGQzN1N4MjBQM3FfOFlrckdzRkJ2RXF5RjFOektienpVaWlfbUFxVVlHV1FiRXpuN3FsM3FZQnNKTEpDT2VQcTNnSHdKZkhTNm8yZTZLb2NqVzNvbm5PaDNPVVVoZw?oc=5": {
+  "zh_title": "Meta 将用 Muse AI 对话为 Facebook 和 Instagram 定向投放广告",
+  "zh_oneliner": "报道称 Meta 计划利用用户与 Muse 的对话内容，在 Facebook 和 Instagram 上更精准地定向广告。",
+  "en_oneliner": "Meta reportedly plans to use conversations with Muse to target advertising more precisely on Facebook and Instagram.",
+  "en_title": "Meta to use its Muse AI conversations to target advertising on Facebook and Instagram"
+ },
+ "https://qiita.com/iorin/items/661dda9fb8d6fed9a74a": {
+  "zh_title": "在 Muse 引导下让 FPGA 上的 RISC-V 跑起 Linux（之八：SSH 登录实机 Linux）",
+  "zh_oneliner": "作者继续在 Muse 的引导下调试 FPGA 上的 RISC-V Linux，本篇实现了通过 SSH 登录实机系统。",
+  "en_oneliner": "Continuing a Muse-guided RISC-V Linux project on an FPGA, this installment achieves SSH login to the real hardware.",
+  "en_title": "Guided by Muse, running Linux on RISC-V on an FPGA (part 8: SSH login to the real Linux machine)"
  }
 }
