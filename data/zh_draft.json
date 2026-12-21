@@ -29860,5 +29860,29 @@
   "zh_oneliner": "作者继续在 Muse 的引导下调试 FPGA 上的 RISC-V Linux，本篇实现了通过 SSH 登录实机系统。",
   "en_oneliner": "Continuing a Muse-guided RISC-V Linux project on an FPGA, this installment achieves SSH login to the real hardware.",
   "en_title": "Guided by Muse, running Linux on RISC-V on an FPGA (part 8: SSH login to the real Linux machine)"
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSFQxV0hvZllIM1NuSmk1STFZZlBMUnl2a1R0Qmp3YzVfMURvM0UyRTM2ZTVBNXVYUmxsWkFua3hScmpWd0lPVkFKeDIwTExNUjhkY1FQMjllWXpCLTkzS3YxVjIwRHRDRlh4SENHc2haNjNOZ3VCLTRBaExiMk5rYzBJMGJCWk0?oc=5": {
+  "zh_title": "Meta 推出可离线使用的 Muse Glimmer 1.5",
+  "zh_oneliner": "Muse Glimmer 1.5 支持离线运行，让用户在没有网络连接时也能使用这款模型。",
+  "en_oneliner": "Muse Glimmer 1.5 can run offline, letting users use the model without a network connection.",
+  "en_title": "Meta Launches Muse Glimmer 1.5, Usable Offline"
+ },
+ "https://qiita.com/niwa_manaho/items/a786e4d72ba7c9d935f6": {
+  "zh_title": "非工程师用 Meta 的 Muse 自动化 Gmail 定期检查",
+  "zh_oneliner": "一位非工程师分享了用 Muse 定期自动检查 Gmail 的做法，给想省下重复查邮箱时间的人提供了参考。",
+  "en_oneliner": "A non-engineer shares how they used Muse to automatically check Gmail on a schedule, offering a reference for anyone wanting to save time on repetitive inbox checks.",
+  "en_title": "A Non-Engineer Automated Periodic Gmail Checks with Meta's Muse"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAybVFPSGhSWU9QNi1QX1J4SENlSll0R1JQWFVYZjZmaWNTR3BWVS1WNUlQUUthMUFJTy1rZnR2S3F0OWtraUMyaUNmaURLZnIyZGp0eWxn?oc=5": {
+  "zh_title": "Muse「兴趣」分享对话摘要，串联 Instagram、Facebook 个性化广告",
+  "zh_oneliner": "Muse 会分享对话摘要并与 Instagram、Facebook 的个性化广告串联，引发用户对数据如何被使用的关注。",
+  "en_oneliner": "Muse shares conversation summaries linked to personalized ads on Instagram and Facebook, drawing attention to how user data is used.",
+  "en_title": "Muse 'Interests' Shares Conversation Summaries Linked to Instagram and Facebook Personalized Ads"
+ },
+ "https://news.google.com/rss/articles/CBMikANBVV95cUxPS0hTOG10c0J5cG9FckJjZXJkR2lWeFJicVdTX3pTWlNuamVyRkwxQWI0RjNfeEV6ZnRFR0hQUDctZWYwSmUwcjc0U2dONDhFUlMwMVpSZTdKMEp2LUNzZUx3b0s3Vkd0WjlYV1NUdy1od3N4b3QxckozbnFkZDRyOVZyRFc1djFMbzJGa0t3RVUyVGRKT0l4ZzlVZUNRd0x4VHo0ZGliRlNTWk9MUVhzaHRnWS0wRGtIWkoyelJ1cF82R1lxa0ZUNmczdlRURUpuYWdPaWRxcmVjeHNQX25pTzQtdjNONnFPeS1hTzBuTkRKb2ZWMTdSVHl5Zjk3ai0zTmwxQ25mc3hYalFaSGswSk1OLUdRaU9zX3NYNWUxTElTYldEbHg2SVVTVmtCeVZiTGt5Rjg1UEtGRVVrUE9MRFl5S0xSTS1WRnhQVlVtTTVGYkZqQ00tUGFUaC1LZ0RReWh3dnptV2RmNjVfSncwWVpxYXRGTWlQaWMyLUNnYXB1aE1SaE9wRzczZzZYUHdL?oc=5": {
+  "zh_title": "Muse AI 安全使用指南：Meta 官方五大隐私权限设置，防误发邮件与付款",
+  "zh_oneliner": "这份指南整理了 Meta 官方的五项隐私与权限设置，帮助用户避免 Muse 误发邮件或误付款。",
+  "en_oneliner": "This guide walks through Meta's five official privacy and permission settings to help users avoid Muse sending emails or making payments by mistake.",
+  "en_title": "Muse AI Safety Guide: Meta's Five Official Privacy Permission Settings to Prevent Accidental Emails and Payments"
  }
 }
