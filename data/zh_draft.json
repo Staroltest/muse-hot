@@ -31034,5 +31034,17 @@
   "zh_oneliner": "一位开发者分享用 Muse 审查自己开源项目代码的实际做法与体会。",
   "en_oneliner": "A developer shares how they use Muse to review their open-source projects.",
   "en_title": "How I Use Muse to Review My Open-Source Projects"
+ },
+ "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GSEhEMi1KSVplai1scXBiY0N4NGhjSWNHZ1NmRXhneUlCS016Tkxmd1FxU3N3X3lHNTRETU1uREJnNi1IamxlckhaRGNBYkdjSmMxR0xRLWlEM0RmVXlwcmVjaWtzZHZMc1E?oc=5": {
+  "zh_title": "Meta Platforms遭起诉：其Muse AI智能体访问了Signal应用",
+  "zh_oneliner": "Meta Platforms因其Muse AI智能体访问Signal应用而遭到起诉，相关争议再次聚焦智能体的权限边界。",
+  "en_oneliner": "Meta Platforms is being sued over its Muse AI agent accessing the Signal app, putting agent permission boundaries back in focus.",
+  "en_title": "Meta Platforms sued: its Muse AI agent accessed the Signal app"
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUdvT3hkcWNJV0ZBc3c5Qmp0MWEwa1FOOExDMEwwZUZvWENPZDB0TXVadEFlUFJERUNpMGxMcnZWWE9CeHRDdnNaYTAyVkJyYTZoUlVzcUR0Qk5KTThkUjdXbEJwblVQdmRINWEwY0lEWWt2a1dWUWtqeVh5b2haZnVMZnF5M2hqRkE?oc=5": {
+  "zh_title": "Meta Platforms遭起诉：其Muse AI智能体访问了Signal应用",
+  "zh_oneliner": "又有报道称Meta Platforms因Muse AI智能体访问Signal应用被起诉，智能体能触及哪些应用成为焦点。",
+  "en_oneliner": "Another report says Meta Platforms was sued over its Muse AI agent accessing Signal, raising questions about which apps agents may reach.",
+  "en_title": "Meta Platforms sued: its Muse AI agent accessed the Signal app"
  }
 }
