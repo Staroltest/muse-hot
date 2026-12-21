@@ -30776,5 +30776,69 @@
   "zh_title": "Muse Network 发布：你的 Muse 现在是团队一员",
   "zh_oneliner": "Muse 官方频道发布视频介绍 Muse Network，让 Muse 成为团队协作的一员。",
   "en_oneliner": "Muse's official channel introduces Muse Network, making your Muse a team player."
+ },
+ "https://muse.ai/blog/how-we-built-muse-network": {
+  "zh_title": "我们如何打造 Muse Network",
+  "zh_oneliner": "官方复盘 Muse Network 的搭建过程，讲多个个人智能体之间如何互相协调。",
+  "en_oneliner": "An official look at how Muse Network was built and how personal agents coordinate with one another."
+ },
+ "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUJwc0ppdEFvNS1lNzYtazVWTzdZNHhRakROTm16N0Fpb1IyWnB2ZVpqczZDbmxHbGZhS0pIUWJSLS1oay10NEtyS2M5elE0X1E4cGhKNXBEVjIwR3hjcTVRazV4OTVHZGJlVjVnZm4ybnowNHNjSUwzQU5LbktXaDFhNXpSWVMwYmtfVnFfTXJLU2NQblZjNUNyOXZWRG9PRWpOaQ?oc=5": {
+  "zh_title": "亚马逊与 AI 智能体 Instinct 的合作，是对 Meta Muse 的一记反击",
+  "zh_oneliner": "Fortune 认为亚马逊联手 Instinct，是在个人 AI 智能体赛道上向 Muse 施压。",
+  "en_oneliner": "Fortune frames Amazon's Instinct deal as a move to pressure Muse in the personal AI agent race."
+ },
+ "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1ZDN4eGtXVUdqWWN6ZGpRdTNfODJoXzVFYkxGV0hiZHJqWE5aNDZFbUlvVVp0MTZrd1Vj?oc=5": {
+  "zh_title": "Muse AI 智能体访问 Signal 应用后，Meta 遭到起诉",
+  "zh_oneliner": "又一起围绕 Muse 访问 Signal 的诉讼，隐私边界再次成为争议焦点。",
+  "en_oneliner": "Another lawsuit over Muse accessing Signal puts its privacy boundaries back in dispute."
+ },
+ "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVYtTWZRTmJSakhtOGMxNVRfcEd5VVNOeXBlVC05Q0pjakZFODB3bDFBaTNuaThiTm5aSFZ0enV3SHdzNUlXemJlUURxbzRNdjJRdDlwVmxoaDlUNGZKUW91cnlDaDJrSVhZbGlqdXdDLTVza3ZISGUwdmNoVEdnOENDMjRLZURfZ0tHYU9YWFVmNjBFa3lZSEdzODc5bkxiMVhSNllTTEJELTNXdURyeGgwcjNZS3BYeTUwZTlKbTg2YXRhcUk4OWx3RnQtNmJDbGFEWmpHS1k2Zw?oc=5": {
+  "zh_title": "Meta 在印度推出 Muse AI 智能体，接入 BookMyShow、MakeMyTrip 等平台",
+  "zh_oneliner": "Muse 登陆印度并打通本地订票与出行平台，开始按地区做服务整合。",
+  "en_oneliner": "Muse launched in India with local ticketing and travel platforms integrated, starting region-specific service tie-ins."
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN29fX3gxak1uc3BpamRhU3BJQnNJMWlFc1paeW53endmYkxoZUdSMWw4ZmY3eThPdFE3ekFoaHpaY3NrWXpsSXBDX19rekhTU2ZidXVRbFplNEpFaGpibkplMFI0cWtWV085TGFFNXllN1lMUVJJRGlYVDZEU1VsQ0thMDZmUV80?oc=5": {
+  "zh_title": "Meta Muse Interests：你的聊天被拿去做广告",
+  "zh_oneliner": "法文报道质疑 Muse 的兴趣画像会把聊天内容用于广告投放。",
+  "en_oneliner": "A French report questions whether Muse's interest profiles use chats for ad targeting.",
+  "en_title": "Meta Muse Interests: Your Chats Are Used for Ads"
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTFqdWczSlZLLS1yR2stdUQyT29MdXdveFUzTWlFZDE3SkdvSEMxbzFxU2ZWeXdpeWZjMHNQQXQ4WGx0X3A2MlNQeWxLaC1KTDlSU0RERWs1LW54T19yT3ZnUmxJU0hHemlDekZDVUxHTVo5SlVfLUxRd0RGMnVtMVE1dS1GVVVIaFRHTkJuNFJ1Tms?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让 AI 智能体之间协调计划",
+  "zh_oneliner": "Unite.AI 报道 Muse Network 上线，多个智能体可以互相协调安排。",
+  "en_oneliner": "Unite.AI reports on Muse Network, which lets multiple agents coordinate plans with each other.",
+  "en_title": "Meta Launches Muse Network to Coordinate Plans Between AI Agents"
+ },
+ "https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents": {
+  "zh_title": "Meta 推出 Muse Network，在 AI 智能体之间协调计划",
+  "zh_oneliner": "Muse Network 让不同用户的智能体能对接计划，把协调工作交给智能体完成。",
+  "en_oneliner": "Muse Network lets different users' agents align plans, handing coordination work to the agents."
+ },
+ "https://shipwithmuse.live/builds/hexapurr": {
+  "zh_title": "Hexapurr：用 Muse 做出来的小作品",
+  "zh_oneliner": "Ship with Muse 上又一件用户用 Muse 搭建并发布的作品。",
+  "en_oneliner": "Another user-built project made with Muse and published on Ship with Muse."
+ },
+ "https://www.youtube.com/watch?v=y8y1XhyM5ZY": {
+  "zh_title": "谁去接孩子放学？问问你们的 Muse",
+  "zh_oneliner": "官方短片展示家人各自的 Muse 互相协调接送安排的场景。",
+  "en_oneliner": "An official clip shows family members' Muses coordinating school pickup arrangements."
+ },
+ "https://www.youtube.com/shorts/2Li--VJhDco": {
+  "zh_title": "Muse 共享空间登场：一起做计划的地方",
+  "zh_oneliner": "Muse 新增共享空间，把多人共同制定的计划放在同一个地方。",
+  "en_oneliner": "Muse added shared spaces that keep plans made together in one place."
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MZVRKYXdlWFBUZVloQ2FYOEt5Y0hKNnVMbHliNDNib1NENGJpeDlFMEtKZGluMEl1RTFHdC1ab2JhZ2pfeGJNTnJ4SWxaM0hCQzQ5cGVGcUlVTEd3VzBId255aUJLbWVwOGpUMUdiMlh4TnJOQk9V?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，个人 AI 代理可互相协调晚餐安排",
+  "zh_oneliner": "繁中媒体报道 Muse Network，个人代理之间能协调聚餐等日常安排。",
+  "en_oneliner": "A Traditional Chinese outlet reports on Muse Network, where personal agents coordinate dinners and other daily plans.",
+  "en_title": "Meta Launches Muse Network So Personal AI Agents Can Coordinate Dinner Plans"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeThKRlJIV0lhWEwwQml2NzduekRJWDVLdWw5REF6TXdQT2U2cTdJUlhsTk1pWE5SNGRwa2lvVFRhallxZ0xrUzVHdFYzUTVDZ1B3UWduYi1TVTVzZDZZX0E5Ykg2ZzlXTlg2eXVyTkdzQWVmQXdmMG1hQXlCQlRpTVFTRU5mUC0wb2dN?oc=5": {
+  "zh_title": "Meta 让个人助手 Muse 之间互相通信",
+  "zh_oneliner": "法文媒体报道 Muse 个人助手开始彼此沟通、协调安排。",
+  "en_oneliner": "A French outlet reports that Muse personal assistants now communicate with each other to coordinate plans.",
+  "en_title": "Meta Gets Muse Personal Assistants Talking to Each Other"
  }
 }
