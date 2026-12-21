@@ -29716,5 +29716,29 @@
   "zh_oneliner": "Muse 正式接入兴趣连接器，预计从 2027 年 4 月起支持更精准的广告投放。",
   "en_oneliner": "Muse has officially adopted interest connectors, with more precise ad delivery expected to unlock from April 2027.",
   "en_title": "Meta's Muse Officially Adopts Interest Connectors, Unlocking Precise Ad Delivery From April 2027"
+ },
+ "https://zenn.dev/e_akama/articles/cd8023400cd1d0": {
+  "zh_title": "非工程师把 Echo Show 5 改成 Muse 专用机的一天：删掉 Alexa，用语音控制 SwitchBot",
+  "zh_oneliner": "一位非工程师记录了把 Echo Show 5 改造成 Muse 专用设备、并用语音操控 SwitchBot 家居设备的过程。",
+  "en_oneliner": "A non-engineer documents turning an Echo Show 5 into a dedicated Muse device and controlling SwitchBot home devices by voice.",
+  "en_title": "A non-engineer's day turning an Echo Show 5 into a dedicated Muse machine — removing Alexa and voice-controlling SwitchBot"
+ },
+ "https://zenn.dev/kurikinton/articles/3dc4da062a816c": {
+  "zh_title": "让 AI 每天早上做经济新闻视频一周后，看数据发现留存率差异很大",
+  "zh_oneliner": "作者让 AI 连续一周每天早上制作经济新闻视频，并从数据中发现不同视频的观众留存率差距明显。",
+  "en_oneliner": "The author had AI make a morning economic news video every day for a week and found large differences in viewer retention in the data.",
+  "en_title": "One week of having AI make morning economic news videos — the insights showed big differences in retention"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pZWk5YzVCdUlrclc4Z0doU3dGT0VvaTlZalJhR1FJUjJJd2w3MzctVnNQeFNMWWhvMVdqY0ZkRTlnV2l3d0FjMkVRczVSNVFmVDFBSUdTcE1XWjlocVBB?oc=5": {
+  "zh_title": "Muse Realtime Voice API 开放，效能追平 Gemini 4 Live 且成本大砍 66%",
+  "zh_oneliner": "Muse 的 Realtime Voice API 已开放，报道称其效能追平 Gemini 4 Live，成本则降低了 66%。",
+  "en_oneliner": "Muse's Realtime Voice API is now open, with reported performance matching Gemini 4 Live at 66% lower cost.",
+  "en_title": "Muse Realtime Voice API opens, matching Gemini 4 Live performance at 66% lower cost"
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVktXakFtQTJCTlloRXN2VU5wSXZuVnVlNmx0QU1id2NJRVkwNjZTbXUyclc4Vlp3M250ME1JRklrNWtJblBKd096T2pPU2VEenlJQlJtVWxORTVhVnZrX2VJWEY2cXZHX3dxVExpYlNJNEh3WExxS3RKNWtGYWRlWExuUnUxZw?oc=5": {
+  "zh_title": "Meta AI 眼镜进化，串联 Muse 增添多元性，台积电、宏达电等热度看俏",
+  "zh_oneliner": "报道称 Meta AI 眼镜串联 Muse 后功能更丰富，台积电与宏达电等相关厂商的热度也随之看俏。",
+  "en_oneliner": "A report says Meta AI glasses gain more varied features by connecting with Muse, lifting interest in suppliers such as TSMC and HTC.",
+  "en_title": "Meta AI glasses evolve with Muse integration, boosting interest in TSMC, HTC and others"
  }
 }
