@@ -29698,5 +29698,23 @@
   "zh_title": "Meta Muse Glimmer 1.5 开源权重模型发布",
   "zh_oneliner": "Meta 推出 Muse Glimmer 1.5 开源权重模型，面向希望本地部署和二次开发的 Muse 用户与智能体开发者。",
   "en_oneliner": "Meta has released the Muse Glimmer 1.5 open-weight model for Muse users and agent developers who want local deployment and further development."
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5bnhkcWJKSThwWERmSUdUY2xTZkNwQjNJbzF1d1FIQzRrVUZPZVZVdzdHalFtQVlMbXpUS0ZGNjhSMG5YVjV2X0hFMldQR1JTUDFGd3phalg?oc=5": {
+  "zh_title": "Meta 智能体 Muse 共享兴趣摘要，为广告定向提供新依据",
+  "zh_oneliner": "Muse 会把用户兴趣整理成摘要供广告系统参考，让广告定向多了一层来自智能体对话的依据。",
+  "en_oneliner": "Muse compiles user interests into summaries that ad systems can reference, giving ad targeting an added signal from agent conversations.",
+  "en_title": "Meta's Muse Agent Shares Interest Summaries, Giving Ad Targeting a New Basis"
+ },
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LbjUxTUxRQkdiZ3lHdmtLVEViU1lJc3diRjVTSWpPUDZ1NHZIQkEtaW9VMUgyaVlLUHBsdmxJQXR1Umt3dnJNNnFHektKSG4zY1pacWxxaw?oc=5": {
+  "zh_title": "Meta 将 Muse 智能体引入 Instagram 私信，省去来回切换 App 的麻烦",
+  "zh_oneliner": "Muse 直接进入 Instagram 私信，用户不必在多个 App 之间来回切换就能调用智能体帮忙。",
+  "en_oneliner": "Muse now works directly inside Instagram DMs, so users can call on the agent without switching between apps.",
+  "en_title": "Meta Brings the Muse Agent to Instagram DMs, Removing the Need to Switch Apps"
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9abmo0XzlFVXV5MVJ0a1VhZl9lZkJQVHNJek14X08yYlBtMjVZRFpBTGhfeW90M2RCVjVFTWwyOTlXbXU0cE5TanVwbUxJUVJUaWc?oc=5": {
+  "zh_title": "Meta「Muse」正式引入兴趣连接器，2027 年 4 月起解锁广告精准投放",
+  "zh_oneliner": "Muse 正式接入兴趣连接器，预计从 2027 年 4 月起支持更精准的广告投放。",
+  "en_oneliner": "Muse has officially adopted interest connectors, with more precise ad delivery expected to unlock from April 2027.",
+  "en_title": "Meta's Muse Officially Adopts Interest Connectors, Unlocking Precise Ad Delivery From April 2027"
  }
 }
