@@ -30840,5 +30840,43 @@
   "zh_oneliner": "法文媒体报道 Muse 个人助手开始彼此沟通、协调安排。",
   "en_oneliner": "A French outlet reports that Muse personal assistants now communicate with each other to coordinate plans.",
   "en_title": "Meta Gets Muse Personal Assistants Talking to Each Other"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTJSekpaUm5mY0F1UU9aZ0xJOFk1RURRUEx6Uk55UVhCcXFkNXN0YzBuRGxxSkFFcmdhRVhqOHNxWXFabGF5N25MQlEtVnlHQ3dJTHlGZjFDLWItUGpLVWQ0UC0yckxnNmQtREMwUkwxVUxaSzMxMEcyUlZCaXkwTFRhQQ?oc=5": {
+  "zh_title": "不要使用 Meta 的 Muse：原因在这里",
+  "zh_oneliner": "一篇文章列出不建议使用 Meta Muse 的理由，供正在考虑是否入手的用户参考。",
+  "en_oneliner": "An article lays out reasons not to use Meta's Muse, for users weighing whether to adopt it."
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02b3ptYUhtd3VULUZXX29hTW5JQlNaMmVYZGlZMDNISjZtd2ZaaWNEeXF5Q0tyOHNJYVlZWk55TUNCQVlBZVVDSGg3Z3dhNXlqWklyTy1B?oc=5": {
+  "zh_title": "Meta Muse Network 是什么，以及如何连接你的 Muse",
+  "zh_oneliner": "文章介绍 Muse Network 的用途，并说明把自己的 Muse 接入其中的方法。",
+  "en_oneliner": "The article explains what Muse Network is for and how to connect your own Muse to it."
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZldqZktSM0NkNXRiay1VR2kyOGdtYjVVSEVQdWo5eDhidnNNV0cxdEtpOHlXbHZnTVkwOVBzQ3E1Qnp5ZFlEdEFoZ1RtVFJsSTl5QUY0V0tobThva19IWm11Y1BIcHoxTmJyakVoMk5SenZIdUE2ajRPQmc4TWRtY0dRLWpZQUFSaklQaU1wOU10blpWazV5ZjE4TEo?oc=5": {
+  "zh_title": "Meta Muse Network：智能体如何协调，哪些做法安全",
+  "zh_oneliner": "文章讲解 Muse 智能体之间如何协调配合，并讨论使用时需要注意的安全边界。",
+  "en_oneliner": "The article explains how Muse agents coordinate with each other and discusses the safety boundaries to keep in mind."
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YTHJLQ2haNFVyMWg2LU01RHV0bUNJOXNwT3BPZVM1cnFOcDg2V2pQczNVRHNFaDhuS1ZCc3BqUFlzSk5qMnNvSWkzbFVXVlgxQzJNUFdHUFpSZmtoTUlUQ28weXoyVlk1RkNJ?oc=5": {
+  "zh_title": "Meta Muse Network 让 AI 智能体能够彼此协调",
+  "zh_oneliner": "Meta 推出 Muse Network，让不同用户的 AI 智能体可以互相沟通并协调计划。",
+  "en_oneliner": "Meta has launched Muse Network, letting different users' AI agents communicate and coordinate plans with each other."
+ },
+ "https://news.google.com/rss/articles/CBMilwFBVV95cUxORzhRRlRWbWlYcUFzT3NnRzI4QWtxeEs0bmJDYnlFRHg0M1JNUEc2cm50NnhiZmx6ZUNsaHdMS3JlM2hqSGJ0ck91eGU2eWlEX05vZUhNZXgxX1BfakNXanVUQ3JrVFRjNURGMzJJb292cFFYSU10Wms4d3QzeXM5YVk4TnVVcHZRenhDd0lSMDdWR0JGbzY4?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让 AI 智能体能够协调计划",
+  "zh_oneliner": "Unite.AI 报道 Meta 新推出的 Muse Network，智能体可借此跨用户协调安排。",
+  "en_oneliner": "Unite.AI reports on Meta's new Muse Network, which lets agents coordinate arrangements across users.",
+  "en_title": "Meta Launches Muse Network, Letting AI Agents Coordinate Plans"
+ },
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oblhwUnhqNXQ1elBweXRISWtsZUtWb0FOX1ZpbUtZN2hrWU5hWENkRnFlSmNCZVZma01xMDgwRG1YQkVoVG9hdUkxaHE2NWVzUVVBa1VwMDB4V2REOTZlQm9kNnozX0dQcU43RzdR?oc=5": {
+  "zh_title": "Mistral 5 对比 Muse Wonder：3 个百分点，代价是 8 倍单任务成本",
+  "zh_oneliner": "一项对比显示两者表现相差 3 个百分点，但单任务成本相差达 8 倍。",
+  "en_oneliner": "A comparison shows a 3-percentage-point performance gap alongside an eightfold difference in per-task cost.",
+  "en_title": "Mistral 5 vs Muse Wonder: 3 Percentage Points at 8x the Per-Task Cost"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VMVc1ZTRudmk4b2xleERRNlE5dkM3VU1zZnRtLXFHQnRQa2gzdVpHUEMtN2FsMmM1VG5qODRQZGFVVnB4S08zS1c1VVVycTNwaXNhQ3VPSXBNSFFUeG1Z?oc=5": {
+  "zh_title": "Meta 的 Muse 凭借渠道优势赢得智能体之战，AI“货架”掌控 6 万亿美元商务市场，Ruby Justice Thelot 指出",
+  "zh_oneliner": "Ruby Justice Thelot 认为 Muse 凭借渠道优势在智能体竞争中占先，AI 货架将影响规模达 6 万亿美元的商务市场。",
+  "en_oneliner": "Ruby Justice Thelot argues Muse leads the agent race through channel advantages, with the AI shelf shaping a $6 trillion commerce market.",
+  "en_title": "Meta's Muse Wins the Agent War Through Channel Advantages as the AI Shelf Controls a $6 Trillion Commerce Market, Says Ruby Justice Thelot"
  }
 }
