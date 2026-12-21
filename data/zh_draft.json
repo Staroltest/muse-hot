@@ -30485,5 +30485,39 @@
   "zh_title": "Apple审核通过了可窃取Facebook会话的假Meta Muse应用",
   "zh_oneliner": "冒充Meta Muse的假应用通过了Apple审核，可能窃取用户的Facebook登录会话。",
   "en_oneliner": "Fake Meta Muse apps passed Apple's review and could steal users' Facebook sessions."
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUM2ZUlINTI3NEp6d29SejRKQTdwcno0YW8wdXRYNm1vTlFyZ2xlR2l5WWRvaTZfV184TEJyYnZDWHdySzh6V3lqZWZ0M2pkYzhDS3JMRW1HaDh2SjNib3Q5YkNGZGEwRXpBNzY0XzRvWnBMY2VCZS16N29fbWYzN1BxNEx3elQydnhlYlhQRl8xZW5TdDg2LQ?oc=5": {
+  "zh_title": "Meta 发布 Muse Glimmer 1.5，面向离线 AI 编程智能体",
+  "zh_oneliner": "Meta 推出可离线运行的 Muse Glimmer 1.5，面向本地 AI 编程智能体场景。",
+  "en_oneliner": "Meta has released Muse Glimmer 1.5 for offline, local AI coding agent use."
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUpCRXRqbFRTbWxHUjBBY0kyNHBic3BXVnVheWhPbWZsS3lVaUN4UFhPRm92THB3eDU5VnRWZW1OYjc2cTF2NjdkeFI4OTdKcTRpTFBuRE1GeVJkd1V4X3FRRnM5anVsZXBraVhLZjRDdmw5ZUV2N1hFZVQxTnd6UVB6U0lPYzdB?oc=5": {
+  "zh_title": "Meta Muse Glimmer 1.5 30B，Apache 2.0 可本地运行",
+  "zh_oneliner": "30B 规模的 Muse Glimmer 1.5 以 Apache 2.0 许可发布，可在本地部署运行。",
+  "en_oneliner": "The 30B Muse Glimmer 1.5 is released under Apache 2.0 and can run locally.",
+  "en_title": "Meta Muse Glimmer 1.5 30B, Apache 2.0 and runnable locally"
+ },
+ "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRGNWMnRtSGlHYjA2NGxIdzNXdU5lRFJxeG5ydkFtdE43WGdiS3VMTHBwa0YxYU1hQW45Nzcyd01zS3k3WXk4MG9pMkZmUjZDTUdUclhQNVQ4WjhmdFlxcFBSbzR3X0RicGRoZzcwZmROVWZnNm9CLUdacUVZX0JWaWMtZExZZy1EX0stSnMtLU9ESU1qNkdDUGtjYVUxQVJYdW1sbHk3bk5HQXkwSXFJYVFVdkpERG9HVlVBc2tUWncyQ1IzV3B0TTJ0bnlTVzBYN2NYLVVCaFhPSzFFU0RSVnFGQ2N6RGg3SXJ5aW1B?oc=5": {
+  "zh_title": "购物、邮件、旅行……《费加罗报》实测号称能代办一切的 Meta Muse",
+  "zh_oneliner": "《费加罗报》实测 Meta 的 Muse 智能体，覆盖购物、邮件与旅行等日常代办场景。",
+  "en_oneliner": "Le Figaro tested Meta's Muse agent on everyday tasks such as shopping, email and travel.",
+  "en_title": "Shopping, email, travel… Le Figaro tested Muse, Meta's AI assistant that promises to do everything for us"
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTc0MV9HZ0J0TEVVMEUwYzIyY0lKb0U3UV9DaWJyR3hqVkQ3VjBsNzFQaDNyREF2Z1R0WXhHT3hhT1dyYS1zRVRYeHZROFVKQUk5SHY1ZnVEbkJMZlZicnVsN2xDVXF3TGpwSkVtbjRYbk1PX0VkVndxZ3VKOWt3UGFMSGRxYkxFVG1YRzNlbF81YzU4cmZhek5feGwyOU9STjYwZFE2bHdSSWFWTEw5ajVMSWM4MU5zbmNFSA?oc=5": {
+  "zh_title": "Meta 想用大热智能体 Muse 的数据来投广告",
+  "zh_oneliner": "Meta 计划把用户与 Muse 智能体的互动数据用于广告投放。",
+  "en_oneliner": "Meta plans to use data from interactions with its Muse agent for advertising.",
+  "en_title": "Meta wants to use data from Muse, its hit AI agent, for advertising"
+ },
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEdmNWhJLXFjeUNGYl9kdnludmJ2U0I5dXNTYVQ5WXczUTZtUVRYMDgyLU9BVXAxZnZfTHJzYnlQNWh4alNfV2FSaVVhVEtUMlBNUUZhMmRxUnIteGd0UnlSMzk5aFRHWVJocHM4cnZuZkZnTURybm5ybnNVSFNydy1BT3cyeWY0YlVQUjZ3eWk5el9zNHlPcE05MlF4VEVXVkhxSlMzYjl3NzVzT2xWVTNOWQ?oc=5": {
+  "zh_title": "Meta 想用你与 Muse 的对话为 Facebook 和 Instagram 广告做定向",
+  "zh_oneliner": "Meta 计划利用用户与 Muse 的对话内容，定向投放 Facebook 与 Instagram 广告。",
+  "en_oneliner": "Meta plans to use conversations with Muse to target ads on Facebook and Instagram.",
+  "en_title": "Meta wants to use your conversations with its Muse AI to target ads on Facebook and Instagram"
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0k3VXFPejQ3MXJOVVZHMHVaUWJaT09GeFpfcHRxOWJLNEFydk9LSGFCN3p0MC1yOXJkQ2FKVm0xRGE3bkx6X21YdTFJeFUzbmY2R1ViM1JJTGh3ZHNobVVWRzFrZkZOeDIxandMV21jLTRmbksxQ2M3TjBwUURQU0FHS21TTjRjTmJHM1FPTHY?oc=5": {
+  "zh_title": "Meta 的 Muse Glimmer 1.5 30B，Apache 2.0 可本地运行",
+  "zh_oneliner": "Meta 的 30B 模型 Muse Glimmer 1.5 以 Apache 2.0 许可发布，支持本地运行。",
+  "en_oneliner": "Meta's 30B Muse Glimmer 1.5 is released under Apache 2.0 and supports local running."
  }
 }
