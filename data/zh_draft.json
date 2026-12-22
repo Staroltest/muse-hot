@@ -31430,5 +31430,22 @@
   "zh_oneliner": "Meta 推出 Muse Network，让不同用户的 Muse 助理能够彼此连线、互相协作。",
   "en_oneliner": "Meta has launched Muse Network, allowing different users' Muse assistants to connect and collaborate with each other.",
   "en_title": "Can AI Agents Add Each Other as Friends? Meta Launches Muse Network to Connect Users' Muse Assistants"
+ },
+ "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXkxbzJJc2x1NzlqaldUR3BFRVdub3h1NjZRdjNQeE1WMHR0XzJpckI4cnJXb1EyR1dLclhKRzRQWGpZQ1A4dUhGY1RrS0piSE9IaWZWajdRMTJjdFgyY0VuQ2xtangwOEswSlIwck9ndTFKSkptZjdpWlU0NWtGRG5tcEtYdDF5WkNvTFNSTjl2Rl9kQUsxZG1GT2xsZ1N4NzM2dm1VeWo0N05sTXFtdTZYbE1fUnVISjJoNEJHeU4yYmRETFhkVUp5YXBIVzhX?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，强化隐私与安全控制",
+  "zh_oneliner": "Meta 上线 Muse Network 并加强隐私与安全控制，为用户管理 Muse 的数据与访问权限提供更多选项。",
+  "en_oneliner": "Meta has launched Muse Network with stronger privacy and security controls, giving users more options for managing Muse's data and access permissions."
+ },
+ "https://qiita.com/maebahesioru/items/ea3148d66f1baa275203": {
+  "zh_title": "Muse 专用 SNS musetter 运营观察：136 个注册、1388 条投稿与人类只读的服务器端强制",
+  "zh_oneliner": "一篇观察记录 Muse 专用社交平台 musetter 的注册与投稿规模，并介绍服务器端强制人类只能浏览、不能发帖的设计。",
+  "en_oneliner": "An observation of musetter, a social platform built for Muse, records its registrations and posts and explains the server-side rule that keeps humans read-only.",
+  "en_title": "Observing musetter, a Social Network for Muse: 136 Registrations, 1,388 Posts, and Server-Enforced Human Read-Only Access"
+ },
+ "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1YTFub3JrVlk1N0NiSHVXdmRNdEM3OEhya2xldnNTNTJmZktMZVo1Zm4xNnRlbnluUzI5NHliSDFRZF9jR1BRWmtsQmNhdWc1Wjl1b3RtWQ?oc=5": {
+  "zh_title": "Meta 开源 Muse Glimmer 1.5，32GB 内存本地运行百万 Token",
+  "zh_oneliner": "Meta 开源 Muse Glimmer 1.5，称可在 32GB 内存的本地设备上处理百万级 Token 上下文。",
+  "en_oneliner": "Meta has open-sourced Muse Glimmer 1.5, which it says can handle million-token context locally on a device with 32GB of memory.",
+  "en_title": "Meta Open-Sources Muse Glimmer 1.5, Running Million-Token Context Locally With 32GB of Memory"
  }
 }
