@@ -3131,6 +3131,41 @@ def _series_sequel(a, b):
     return any(w in zb for w in qa) or any(w in za for w in qb)
 
 
+# 规则 (15) 用：Muse Network / 共享空间发布事件，背景见 _same_topic
+# 规则 (15)。只认专名（muse network / 共享空间 / shared spaces）+
+# 发布标记；官方标题以专名开头（"Muse Network: Connect..."）本身即
+# 发布信号。指南/提示词/可用范围/隐私控制/观点守卫保留独立角度
+# （All Things Muse 指南系列、Startup Fortune 观点文不并入发布事件）。
+_NETWORK_NAME = re.compile(r"muse\s*network|共享空间|共享空間|shared spaces")
+_NETWORK_LAUNCH_LAT = re.compile(
+    r"\b(launch\w*|introduc\w*|rolls? out|unveil\w*|announc\w*|"
+    r"lets?|talk to each other|team up|coordinate|connect\w*|"
+    r"lance\w*|coordonn\w*|collaborer)\b")
+_NETWORK_LAUNCH_CJK = ("推出", "宣布", "宣佈", "发布", "發佈", "上线", "上線",
+                       "登场", "登場", "整合", "互联", "互聯", "协调", "協調",
+                       "连接", "連接", "协作", "協作")
+_NETWORK_GUARD = ("how to", "guide", "prompts", "what is", "availability",
+                  "requirements", "things you can do", "privacy and controls",
+                  "how we built", "genius", "catastrophe", "lock-in",
+                  "上手指南", "提示词", "提示詞", "什么是", "什麼是",
+                  "可用范围", "可用範圍", "需要知道", "隐私与控制",
+                  "隱私與控制", "能做的事", "如何打造", "天才", "灾难", "災難")
+
+
+def _network_launch(it):
+    """是否为 Muse Network / 共享空间发布报道：标题（去 outlet 后缀）判定。"""
+    t = (_strip_outlet(it.get("title") or "") + " "
+         + _strip_outlet(it.get("zh_title") or "")).lower()
+    if not _NETWORK_NAME.search(t):
+        return False
+    if any(w in t for w in _NETWORK_GUARD):
+        return False
+    if t.strip().startswith("muse network"):
+        return True
+    return bool(_NETWORK_LAUNCH_LAT.search(t)) or any(
+        w in t for w in _NETWORK_LAUNCH_CJK)
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增；2026-11-19 加强；2026-11-20 再加强）：
     (1) 原规则：归一化标题一短一长、短者是长者的前缀且至少 10 字；
@@ -3178,7 +3213,9 @@ def _same_topic(a, b):
     对话/数据/共享/定向上下文 + 3 天内），详见 _chat_ads_event；
     指南/关闭方法/隐私角度守卫不并。
     (14) 2026-12-21 新增：同源连载续篇（续篇标记 + 共享引号内中文
-    专名 + 3 天内），详见 _series_sequel。"""
+    专名 + 3 天内），详见 _series_sequel。
+    (15) 2026-12-22 新增：Muse Network / 共享空间发布（专名 + 发布
+    标记 + 3 天内），详见 _network_launch；指南/观点守卫不并。"""
     ta = _strip_outlet(a.get("zh_title") or a["title"])
     tb = _strip_outlet(b.get("zh_title") or b["title"])
     na = _norm_title(ta)
@@ -3389,6 +3426,18 @@ def _same_topic(a, b):
         try:
             if abs((pa - pb).total_seconds()) <= 3 * 86400:
                 if _series_sequel(a, b):
+                    return True
+        except TypeError:
+            pass
+    # (15) 2026-12-22 把关新增：Muse Network 发布——12-21 官方发布后
+    # 各源改写措辞各异（隐私控制/协调计划/整合 WhatsApp/共享空间），
+    # 规则 (2)(3) 只并掉一部分，日报第 38 期占 2 席、热点前 20 占 7 席。
+    # 判定：专名（muse network/共享空间/shared spaces）+ 发布标记，
+    # 3 天内；指南/提示词/观点守卫保留独立角度。
+    if pa is not None and pb is not None:
+        try:
+            if abs((pa - pb).total_seconds()) <= 3 * 86400:
+                if _network_launch(a) and _network_launch(b):
                     return True
         except TypeError:
             pass
