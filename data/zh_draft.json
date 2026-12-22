@@ -31872,5 +31872,26 @@
   "zh_oneliner": "Meta 的 Muse 在台湾串联了十多家生活服务，覆盖圣诞礼物挑选、跨年订位等年末场景。",
   "en_title": "Christmas Gifts and New Year's Eve Bookings via AI: Meta Muse Connects Over 10 Lifestyle Services in Taiwan",
   "en_oneliner": "Meta's Muse has connected more than ten lifestyle services in Taiwan, covering year-end needs such as Christmas gift picks and New Year's Eve reservations."
+ },
+ "https://medium.com/@analyticschat360/meta-muse-is-here-the-ai-agent-that-doesnt-just-answer-you-it-gets-things-done-d993ce4bdc10?source=rss------meta_muse-5": {
+  "zh_title": "Meta Muse 来了：不只回答问题、更能把事办成的 AI 智能体",
+  "zh_oneliner": "文章介绍 Meta Muse 作为能主动执行任务的 AI 智能体，强调它不止于对话回复，而是能替用户把事情办完。",
+  "en_oneliner": "The article presents Meta Muse as an AI agent that actively carries out tasks, emphasizing that it goes beyond chat replies to get things done for users."
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcDZYTUlNOHQ2S0lvU1ZoVnh0WEYxVkRqZE9QWl9fUE1XeUVuYjctWVJjU2VGNXNTam5PN3QyYWRnbjJUdG5RNzJaMjFhanEzeE5LV2VhNi13ajVCWFdBR0l0QjIyMW9nbHExbW5zb3RFaUk5S0taVzJLZFVjWFBuOXJRYmdFZjBETHNKSjFaLUJ0UmR0?oc=5": {
+  "zh_title": "Muse AI 现在能与朋友或家人拥有的智能体对话",
+  "zh_oneliner": "报道称 Muse AI 新增了与朋友或家人所拥有的智能体交流的功能，让不同人的智能体之间也能互相沟通。",
+  "en_oneliner": "Muse AI has reportedly added the ability to talk with agents owned by friends or family, letting different people's agents communicate with each other."
+ },
+ "https://qiita.com/Yuki_in_OWL/items/7eee2a865ccae07d6821": {
+  "zh_title": "用 Muse 测试 Gemini Notebook：自评 20 项全过，外包候选却为 0",
+  "zh_oneliner": "作者用 Muse 测试 Gemini Notebook 后发现，其自我评估的 20 个项目全部通过，但最终没有一项成为可行的外包候选。",
+  "en_title": "Testing Gemini Notebook With Muse: All 20 Self-Evaluations Passed, but Zero Outsourcing Candidates Held Up",
+  "en_oneliner": "Testing Gemini Notebook with Muse, the author found all 20 self-evaluation items passed, yet none ended up as a viable outsourcing candidate."
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jb2YtZ3ZLR0cwQ185NjlsZHQ5RFlRQ000NW1Cd2ltRUUzM2dvTF9KdUJWQUlSYzBqZ2VMV0t3T3BmcG5GbkxLQTdzTm1tQ1hCYXVubHpHN2_SAV5BVV95cUxPQW8yYTd2ZExqZXRpLU9WS2F6WlpqekVfVEQ3TTROeGlGZzg2aUQteXlWNlFQdWdKWEhMSWUxT1k0TmluUDd2YmR6RzA2d3RNQmZ2WTZKUlk3NmxnYzFn?oc=5": {
+  "zh_title": "假冒 Muse 应用劫持 Facebook 账号，用户完成双重认证也未能幸免",
+  "zh_oneliner": "报道称假冒的 Muse 应用会劫持用户的 Facebook 账号，即使受害者已完成双重身份认证也仍会中招。",
+  "en_oneliner": "Fake Muse apps reportedly hijack users' Facebook accounts, with victims still compromised even after completing two-factor authentication."
  }
 }
