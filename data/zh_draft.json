@@ -32130,5 +32130,47 @@
   "zh_oneliner": "Meta 开放 Muse Realtime Voice 实时语音 API，评测分数与 Gemini 4 Live 持平，成本却低约 66%。",
   "en_oneliner": "Meta has opened the Muse Realtime Voice API, which scored on par with Gemini 4 Live in evaluation while costing about 66% less.",
   "en_title": "Meta Opens Muse Realtime Voice API, Matching Gemini 4 Live in Evaluation at About 66% Lower Cost"
+ },
+ "https://qiita.com/teigi405nm/items/3d8d243ba7bdddbc6373": {
+  "zh_title": "Muse 眼力太好：同人 CD 曲名录入只需一张封底照片",
+  "zh_oneliner": "作者分享用 Muse 读取同人 CD 封底照片来录入曲名的体验，称一张照片就足够完成输入。",
+  "en_oneliner": "The author shares using Muse to enter doujin CD track names from a single back-cover photo, saying one photo was enough.",
+  "en_title": "Muse's Eyes Were Too Good: One Back-Cover Photo Is Enough to Enter Doujin CD Track Names"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVJ3SjFlcVRXd3dHXzRYSDVZRDllVGNLYUt0Z3dlZGs0d1JPRzJOdXdEemRDTnpqTFFFbEozZUZ2ZUpGRkFqa2kwVTk5MnFUX2k1WEFrcjRxTHE0WkVCNTVoVEV2RVFOR0ptZ0ZjQlVObnc5ZzlZUUhSRU1LaVZ4NERiYXZsdG44cVVSSlFwQ1lELXRLN3c?oc=5": {
+  "zh_title": "Meta 的 Muse Network 让 AI 助手能一起协调计划",
+  "zh_oneliner": "报道介绍 Meta 的 Muse Network，称它让不同 AI 助手之间可以相互协调安排。",
+  "en_oneliner": "A report introduces Meta's Muse Network, saying it lets different AI assistants coordinate plans with each other."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ua1ZxT0IySXlqT19oOE9GaGZlTThCNGJXdHpiOWx5ankza28waGk1TEFTSXhrT0FiVTlpNkdkVHNTVGx1eS0yaTBiOENsWmJyaVZsS3pnYnZIemdZU1RrOUVDWkJWbVN4d0pwR0dFM0xDZG1lWVE?oc=5": {
+  "zh_title": "Meta 的 Muse AI 购物代理碰壁，Amazon 与 United 拒之门外",
+  "zh_oneliner": "报道称 Muse 的购物代理在零售场景受阻，Amazon 与 United 等平台未向其开放。",
+  "en_oneliner": "A report says Muse's shopping agent is hitting roadblocks in retail, with platforms such as Amazon and United keeping it out."
+ },
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTE45eFpJanBuVHREdkF0ODFjMG0ybVhDMHNKVGUwd0NrYVJRZVZuOEMwM3BaWTJjRUdRQ2Jnc2N5dlVHM0VPMzZEdEo5R2g5V2Mxdmo2ZGxJYXB4M203cmhMYW5sekhDT3JvLVFBN1hR?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，支持智能体之间协作",
+  "zh_oneliner": "报道称 Meta 推出 Muse Network，用于让不同智能体之间开展协作。",
+  "en_oneliner": "A report says Meta launched Muse Network to enable collaboration between different agents."
+ },
+ "https://github.com/bartosl/aultrai/releases": {
+  "zh_title": "Show HN：Aultrai——支持 Muse 的 C++20/Vulkan 1.4 大模型运行时新版发布",
+  "zh_oneliner": "开发者在 Hacker News 分享 Aultrai 新版本，这是一款支持 Muse 的 C++20 与 Vulkan 1.4 大模型运行时。",
+  "en_oneliner": "A developer shared a new Aultrai release on Hacker News, a C++20 and Vulkan 1.4 LLM runtime with Muse support."
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fNHN5NTM4dXBUeDVUWFRTVWFkMVpiMEtna1dyTmFmUjJ3dFl5b1JWX1RTU2dhdlJmakEyRF8yOHh3cFZFMXB5RGVWUE9MZ3JXRld3?oc=5": {
+  "zh_title": "网络效应来到 Muse",
+  "zh_oneliner": "文章探讨网络效应如何开始影响 Muse 及其用户之间的连接方式。",
+  "en_oneliner": "The article explores how network effects are starting to shape Muse and connections between its users."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MbDkwWXFSRlFPMXJtOVVRcnQxenVldHMtelgzNDk1QjExbHI0S0ZjckJTVF83OWNDQzNtbmdGZEJmS0h1b2N1Zk1rcnBVRGFPcm1BRndqQWU1NWdvZmlEN0xWb0Z1RF9PWFZabURnVDQ0TGRfbGc?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，用于智能体间协调",
+  "zh_oneliner": "报道称 Meta 推出 Muse Network，让智能体之间能够相互协调。",
+  "en_oneliner": "A report says Meta launched Muse Network to let agents coordinate with one another."
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WQW03M05fcU5EUEZSd0VHOC1wRnI1YnVQeFpvUU80cW9ZVVA0b1RtNkQ1N1B2a0swS0VFT0RNQVVnRjdNMHprUmlxT0E3ZFYtQ19tTVhTdGY3Q0NJWmZ5MXV4Q3o5SEh1S1lBV1EtYU9rVlplRk9ybzNR?oc=5": {
+  "zh_title": "Meta 的 Muse AI 购物代理处处碰壁，亚马逊、联合航空紧闭大门",
+  "zh_oneliner": "报道称 Muse 的购物代理在零售场景受阻，亚马逊与联合航空等平台未向其开放。",
+  "en_oneliner": "A report says Muse's shopping agent is hitting roadblocks in retail, with platforms such as Amazon and United Airlines keeping it out.",
+  "en_title": "Meta's Muse AI Shopping Agent Hits Walls as Amazon and United Airlines Keep Their Doors Shut"
  }
 }
