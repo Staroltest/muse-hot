@@ -6,7 +6,7 @@
 > in Chinese with a one-line summary and a link to the original article.
 > It does not republish full text.
 > Site: https://muse-hot.pages.dev/
-> Mirror: https://muse-hot.pages.dev/
+> Mirror: https://staroltest.github.io/muse-hot/
 > Language: Chinese (zh-CN). English version: /en/.
 > Updated: 2026-12-23
 
