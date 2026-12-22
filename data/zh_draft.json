@@ -31621,5 +31621,46 @@
   "zh_oneliner": "报道称 Muse 新增社交功能，可加好友、约饭并组队协作，形似微信的社交玩法。",
   "en_oneliner": "A report says Muse has added social features for adding friends, arranging meals and teaming up, in a WeChat-like style.",
   "en_title": "Meta just built a \"WeChat\" for Muse: add friends, arrange meals, and team up to work"
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXNVNGQzTEE0Uk1rYUFjbElfTWwzSzhhOUFrem4zeVZvMmdRM2xLS3hKSGpxX2sya09RTjZqRUlrRmduZDdRV3JvRG9sZzhTNmJzMl9CU3M0MXluSkdtWkV6X0s0c3RFbFMtM0RMNThoVmdFUjVkM3JRQ0lFbUlXX2NyNEREaFI3R0lsRg?oc=5": {
+  "zh_title": "荷兰监管机构警告 Meta 的 Muse AI 存在隐私风险",
+  "zh_oneliner": "荷兰监管机构对 Muse 可能带来的隐私风险提出警告，提醒用户留意个人数据如何被处理。",
+  "en_oneliner": "Dutch watchdogs have warned about possible privacy risks from Muse, urging users to pay attention to how their personal data is handled."
+ },
+ "https://news.google.com/rss/articles/CBMikwJBVV95cUxOaHUzYzR6Mm9GX1VQeXFVZ3NHNzdJN2NyVm8wTUo0dnJSNXg5SW5yaVhZeW5RYndXQkI0ZzhZZ2p3eFhmYlItWVNRcDNFOWNKUFo3WjdVMVIzNVJiV2pnTmJDVnRKbXctWi1nR0FYMWxHRERTS3lwUVAtX3I2cDRPbW5Bb1M1ODc4RE9xcXVzelllby13akw1TmxweURMSUdVOVBxUzd3TUh1d2FjSXRiUExuSFBEOHBjODFRcWlUYm9Lb3NPSkJ4MmNYWnRIS0d3Q2NrX3p1cnJyNFNvMXpOTlFSbE5WdXZfdzh3NFl4MTUxT3VzeklSb2RnUW9nQkpnMFdkaklQazR5OERMLXZyR240cw?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让你的 AI 智能体与身边人的智能体替你协调日常事务",
+  "zh_oneliner": "Muse Network 让不同用户的个人 AI 智能体彼此协作，代替主人处理日常往来与安排。",
+  "en_oneliner": "Muse Network lets different users' personal AI agents work together to handle everyday exchanges and arrangements on their behalf.",
+  "en_title": "Meta joins the everyday back-and-forth: Muse Network, where your AI agents and those around you organize things for you"
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BOXRRQ0c4NEc1TW0wNS05S1hfZ2dadWI4d0VoUjFjZGRQcFlsQUxEbE1tMFA2bGN6V2Z5bEs5TEdqMFUxVndxTQ?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，实现个人 AI 智能体跨用户协作",
+  "zh_oneliner": "Muse Network 让不同用户的个人 Muse 智能体跨账号协作，共同处理需要多人参与的事务。",
+  "en_oneliner": "Muse Network lets personal Muse agents from different users collaborate across accounts on tasks involving multiple people.",
+  "en_title": "Meta launches Muse Network for cross-user collaboration between personal AI agents"
+ },
+ "https://news.piaf.im/@numerama/117829257148922749": {
+  "zh_title": "Meta 推出 Muse Network，让你的 AI 智能体与身边人的智能体替你协调日常事务",
+  "zh_oneliner": "Muse Network 让不同用户的个人 AI 智能体彼此协作，代替主人处理日常往来与安排。",
+  "en_oneliner": "Muse Network lets different users' personal AI agents work together to handle everyday exchanges and arrangements on their behalf.",
+  "en_title": "Meta joins the everyday back-and-forth: Muse Network, where your AI agents and those around you organize things for you"
+ },
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VQTV1SWJDMFNENXQzdEkxS1lUSTM4bUNqRFQ1SXU2V3h4azJ0QnpBRVpUR0EyTnNCREpUVHJleUl5MEFpbTNya3ExY3BBN2J3ZUpGY3B6LVRBUFRjSzZCOEVHWjRVUXdBcjc3YXFMOA?oc=5": {
+  "zh_title": "Meta 推出「Muse Network」智能体协作网络，跨账号串联个人 Muse 自动对时、共享 Spaces 空间",
+  "zh_oneliner": "Muse Network 可跨账号连接个人 Muse，自动协调时间安排并共享 Spaces 空间。",
+  "en_oneliner": "Muse Network connects personal Muse agents across accounts to coordinate schedules automatically and share Spaces.",
+  "en_title": "Meta launches Muse Network, an agent collaboration network linking personal Muse agents across accounts for automatic scheduling and shared Spaces"
+ },
+ "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDY0NWVfUEZoM1VSWldTTWdvaU9lWC1EYkIzVXpvTUxWVjZ0d2h1ekhVYXRoV0lwT2hBd2VhY1FYZ1dBdjM4VHFocWc2SHhwTVZ3dmNtaktycjI2OVVmT2o5cV8wRHBkTnB3ajFUQVlKVWVjU1pFb0hQcDNOVDB3M182eXRsMW9ZZkxzMTZ2MHdfSlIwVWxmdy1OWVBrVkZZbFJPb0tkVGJFM0wyeGRCdjlvX1lEcUhKMUNYM3U0WEg?oc=5": {
+  "zh_title": "扎克伯格的 AI 被指做间谍窃取隐私？Meta AI 助手 Muse 被控擅自读取私信",
+  "zh_oneliner": "有报道指控 Muse 擅自读取用户私信，再次引发对 Meta 个人 AI 助手隐私边界的质疑。",
+  "en_oneliner": "A report alleges Muse read users' private messages without authorization, renewing questions about the privacy boundaries of Meta's personal AI assistant.",
+  "en_title": "Zuckerberg's strongest AI accused of spying on privacy? Meta AI assistant Muse accused of reading private messages without authorization"
+ },
+ "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcmFGanZLalZ4Nzg5X1JrM0M2aklJT21FcF8tVE1DLWxPQjU5YlRHWjJHaDNmSFpqU3ROaF84ZEtZeDNVN0cxRENQel93dWJXNy1tQU1DZ3ROUnVjV2hkWE5NUmYyTnM4OFRiNDBuczR3QzlIRFpsRFZ1aUxYVVhQRjhXdEkxOG9idENrZUtzTUlIVFRxeXdZdVp1OWw4cWpnWTJIbFc4amIxb3c2SWF6VURSN1VjVXBnUjNEcjhQYkpHUFh3dHJWMDdQR0VZbFU?oc=5": {
+  "zh_title": "有了 Muse Network，Meta 让你的 AI 智能体与朋友的智能体一起为聚会定日期",
+  "zh_oneliner": "Muse Network 让用户的个人智能体与朋友的智能体互相协调，自动为聚会敲定合适的时间。",
+  "en_oneliner": "Muse Network lets a user's personal agent coordinate with friends' agents to automatically settle on a suitable time for get-togethers.",
+  "en_title": "With Muse Network, Meta lets your AI agent find a date for your evenings with your friends' agents"
  }
 }
