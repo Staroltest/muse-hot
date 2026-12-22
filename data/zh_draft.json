@@ -32242,5 +32242,11 @@
   "zh_title": "Amazon 给了 Instinct 它曾拒绝给 Meta Muse 的访问权限",
   "zh_oneliner": "Amazon 向 AI 智能体 Instinct 开放了此前拒绝 Meta Muse 的访问权限，引发外界对平台准入标准不一致的关注。",
   "en_oneliner": "Amazon gave the AI agent Instinct access it had denied Meta's Muse, raising questions about inconsistent platform access standards."
+ },
+ "https://qiita.com/hiyoko1729/items/994126f2e9052cea05ed": {
+  "zh_title": "Muse 杂谈第 15 回：结构化 RAG、信念修正与过度保留的机器人化陷阱",
+  "zh_oneliner": "一位日本开发者在连载中探讨给 Muse 做结构化 RAG 与信念修正时，如何避免系统因过度保留而变得像机器人一样僵化。",
+  "en_oneliner": "A Japanese developer's series explores how structured RAG and belief revision for Muse can avoid making the system rigid and bot-like through over-retention.",
+  "en_title": "Muse Miscellany #15: Structured RAG, Belief Revision, and the Over-Retention Bot Trap"
  }
 }
