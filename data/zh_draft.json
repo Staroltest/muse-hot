@@ -31068,5 +31068,32 @@
   "zh_oneliner": "Meta 推出 Muse Network，为智能体之间提供互联功能。",
   "en_oneliner": "Meta has launched Muse Network, providing interconnectivity between agents.",
   "en_title": "Meta Launches Muse Network Agent Interconnectivity Feature"
+ },
+ "https://qiita.com/misaka_susumu/items/8186be0b7a516617e193": {
+  "zh_title": "Muse 虚拟机出口代理认证对常驻服务失效——用本地中继代理绕过",
+  "zh_oneliner": "一位用户记录了 Muse 虚拟机中常驻服务无法通过出口代理认证的问题，并分享了用本地中继代理绕过的办法。",
+  "en_oneliner": "A user documents how resident services in the Muse VM could no longer authenticate through the egress proxy, and shares a workaround using a local relay proxy.",
+  "en_title": "Egress proxy authentication from resident services stopped working in the Muse VM — a workaround with a local relay proxy"
+ },
+ "https://www.ithome.com/1/045/435.htm": {
+  "zh_title": "Meta 推出 Muse Network，智能体能帮你和朋友约饭",
+  "zh_oneliner": "Meta 推出 Muse Network，让智能体能帮用户和朋友协调约饭安排。",
+  "en_oneliner": "Meta has launched Muse Network, letting agents help users coordinate meal plans with friends.",
+  "en_title": "Meta launches Muse Network, letting agents help you arrange meals with friends"
+ },
+ "https://www.iphoneincanada.ca/2026/12/21/muse-network-meta": {
+  "zh_title": "你的 Muse 现在能和朋友家人的 Muse 对话了：操作方法在此",
+  "zh_oneliner": "Meta 的 Muse Network 让不同用户的 Muse 之间可以互相沟通，本文介绍如何开启这一功能。",
+  "en_oneliner": "Meta's Muse Network lets different users' Muses communicate with each other, and this article explains how to turn the feature on."
+ },
+ "https://www.iphoneincanada.ca/2026/12/17/meta-muse-image-video-2": {
+  "zh_title": "Meta 扩展 Muse Image 2 与 Video 2，为 Instagram 和 WhatsApp 带来新工具",
+  "zh_oneliner": "Meta 把 Muse Image 2 和 Video 2 的新工具带到 Instagram 与 WhatsApp，扩展其图像与视频生成能力。",
+  "en_oneliner": "Meta is bringing new Muse Image 2 and Video 2 tools to Instagram and WhatsApp, expanding its image and video generation features."
+ },
+ "https://www.iphoneincanada.ca/2026/12/09/meta-muse-facebook-messenger": {
+  "zh_title": "Meta 把 Muse 带进 Facebook 与 Messenger 聊天",
+  "zh_oneliner": "Meta 将 Muse 引入 Facebook 和 Messenger 聊天，让用户能在日常对话中直接使用这一智能体。",
+  "en_oneliner": "Meta is bringing Muse into Facebook and Messenger chats, letting users use the agent directly in everyday conversations."
  }
 }
