@@ -5,9 +5,9 @@
  "date": "2026年12月23日",
  "date_iso": "2026-12-23",
  "issue": 2,
- "generated_at": "2026-12-22T22:14:56.868708+00:00",
- "summary": "过去 30 天共收录 4415 条动态，精选 10 条（模型与技术 1 条、观点与争议 4 条、官方动态 1 条、新闻动态 3 条、真实用法 1 条）。头条：Meta Muse Image 2 与 Video 2：品牌与效果营销人员的实操指南。",
- "summary_en": "In the past 30 days, 4415 items collected, 10 featured (Models & tech 1, Opinion & controversy 4, Official 1, News 3, Real-world uses 1). Headline: Meta Muse Image 2 and Video 2: A Practical Guide for Brand and Performance Marketers.",
+ "generated_at": "2026-12-22T23:48:26.467265+00:00",
+ "summary": "过去 30 天共收录 4420 条动态，精选 10 条（模型与技术 1 条、观点与争议 4 条、官方动态 1 条、新闻动态 3 条、真实用法 1 条）。头条：Meta Muse Image 2 与 Video 2：品牌与效果营销人员的实操指南。",
+ "summary_en": "In the past 30 days, 4420 items collected, 10 featured (Models & tech 1, Opinion & controversy 4, Official 1, News 3, Real-world uses 1). Headline: Meta Muse Image 2 and Video 2: A Practical Guide for Brand and Performance Marketers.",
  "items": [
   {
    "id": "3fcbc6f450f1aeebd4b78937c214bfb48f5e9fc7",
@@ -33,7 +33,7 @@
    "reason_en": "About Workflows and Guides · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 74.0,
+   "hot_score": 72.9,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -60,9 +60,9 @@
    "reason_en": "About privacy and watch · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 70.7,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "hot_score": 69.7,
+   "prev_rank": 10,
+   "prev_hot_score": 70.0
   },
   {
    "id": "9bf6675dfc9687a1a624f4ec2aaa6c7efcf4067b",
@@ -86,9 +86,9 @@
    "reason_en": "About review · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 79.2,
+   "hot_score": 78.1,
    "prev_rank": 1,
-   "prev_hot_score": 79.3
+   "prev_hot_score": 78.5
   },
   {
    "id": "9885408b52c31defa491204cf208f1be6c4f15fe",
@@ -112,7 +112,7 @@
    "reason_en": "About Spaces · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.1,
+   "hot_score": 60.2,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -138,9 +138,9 @@
    "reason_en": "About Hands-on tests · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.9,
+   "hot_score": 65.0,
    "prev_rank": 14,
-   "prev_hot_score": 66.0
+   "prev_hot_score": 65.3
   },
   {
    "id": "db2a6d08d636f50a013d340412a0ab19d1d6c813",
@@ -164,9 +164,9 @@
    "reason_en": "About security · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.6,
+   "hot_score": 67.7,
    "prev_rank": 12,
-   "prev_hot_score": 68.7
+   "prev_hot_score": 68.0
   },
   {
    "id": "b283e81c4b98124ac7187d73b0cf17409ecf75ab",
@@ -190,7 +190,7 @@
    "reason_en": "About review · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 66.7,
+   "hot_score": 65.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -214,9 +214,9 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 72.2,
-   "prev_rank": 9,
-   "prev_hot_score": 72.3
+   "hot_score": 71.2,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "8a0d50a176890759aad60715e38a5881d6d171a3",
@@ -238,7 +238,7 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 72.4,
+   "hot_score": 71.3,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -262,7 +262,7 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 72.5,
+   "hot_score": 71.4,
    "prev_rank": null,
    "prev_hot_score": null
   }

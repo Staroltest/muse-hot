@@ -2746,6 +2746,14 @@ _ANCHOR_FAMILIES = {
     "charm": (
         {"charm"},
         ()),
+    # 2026-12-22 把关新增：Muse Network 发布潮热榜同题约 5 条、假冒应用 2 条，
+    # 规则 (15) 只合并发布条目，热榜多样性靠 cap 补充（每族上限 2）。
+    "network": (
+        {"network"},
+        ("共享空间",)),
+    "fake_apps": (
+        {"fake"},
+        ("假冒", "仿冒")),
 }
 _HOT_FAMILY_CAP = 2
 
