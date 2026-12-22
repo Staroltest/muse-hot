@@ -31610,5 +31610,16 @@
   "zh_oneliner": "报道外媒指出 Muse 存在资安漏洞，可能擅自传送住址并衍生风险。",
   "en_oneliner": "Reports foreign media warnings that a Muse security flaw could share addresses without authorization and create risks.",
   "en_title": "Meta's smart agent Muse hit by security flaw, foreign media warn unauthorized address sharing could create risks"
+ },
+ "https://medium.com/@SecurityArchitect/metas-muse-on-your-pc-and-iphone-the-devil-is-in-the-defaults-31993d6a8c4c?source=rss------muse-5": {
+  "zh_title": "Meta 的 Muse 登上 PC 与 iPhone：关键在默认设置",
+  "zh_oneliner": "文章审视 Muse 在电脑与 iPhone 上的默认权限与设置，提醒用户留意其数据访问范围。",
+  "en_oneliner": "The article examines Muse's default permissions and settings on PC and iPhone, urging users to watch its data access scope."
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXaVY1dktXY2pqTEExVUlDaElEeFltQ2FmVmctY1hjZ2tjbmxuQjR0Sjd5TC12aGozaTk0M1dWTUI5TV9ERXQwTXJLZDM1V1lkaVNZWEZpQUVpR2VPbkFLV1pkZjQwcHAtb0h4NVJ0VGc?oc=5": {
+  "zh_title": "刚刚，Meta 给 Muse 造了个「微信」！加好友、约饭，还能组队干活",
+  "zh_oneliner": "报道称 Muse 新增社交功能，可加好友、约饭并组队协作，形似微信的社交玩法。",
+  "en_oneliner": "A report says Muse has added social features for adding friends, arranging meals and teaming up, in a WeChat-like style.",
+  "en_title": "Meta just built a \"WeChat\" for Muse: add friends, arrange meals, and team up to work"
  }
 }
