@@ -31361,5 +31361,51 @@
   "zh_title": "Meta 的 Muse 只向 Accor 发送搜索筛选条件——聊天内容则予以保留",
   "zh_oneliner": "Meta 的 Muse 在与 Accor 对接时只传递搜索筛选条件，不把用户聊天内容交给对方，体现其隐私处理方式。",
   "en_oneliner": "Meta's Muse sends Accor only the search filters and does not hand over the user's chat, illustrating its approach to privacy."
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTkg4UzVTRGtSZjM3UHltb1pDUzVwWjRxUU1SUlhHaVlyQ0RzSWNudmJhRkN0QTNsb1Q0TDV4QV9tdmNadDlZSGtlcFJpc2h4dzB3QzNJS2t5SUFsX244TFRDbDlENm9PbGd5aXdYdVMtRHB6a1FQd0VmVDJOU1F6LVpqNDZ5aDVsWE5yUg?oc=5": {
+  "zh_title": "Meta 因 Muse AI 扫描 Signal 推送通知被起诉",
+  "zh_oneliner": "有诉讼指控 Muse 读取 Signal 推送通知，Meta 的通知访问权限再受质疑。",
+  "en_oneliner": "A lawsuit alleges Muse read Signal push notifications, putting Meta's notification access under renewed scrutiny."
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTHlMbGtaVzdnOWpjWWNMeVNTWWMxdFcwZVZ5M3pPT0MxR3dHUVpRWDZES1FyRHg2djFjOC1pOTJnOFlRME5sNmVSUS1JbGh1Z3BId2xfdkFjUlRtU0VNejdWOWs2aktBMUwtbzNkZUYwTWlfUjd1SDNpRnVhV0tMRjlfTlIybjE4TW1mYTJPS21oU1QzMjJkWlhOT0JWaVM2amNSanJFTDZIaEN6aHJfLTdzbWlvaEnSAbwBQVVfeXFMTzB4YkNpNjV3V1pmb2djLVBlbTV1ME8tWGRKRUgxajB1OWlyWjdQOWRjQUZyMTJNdVNOeXlzZGpGeWR0eU4wTHUycExiTkdpc3JDbkdOVFpWMS0wTlpMTlhCMWhvYS1uZ04yUUNuRkZrUzVsREhvYXFvQ3BieFROM1ItSWRobVg4OU1fbFlQRVBoeU9obmZpa0VIWFd1VFhIUUhrWFl1RzRORzJXTkVGNUVHWXdjOGcyaG5PY3Y?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让个人 AI 智能体与亲友同事协作",
+  "zh_oneliner": "Muse Network 让不同人的个人智能体互相协作，替主人与亲友同事对接事务。",
+  "en_oneliner": "Muse Network lets different people's personal agents collaborate with each other to coordinate matters with friends, family, and colleagues."
+ },
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lbk9KaXd0RFpNcm9takk2dUpreE5jMWg0VGdjYnliLUoySEhGbks4R2c0T0tRamxZS3BadjR5SU9kUTZVWUNwY2swek13cTA?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让个人 AI Agent 互相直连协作，消息不经中心转发",
+  "zh_oneliner": "Muse Network 让个人智能体彼此直连协作，消息不经中心服务器转发。",
+  "en_oneliner": "Muse Network lets personal agents connect directly with each other to collaborate, without messages passing through a central relay.",
+  "en_title": "Meta Launches Muse Network, Letting Personal AI Agents Connect Directly to Collaborate Without Central Message Relaying"
+ },
+ "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tRnBQNUxZVEJhSTU4SEp6MTE2bTM3SXJ4ZkJMWGNOZndkVzI3MHNaYmZOTzdaNzc0bktSNTg0QnFlTmVBOTc5OXMtOVhuM2tiRkJfVjk5alNwUk13U3dBd1lwUjE?oc=5": {
+  "zh_title": "Meta 推 Muse Network：AI 替你和亲友约时间，分享先问你",
+  "zh_oneliner": "Muse Network 可替用户与亲友约时间，分享信息前会先征求用户同意。",
+  "en_oneliner": "Muse Network can arrange times with friends and family for users and asks for their consent before sharing information.",
+  "en_title": "Meta Launches Muse Network: AI Arranges Times With Friends and Family for You and Asks Before Sharing"
+ },
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0ZGY0pmeGdEZE5vZEJuMlRhWXFCNXdiSVotbWI5R1VMUlJON3FQR2VPWmo2Z1RudmpuRTZaakdnd1d6MzdHdFZDY1l4dDk0bEZBeWFnOWh4X2gxcWxocDlNbENnLXJIZDNKMGJTY3F3dTNyaEp6bFJKeW4yLWxEWkFn?oc=5": {
+  "zh_title": "Meta Muse Interests：聊天记录用于广告定向",
+  "zh_oneliner": "Muse 的 Interests 功能会利用聊天记录做广告定向，隐私边界再引关注。",
+  "en_oneliner": "Muse's Interests feature uses chat records for ad targeting, drawing fresh attention to its privacy boundaries.",
+  "en_title": "Meta Muse Interests: Chat Records Used for Ad Targeting"
+ },
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUs0bHE1Q1dGMi1GX2ljYjY2RjZZNHN4dUVqcnVPMmZ4ZlFxUzhObXhLRExsMzYyaW0yZkdRUUctU0UxQXpYbjl3WjN5Z0FtUXdSemdLX0l6b3RJRmdQTFVXQU9jeW5iZ0lybVZqY0JQbjlrUjhjNEJQVkx6MGpzcnRaam5uYk9jVGIwaE5hM0tSY3VPYVpfZG1lYmtlRUFD?oc=5": {
+  "zh_title": "Meta Muse 假冒应用上架 App Store，已于 12 月 18 日下架",
+  "zh_oneliner": "一款冒充 Meta Muse 的应用曾上架 App Store，已于 12 月 18 日被下架。",
+  "en_oneliner": "An app impersonating Meta Muse appeared on the App Store and was removed on December 18.",
+  "en_title": "Fake Meta Muse App Listed on the App Store, Removed on December 18"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMC1hUGNEUFM2dzhiUGhfT3hfRzBvRFlFQ0JhaXZ4cHBuU3lPMi14OXU1LTR4TzhwdEpMUVBsTHpKWWZoNmZHcDh1SUpuMDhqMXh4aTJKRjFDbGhld3MxV3RpSTl1OHBHeEVwT2tXVHhtaTFt?oc=5": {
+  "zh_title": "你的 AI 可以跟别人的 AI 沟通了！Meta 推出 Muse Network，约聚餐、排工作行程都能代劳",
+  "zh_oneliner": "Meta 的 Muse Network 让不同人的 AI 互相沟通，代办约聚餐和排工作行程等协调事项。",
+  "en_oneliner": "Meta's Muse Network lets different people's AIs talk to each other to handle coordination such as arranging meals and scheduling work.",
+  "en_title": "Your AI Can Now Talk to Other People's AI: Meta Launches Muse Network to Arrange Meals and Schedule Work"
+ },
+ "https://qiita.com/hisashi-ito/items/64333371438ca6f9fd22": {
+  "zh_title": "Amazon 为 Instinct 打开的购物入口——并非方针转变，只放行能吃下整条轨道的入口",
+  "zh_oneliner": "Amazon 为 Instinct 打开购物入口，作者认为这不是方针转变，而是只开放自己能掌控的渠道入口。",
+  "en_oneliner": "Amazon opened a shopping entrance for Instinct, which the author sees not as a policy shift but as opening only channel entrances it can control.",
+  "en_title": "The Shopping Entrance Amazon Opened for Instinct: Not a Policy Shift, Only Entrances That Can Swallow the Rails"
  }
 }
