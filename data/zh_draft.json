@@ -32514,5 +32514,21 @@
   "zh_oneliner": "一条 Mastodon 动态称，Meta 如今打算把 Muse 聊天内容用于 Facebook 的广告投放。",
   "en_oneliner": "A Mastodon post says Meta now plans to use Muse chat content for advertising on Facebook.",
   "en_title": "Meta Now Plans to Use Muse Chats for Advertising on Facebook"
+ },
+ "https://shipwithmuse.live/builds/pockterm": {
+  "zh_title": "Pockterm 口袋终端",
+  "zh_oneliner": "一款名为 Pockterm 的 Muse 构建作品，名称指向口袋式终端体验。",
+  "en_oneliner": "A Muse build called Pockterm, its name pointing to a pocket-sized terminal experience."
+ },
+ "https://shipwithmuse.live/builds/the-sign-system": {
+  "zh_title": "The Sign System 标志系统",
+  "zh_oneliner": "一款名为 The Sign System 的 Muse 构建作品，围绕标志系统展开。",
+  "en_oneliner": "A Muse build called The Sign System, centered on a sign system."
+ },
+ "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xMDBVVkcyQ0NFajdTQ1Zvd1ZtdmY5eXRxS0pUUnNKMGVLbU0tY1dIeXFnSVVkM2dXVVo5dkxtZTlVMlY3aEg4UDMwX1RvZw?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让 AI 代理自行协作",
+  "zh_oneliner": "Meta 推出 Muse Network，旨在让多个 AI 代理能够自行协作完成任务。",
+  "en_oneliner": "Meta has launched Muse Network, aimed at letting multiple AI agents collaborate on their own to complete tasks.",
+  "en_title": "Meta Launches Muse Network to Let AI Agents Collaborate on Their Own"
  }
 }
