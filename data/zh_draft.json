@@ -32742,5 +32742,16 @@
   "zh_oneliner": "Muse 在欧洲推出 macOS 版，用户可让 AI 智能体远程操控自己的 Mac 完成任务。",
   "en_oneliner": "Muse has launched on macOS in Europe, letting users have the AI agent remotely control their Mac to complete tasks.",
   "en_title": "Meta Muse arrives on macOS in Europe: the AI agent can now control your Mac remotely"
+ },
+ "https://www.allthingsmuse.com/articles/building-a-media-brand-with-muse-11": {
+  "zh_title": "用 Muse 打造媒体品牌：第 11 期",
+  "zh_oneliner": "All Things Muse 第 11 期分享如何借助 Muse 搭建和运营一个媒体品牌。",
+  "en_oneliner": "Issue #11 of All Things Muse shares how to build and run a media brand with Muse."
+ },
+ "https://zenn.dev/tokusan/articles/instinct-ai-agent": {
+  "zh_title": "试用了亚马逊开放的邀请制 Beta 版 AI 智能体 Instinct",
+  "zh_oneliner": "作者试用了亚马逊旗下邀请制 Beta 版 AI 智能体 Instinct，分享初步上手体验。",
+  "en_oneliner": "The author tries Instinct, Amazon's invite-only beta AI agent, and shares first impressions.",
+  "en_title": "Trying Instinct, the Invite-Only Beta AI Agent Amazon Opened Up"
  }
 }
