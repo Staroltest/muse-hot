@@ -32641,5 +32641,37 @@
   "zh_oneliner": "招商证券国际认为，亚马逊与 Instinct 的合作可能在短期内给 Meta 的 Muse 带来竞争压力。",
   "en_oneliner": "CMBI believes Amazon's partnership with Instinct could put near-term competitive pressure on Meta's Muse.",
   "en_title": "CMBI: Amazon-Instinct partnership is a tactical headwind for Meta's Muse"
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SSS0ybFJlSGJoTENCakc2VUVVMWNRSlZKVzV5a0dQRTVWaFBIUzJsaXlLU0l6aEdVdGhjaWhJMmxUWXZCb3Y4SjdubmlRUnRKU1dDajBrOU1VVjZPeDRpVldueHpXUVJ6VkdUY2Uxb1bSAXZBVV95cUxPSHdSYTJzbTlDenA4YWQ2blk1eG1WZmxsWko4d0dYV0JlaFpSMS1sVzVpMjZYWm9Tb3dSa01DdDVqU3c1eUZzd2hSS3E5TnhEODNYdW13cHhOWm4xM0ZHRjBaSVc0eGkyX3VXd3hrYUdWM25nTDZR?oc=5": {
+  "zh_title": "WhatsApp 上的 Meta Muse AI 能访问他人私人邮件",
+  "zh_oneliner": "报道称 WhatsApp 内的 Muse AI 存在可触及他人私人邮件的隐私问题，引发对智能体数据边界的担忧。",
+  "en_oneliner": "A report says Muse AI inside WhatsApp can access other people's private emails, raising concerns about agent data boundaries."
+ },
+ "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRXI0NldVQ2RYSlM4b19QRHllVTJlVlM5Uk1oQ2tydFhUdHdwNzJ2LVFaVlR0cUdNSjBDaG9LNEN6dGVIcVpneWg0dVpkdXpULVJyY2QwUW9Bam5RQ2dxS3FLOV9oRWZlZ0E?oc=5": {
+  "zh_title": "Meta Muse 网络架构：加密、沙箱与限制",
+  "zh_oneliner": "一份资料梳理 Muse 网络的加密方式、沙箱隔离与使用限制，帮助开发者理解其安全设计。",
+  "en_oneliner": "A resource outlines Muse Network's encryption, sandbox isolation, and usage limits to help developers understand its security design."
+ },
+ "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZFNic1VUek95bmN3OVhmbnpHLVM0ZmlTX3FSWkJvOXFSbXZlRUlOQkVvUWVXNGpCQS1NaVdyV1drR1JpbUw5bk90VVNnSlN3NFZZRjRqYk5leGxaRTZMekhkTzBDRzh0Nms4YXJTelplRWJ5LUU0b3hDdUlPV0hlOEdLRldZUU9hLTJFbFVMeVhkTnp0REhaeUVFREpScmpqR3FfYm5nV3ZTNFFNcElXOUxhd29pcUlnclZSZldRVnNxX2Z0YW5FVnNTdlBUWk8tNU42OVM0bW0tM01wTEE?oc=5": {
+  "zh_title": "Meta 在 Mac 上推出 Muse 应用：智能体可远程控制电脑",
+  "zh_oneliner": "Meta 把 Muse 带到 Mac，智能体现在可以远程操作用户的电脑完成任务。",
+  "en_oneliner": "Meta brings Muse to Mac, letting the agent remotely operate the user's computer to complete tasks.",
+  "en_title": "Meta Launches the Muse App on Mac: Your Agent Can Now Control Your Computer Remotely"
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSTN2eGl6SlRFRmpvbGNMelo3TVhodUJvUWxPV3N3NFJZTDVSMXFiUnVZc1dlS0VIMkdZWExVMDR4VU9NSEFiVDZKVVlEUkt6S2dmNFFILXRRdEJjdkJRbmtDallESkVYOWpkdWJWRHVHN19nNktURWdvVlp6OW9NU01GTWY3bXpQQ19lMDZRQXk?oc=5": {
+  "zh_title": "Muse Network：在法国如何连接两个 Meta Muse 智能体，以及它们共享什么",
+  "zh_oneliner": "文章介绍在法国连接两个 Muse 智能体的方法，以及它们之间会共享哪些信息。",
+  "en_oneliner": "The article explains how to connect two Muse agents in France and what information they share with each other.",
+  "en_title": "Muse Network: How to Connect Two Meta Muse Agents in France, and What They Share"
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0Z0SWZHOHBhRS1TYjRkeW0zMTJBVVdHdDd3WlBsNEVnbGp0eVA5RGdsR2pWTzE4a3E2SWtZOEJ0bUs5eHlLWGswVGVkZFhucUQyQ0RmWDF2MU5CTl9wYjhnbDFJMy1pckpwOTByVE80YThNOUoxS1E2QlpYU1BXTjZoYmZ5ZENSS0FOaWtHU3Z6X1d3bFM5TE11eFI?oc=5": {
+  "zh_title": "Muse Glimmer 1.5 是 32GB 以内最佳本地模型",
+  "zh_oneliner": "作者评测认为 Muse Glimmer 1.5 是内存 32GB 以内设备上表现最好的本地模型。",
+  "en_oneliner": "The author argues Muse Glimmer 1.5 is the best local model for devices with up to 32GB of memory."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE16SGNBTWVjUXNmX1lfbGQxdVR5aEZOdk9rbmdVaVM1WlIxWGpqdnRZN1RUeXY0YzZDTDVPMXNlU0pEWXoyM0t6S25wazJSR2dEeTFmakdObV9DckthQ2lVUll3U29jYW5sZmdJUlZqVW84VmxWVEE?oc=5": {
+  "zh_title": "Meta 个人 AI「Muse」在六本木办体验活动；日本使用量稳居 App Store 榜首",
+  "zh_oneliner": "Meta 在东京六本木为 Muse 举办线下体验活动，日本用户的使用热度继续位居 App Store 前列。",
+  "en_oneliner": "Meta held a hands-on Muse event in Roppongi, Tokyo, as Japanese usage keeps the app at the top of the App Store."
  }
 }
