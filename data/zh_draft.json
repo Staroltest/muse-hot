@@ -32417,5 +32417,96 @@
   "zh_oneliner": "一款冒充 Meta Muse AI 的应用出现在 App Store，被指暗中窃取用户的 Facebook 帐号，提醒用户下载时核对开发者信息",
   "en_oneliner": "A fake Meta Muse AI app has appeared on the App Store and is reportedly stealing users' Facebook accounts, so users should verify the developer before downloading.",
   "en_title": "Fake Meta Muse AI App Spotted on App Store Stealing Facebook Accounts"
+ },
+ "https://zenn.dev/simossyi/articles/3160e777a36488": {
+  "zh_title": "Muse 真是太厉害了",
+  "zh_oneliner": "一位日本用户分享使用 Muse 后的惊叹与体验，记录其带来的效率提升。",
+  "en_oneliner": "A Japanese user shares their amazement and experience using Muse and the productivity gains it brought.",
+  "en_title": "Muse Is Amazing"
+ },
+ "https://www.allthingsmuse.com/articles/how-to-download-muse-on-android": {
+  "zh_title": "如何在 Android 上下载 Muse",
+  "zh_oneliner": "介绍在 Android 设备上下载并安装 Muse 应用的步骤。",
+  "en_oneliner": "A guide to downloading and installing the Muse app on an Android device."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-uninstall-muse-on-windows": {
+  "zh_title": "如何在 Windows 上卸载 Muse 并干净重装",
+  "zh_oneliner": "讲解在 Windows 上彻底卸载 Muse 并重新安装以排查问题的方法。",
+  "en_oneliner": "How to fully uninstall Muse on Windows and reinstall it cleanly to fix problems."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-delete-your-muse-account": {
+  "zh_title": "如何删除你的 Muse 账户",
+  "zh_oneliner": "说明删除 Muse 账户的流程以及删除前需要了解的事项。",
+  "en_oneliner": "The steps to delete a Muse account and what to know before doing so."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-install-muse-on-windows-10": {
+  "zh_title": "如何在 Windows 10 上安装 Muse",
+  "zh_oneliner": "介绍在 Windows 10 电脑上安装 Muse 的方法。",
+  "en_oneliner": "How to install Muse on a Windows 10 computer."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-download-muse-on-iphone": {
+  "zh_title": "如何在 iPhone 上下载 Muse",
+  "zh_oneliner": "介绍在 iPhone 上下载并安装 Muse 应用的步骤。",
+  "en_oneliner": "A guide to downloading and installing the Muse app on an iPhone."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-change-your-muse-password": {
+  "zh_title": "如何修改 Muse 密码并开启双重认证",
+  "zh_oneliner": "讲解修改 Muse 账户密码并启用双重认证以提升账号安全的方法。",
+  "en_oneliner": "How to change your Muse password and enable two-factor authentication for better account security."
+ },
+ "https://www.allthingsmuse.com/articles/muse-privacy-settings": {
+  "zh_title": "Muse 隐私设置：所有重要的控制项",
+  "zh_oneliner": "梳理 Muse 中值得关注的隐私设置选项，帮助用户掌控自己的数据。",
+  "en_oneliner": "An overview of the Muse privacy settings that matter for controlling your data."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-download-your-muse-data": {
+  "zh_title": "如何下载你的 Muse 数据",
+  "zh_oneliner": "说明如何导出并下载自己在 Muse 中保存的数据。",
+  "en_oneliner": "How to export and download the data saved in your Muse account."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-vs-sora": {
+  "zh_title": "Muse Video 2 与 Sora 对比",
+  "zh_oneliner": "对比 Muse Video 2 与 Sora 两款视频生成工具的差异与各自优势。",
+  "en_oneliner": "A comparison of Muse Video 2 and Sora and where each video tool stands out."
+ },
+ "https://www.allthingsmuse.com/articles/muse-video-2-prompts": {
+  "zh_title": "Muse Video 2 提示词：20 个好用的例子",
+  "zh_oneliner": "提供 20 个可直接套用的 Muse Video 2 视频生成提示词示例。",
+  "en_oneliner": "Twenty ready-to-use prompt examples for generating video with Muse Video 2."
+ },
+ "https://www.allthingsmuse.com/articles/muse-prompts-for-beginners": {
+  "zh_title": "25 个适合新手的 Muse 提示词",
+  "zh_oneliner": "为初学者准备 25 个 Muse 提示词，帮助快速上手日常任务。",
+  "en_oneliner": "Twenty-five Muse prompts for beginners to get started with everyday tasks."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-download-muse-on-chromebook": {
+  "zh_title": "如何在 Chromebook 上下载 Muse",
+  "zh_oneliner": "介绍在 Chromebook 上下载并使用 Muse 的方法。",
+  "en_oneliner": "How to download and use Muse on a Chromebook."
+ },
+ "https://www.allthingsmuse.com/articles/muse-spaces-for-studying": {
+  "zh_title": "用 Muse Spaces 学习：学校与备考点子",
+  "zh_oneliner": "介绍如何用 Muse Spaces 辅助学校学习和考试备考。",
+  "en_oneliner": "Ideas for using Muse Spaces for schoolwork and exam preparation."
+ },
+ "https://www.allthingsmuse.com/articles/muse-spaces-for-work": {
+  "zh_title": "用 Muse Spaces 工作：项目点子与搭建方法",
+  "zh_oneliner": "分享 Muse Spaces 的工作项目用法以及如何搭建自己的空间。",
+  "en_oneliner": "Work project ideas for Muse Spaces and how to set them up."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-use-muse-interests": {
+  "zh_title": "如何使用 Muse 兴趣：逐步连接 Facebook 与 Instagram",
+  "zh_oneliner": "分步讲解把 Facebook 与 Instagram 连接到 Muse 兴趣功能的方法。",
+  "en_oneliner": "A step-by-step guide to connecting Facebook and Instagram to Muse Interests."
+ },
+ "https://www.allthingsmuse.com/articles/what-is-muse-glimmer-1-5": {
+  "zh_title": "Muse Glimmer 1.5 是什么？对你的对话意味着什么",
+  "zh_oneliner": "介绍 Muse Glimmer 1.5 以及它会给日常对话带来哪些变化。",
+  "en_oneliner": "What Muse Glimmer 1.5 is and what it means for your chats."
+ },
+ "https://www.allthingsmuse.com/articles/how-to-edit-videos-with-muse-video-2": {
+  "zh_title": "如何用 Muse Video 2 编辑视频",
+  "zh_oneliner": "讲解使用 Muse Video 2 编辑视频的基本方法。",
+  "en_oneliner": "How to edit videos using Muse Video 2."
  }
 }
