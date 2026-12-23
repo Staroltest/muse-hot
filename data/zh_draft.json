@@ -32839,5 +32839,53 @@
   "zh_title": "Meta WhatsApp Muse AI 智能体让用户面临隐私与提示注入风险",
   "zh_oneliner": "安全报道指出 WhatsApp 上的 Muse 智能体存在隐私泄露与提示注入风险，提醒用户谨慎授权。",
   "en_oneliner": "The security report warns the Muse agent on WhatsApp poses privacy and prompt injection risks, urging caution with permissions."
+ },
+ "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeE9Rdkplc2l1MjlFVGdIb1d2U0NiNjNqQ2t3MnFCYkd1QjViZTdFbExVaFluTFdTeTdwYkFWdmFxcmZGRTFYNEFaYUxRX09Mb0k0VXJHOXRDVXpidTlaZEJMbVNQS2VmOEhXbm1OdXFiQnllakd1Y01SYm9rVVQ4SHJhaEo1MF96cjJWYS00TWpoOG5xVjI3U3hVanBzbnRwdVgzaWNlZUN5UTVUMXhaR2kydkxfWElHU3c?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让 AI 助手之间互相通信",
+  "zh_oneliner": "Meta 发布 Muse Network，旨在让不同 AI 助手能够彼此沟通协作。",
+  "en_oneliner": "Meta has launched Muse Network, aimed at letting different AI assistants communicate and collaborate with each other.",
+  "en_title": "Meta Launches Muse Network to Let AI Assistants Talk to Each Other"
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3NkWnBPb2x4WjBsNElBYVVsaWJVMDhvN1c1RUV6cTEtc3Qwc2tYRkhibG1kWUotSFVRZWdhRXM4LU9lSmNrVzRPRklkbUYtZnp3ZHVZMjFNTThMM0J4RVlFbE13SVMwRXV6Y0wwT21iSGxsUUdEbWxzWmZoWENhUXZLX18yaDY4WDVnT0N5OGk?oc=5": {
+  "zh_title": "OpenAI Skydive、Quick Write 与 Muse 打响语音之战",
+  "zh_oneliner": "OpenAI 的 Skydive、Quick Write 与 Muse 相继发力，语音助手领域的竞争正在升温。",
+  "en_oneliner": "OpenAI's Skydive, Quick Write and Muse are all pushing ahead as competition in voice assistants heats up.",
+  "en_title": "OpenAI Skydive, Quick Write and Muse Kick Off the Voice Battle"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSdENLM0VGV2hFMVFRZjU0aW0xdnduV2tVTWVBbmI2VkptSFdpQ1NvVmZ0ZGlvLXVxTzByRjNpTDRBTlV4ME5LWFlYWGtvNFJlX05veUhCcklFbTNrMkgzVTFzX01sc2hVbkN6ams0bnlmM05aZkktVXhn?oc=5": {
+  "zh_title": "本地智能体模型 Muse Glimmer 1.5",
+  "zh_oneliner": "Muse Glimmer 1.5 作为一款可在本地运行的智能体模型受到关注。",
+  "en_oneliner": "Muse Glimmer 1.5 is drawing attention as an agentic model that can run locally."
+ },
+ "https://zenn.dev/tomoya785/articles/my-apps-mcp-autonomous-agent": {
+  "zh_title": "自己做的应用做完就闲置了，救了它的是 Muse",
+  "zh_oneliner": "一位开发者分享自己做完便闲置的应用，最终靠 Muse 重新救活的经历。",
+  "en_oneliner": "A developer shares how Muse revived a self-made app that had sat abandoned after being built.",
+  "en_title": "My Self-Made App Sat Abandoned — Muse Saved It"
+ },
+ "https://www.allthingsmuse.com/articles/runway-muse-video-2-reference-videos-audio": {
+  "zh_title": "Runway 为开发者 API 中的 Muse Video 2 加入视频与音频参考",
+  "zh_oneliner": "Runway 在开发者 API 中为 Muse Video 2 新增视频和音频参考功能，方便开发者更精细地控制生成效果。",
+  "en_oneliner": "Runway has added video and audio references to Muse Video 2 in its developer API, giving developers finer control over generated output."
+ },
+ "https://www.allthingsmuse.com/articles/muse-korea-141-million-weekly-users": {
+  "zh_title": "Muse 在韩国上线第二周，周活跃用户突破 140 万",
+  "zh_oneliner": "Muse 在韩国推出仅第二周，周活跃用户便已超过 140 万，增长势头强劲。",
+  "en_oneliner": "Just two weeks after launching in South Korea, Muse has already passed 1.4 million weekly users, showing strong growth momentum."
+ },
+ "https://www.allthingsmuse.com/articles/dutch-consumentenbond-warns-against-muse": {
+  "zh_title": "荷兰消费者组织建议不要使用 Muse，警告关联邮箱会暴露他人邮件",
+  "zh_oneliner": "荷兰一消费者组织警告，Muse 关联邮箱后可能暴露他人的邮件内容，建议用户暂勿使用。",
+  "en_oneliner": "A Dutch consumer group warns that linking an inbox to Muse may expose other people's emails and advises users not to use it for now."
+ },
+ "https://www.allthingsmuse.com/articles/ramirez-v-meta-muse-privacy-class-action": {
+  "zh_title": "加州男子起诉 Meta，指控 Muse 读取其 Signal 消息、健康记录与财务账户",
+  "zh_oneliner": "一名加州男子起诉 Meta，指控 Muse 读取了他的 Signal 消息、健康记录和财务账户信息。",
+  "en_oneliner": "A California man is suing Meta, alleging Muse read his Signal messages, health records and financial account information."
+ },
+ "https://www.allthingsmuse.com/articles/india-nonprofit-cci-complaint-muse-whatsapp": {
+  "zh_title": "印度非营利组织请竞争监管机构限制 WhatsApp 上的 Muse，除非竞争对手助手回归",
+  "zh_oneliner": "印度一非营利组织要求竞争监管机构出手，除非其他 AI 助手能重返 WhatsApp，否则应限制 Muse 在该平台的独占地位。",
+  "en_oneliner": "An Indian nonprofit is asking the competition regulator to restrain Muse on WhatsApp unless rival AI assistants are allowed back on the platform."
  }
 }
