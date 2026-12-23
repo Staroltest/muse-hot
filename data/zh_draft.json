@@ -33028,5 +33028,10 @@
   "zh_oneliner": "ELLE 介绍 Meta 的 Muse AI 在台湾上线，涵盖免费下载、整理 Instagram 珍藏内容以及六个实用指令的用法。",
   "en_oneliner": "ELLE introduces Meta's Muse AI launching in Taiwan, covering the free download, organizing Instagram saved content, and six practical commands.",
   "en_title": "Meta's Muse AI Officially Launches in Taiwan: Free Download, Organizing IG Saves and 6 Practical Commands"
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/1e471744f3319abbeb46cd00d1364e056c7363ce": {
+  "zh_title": "ESP32：设置 > 聊天将对话轮次发送到 Muse 侧边聊天（#898）",
+  "zh_oneliner": "Muse gadget SDK 的 ESP32 端更新让设置中的聊天入口把对话发送到 Muse 侧边聊天，方便在设备上延续对话。",
+  "en_oneliner": "The ESP32 side of the Muse gadget SDK now sends chat turns from Settings to a Muse side chat, making it easier to continue conversations on the device."
  }
 }
