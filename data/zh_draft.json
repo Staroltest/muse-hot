@@ -32990,5 +32990,15 @@
   "zh_title": "Meta 将把 Muse AI 对话用于 Facebook 和 Instagram 广告",
   "zh_oneliner": "Meta 计划把用户与 Muse AI 的对话内容纳入 Facebook 和 Instagram 的广告投放信号。",
   "en_oneliner": "Meta plans to use people's Muse AI conversations as signals for ads on Facebook and Instagram."
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/87f0028244cf925a36abb6e1c82cf5afb0768dc3": {
+  "zh_title": "ESP32：触屏用户点按 Muse 即可打断免提回复",
+  "zh_oneliner": "Muse gadget SDK 更新 ESP32 触屏交互，让用户轻点 Muse 就能中断正在进行的免提回复。",
+  "en_oneliner": "The Muse gadget SDK updates ESP32 touchscreen interaction so users can tap Muse to interrupt an ongoing hands-free reply."
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/26f61a77e3aeb8f5b3e695a4e390b46b2b4c517a": {
+  "zh_title": "ESP32 每日唤醒：绿色按钮让 Muse 重发今日图片",
+  "zh_oneliner": "Muse gadget SDK 为 ESP32 每日唤醒加入绿色按钮，按下后可让 Muse 重新发送当天的图片。",
+  "en_oneliner": "The Muse gadget SDK adds a green button to the ESP32 daily wake flow that asks Muse to resend the day's image."
  }
 }
