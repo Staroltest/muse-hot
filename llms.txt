@@ -20,6 +20,7 @@
 - All items: https://muse-hot.pages.dev/all.html
 - SEO/GEO self-check: https://muse-hot.pages.dev/geo-audit.html
 - RSS feed: https://muse-hot.pages.dev/feed.xml
+- English RSS feed: https://muse-hot.pages.dev/en/feed.xml
 - Sitemap: https://muse-hot.pages.dev/sitemap.xml
 
 ## For AI clients (MCP)

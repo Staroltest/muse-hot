@@ -2441,7 +2441,7 @@ def footer_html(site, base="", rel_path=""):
             + (f'<p>{esc(tr(note, "Built with the HOT pipeline template, open-sourced under the MIT License."))}</p>' if note else '')
             + f'<nav class="foot-links" aria-label="{tr("页脚链接", "Footer links")}">'
             f'{lang_switch_html(rel_path)}'
-            f'<a href="{ASSET_BASE}feed.xml">{tr("RSS 订阅", "RSS Feed")}</a>'
+            f'<a href="{PAGE_BASE}feed.xml">{tr("RSS 订阅", "RSS Feed")}</a>'
             f'{mcp_link}'
             f'<a href="{ASSET_BASE}data/days/index.json">{tr("数据 JSON", "Data JSON")}</a>'
             f'<a href="{repo}">{tr("GitHub 仓库", "GitHub Repo")}</a>'
@@ -2509,7 +2509,7 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
             f'<link rel="canonical" href="{esc(canon)}">\n'
             f'{hreflang}'
             f'<meta name="robots" content="index, follow, max-image-preview:large">\n'
-            f'<link rel="alternate" type="application/rss+xml" title="{esc(site["name"])}" href="{site_url}/feed.xml">\n'
+            f'<link rel="alternate" type="application/rss+xml" title="{esc(site["name"])}" href="{site_url}{"/en/feed.xml" if PAGE_LANG == "en" else "/feed.xml"}">\n'
             f"{extra_head}"
             f'<link rel="icon" type="image/svg+xml" href="{ASSET_BASE}favicon.svg">\n'
             f'<link rel="icon" type="image/x-icon" href="{ASSET_BASE}favicon.ico">\n'
@@ -4051,7 +4051,7 @@ def render_more(site, changelog_version):
         f'<button type="button" data-theme-opt="light">{tr("浅色", "Light")}</button>'
         f'</span></div>')
     data_row = (
-        f'<a class="more-row" href="{ASSET_BASE}feed.xml">{icon("rss", 18)}'
+        f'<a class="more-row" href="{PAGE_BASE}feed.xml">{icon("rss", 18)}'
         f'<span class="m-label">{tr("RSS 订阅", "RSS Feed")}</span><span class="m-val">feed.xml</span>'
         f'<span class="m-arrow">›</span></a>'
         f'<a class="more-row" href="{ASSET_BASE}data/days/index.json">{icon("code", 18)}'
@@ -4477,30 +4477,42 @@ def rss_date(dt):
     return dt.astimezone(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")
 
 
-def build_feed_xml(site, items):
-    """RSS 2.0（B12）：精选 20 条，每轮都写。"""
+def build_feed_xml(site, items, lang="zh"):
+    """RSS 2.0（B12）：精选 20 条，每轮都写；lang=en 写英文版 en/feed.xml。"""
     site_url = site.get("url", "")
     now_rfc = rss_date(datetime.now(timezone.utc))
-    chan_title = site.get("title", site.get("name", "HOT"))
-    chan_desc = site.get("description", "")
+    if lang == "en":
+        chan_title = site.get("title_en") or site.get("name", "HOT")
+        chan_desc = site.get("description_en") or site.get("description", "")
+        chan_link = site_url + "/en/"
+        chan_lang = "en"
+    else:
+        chan_title = site.get("title", site.get("name", "HOT"))
+        chan_desc = site.get("description", "")
+        chan_link = site_url + "/"
+        chan_lang = "zh-CN"
     items_xml = ""
     for it in items[:20]:
-        title = it.get("zh_title") or it["title"]
-        desc = it.get("zh_oneliner") or ""
+        if lang == "en":
+            title = it.get("en_title") or it["title"]
+            desc = it.get("en_oneliner") or ""
+        else:
+            title = it.get("zh_title") or it["title"]
+            desc = it.get("zh_oneliner") or ""
         pub = _pub_dt(it)
         items_xml += ("<item><title>" + esc(title) + "</title>"
                       "<link>" + esc(it["link"]) + "</link>"
                       "<description>" + esc(desc) + "</description>"
                       "<pubDate>" + rss_date(pub) + "</pubDate>"
                       "<guid isPermaLink=\"false\">" + esc(it["id"]) + "</guid>"
-                      "<source url=\"" + esc(it["link"]) + "\">" + esc(it["source"]) + "</source>"
+                      "<source url=\"" + esc(it["link"]) + "\">" + esc(SOURCE_NAME_EN.get(it.get("source_id", ""), it["source"]) if lang == "en" else it["source"]) + "</source>"
                       "</item>")
     return ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
             "<rss version=\"2.0\"><channel>"
             "<title>" + esc(chan_title) + "</title>"
-            "<link>" + esc(site_url) + "/</link>"
+            "<link>" + esc(chan_link) + "</link>"
             "<description>" + esc(chan_desc) + "</description>"
-            "<language>zh-CN</language>"
+            "<language>" + chan_lang + "</language>"
             "<lastBuildDate>" + now_rfc + "</lastBuildDate>"
             + items_xml +
             "</channel></rss>\n")
@@ -4661,6 +4673,7 @@ def build_llms_txt(site, cats, today_iso):
 - All items: {site_url}/all.html
 - SEO/GEO self-check: {site_url}/geo-audit.html
 - RSS feed: {site_url}/feed.xml
+- English RSS feed: {site_url}/en/feed.xml
 - Sitemap: {site_url}/sitemap.xml
 {mcp_section}
 ## Categories
@@ -5307,7 +5320,7 @@ def main():
     with open(os.path.join(root, "404.html"), "w", encoding="utf-8") as f:
         f.write(render_404(site))
 
-    # 英文站（en/ 镜像：与中文站同结构；没有 feed.xml、404、geo-audit）
+    # 英文站（en/ 镜像：与中文站同结构；没有 404、geo-audit，feed.xml 在下方 RSS 段写）
     en_root = os.path.join(root, "en")
     os.makedirs(en_root, exist_ok=True)
     set_lang("en", 0)
@@ -5364,6 +5377,9 @@ def main():
     feed_items = dedup_topics(sorted(recent_48h, key=lambda x: x["score"], reverse=True))[:20]
     with open(os.path.join(root, "feed.xml"), "w", encoding="utf-8") as f:
         f.write(build_feed_xml(site, [pub_item(it) for it in feed_items]))
+    os.makedirs(os.path.join(root, "en"), exist_ok=True)
+    with open(os.path.join(root, "en", "feed.xml"), "w", encoding="utf-8") as f:
+        f.write(build_feed_xml(site, [pub_item(it) for it in feed_items], lang="en"))
     # robots.txt（SEO/GEO：明确放行 AI 爬虫，禁高频低价值抓取；llms.txt 见下方）
     with open(os.path.join(root, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(build_robots_txt(site))
@@ -5411,12 +5427,12 @@ def main():
         for _fn in sorted(os.listdir(_items_dir)):
             if _fn.endswith(".html"):
                 _add_sitemap("items/" + _fn, _pub_dates.get(_fn[:-5], today_iso))
-    # 英文镜像：与中文条目一一对应（feed.xml 与 geo-audit.html 没有英文版；
+    # 英文镜像：与中文条目一一对应（geo-audit.html 没有英文版；
     # 详情页镜像本轮 live 里的条目，以及磁盘上已有的过期条目英文页，
     # 否则 geo-audit 会因磁盘有页而 sitemap 无对应 URL 报错）
     live_ids = {it["id"] for it in live}
     for _p, _lm in list(sitemap_entries.items()):
-        if _p in ("feed.xml", "geo-audit.html"):
+        if _p in ("geo-audit.html",):
             continue
         if _p.startswith("items/"):
             _iid = _p[len("items/"):-len(".html")]
@@ -5430,14 +5446,14 @@ def main():
         _loc = site_url + "/" if not _p else f"{site_url}/{_p}"
         _enc_loc = _enc_url(_loc)
         # 中英对照：有对应语言版本时加 hreflang（与页头 link alternate 一致，
-        # x-default 指向英文版）；feed.xml / geo-audit.html 无英文版，不加
+        # x-default 指向英文版）；feed.xml 不加 hreflang，geo-audit.html 无英文版
         if _p.startswith("en/"):
             _zh_p, _en_p = _p[len("en/"):], _p
         else:
             _zh_p = _p
             _en_p = "en/" if not _p else "en/" + _p
         _alt = ""
-        if _zh_p in sitemap_entries and _en_p in sitemap_entries:
+        if _zh_p != "feed.xml" and _zh_p in sitemap_entries and _en_p in sitemap_entries:
             _zh_loc = _enc_url(site_url + "/" if not _zh_p else f"{site_url}/{_zh_p}")
             _en_loc = _enc_url(f"{site_url}/{_en_p}")
             _alt = (f"<xhtml:link rel=\"alternate\" hreflang=\"zh-CN\" href=\"{_zh_loc}\"/>"
