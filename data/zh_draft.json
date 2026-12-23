@@ -33000,5 +33000,27 @@
   "zh_title": "ESP32 每日唤醒：绿色按钮让 Muse 重发今日图片",
   "zh_oneliner": "Muse gadget SDK 为 ESP32 每日唤醒加入绿色按钮，按下后可让 Muse 重新发送当天的图片。",
   "en_oneliner": "The Muse gadget SDK adds a green button to the ESP32 daily wake flow that asks Muse to resend the day's image."
+ },
+ "https://www.allthingsmuse.com/articles/sensor-tower-amends-muse-report-43-million-downloads": {
+  "zh_title": "Sensor Tower 撤回 Muse 增长报告，修订版称下载量为 4300 万",
+  "zh_oneliner": "Sensor Tower 撤回了此前关于 Muse 增长的报告，并在修订版本中将下载量修正为 4300 万。",
+  "en_oneliner": "Sensor Tower withdrew its earlier report on Muse's growth and revised the download figure to 43 million in an amended version."
+ },
+ "https://qiita.com/kazueda/items/2f062983ae172998d767": {
+  "zh_title": "从云端为连接 Android 设备的 MCU 写入程序的开发环境",
+  "zh_oneliner": "介绍一种可从云端为连接 Android 设备的 MCU 写入程序并进行开发的环境。",
+  "en_title": "A Development Environment for Flashing an MCU Connected to an Android Device from the Cloud",
+  "en_oneliner": "Introduces a development environment for flashing and developing an MCU connected to an Android device from the cloud."
+ },
+ "https://qiita.com/hiyoko1729/items/b1e2a072c91b92c2fe2c": {
+  "zh_title": "Muse 杂谈第 16 期：Hybrid RAG 的陷阱与 AI 提问者评分",
+  "zh_oneliner": "本期讨论 Hybrid RAG 的常见陷阱，以及如何用 AI 提问者对回答进行评分。",
+  "en_title": "Muse Miscellany #16: The Traps of Hybrid RAG and Scoring by an AI Questioner",
+  "en_oneliner": "This installment discusses common Hybrid RAG traps and how to score answers using an AI questioner."
+ },
+ "https://www.youtube.com/watch?v=vSjsxQcvijY": {
+  "zh_title": "如何设置你的 Muse Charm",
+  "zh_oneliner": "视频演示如何完成 Muse Charm 的初始设置。",
+  "en_oneliner": "The video shows how to complete the initial setup of a Muse Charm."
  }
 }
