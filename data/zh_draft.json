@@ -32897,5 +32897,10 @@
   "zh_title": "把 Muse AI 戴在手腕上：Apple Watch 与 Wear OS 应用详解",
   "zh_oneliner": "视频介绍 Muse AI 在 Apple Watch 与 Wear OS 手表上的应用，说明如何在手腕上使用这一助手。",
   "en_oneliner": "The video introduces the Muse AI apps for Apple Watch and Wear OS, explaining how to use the assistant from your wrist."
+ },
+ "https://www.olares.com/benchmarks/models/muse-glimmer-1.5-30b": {
+  "zh_title": "Muse Glimmer 1.5 30B 在 RTX 5090 笔记本、M5 Max 与 DGX Spark 上的基准测试",
+  "zh_oneliner": "一组跨 RTX 5090 笔记本、M5 Max 和 DGX Spark 的实测，比较 Muse Glimmer 1.5 30B 在不同硬件上的运行表现。",
+  "en_oneliner": "Benchmarks across an RTX 5090 laptop, M5 Max and DGX Spark compare how Muse Glimmer 1.5 30B performs on different hardware."
  }
 }
