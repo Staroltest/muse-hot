@@ -32315,5 +32315,46 @@
   "zh_oneliner": "亚马逊在封锁 Muse 与 ChatGPT 后开放 AI 代理 Instinct 推荐商品，但结账环节仍保留在自家平台，文章探讨其中原因。",
   "en_oneliner": "After blocking Muse and ChatGPT, Amazon is letting the AI agent Instinct recommend products while keeping checkout on its own platform, and the article explores why.",
   "en_title": "After Blocking Muse and ChatGPT, Amazon Lets AI Agent Instinct Recommend Products — Why Keep Checkout In-House?"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWTVVpTEZLVC1BanR1RFZHR05RRHVyUURCU1dWN1BRYnhsV3diaTdWVmhNS1lWX0cwRldFcUNJNUFDYXhDeGRJRzJpYkRXTkVhXzQ2ODJrQUJoUTNUQzZaUXFLQ1NJZEhyRkNFNUZlNk50azhFeWxPUGpIR0g0VU3SAX9BVV95cUxQVk1VaUxGS1QtQWp0dURWR0dOUUR1clFEQlNXVjdQUWJ4bFd3Ymk3VlZoTUtZVl9HMEZXRXFDSTVBQ2F4Q3hkSUcyaWJEV05FYV80Njgya0FCaFEzVEM2WlFxS0NTSWRIckZDRTVGZTZOdGs4RXlsT1BqSEdINFVN?oc=5": {
+  "zh_title": "Meta 的 Muse Network 让你的 AI 智能体能和其他人的智能体一起做计划",
+  "zh_oneliner": "Meta 推出 Muse Network，让不同用户的 AI 智能体可以互相协调并共同安排计划。",
+  "en_oneliner": "Meta's Muse Network lets AI agents belonging to different users coordinate with each other and make plans together."
+ },
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcU1SekJrbW1YbTl1S2Q2alVwRGdCNlZ2cmRhRmNUQVlmZml2cFNuODl0ZUdGTW5xaTg0cmMyR2RhNkw4N3lBbkh2WlNHaXA3RzhVQmQ5a3QzOGNyNGlWOGlZODhITDQxZXRJUjRZU09oU3BtY0lQMFlWMGhWTkpKM0ZVdHd2N1Qydzdmc3lBNm4xR2xNc0o2OHdaaFZfOE04cFBleHVtMG9ZaTZnRmhtNWln?oc=5": {
+  "zh_title": "Meta 的 Muse Network：你的 AI 智能体开始互相组织，接下来要让它们更低调",
+  "zh_oneliner": "法媒关注 Meta 的 Muse Network，认为智能体互相组织已成现实，下一步挑战是让它们行动得更低调。",
+  "en_oneliner": "French coverage of Meta's Muse Network says agents organizing with each other is now real, and the next challenge is making them act more discreetly.",
+  "en_title": "Meta's Muse Network: Your AI Agents Organize Themselves, Now They Need to Be More Discreet"
+ },
+ "https://qiita.com/neotonetrends/items/f6f53f4aa6c289a7c837": {
+  "zh_title": "把 112 件抽奖报名交给 AI 秘书后，我分清了哪些工作能托付、哪些必须叫停",
+  "zh_oneliner": "作者让 AI 秘书处理 112 件抽奖报名，从实测中总结哪些任务可以放心交给智能体、哪些应该及时制止。",
+  "en_oneliner": "The author had an AI secretary handle 112 sweepstakes entries and learned which tasks can safely be delegated to an agent and which should be stopped.",
+  "en_title": "I Let an AI Secretary Enter 112 Sweepstakes and Learned Which Jobs to Delegate and Which to Stop"
+ },
+ "https://qiita.com/mamono210/items/96662cb0539d18589551": {
+  "zh_title": "实测 Muse 语音对话新增 17 种声音：12 月 23 日通话里能换成高音，也能换成老奶奶的声音",
+  "zh_oneliner": "作者核实了 Muse 语音对话新增 17 种声音的报道，并在 12 月 23 日的通话中成功切换到高音和老奶奶的声音。",
+  "en_oneliner": "The author verified reports that Muse voice conversations gained 17 new voices, successfully switching to a high-pitched voice and a grandmother's voice on a December 23 call.",
+  "en_title": "I Verified Reports That Muse Voice Chat Added 17 Voices: On a December 23 Call It Switched to a High Voice and a Grandmother's Voice"
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlVYd29zaC0zVXM4N3dvRmhOYjI1UVhQSko5LXRoZWxxUTh0SE9RZk9sT05fR25QVHAxVEVzaFNkNVMwVWFXUXE1ZEgwVXJaa3Fna1lZNmRKLUIzZUpDTDdRdmp3UWdUVHlvSml1WkRQS0x4Sl9RZVNCX2hnSktWb1FwcWZGdE5FOFl3NA?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，支持多用户 AI 智能体协同任务",
+  "zh_oneliner": "Meta 推出 Muse Network，让不同用户的 AI 智能体能够协同完成任务。",
+  "en_oneliner": "Meta has launched Muse Network, enabling AI agents belonging to different users to collaborate on tasks.",
+  "en_title": "Meta Launches Muse Network to Let Multiple Users' AI Agents Collaborate on Tasks"
+ },
+ "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMVNWc05Xd2NkYlBpN3pqTVlSaDV2RHY3aFpmWDdoam9TOU9mVGtLR3ZKRUxrVDZvVWtrdXRyNDlWVjhBNTJ1aFE4RF80cVBlZ0ladUpYN2V2cnd3ZkhxZGFadXJGYnM0OC1HSWNXYzU1THVUZzBUanNzWHZJQlhrU2FSMUQ0NTFYcEJoU2NvVTBPYkFWUWpvcG5wQ0NId3R1d3pZZnQ4QVRhRDhheVA5Y2hjc18zY09qdDNCWGY0T3M3WUZ5M050LW94c1Q?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让亲友的 AI 智能体组织共同活动",
+  "zh_oneliner": "Meta 推出 Muse Network，让亲友各自的 AI 智能体可以互相协调、组织共同活动。",
+  "en_oneliner": "Meta has launched Muse Network so that AI agents belonging to friends and family can coordinate and organize shared activities.",
+  "en_title": "Meta Launches Muse Network So Friends' and Family's AI Agents Can Organize Shared Activities"
+ },
+ "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZUl1Y09UNUVxZUlLSzZ0d1BXTEpSTGFza2hRVGwwbGsxVlUzeVJwM05FRmItSzZST052Z3J4MmYwRWpGeTBvRU55QVN2VTlZeTRGTFV4eWI4MVpXY3E1THRIZVNfdEpXeU5kZUkxSFBFMnd0bTh0SnM0MXRZVDVpVmlkWkYyR3pFOWtKNWt2RQ?oc=5": {
+  "zh_title": "Meta Muse Video 2 怎么用？串接 ChatGPT、Claude 的 5 步骤教学与价格方案一次看",
+  "zh_oneliner": "教程介绍 Meta Muse Video 2 的用法，包括串接 ChatGPT 与 Claude 的五个步骤和价格方案。",
+  "en_oneliner": "A tutorial explains how to use Meta Muse Video 2, including five steps to connect ChatGPT and Claude and an overview of pricing plans.",
+  "en_title": "How to Use Meta Muse Video 2: A 5-Step Guide to Connecting ChatGPT and Claude, Plus Pricing Plans"
  }
 }
