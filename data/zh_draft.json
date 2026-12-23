@@ -32774,5 +32774,16 @@
   "zh_oneliner": "讲解 Muse Glimmer 1.5 30B 在本地运行时，如何根据内存大小挑选合适的 GGUF 量化版本。",
   "en_oneliner": "Explains how to choose the right GGUF quantization for running Muse Glimmer 1.5 30B locally based on available memory.",
   "en_title": "Running Muse Glimmer 1.5 30B Locally: Which GGUF to Pick by Memory Size"
+ },
+ "https://medium.com/@T0mmyB/god-knows-i-love-ai-please-dont-install-meta-s-muse-53ea6ebffca3?source=rss------muse-5": {
+  "zh_title": "上帝知道我爱 AI，但请别装 Meta 的 Muse",
+  "zh_oneliner": "一位 AI 爱好者发文劝阻安装 Meta 的 Muse，表达了对这款个人智能体的担忧。",
+  "en_oneliner": "An AI enthusiast urges readers not to install Meta's Muse, voicing concerns about the personal agent."
+ },
+ "https://qiita.com/TaigoLLM/items/9be15e96a632220d9669": {
+  "zh_title": "《Meet your Muse》参会记：到处都是转卖黄牛的故事",
+  "zh_oneliner": "一篇日文参会记录讲述参加 Meet your Muse 活动时，现场到处可见转卖者的见闻。",
+  "en_oneliner": "A Japanese attendee recounts a Meet your Muse event where resellers seemed to be everywhere.",
+  "en_title": "Meet Your Muse Event Report: Resellers Were Everywhere"
  }
 }
