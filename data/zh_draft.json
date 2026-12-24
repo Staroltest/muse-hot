@@ -33307,5 +33307,17 @@
   "zh_oneliner": "一篇指南介绍法国用户如何为自己的 Meta Muse 智能体预订 @muse.ai 专属地址",
   "en_oneliner": "A guide explains how users in France can reserve a dedicated @muse.ai address for their Meta Muse agent.",
   "en_title": "How to reserve an @muse.ai address for your Meta Muse agent in France"
+ },
+ "https://zenn.dev/naga1021/articles/muse-commute-flap-board": {
+  "zh_title": "用 Meta 的 AI「Muse」做了一个会随当前位置切换的京急翻牌式通勤时刻表",
+  "zh_oneliner": "作者用 Muse 做了一个京急电铁翻牌式风格的通勤时刻表，会根据当前位置自动切换显示内容。",
+  "en_oneliner": "The author used Muse to build a Keikyu flap-board style commute timetable that switches automatically based on current location.",
+  "en_title": "Building a Keikyu flap-board style commute timetable that switches by location with Meta's AI \"Muse\""
+ },
+ "https://zenn.dev/k1ch/articles/muse-life-2026": {
+  "zh_title": "我要和 Muse 一起生活下去",
+  "zh_oneliner": "作者分享了自己决定与 Muse 一同生活、把日常托付给它的想法。",
+  "en_oneliner": "The author shares their decision to live alongside Muse and entrust daily life to it.",
+  "en_title": "I will live with Muse"
  }
 }
