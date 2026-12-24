@@ -33050,5 +33050,34 @@
   "zh_title": "ESP32：应用现在可以播放声音（#781）",
   "zh_oneliner": "Muse gadget SDK 的一次提交让 ESP32 上的应用新增了播放声音的能力，开发者可在小工具里加入音频反馈。",
   "en_oneliner": "A commit to the Muse gadget SDK lets apps on ESP32 play sound, so developers can add audio feedback to their gadgets."
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/3d6b5f11e2f52dde899bac6bf227517c8e7768ab": {
+  "zh_title": "ESP32：在屏幕语言字母旁绘制 CJK 字符（#921）",
+  "zh_oneliner": "Muse gadget SDK 的一次提交让 ESP32 设备能在屏幕语言字母旁显示中日韩字符。",
+  "en_oneliner": "A Muse gadget SDK commit lets ESP32 devices display CJK characters beside the screen language's letters."
+ },
+ "https://zenn.dev/y24be/articles/horse-racing-ai-with-muse-part2": {
+  "zh_title": "从零知识开始与 Muse 一起做赛马预测 AI（后篇）",
+  "zh_oneliner": "作者记录了毫无基础时与 Muse 协作搭建赛马预测 AI 的后半段过程。",
+  "en_oneliner": "The author documents the second half of building a horse-racing prediction AI with Muse from zero knowledge.",
+  "en_title": "Building a Horse-Racing Prediction AI with Muse from Zero Knowledge, Part 2"
+ },
+ "https://zenn.dev/trellis/articles/muse-computer-use-t3code-voice": {
+  "zh_title": "用 Muse 通话与 Computer Use 和 PC 上的 AI 语音对话",
+  "zh_oneliner": "作者尝试结合 Muse 通话与 Computer Use，与电脑上的 AI 进行语音对话。",
+  "en_oneliner": "The author tried combining a Muse call with Computer Use to talk by voice with an AI on their PC.",
+  "en_title": "Talking by Voice with an AI on My PC Using a Muse Call and Computer Use"
+ },
+ "https://qiita.com/fuetas/items/6dcc6866a0def91bbc87": {
+  "zh_title": "实验：让自己的 Muse 把博客咨询带给对方的 Muse",
+  "zh_oneliner": "作者实验让自己的 Muse 把博客收到的咨询转交给对方的 Muse 处理。",
+  "en_oneliner": "The author experiments with having their own Muse carry a blog inquiry to the other party's Muse.",
+  "en_title": "An Experiment in Having My Muse Carry a Blog Inquiry to the Other Party's Muse"
+ },
+ "https://qiita.com/hamham/items/c25aab52445ea29f740b": {
+  "zh_title": "用 Muse 解锁家中 PC 的方法",
+  "zh_oneliner": "作者介绍如何用 Muse 远程解锁家里的电脑。",
+  "en_oneliner": "The author explains how to use Muse to unlock a home PC.",
+  "en_title": "How to Unlock Your Home PC Using Muse"
  }
 }
