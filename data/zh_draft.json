@@ -33403,5 +33403,10 @@
   "zh_oneliner": "一位 Qiita 用户分享自己开始使用 AI 智能体的经历与期待。",
   "en_oneliner": "A Qiita user shares their experience and excitement about starting to use AI agents.",
   "en_title": "I Started Using AI Agents! Now I Can Win!"
+ },
+ "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html": {
+  "zh_title": "三款出色的本地大模型：Nemotron Cascade、Qwen4 与 Muse Glimmer 1.5",
+  "zh_oneliner": "文章介绍了 Nemotron Cascade、Qwen4 和 Muse Glimmer 1.5 三款值得关注的本地大语言模型。",
+  "en_oneliner": "The article introduces three noteworthy local large language models: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5."
  }
 }
