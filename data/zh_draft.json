@@ -33239,5 +33239,22 @@
   "zh_oneliner": "作者分享首次用 Muse 制作 AI MV 时音乐出现断续的问题，并对比了五个版本的效果。",
   "en_oneliner": "The author shares how music kept cutting out in a first AI music video made with Muse and compares five versions.",
   "en_title": "Muse: My First AI Music Video Had Choppy Music — Comparing Five Versions"
+ },
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzctNFhXcW4xQkwzNU1LMG1GTE1hZGxkZnRrSDVSenEzUExLeTFYYVBvNFR3MU9yZkdXSkYzTEd6YVV3OTNoM0F3ck5PeEV3RlVyQlFoRDBHYm9Wc3lTLWFMa2didFlTYlVDODdaYmVZZ2tZR284V2VBT2N4bkdXUXB2U2hPYlNUTGE4LVZ1UEJmYkpYWDdFMEs1b1NIM2VSSkRYOFZvWW1hcVZoVHducW53?oc=5": {
+  "zh_title": "Meta 股价下跌 2.52%，尽管 Muse Charm 销量超出预期",
+  "zh_oneliner": "该报道将 Meta 股价 2.52% 的跌幅与 Muse Charm 销量超出预期放在一起，呈现硬件表现与股价走势的反差。",
+  "en_oneliner": "The report contrasts a 2.52% fall in Meta shares with Muse Charm sales beating expectations."
+ },
+ "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents": {
+  "zh_title": "OpenAI、Meta 语音 AI 都把复杂推理交给后端，企业导入语音代理前如何准备？Gartner 提 3 步骤",
+  "zh_oneliner": "文章介绍 OpenAI 与 Meta 语音 AI 模型将复杂推理交由后端处理的做法，并引述 Gartner 给企业导入语音代理前的三步准备建议。",
+  "en_oneliner": "The article describes how OpenAI and Meta voice AI models hand complex reasoning to the backend and cites Gartner's three preparation steps for enterprises adopting voice agents.",
+  "en_title": "OpenAI and Meta voice AI models hand complex reasoning to the backend; how should enterprises prepare before adopting voice agents? Gartner offers 3 steps"
+ },
+ "https://news.piaf.im/@numerama/117840636859905610": {
+  "zh_title": "包不好礼物？这个网站能帮你完成包装",
+  "zh_oneliner": "这条 Mastodon 帖子介绍了一个帮助用户包装礼物的网站，面向不擅长自己动手包礼物的人。",
+  "en_oneliner": "This Mastodon post introduces a website that helps users wrap gifts, aimed at people who struggle to wrap presents themselves.",
+  "en_title": "Can't wrap your gifts? This site does it for you"
  }
 }
