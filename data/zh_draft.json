@@ -33256,5 +33256,11 @@
   "zh_oneliner": "这条 Mastodon 帖子介绍了一个帮助用户包装礼物的网站，面向不擅长自己动手包礼物的人。",
   "en_oneliner": "This Mastodon post introduces a website that helps users wrap gifts, aimed at people who struggle to wrap presents themselves.",
   "en_title": "Can't wrap your gifts? This site does it for you"
+ },
+ "https://www.youtube.com/shorts/0Hha9RkoFlY": {
+  "zh_title": "手还是同一个 Muse，变的只是大脑 #shorts",
+  "zh_oneliner": "这条短视频对比 Muse 在不同模型驱动下的表现，强调工具相同、差异来自背后的模型。",
+  "en_oneliner": "This short video compares Muse running on different models, emphasizing that the tool is the same and the difference comes from the model behind it.",
+  "en_title": "Same Muse Hands, Only the Brain Is Different #shorts"
  }
 }
