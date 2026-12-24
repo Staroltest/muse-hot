@@ -33033,5 +33033,19 @@
   "zh_title": "ESP32：设置 > 聊天将对话轮次发送到 Muse 侧边聊天（#898）",
   "zh_oneliner": "Muse gadget SDK 的 ESP32 端更新让设置中的聊天入口把对话发送到 Muse 侧边聊天，方便在设备上延续对话。",
   "en_oneliner": "The ESP32 side of the Muse gadget SDK now sends chat turns from Settings to a Muse side chat, making it easier to continue conversations on the device."
+ },
+
+ "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-asked-chatgpt-claude-gemini-and-muse-what-they-wanted-for-christmas-and-good-news-none-asked-for-world-domination": {
+  "zh_title": "问 ChatGPT、Claude、Gemini 和 Muse 圣诞想要什么：好消息是没人想统治世界",
+  "zh_oneliner": "TechRadar 分别问四家 AI 助手圣诞想要什么礼物，回答各有性格，但都没有提出统治世界之类的愿望。",
+  "en_title": "I Asked ChatGPT, Claude, Gemini, and Muse What They Wanted for Christmas — None Asked for World Domination",
+  "en_oneliner": "TechRadar asked four AI assistants what they wanted for Christmas; each answered in character, and none asked for world domination."
+ },
+ "https://www.techradar.com/pro/ai-agents-grew-nearly-twice-as-fast-as-human-shoppers-on-black-friday-surging-77-on-checkout-pages-with-metas-muse-driving-nearly-half-of-agent-cart-activity": {
+  "zh_title": "黑五结账页 AI 智能体流量激增 77%，Meta Muse 占近半智能体购物车活动",
+  "zh_oneliner": "黑五期间 AI 智能体购物增长快于人类购物者，Meta Muse 与 Claude 合计占了相当份额的自动结账活动。",
+  "en_title": "AI Agent Traffic Surged 77% on Checkout Pages During Black Friday, With Meta's Muse Driving Nearly Half of Agent Cart Activity",
+  "en_oneliner": "AI agents shopped faster than humans on Black Friday, with Meta's Muse and Anthropic's Claude accounting for much of the automated checkout activity."
  }
+
 }

@@ -292,7 +292,21 @@ def classify(item, categories, fallback):
     # 防 watch 命中 Watcher（SenseCAP Watcher 实录被判新闻）、security
     # 命中 eSecurity（来源名冒充主题）等子串误判；专名大小写敏感整词。
     # 30 天库实测 74 条分类变化，绝大多数是误判修正，official 无一丢失。
-    raw = item["title"] + " " + item["summary"]
+    # 2026-12-24 把关：剥掉 Google 新闻的 outlet 后缀再分类——outlet 名
+    # 本身含分类词（Tom's Guide→教程、Superpower Daily→真实用法、
+    # Online Tech Tips→教程、Trusted Reviews→观点、Business Model
+    # Analyst→模型），日报第 40 期两条「教程指南」即由此误判。
+    # 只剥 summary 尾缀能确认的 outlet，避免误剥标题破折号后半段；
+    # 另 prompt injection 是安全话题，不算教程的 prompt。
+    # 30 天库实测 44 条分类变化，全部是 outlet 噪声修正。
+    title, summary = item["title"], item["summary"] or ""
+    if " - " in title:
+        head, tail = title.rsplit(" - ", 1)
+        tail = tail.strip()
+        if 0 < len(tail) <= 30 and summary.rstrip().lower().endswith(tail.lower()):
+            title, summary = head, summary.rstrip()[:-len(tail)]
+    raw = re.sub(r"prompt injection", "promptinjection",
+                 title + " " + summary, flags=re.I)
     text = raw.lower()
     for cat in categories:
         for kw in cat["keywords"]:
@@ -2748,9 +2762,17 @@ _ANCHOR_FAMILIES = {
         ()),
     # 2026-12-22 把关新增：Muse Network 发布潮热榜同题约 5 条、假冒应用 2 条，
     # 规则 (15) 只合并发布条目，热榜多样性靠 cap 补充（每族上限 2）。
+    # 2026-12-24 把关扩标记：功能角度报道不带 network 专名（「两个 Muse
+    # 助手敲定聚餐」「连接并与朋友的 AI 智能体聊天」），热榜 network
+    # 实际占 3 席而 cap 只数到 1 条；补中英功能措辞标记后 30 天库
+    # 新增命中 14 条，全部是智能体互联主题，无误伤。
     "network": (
         {"network"},
-        ("共享空间",)),
+        ("共享空间", "共享空間", "朋友的 ai 智能体", "朋友的智能体",
+         "两个 muse", "兩個 muse", "双方的 muse", "智能体协同",
+         "彼此对话", "彼此交谈", "互相交流", "连接朋友", "連接朋友",
+         "friends' ai agents", "friends’ ai agents",
+         "two muse assistants", "talk to each other")),
     "fake_apps": (
         {"fake"},
         ("假冒", "仿冒")),
