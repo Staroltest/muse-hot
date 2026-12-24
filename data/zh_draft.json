@@ -33152,5 +33152,17 @@
   "zh_title": "Muse Glimmer 1.5 对比 Qwen 4：作者替你跑完了全部测试",
   "zh_oneliner": "作者对 Muse Glimmer 1.5 与 Qwen 4 进行了全面测试对比，帮助读者判断两者实际表现的差异。",
   "en_oneliner": "The author ran a full battery of tests comparing Muse Glimmer 1.5 and Qwen 4 to help readers judge how they actually differ."
+ },
+ "https://qiita.com/Ishibashi_Tomoya/items/8a0218c3184ab22882df": {
+  "zh_title": "非工程师销售用 Muse 的「空间」做了我的报纸和我的菜单",
+  "zh_oneliner": "一位非工程师背景的销售人员分享如何用 Muse 的空间功能打造个人报纸与菜单。",
+  "en_oneliner": "A salesperson without an engineering background shares how they used Muse Spaces to build a personal newspaper and menu.",
+  "en_title": "How a Non-Engineer Salesperson Built a Personal Newspaper and Menu with Muse Spaces"
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nU1RoeFpReHMwLUw2NWxsOEtjRlN4OF9IMTlZSGw5NUNpdzZpUmZIbDIybUUtb3psSmY3UHVnUVNyQ0pkbHZDenlpaU5SdXlsbEZQa2t6YzBIVEJWSEFNVGF6eGo2RXFHX2FfbUEtNGlwZWM?oc=5": {
+  "zh_title": "Muse Glimmer 1.5 发布，30B 参数开源模型智能体与编码能力大幅提升",
+  "zh_oneliner": "Muse Glimmer 1.5 发布，这款 30B 参数开源模型在智能体与编码能力上大幅提升。",
+  "en_oneliner": "Muse Glimmer 1.5 is released, a 30B-parameter open-source model with major gains in agent and coding capabilities.",
+  "en_title": "Muse Glimmer 1.5 Released, 30B Open-Source Model with Major Agent and Coding Gains"
  }
 }
