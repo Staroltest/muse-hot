@@ -33221,5 +33221,23 @@
   "zh_oneliner": "Meta 正利用 Muse 用户的兴趣数据来细化广告定向，个性化推荐与隐私边界再次成为焦点。",
   "en_oneliner": "Meta is using Muse users' interest data to refine ad targeting, putting personalization and privacy boundaries back in focus.",
   "en_title": "Meta leans on Muse users' interests to refine its ad targeting"
+ },
+ "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrcERSSGU5S2ZwRlVTX0lxdUhrR3RZWVBjUklyQ2pZbmFLSVIyN2Ryc01kblVSTzZyRkpRYmNJTVlrRUtwR05xX1Fn?oc=5": {
+  "zh_title": "Meta Muse 将 Gmail 访问限制为 24 小时，用户抱怨配额缩减",
+  "zh_oneliner": "有报道称 Muse 对 Gmail 的访问被限制在 24 小时内，用户对配额减少表示不满。",
+  "en_oneliner": "A report says Muse access to Gmail is limited to 24 hours, with users complaining about reduced quotas.",
+  "en_title": "Meta Muse Limits Gmail Access to 24 Hours as Users Complain About Reduced Quota"
+ },
+ "https://qiita.com/Kazeneko/items/1496eec16175bda5f240": {
+  "zh_title": "Muse：Image 2 与 Video 2 有何变化？与 v1 对比及 Space 应用的复盘要点",
+  "zh_oneliner": "作者对比 Image 2、Video 2 与 v1 的差异，并梳理 Space 应用需要重新审视的要点。",
+  "en_oneliner": "The author compares Image 2 and Video 2 with v1 and outlines points to revisit in Space apps.",
+  "en_title": "Muse: What Changed in Image 2 and Video 2? A v1 Comparison and Space App Review Points"
+ },
+ "https://qiita.com/Kazeneko/items/cba7a587c1dbf1234087": {
+  "zh_title": "Muse：第一次制作 AI MV，音乐却断断续续——对比 5 个版本的结果",
+  "zh_oneliner": "作者分享首次用 Muse 制作 AI MV 时音乐出现断续的问题，并对比了五个版本的效果。",
+  "en_oneliner": "The author shares how music kept cutting out in a first AI music video made with Muse and compares five versions.",
+  "en_title": "Muse: My First AI Music Video Had Choppy Music — Comparing Five Versions"
  }
 }
