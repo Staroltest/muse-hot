@@ -33362,5 +33362,29 @@
   "zh_title": "Muse AI Network：你的 Muse 现在能与别人的 Muse 协作",
   "zh_oneliner": "视频演示 Muse 如何通过 Muse AI Network 与他人的 Muse 配合完成任务。",
   "en_oneliner": "The video shows how Muse can work with someone else's Muse through the Muse AI Network to get tasks done."
+ },
+ "https://zenn.dev/nkaki/articles/0b4951bdc41139": {
+  "zh_title": "让 Muse 持续读取自己的健康数据：免去 Google Health API 每周重新同意的方法",
+  "zh_oneliner": "作者分享让 Muse 持续读取 Google Health 健康数据、并免去每周重新授权的方法。",
+  "en_oneliner": "The author shares a way to let Muse keep reading Google Health data without weekly re-consent.",
+  "en_title": "Keep Letting Muse Read My Health Data: How to Avoid Weekly Re-Consent for the Google Health API"
+ },
+ "https://zenn.dev/nkaki/articles/23ea53fcc79fa1": {
+  "zh_title": "打造自己的健康仪表盘：数据取出口有两个",
+  "zh_oneliner": "作者用 Muse 做了一个查看自己健康指标趋势的仪表盘，并说明两种数据获取方式。",
+  "en_oneliner": "The author built a personal health dashboard with Muse and explains two ways to get the data out.",
+  "en_title": "Building My Own Health Dashboard: There Are Two Ways to Get the Data Out"
+ },
+ "https://zenn.dev/naga1021/articles/muse-tokyo-station-board": {
+  "zh_title": "用 Meta 的 AI「Muse」约30分钟做出东京站发车到达信息表",
+  "zh_oneliner": "作者用 Muse 的 Space 功能在约30分钟内做出了东京站列车发车到达信息表。",
+  "en_oneliner": "The author used Muse's Space feature to build a Tokyo Station departure and arrival board in about 30 minutes.",
+  "en_title": "I Built a Tokyo Station Departure and Arrival Board in About 30 Minutes with Meta's AI Muse"
+ },
+ "https://qiita.com/iamchoro/items/d8d6831677f8de5478de": {
+  "zh_title": "从一台裸机 OpenWrt 到 Proxmox＋OPNsense 双层架构——家庭实验室改造与交给 AI 智能体运维",
+  "zh_oneliner": "作者把家庭实验室从单台 OpenWrt 升级为 Proxmox 与 OPNsense 双层架构，并把部分运维交给 AI 智能体。",
+  "en_oneliner": "The author upgraded a home lab from a single bare-metal OpenWrt box to a Proxmox and OPNsense setup, with AI agents handling part of the operations.",
+  "en_title": "From a Single Bare-Metal OpenWrt Box to a Proxmox and OPNsense Setup — Rebuilding My Home Lab and Letting AI Agents Run It"
  }
 }
