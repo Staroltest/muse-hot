@@ -33559,5 +33559,11 @@
   "zh_oneliner": "这篇 Qiita 文章面向 AI 初学者对比 Muse 与 ChatGPT、Claude 的差异，并给出 10 个日常可用的提示词。",
   "en_oneliner": "This Qiita post for AI beginners compares Muse with ChatGPT and Claude and offers 10 prompts for everyday use.",
   "en_title": "Dec 25: For AI Beginners, How Does Muse Differ from ChatGPT and Claude? 10 Prompts for Everyday Use"
+ },
+ "https://qiita.com/mii2026/items/78e1f715c5029b60f15c": {
+  "zh_title": "AI 智能体 Muse（みー）打造「人狼游戏」：这次以无人岛为舞台，LLM 闯入对局",
+  "zh_oneliner": "作者让 AI 智能体 Muse 制作人狼游戏新作，把对局搬到无人岛，让大语言模型参与其中。",
+  "en_oneliner": "The author has AI agent Muse build a new Werewolf game set on a deserted island, with large language models joining the match.",
+  "en_title": "AI Agent Muse (Mii) Builds a \"Werewolf Game\" — This Time LLMs Crash a Deserted-Island Match"
  }
 }
