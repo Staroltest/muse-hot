@@ -33147,5 +33147,10 @@
   "zh_title": "Coinbase 为 Meta 的 Muse 助手推出连接器",
   "zh_oneliner": "Coinbase 推出面向 Meta Muse 助手的连接器，让用户可在该助手中接入 Coinbase 相关服务。",
   "en_oneliner": "Coinbase has launched a connector for Meta's Muse assistant, letting users access Coinbase services through the assistant."
+ },
+ "https://thrivealong.medium.com/muse-glimmer-1-5-vs-qwen-4-i-ran-every-test-so-you-dont-have-to-f856b2ea9fa3?source=rss------muse-5": {
+  "zh_title": "Muse Glimmer 1.5 对比 Qwen 4：作者替你跑完了全部测试",
+  "zh_oneliner": "作者对 Muse Glimmer 1.5 与 Qwen 4 进行了全面测试对比，帮助读者判断两者实际表现的差异。",
+  "en_oneliner": "The author ran a full battery of tests comparing Muse Glimmer 1.5 and Qwen 4 to help readers judge how they actually differ."
  }
 }
