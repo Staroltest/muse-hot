@@ -33386,5 +33386,22 @@
   "zh_oneliner": "作者把家庭实验室从单台 OpenWrt 升级为 Proxmox 与 OPNsense 双层架构，并把部分运维交给 AI 智能体。",
   "en_oneliner": "The author upgraded a home lab from a single bare-metal OpenWrt box to a Proxmox and OPNsense setup, with AI agents handling part of the operations.",
   "en_title": "From a Single Bare-Metal OpenWrt Box to a Proxmox and OPNsense Setup — Rebuilding My Home Lab and Letting AI Agents Run It"
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVzhsOFBjWTFCaDlGYWVZMFltTzNZREc2WWZnME55anJOdlBTNmdRUVNabVRyMHYwZ0pOZ1A3cEZOVHhnc29MSURuV2FYT3JwWnNVZUNweGV2Vk5jVGg2WldqVE5vQllLZVNuSzJjdV81RlpUajhkbmFhd0xBR0pkbXBIdjNuYVJ4SVE?oc=5": {
+  "zh_title": "人们下载 Meta 的 Muse，却为 ChatGPT 付费：22 国数据",
+  "zh_oneliner": "FourWeekMBA 对比 22 个国家的数据，指出 Muse 下载量高，但用户更愿意为 ChatGPT 付费。",
+  "en_oneliner": "FourWeekMBA compares data from 22 countries, noting that Muse gets many downloads while users are more willing to pay for ChatGPT."
+ },
+ "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jQndlcjJfYVVaQjlmWG9EejU2SmM3N1U2dnRHQ1JCczE3SDJXT3B1cUtESXpJbkpmbVNv?oc=5": {
+  "zh_title": "Meta 上线 Muse Network，AI 助手可后台协同",
+  "zh_oneliner": "Meta 推出 Muse Network，让多个 AI 助手能在后台协同工作。",
+  "en_oneliner": "Meta has launched Muse Network, allowing multiple AI assistants to work together in the background.",
+  "en_title": "Meta Launches Muse Network, Letting AI Assistants Collaborate in the Background"
+ },
+ "https://qiita.com/zmt_aki/items/22ba0e63e669fda293fc": {
+  "zh_title": "开始用 AI 智能体了！这下能赢！",
+  "zh_oneliner": "一位 Qiita 用户分享自己开始使用 AI 智能体的经历与期待。",
+  "en_oneliner": "A Qiita user shares their experience and excitement about starting to use AI agents.",
+  "en_title": "I Started Using AI Agents! Now I Can Win!"
  }
 }
