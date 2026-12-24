@@ -33034,7 +33034,6 @@
   "zh_oneliner": "Muse gadget SDK 的 ESP32 端更新让设置中的聊天入口把对话发送到 Muse 侧边聊天，方便在设备上延续对话。",
   "en_oneliner": "The ESP32 side of the Muse gadget SDK now sends chat turns from Settings to a Muse side chat, making it easier to continue conversations on the device."
  },
-
  "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-asked-chatgpt-claude-gemini-and-muse-what-they-wanted-for-christmas-and-good-news-none-asked-for-world-domination": {
   "zh_title": "问 ChatGPT、Claude、Gemini 和 Muse 圣诞想要什么：好消息是没人想统治世界",
   "zh_oneliner": "TechRadar 分别问四家 AI 助手圣诞想要什么礼物，回答各有性格，但都没有提出统治世界之类的愿望。",
@@ -33046,6 +33045,10 @@
   "zh_oneliner": "黑五期间 AI 智能体购物增长快于人类购物者，Meta Muse 与 Claude 合计占了相当份额的自动结账活动。",
   "en_title": "AI Agent Traffic Surged 77% on Checkout Pages During Black Friday, With Meta's Muse Driving Nearly Half of Agent Cart Activity",
   "en_oneliner": "AI agents shopped faster than humans on Black Friday, with Meta's Muse and Anthropic's Claude accounting for much of the automated checkout activity."
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/80d085a38c15eb9cafb50acef66e344b1107fe7d": {
+  "zh_title": "ESP32：应用现在可以播放声音（#781）",
+  "zh_oneliner": "Muse gadget SDK 的一次提交让 ESP32 上的应用新增了播放声音的能力，开发者可在小工具里加入音频反馈。",
+  "en_oneliner": "A commit to the Muse gadget SDK lets apps on ESP32 play sound, so developers can add audio feedback to their gadgets."
  }
-
 }
