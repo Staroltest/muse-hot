@@ -33164,5 +33164,10 @@
   "zh_oneliner": "Muse Glimmer 1.5 发布，这款 30B 参数开源模型在智能体与编码能力上大幅提升。",
   "en_oneliner": "Muse Glimmer 1.5 is released, a 30B-parameter open-source model with major gains in agent and coding capabilities.",
   "en_title": "Muse Glimmer 1.5 Released, 30B Open-Source Model with Major Agent and Coding Gains"
+ },
+ "https://medium.com/@roanmonteiro/muse-glimmer-1-5-on-one-gpu-what-the-first-independent-tests-measured-5b9bb4894c5a?source=rss------muse-5": {
+  "zh_title": "单块 GPU 跑 Muse Glimmer 1.5：首批独立测试测出了什么",
+  "zh_oneliner": "一篇独立实测记录了在单块 GPU 上运行 Muse Glimmer 1.5 的表现，帮助用户判断本地部署的实际门槛。",
+  "en_oneliner": "An independent test records how Muse Glimmer 1.5 performs on a single GPU, helping users judge the practical bar for local deployment."
  }
 }
