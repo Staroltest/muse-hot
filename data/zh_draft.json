@@ -33548,5 +33548,16 @@
   "zh_title": "本地 AI 基准：M3 Max 在 Qwen 上领先，RTX Spark 在 Muse Glimmer 上胜出，Strix Halo 成本更低",
   "zh_oneliner": "这组本地 AI 基准比较了 M3 Max、RTX Spark 与 Strix Halo 运行 Qwen 和 Muse Glimmer 的表现与成本。",
   "en_oneliner": "These local AI benchmarks compare M3 Max, RTX Spark, and Strix Halo running Qwen and Muse Glimmer on performance and cost."
+ },
+ "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnFoNmtFU3Vld3dqazJrTUZoeUNzVnFmdzFBZkQxX28xWFhPZ050Vlk0b2F5YXV4TjRzUkJDZmZ3MVItbDJOODU4RVUzNktFeGlseE95Y1R0NE1zX2p5Nm1SVl95UFgwdXllYUF1em9xNFZ3RVVkNVNkdDUydjhFMkU2RElReXRxeTdmLWFuOHY1WTFRMVBhbzExaVhTUEV3OHZScEhjYnp5Y3RkaWdwT29uTVJLdw?oc=5": {
+  "zh_title": "图表：扎克伯格的 Muse 已升至第 5 大 AI 工具，超过 DeepSeek 和 Grok",
+  "zh_oneliner": "Visual Capitalist 的 Voronoi 图表显示 Muse 在 AI 工具排名中升至第五位，排在 DeepSeek 和 Grok 之前。",
+  "en_oneliner": "A Voronoi chart by Visual Capitalist shows Muse rising to fifth among AI tools, ahead of DeepSeek and Grok."
+ },
+ "https://qiita.com/wa-chan222/items/da6e56cc5133884b84dc": {
+  "zh_title": "12/25：面向 AI 初学者，Muse 与 ChatGPT、Claude 有何不同？10 个日常可用提示词",
+  "zh_oneliner": "这篇 Qiita 文章面向 AI 初学者对比 Muse 与 ChatGPT、Claude 的差异，并给出 10 个日常可用的提示词。",
+  "en_oneliner": "This Qiita post for AI beginners compares Muse with ChatGPT and Claude and offers 10 prompts for everyday use.",
+  "en_title": "Dec 25: For AI Beginners, How Does Muse Differ from ChatGPT and Claude? 10 Prompts for Everyday Use"
  }
 }
