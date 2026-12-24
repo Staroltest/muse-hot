@@ -5448,7 +5448,20 @@ def main():
     if os.path.isdir(_items_dir):
         for _fn in sorted(os.listdir(_items_dir)):
             if _fn.endswith(".html"):
-                _add_sitemap("items/" + _fn, _pub_dates.get(_fn[:-5], today_iso))
+                _lm = _pub_dates.get(_fn[:-5])
+                if not _lm:
+                    # 超出 30 天库的旧详情页不在 store 里：从页内 JSON-LD 的
+                    # datePublished 取真实发布日，避免 lastmod 每天刷成今天、
+                    # 被搜索引擎判定不可信而整体忽略
+                    try:
+                        with open(os.path.join(_items_dir, _fn),
+                                  encoding="utf-8") as _f:
+                            _m = re.search(r'"datePublished":\s*"(20\d\d-\d\d-\d\d)',
+                                           _f.read(16384))
+                        _lm = _m.group(1) if _m else today_iso
+                    except OSError:
+                        _lm = today_iso
+                _add_sitemap("items/" + _fn, _lm)
     # 英文镜像：与中文条目一一对应（geo-audit.html 没有英文版；
     # 详情页镜像本轮 live 里的条目，以及磁盘上已有的过期条目英文页，
     # 否则 geo-audit 会因磁盘有页而 sitemap 无对应 URL 报错）
