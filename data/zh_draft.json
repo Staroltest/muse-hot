@@ -33085,5 +33085,11 @@
   "zh_oneliner": "招商证券国际认为亚马逊与Instinct的合作对Meta旗下Muse构成战术性逆风，但仍维持相关股票的增持评级",
   "en_oneliner": "CMB International says Amazon's partnership with Instinct is a tactical headwind for Meta's Muse, while maintaining overweight ratings on the related stocks",
   "en_title": "Broker ratings | CMB International: Amazon-Instinct partnership is a tactical headwind for Meta's Muse, both rated overweight"
+ },
+ "https://zenn.dev/mayobimu/articles/5b44ae571afbb0": {
+  "zh_title": "把生活安排交给 AI 智能体的设计与运营",
+  "zh_oneliner": "分享将日常生活事务的统筹安排交给 AI 智能体时的系统设计与实际运营经验。",
+  "en_oneliner": "Shares system design and day-to-day operation experience for entrusting everyday life arrangements to an AI agent.",
+  "en_title": "Designing and Operating an AI Agent to Handle Everyday Life Arrangements"
  }
 }
