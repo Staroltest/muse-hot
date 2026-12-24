@@ -33091,5 +33091,10 @@
   "zh_oneliner": "分享将日常生活事务的统筹安排交给 AI 智能体时的系统设计与实际运营经验。",
   "en_oneliner": "Shares system design and day-to-day operation experience for entrusting everyday life arrangements to an AI agent.",
   "en_title": "Designing and Operating an AI Agent to Handle Everyday Life Arrangements"
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/8b7886774cd795370a1cd02d72a92682f9c758a7": {
+  "zh_title": "esp32：Stack-Chan 让 Muse 驱动头部转动并点亮 LED（#825）",
+  "zh_oneliner": "Stack-Chan 的 esp32 更新让 Muse 能控制小机器人的头部动作并点亮 LED 灯效。",
+  "en_oneliner": "A Stack-Chan esp32 update lets Muse move the little robot's head and light up its LEDs."
  }
 }
