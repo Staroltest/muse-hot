@@ -33446,5 +33446,11 @@
   "zh_oneliner": "一篇 Zenn 教程，讲解用 MCP 连接 Meta Muse 与 Claude 后不工作时如何逐步排查问题。",
   "en_oneliner": "A Zenn tutorial explaining how to step-by-step troubleshoot when Meta Muse and Claude connected via MCP do not work.",
   "en_title": "How to Troubleshoot When Meta Muse and Claude (Claude Duet) Linked via MCP Don't Work"
+ },
+ "https://qiita.com/mryo0826/items/607fa81848a2054827fd": {
+  "zh_title": "在上下文压缩与规格变更中与生成式 AI 协作：Muse 中实际发生的事，以及用入口、台账与申报补齐的记录",
+  "zh_oneliner": "作者记录了在上下文压缩和规格频繁变更下与 Muse 协作的实际经历，并分享用入口、台账和申报机制补齐记录的做法。",
+  "en_oneliner": "The author records collaborating with Muse amid context compression and frequent spec changes, sharing how entry points, ledgers, and declarations filled the gaps.",
+  "en_title": "Collaborating with Generative AI Amid Context Compression and Spec Changes: What Actually Happened in Muse, and Records Filled In with Entry Points, Ledgers, and Declarations"
  }
 }
