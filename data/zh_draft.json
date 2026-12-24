@@ -33440,5 +33440,11 @@
   "zh_title": "代码能力实测：Meta Muse Glimmer 1.5 30B 对比 Alibaba Qwen 4 35B",
   "zh_oneliner": "文章对 Meta Muse Glimmer 1.5 30B 与 Alibaba Qwen 4 35B 进行代码任务对比测试，比较两款模型在编程场景中的表现。",
   "en_oneliner": "The article compares Meta Muse Glimmer 1.5 30B and Alibaba Qwen 4 35B on coding tasks to assess their programming performance."
+ },
+ "https://zenn.dev/offhandapp/articles/dff8d2b69dedd7": {
+  "zh_title": "用 MCP 连接 Meta Muse 与 Claude（Claude Duet）却不工作时的排查方法",
+  "zh_oneliner": "一篇 Zenn 教程，讲解用 MCP 连接 Meta Muse 与 Claude 后不工作时如何逐步排查问题。",
+  "en_oneliner": "A Zenn tutorial explaining how to step-by-step troubleshoot when Meta Muse and Claude connected via MCP do not work.",
+  "en_title": "How to Troubleshoot When Meta Muse and Claude (Claude Duet) Linked via MCP Don't Work"
  }
 }
