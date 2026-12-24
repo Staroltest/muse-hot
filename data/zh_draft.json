@@ -33516,5 +33516,16 @@
   "zh_oneliner": "Muse AI 智能体已登陆 Meta 智能眼镜，但报道指出多项功能尚不支持。",
   "en_oneliner": "The Muse AI agent has arrived on Meta smart glasses, but the report notes that several features are not yet supported.",
   "en_title": "Meta's Muse AI Agent Arrives on Smart Glasses, With Several Features Unsupported"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QLWsxczY5TF9MR2FsMGFxVGNZZG8wbUUtTFJ2RVdfcVdhTVB0VUtHMDlWNFRXZ09Rd1ZaRmNjUXdYTzE0TmVvd1dUdDVfNF94YTFDM1RR?oc=5": {
+  "zh_title": "Meta 把 Muse 助手接入 Instagram 私信",
+  "zh_oneliner": "Meta 已将 Muse 助手接入 Instagram 私信，用户可在聊天中直接调用它。",
+  "en_oneliner": "Meta has brought the Muse assistant into Instagram direct messages, letting users call on it directly within chats.",
+  "en_title": "Meta Brings Muse Assistant to Instagram Direct Messages"
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xOFA2aDJBdWluWGJ5bjMwOXI0MHVQS1NmRzJzU0R5Y1U3c1ZMd3owQmd1TUlSSGhBa2pIREZpTHpiTkVEM3FXVC1fNzlSaWNuTmZCbmw2VVdEb2ZvQk1paV8weXV0Zw?oc=5": {
+  "zh_title": "Meta Muse Glimmer：面向消费级 GPU 的 30B 开源 AI 模型",
+  "zh_oneliner": "这款 300 亿参数的开源 AI 模型面向消费级 GPU 设计。",
+  "en_oneliner": "This 30-billion-parameter open AI model is designed for consumer GPUs."
  }
 }
