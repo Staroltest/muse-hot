@@ -33136,5 +33136,11 @@
   "zh_title": "Muse 隐私政策更新：新注册用户将自动开启兴趣连接器",
   "zh_oneliner": "Muse 更新隐私政策，新注册用户的兴趣连接器将默认自动开启。",
   "en_oneliner": "Muse updated its privacy policy so the Interests connector is now automatic for new signups."
+ },
+ "https://qiita.com/Aotumuri/items/a09c801b2e8f86054ac0": {
+  "zh_title": "想让 Meta Muse AI 自动推送到 GitHub！",
+  "zh_oneliner": "一位用户分享想让 Meta Muse AI 自动完成 GitHub 推送的尝试，探索智能体代劳代码提交流程的可行做法。",
+  "en_oneliner": "A user shares an attempt to have Meta Muse AI automatically push to GitHub, exploring how an agent might handle code submission.",
+  "en_title": "I Want Meta Muse AI to Push to GitHub Automatically!"
  }
 }
