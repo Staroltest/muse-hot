@@ -33660,5 +33660,11 @@
   "zh_oneliner": "文章介绍如何用 Muse 把一张图片变成动画 MV，并提供可直接复制使用的完整指令。",
   "en_oneliner": "The article shows how to use Muse to turn a single image into an animated music video, with complete prompts ready to copy.",
   "en_title": "Muse can generate AI videos too, turning one image into an animated MV with copy-ready prompts"
+ },
+ "https://qiita.com/hiyoko1729/items/f0ce4af4af97fcbe1d5d": {
+  "zh_title": "Muse 杂谈第17期（最终回）：Muse-30B 学习总结与实践指南",
+  "zh_oneliner": "Qiita 系列连载迎来最终回，汇总 Muse-30B 的学习要点并给出实践指南。",
+  "en_oneliner": "The final installment of a Qiita series sums up key lessons on Muse-30B and offers a practical guide.",
+  "en_title": "Muse This and That #17 (Finale): Muse-30B Learning Summary and Practical Guide"
  }
 }
