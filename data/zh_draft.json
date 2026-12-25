@@ -33455,8 +33455,9 @@
  },
  "https://medium.com/@sohaibkhaliq/i-posted-a-video-then-300-comments-arrived-all-inside-an-app-with-no-website-b582d7331565?source=rss------muse-5": {
   "zh_title": "我发了一段视频，然后 300 条评论涌进来——全发生在一个没有网站的应用里",
-  "zh_oneliner": "一位作者分享自己发布视频后，在一个没有网站的应用里收到 300 条评论的经历。",
-  "en_oneliner": "An author shares how posting a video drew 300 comments inside an app with no website."
+  "zh_oneliner": "作者用 SoniaLink 把 Muse 变成评论管家：它在真机上读完所有评论，用户只需回复，发一段视频就涌入 300 条评论。",
+  "en_title": "I Posted a Video. Then 300 Comments Arrived — All Inside an App With No Website.",
+  "en_oneliner": "The author uses SoniaLink to turn Muse into a comment manager that reads every comment on a real phone, leaving only the replies to the user."
  },
  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzhoeHp2ZlBNSmY5dXR3Tl9zaGpsTDA3dm93dnlDNXBwWlZIMEMzZGF3SExDLWxZZzRYZVlfblBZRzFub0pBR0g4bjVmMHFaWlplZ3hpeXoxVDFvQTJIdjBELXViN1dQSm5tRTg3LUFkdDFfWXBuNHBDUmJodUVhbjZnUWE1X2JzOTdzUkI0WmJ0QlAtS0JyaGw4eGY4a2ZQRF9BZ2ZfTXcxTWFBYlYxbUoxZWljZ9IBuwFBVV95cUxNaWRmbVZNSXlYRkVEUjhfVjQ3MDBiU1N3TjNqZTNIbXRaSWFSb1d5cElBWlpZT1lhYnhycGhmUllTeW5OMVBVV1J5MDM4STFXMkFTNjFfNURPTXM4ZlpHMlkxdGY4SVlEM0k0MVotTE1UUWZQdG1CMnRxM0oxSXRxRE1Nd09Ma2FMVHZEWHZJRkVRSE5EZVd5YXl2UjZucUpiVXk2MDNsUUk0YU5uY3RQcW11NWNLUVMtb1ZR?oc=5": {
   "zh_title": "Facebook 主页被封后起诉 Meta：该公司 AI 智能体 Muse 为用户搜集证据",
@@ -33565,5 +33566,29 @@
   "zh_oneliner": "作者让 AI 智能体 Muse 制作人狼游戏新作，把对局搬到无人岛，让大语言模型参与其中。",
   "en_oneliner": "The author has AI agent Muse build a new Werewolf game set on a deserted island, with large language models joining the match.",
   "en_title": "AI Agent Muse (Mii) Builds a \"Werewolf Game\" — This Time LLMs Crash a Deserted-Island Match"
+ },
+ "https://lionbrain.cloud/blog/meta-muse-how-to-use": {
+  "zh_title": "Meta Muse 怎么用？台湾开放后的初学、进阶、高手三层教学，附 9 段可复制指令",
+  "zh_oneliner": "台湾部落格把 Muse 用法分成初学、进阶、高手三层，每层附可直接贴用的指令，从排晚餐比价到做空间网页与社群复盘。",
+  "en_title": "How to Use Meta Muse: Beginner, Intermediate and Advanced Lessons With 9 Copy-Paste Prompts",
+  "en_oneliner": "A Taiwan blog breaks Muse use into three levels, each with copy-paste prompts, from meal planning and price comparison to Spaces pages and social reviews."
+ },
+ "https://lionbrain.cloud/blog/muse-vs-grok-bot-chatgpt-dots": {
+  "zh_title": "Muse、Grok Bot、ChatGPT dot 差在哪？三款个人 AI 助理比较：台湾能不能用、价格与适合谁",
+  "zh_oneliner": "对比 Muse、Grok Bot 与 ChatGPT dot 三款个人 AI 助理在台湾的可用性、价格和适合人群，帮用户选一款上手。",
+  "en_title": "Muse vs Grok Bot vs ChatGPT dot: Availability in Taiwan, Pricing and Who Each Suits",
+  "en_oneliner": "A comparison of Muse, Grok Bot and ChatGPT dot on Taiwan availability, pricing and which users each personal AI assistant suits."
+ },
+ "https://lionbrain.cloud/blog/muse-business-meta-analytics": {
+  "zh_title": "Muse 怎么串 Meta 看社群数据？IG、粉专、广告账号的接法，与叫它做复盘的提示词",
+  "zh_oneliner": "讲解把 Instagram、Facebook 粉专与广告账号接给 Muse 的方法，并附让它做社群数据复盘的提示词。",
+  "en_title": "Connecting Muse to Meta for Social Data: IG, Pages and Ad Accounts, With Review Prompts",
+  "en_oneliner": "How to connect Instagram, Facebook Pages and ad accounts to Muse, with prompts for having it review your social data."
+ },
+ "https://qiita.com/Kazeneko/items/69c7b9221ec8e0d9930a": {
+  "zh_title": "Muse 官方语音列表来了：自制目录为何流行，以及今后的运营",
+  "zh_oneliner": "作者回顾 Muse 此前没有官方语音列表、用户自制目录走红的经过，并介绍官方语音列表上线后的情况。",
+  "en_title": "Muse's Official Voice List Is Here: Why Fan-Made Catalogs Took Off",
+  "en_oneliner": "A look back at how fan-made voice catalogs filled the gap before Muse shipped an official voice list, and what changes now."
  }
 }
