@@ -33748,5 +33748,11 @@
   "zh_title": "Meta 的 Muse Charm 让我觉得自己彻头彻尾像个傻瓜",
   "zh_oneliner": "Gizmodo 作者试用 Meta 的 Muse Charm 后给出负面评价，认为这款 AI 设备让人感觉很不值得。",
   "en_oneliner": "A Gizmodo author gave Meta's Muse Charm a negative verdict after trying it, saying the AI device feels not worth it."
+ },
+ "https://qiita.com/dact/items/9fab8a8a68ea0fecdca8": {
+  "zh_title": "用 Muse（与 Gemini）收集安全新闻的难处",
+  "zh_oneliner": "一位 Qiita 作者分享用 Muse 与 Gemini 收集安全新闻时遇到的困难。",
+  "en_oneliner": "A Qiita author shares the difficulties of gathering security news with Muse and Gemini.",
+  "en_title": "The Difficulty of Gathering Security News with Muse (and Gemini)"
  }
 }
