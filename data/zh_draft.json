@@ -33637,5 +33637,28 @@
   "zh_oneliner": "作者分享用免费版 Muse 配合 GitHub 处理网络工程工作的第二篇实践记录。",
   "en_oneliner": "The author shares part two of their practice using the free version of Muse with GitHub for network engineering work.",
   "en_title": "Network Engineering with Free Muse and GitHub, Part 2"
+ },
+ "https://medium.com/code-your-own-path/muse-ember-1-1-price-benchmarks-effort-levels-tested-d91435d08215?source=rss------muse-5": {
+  "zh_title": "Muse Ember 1.1：价格、基准测试与努力程度档位实测",
+  "zh_oneliner": "文章实测 Muse Ember 1.1 的定价、基准表现与不同努力程度档位，帮助用户判断该如何选用。",
+  "en_oneliner": "The article tests Muse Ember 1.1 on pricing, benchmarks and effort levels to help users decide how to use it."
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45M2ZGVFY3anl3M1ljUzJWTWpKWERsdjQzUnR3d0xlN3R3ajNkRjVIZWYxS05DRGpMd2lzcTY3WTZsc2tLZklBVUhHU2E4Y0lRX2YxbzNNbFFaR3lkc1l5cg?oc=5": {
+  "zh_title": "Meta 旗下个人 AI 助手 Muse 登陆巴西",
+  "zh_oneliner": "Meta 的个人 AI 助手 Muse 已在巴西上线，当地用户现在可以开始使用这项服务。",
+  "en_oneliner": "Meta's personal AI assistant Muse has launched in Brazil, where local users can now start using the service.",
+  "en_title": "Meta's personal AI assistant Muse launches in Brazil"
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uWXpKZmFhTHNxZlQtX054V3hBUlBCSkhmU3FqYlNLVXhwemlKdFZxRmtSNW9LMTVVdjJKajFiVUVxV0tvd1Z5eXpuU2g?oc=5": {
+  "zh_title": "日本 Meta Muse 快闪进驻六本木，4 栋 Jolly 之家免费体验至 12 月 27 日",
+  "zh_oneliner": "Meta Muse 在东京六本木开设快闪活动，设有 4 栋 Jolly 之家，免费开放体验到 12 月 27 日。",
+  "en_oneliner": "Meta Muse has opened a pop-up in Roppongi, Tokyo, with four Jolly houses open for free visits through December 27.",
+  "en_title": "Meta Muse pop-up arrives in Roppongi, Japan, with four Jolly houses free to visit through Dec 27"
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXBNYm1OdGpZY3A4WUZkX0paWkpaQWkwSU5jby0wQjBsOFpKNXBpYjlsTjRjdUxiX3FvQ0Mwd09HeUMtTG5ZaTRaZkJzWUtZMERRRUNDNXhyWWxza2hIZV9hZzI4VW5sWE9POUdrU2pJTm40cG9kZmo2WU1TMkJTWA?oc=5": {
+  "zh_title": "Muse 也能生成 AI 影片，一张图变动画 MV，完整指令可直接复制",
+  "zh_oneliner": "文章介绍如何用 Muse 把一张图片变成动画 MV，并提供可直接复制使用的完整指令。",
+  "en_oneliner": "The article shows how to use Muse to turn a single image into an animated music video, with complete prompts ready to copy.",
+  "en_title": "Muse can generate AI videos too, turning one image into an animated MV with copy-ready prompts"
  }
 }
