@@ -33614,5 +33614,11 @@
   "zh_oneliner": "作者用 Muse Space 自制算法可视化实验室，把竞技编程与机器学习内容并排陈列，分享亲手搭建的乐趣。",
   "en_oneliner": "The author built an algorithm visualization lab in Muse Space, placing competitive programming and machine learning side by side and sharing the joy of building it themselves.",
   "en_title": "I built an algorithm visualization lab in Muse Space: the appeal of putting competitive programming and ML on one shelf"
+ },
+ "https://zenn.dev/trellis/articles/muse-t3code-remote-mcp-connector": {
+  "zh_title": "用远程 MCP 连接 Muse 与 T3 Code，通过对话驱动智能体",
+  "zh_oneliner": "作者介绍如何通过远程 MCP 把 Muse 与 T3 Code 连接起来，仅靠对话就能让智能体执行任务。",
+  "en_oneliner": "The author shows how to connect Muse and T3 Code via a remote MCP so an agent can be driven just through conversation.",
+  "en_title": "Connecting Muse and T3 Code via a remote MCP to drive an agent through conversation"
  }
 }
