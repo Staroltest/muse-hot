@@ -33754,5 +33754,10 @@
   "zh_oneliner": "一位 Qiita 作者分享用 Muse 与 Gemini 收集安全新闻时遇到的困难。",
   "en_oneliner": "A Qiita author shares the difficulties of gathering security news with Muse and Gemini.",
   "en_title": "The Difficulty of Gathering Security News with Muse (and Gemini)"
+ },
+ "https://www.allthingsmuse.com/articles/muse-for-franchise-owners": {
+  "zh_title": "给连锁加盟店主的 Muse：门店巡检摘要、品牌截止日期跟踪，以及与运营手册一致的员工和供应商跟进",
+  "zh_oneliner": "这篇用法指南展示加盟店主如何用 Muse 汇总门店巡检、跟踪品牌方截止日期，并按运营手册跟进员工与供应商事项。",
+  "en_oneliner": "This use-case guide shows how franchise owners can use Muse to summarize store check-ins, track brand deadlines, and follow up with staff and suppliers in line with the operations playbook."
  }
 }
