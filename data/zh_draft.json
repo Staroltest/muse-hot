@@ -33809,5 +33809,17 @@
   "zh_title": "Muse Charm 让你把 Meta 的 AI 助手挂在钥匙扣上，无需手机",
   "zh_oneliner": "Muse Charm 被定位为一款钥匙扣形态的随身设备，让用户不带手机也能使用 Meta 的 AI 助手。",
   "en_oneliner": "Muse Charm is positioned as a keychain-style wearable that lets users access Meta's AI assistant without carrying a phone."
+ },
+ "https://zenn.dev/tamashimon/articles/oreore-dietter": {
+  "zh_title": "不写一行代码、用 Muse 免费做出减肥应用的经历",
+  "zh_oneliner": "一位用户分享如何完全不写程序，靠 Muse 免费做出一款减肥应用。",
+  "en_oneliner": "A user shares how they built a diet app for free with Muse without writing any code.",
+  "en_title": "How I Built a Free Diet App with Meta's AI \"Muse\" Without Writing Any Code"
+ },
+ "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVW5xdWhYU1BIQ1ZYbjNDV0FBMnNtTW1OLWw0NHNVSTZmX015ZDZ6UWdlUDFpc2wwU0I5ZVdSRmdRa2JOM1pMbHpLQTkzNS1MUUxaSmlmUFZrUkZGdDQ3RGhZSXRqLWJNdFhEX0ItRFFXRHdWU1ZzZl9JZGRvWEhNNjZCSjkzVms3d2wzRkJQdGlfbnh0YVk2TXRBYmpLcFFJTGl2UEZQVVI1ZG8wajI2Nzc5eGRHbFp1Y3pTSlFCMFQ3QTZRTVdmb2d3Q20yUmZ1MVNGaXNUXzFxemhzQXFFRkdqXzgtRFdvZVp6cEFVWjdqc3hyamVOTzZVRDRFOUxsYlZQZ19nNFhUa3Z6U2c?oc=5": {
+  "zh_title": "AI 代理频频出错，专家警告中国存取风险",
+  "zh_oneliner": "专家警告 AI 代理频繁出错，并提醒涉及中国存取的安全风险。",
+  "en_oneliner": "Experts warn that AI agents frequently make mistakes and flag security risks involving access from China.",
+  "en_title": "AI Agents Keep Making Mistakes as Experts Warn of China Access Risks"
  }
 }
