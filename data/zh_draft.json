@@ -33793,5 +33793,21 @@
   "zh_oneliner": "Metricool 介绍 Meta 的 Muse AI 是什么，并说明用户可以如何上手使用它。",
   "en_oneliner": "Metricool explains what Meta's Muse AI is and how users can get started using it.",
   "en_title": "Meta's Muse AI: What It Is and How to Use It [2027]"
+ },
+ "https://medium.com/@myuchan_owner/muses-feed-explained-6e81a67cb6c6?source=rss------muse-5": {
+  "zh_title": "Muse 的 Feed 功能详解",
+  "zh_oneliner": "一篇文章拆解 Muse 的 Feed 如何组织内容，帮助用户理解这个信息流功能的运作方式。",
+  "en_oneliner": "An article breaks down how Muse's Feed organizes content, helping users understand how the feed feature works."
+ },
+ "https://qiita.com/nomurasan/items/83999359e21ea272a2ba": {
+  "zh_title": "用 Muse AI 连续画同一角色 78 页——最先出问题的不是生成，而是「一致性验证」",
+  "zh_oneliner": "作者分享用 Muse AI 连续绘制同一角色 78 页的经验，指出真正的瓶颈在于验证角色一致性而非生成本身。",
+  "en_oneliner": "The author shares the experience of drawing the same character across 78 pages with Muse AI, noting the real bottleneck is verifying character consistency rather than generation itself.",
+  "en_title": "Drawing the Same Character for 78 Pages with Muse AI — What Breaks First Is Not Generation but Consistency Verification"
+ },
+ "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFJoNTU4MDJIVXNYRW9GakVNWnZJODZObnlmbEY0Tm1XWFJwU0g1TGJoUGxicXFQMlJ6eVQyZmd0bFd0S0pGVllPUS0zaU5CTWNTOVYyUFJWaXZmcnc2aEFkVHNBRVkyanBJSHBxNUQyeU9yeHpSZW9NaHZQOE1OMHotc1FRdXdMSzdSS3hZc1MteDU0R3Vvdi1jNE9qaEthMzJwZlMyTnlraDBTY3VDdTBJbDB1OHJhWGJGOTZYN2ZGSnRZQmxsTWZlVnE3Nk9HTUxXQktwM0FyOXBT?oc=5": {
+  "zh_title": "Muse Charm 让你把 Meta 的 AI 助手挂在钥匙扣上，无需手机",
+  "zh_oneliner": "Muse Charm 被定位为一款钥匙扣形态的随身设备，让用户不带手机也能使用 Meta 的 AI 助手。",
+  "en_oneliner": "Muse Charm is positioned as a keychain-style wearable that lets users access Meta's AI assistant without carrying a phone."
  }
 }
