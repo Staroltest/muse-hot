@@ -2502,6 +2502,11 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
     ld = {"@context": "https://schema.org", "@type": "WebSite",
           "name": site["name"], "url": site_url,
           "inLanguage": in_lang,
+          "publisher": {"@type": "Organization", "name": site["name"],
+                        "url": site_url,
+                        "logo": {"@type": "ImageObject",
+                                 "url": site_url + "/apple-touch-icon.png",
+                                 "width": 180, "height": 180}},
           "description": site.get("description_en", site.get("description", "")) if PAGE_LANG == "en" else site.get("description", "")}
     ld_parts = [json.dumps(ld, ensure_ascii=False)]
     if ld_items:
@@ -2518,6 +2523,8 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
         f'<script type="application/ld+json">{part}</script>\n' for part in ld_parts)
     return (f"<!DOCTYPE html>\n<html lang=\"{lang_attr}\" data-base=\"{ASSET_BASE}\"><head><meta charset=\"utf-8\">\n"
             f"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
+            f'<meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f6">\n'
+            f'<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#13191c">\n'
             f"<title>{esc(title)}</title>\n"
             f"<meta name=\"description\" content=\"{esc(description)}\">\n"
             f'<link rel="canonical" href="{esc(canon)}">\n'
@@ -4320,7 +4327,11 @@ def render_item(site, it, related, is_selected, daily_issue):
          "dateModified": pub.astimezone(timezone.utc).isoformat(),
          "inLanguage": in_lang,
          "author": {"@type": "Organization", "name": disp_source(it)},
-         "publisher": {"@type": "Organization", "name": site["name"]},
+         "publisher": {"@type": "Organization", "name": site["name"],
+                       "url": site_url,
+                       "logo": {"@type": "ImageObject",
+                                "url": site_url + "/apple-touch-icon.png",
+                                "width": 180, "height": 180}},
          "image": site_url + "/assets/og-image.png",
          "mainEntityOfPage": canonical},
         {"@context": "https://schema.org", "@type": "BreadcrumbList",
