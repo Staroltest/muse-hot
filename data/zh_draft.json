@@ -33827,5 +33827,10 @@
   "zh_oneliner": "一篇报道介绍 Meta 的 Muse Glimmer 1.5，称它把去年最先进的 AI 装进了笔记本电脑。",
   "en_oneliner": "A report introduces Meta's Muse Glimmer 1.5, saying it puts last year's most advanced AI into a laptop.",
   "en_title": "Meta's Muse Glimmer 1.5 Puts Last Year's Most Advanced AI on a Laptop"
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/09963075c537b223af5fca84a35e59fd831d0272": {
+  "zh_title": "esp32：字幕改用 Noto Sans TC 繁体中文字体（#952）",
+  "zh_oneliner": "Muse gadget SDK 的 esp32 示例把字幕字体换成 Noto Sans TC，让繁体中文显示更完整。",
+  "en_oneliner": "The esp32 example in the Muse gadget SDK switches captions to the Noto Sans TC font for fuller Traditional Chinese rendering."
  }
 }
