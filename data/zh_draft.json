@@ -33832,5 +33832,15 @@
   "zh_title": "esp32：字幕改用 Noto Sans TC 繁体中文字体（#952）",
   "zh_oneliner": "Muse gadget SDK 的 esp32 示例把字幕字体换成 Noto Sans TC，让繁体中文显示更完整。",
   "en_oneliner": "The esp32 example in the Muse gadget SDK switches captions to the Noto Sans TC font for fuller Traditional Chinese rendering."
+ },
+ "https://ai.plainenglish.io/15-hidden-muse-features-most-people-never-open-0149f87bc86c?source=rss------muse-5": {
+  "zh_title": "15 个大多数人从未打开过的 Muse 隐藏功能",
+  "zh_oneliner": "文章盘点 Muse 中 15 个容易被忽略的隐藏功能，帮助用户发掘日常使用中未被充分利用的能力。",
+  "en_oneliner": "The article rounds up 15 easily overlooked hidden features in Muse to help users get more out of everyday use."
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdzRrY2tOcGdNNWVnUVdmTlprY0FsZkRka1lpZ1A3UDZsTmdyaGFmNzBoalFqNC1GNTBLSElrS3NKQkhlejI5SVpQMFdvN3ZwbXMyOWFRR21TVEo3WDBlcFFEOWNGZTNoYzF5aWlHdWd1X0xYY1NjVklCVmkyOGlWc1p6Tnh2V3phLWlnNkVFclQtVHljRzZtLTVtRDl5em5XekNudHVOWlc?oc=5": {
+  "zh_title": "Meta 开放 299 美元 Muse Charm 订购，含 24 小时续航与一年 Verizon 5G",
+  "zh_oneliner": "Meta 已开放 Muse Charm 订购，售价 299 美元，宣称续航可达 24 小时，并附赠一年 Verizon 5G 服务。",
+  "en_oneliner": "Meta has opened orders for the Muse Charm at $299, touting up to 24 hours of battery life and a year of Verizon 5G service included."
  }
 }
