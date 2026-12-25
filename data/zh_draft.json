@@ -33625,5 +33625,17 @@
   "zh_title": "Muse 登录指南（摘要）：Meta Muse 如何在看不到密码的情况下登录",
   "zh_oneliner": "这篇摘要梳理 Muse 的登录方式，说明它如何在不接触用户密码的前提下完成身份验证。",
   "en_oneliner": "This summary outlines how Muse signs in, explaining how authentication works without the assistant seeing the user's password."
+ },
+ "https://zenn.dev/nmoa/articles/muse-piyolog-relay": {
+  "zh_title": "试着让 Muse 能查看ぴよログ记录",
+  "zh_oneliner": "作者尝试让 Muse 能查看自己的ぴよログ记录，分享打通两者查看方式的做法。",
+  "en_oneliner": "The author tries making their Piyolog records viewable from Muse and shares how they connected the two for viewing.",
+  "en_title": "Trying to Make Piyolog Records Viewable from Muse"
+ },
+ "https://qiita.com/nsan/items/3c3c325ad6fe8faf6a67": {
+  "zh_title": "用免费版 Muse 和 GitHub 做网络工程师②",
+  "zh_oneliner": "作者分享用免费版 Muse 配合 GitHub 处理网络工程工作的第二篇实践记录。",
+  "en_oneliner": "The author shares part two of their practice using the free version of Muse with GitHub for network engineering work.",
+  "en_title": "Network Engineering with Free Muse and GitHub, Part 2"
  }
 }
