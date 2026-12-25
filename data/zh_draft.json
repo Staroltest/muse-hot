@@ -33608,5 +33608,11 @@
   "zh_oneliner": "文章称Meta凭借社交图谱为AI智能体构筑护城河，并提到Muse Network已于12月21日上线。",
   "en_oneliner": "The article says Meta is turning its social graph into a moat for AI agents, noting Muse Network launched on December 21.",
   "en_title": "Meta Turns Its Social Graph Into a Moat for AI Agents as Muse Network Launches on December 21"
+ },
+ "https://qiita.com/Kazeneko/items/5db0cb8dcbbfbbab478e": {
+  "zh_title": "用 Muse Space 做了个算法可视化实验室：把竞程与机器学习摆在同一架上",
+  "zh_oneliner": "作者用 Muse Space 自制算法可视化实验室，把竞技编程与机器学习内容并排陈列，分享亲手搭建的乐趣。",
+  "en_oneliner": "The author built an algorithm visualization lab in Muse Space, placing competitive programming and machine learning side by side and sharing the joy of building it themselves.",
+  "en_title": "I built an algorithm visualization lab in Muse Space: the appeal of putting competitive programming and ML on one shelf"
  }
 }
