@@ -33590,5 +33590,11 @@
   "zh_oneliner": "作者回顾 Muse 此前没有官方语音列表、用户自制目录走红的经过，并介绍官方语音列表上线后的情况。",
   "en_title": "Muse's Official Voice List Is Here: Why Fan-Made Catalogs Took Off",
   "en_oneliner": "A look back at how fan-made voice catalogs filled the gap before Muse shipped an official voice list, and what changes now."
+ },
+ "https://qiita.com/iorin/items/7c240acf2ca00a10c385": {
+  "zh_title": "在 Muse 指引下在 FPGA 的 RISC-V 上运行 Linux（其九：自制外设实现篇）",
+  "zh_oneliner": "作者在 Muse 协助下继续在 FPGA 上的 RISC-V 处理器上运行 Linux，本篇记录自制外设的实现过程。",
+  "en_oneliner": "With Muse's guidance, the author continues running Linux on a RISC-V processor on an FPGA, documenting the implementation of custom peripherals in this installment.",
+  "en_title": "Guided by Muse, Running Linux on RISC-V on an FPGA (Part 9: Implementing Custom Peripherals)"
  }
 }
