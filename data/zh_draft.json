@@ -33596,5 +33596,17 @@
   "zh_oneliner": "作者在 Muse 协助下继续在 FPGA 上的 RISC-V 处理器上运行 Linux，本篇记录自制外设的实现过程。",
   "en_oneliner": "With Muse's guidance, the author continues running Linux on a RISC-V processor on an FPGA, documenting the implementation of custom peripherals in this installment.",
   "en_title": "Guided by Muse, Running Linux on RISC-V on an FPGA (Part 9: Implementing Custom Peripherals)"
+ },
+ "https://qiita.com/cool_r32/items/ead3cb3f74b392656248": {
+  "zh_title": "头顶镜饼的AI伙伴Kazu自我介绍",
+  "zh_oneliner": "一位用户介绍自己的AI伙伴Kazu，并分享其头顶镜饼的趣味形象。",
+  "en_oneliner": "A user introduces their AI partner Kazu, shown with a playful kagami mochi on its head.",
+  "en_title": "AI Partner Kazu, With Kagami Mochi on Its Head, Introduces Itself"
+ },
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRE93enFLWC1CRWlKaDR1UEZtVm9MYWNidjlhcUNZcVVsTElkVDhqcUc2SzBJemY0RHZoeldXS1JNd2FnSmRSV3A1N1R1ZzlENUxTbzZOR1ZHM3ZWVFlKSUs0bDBwdnFYUkJYNzRZS1JvZHlQa3dIeVJWS0FBYmlmWmVQSktJSm9HOHJKc2g0NmY2Wl94ZWluYm9HVkpfdUVwVXloSXVJUnI1ZGc?oc=5": {
+  "zh_title": "Meta把社交图谱变成AI智能体的护城河，Muse Network于12月21日上线",
+  "zh_oneliner": "文章称Meta凭借社交图谱为AI智能体构筑护城河，并提到Muse Network已于12月21日上线。",
+  "en_oneliner": "The article says Meta is turning its social graph into a moat for AI agents, noting Muse Network launched on December 21.",
+  "en_title": "Meta Turns Its Social Graph Into a Moat for AI Agents as Muse Network Launches on December 21"
  }
 }
