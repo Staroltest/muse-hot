@@ -33727,5 +33727,16 @@
   "zh_title": "Muse AI 本周：假冒 Muse 应用窃取 Facebook 会话——Muse AI Network 亦已上线",
   "zh_oneliner": "本期视频汇总假冒 Muse 应用窃取 Facebook 会话的安全事件，以及 Muse AI Network 上线的消息。",
   "en_oneliner": "This video rounds up a security incident in which fake Muse apps stole Facebook sessions, plus news that Muse AI Network is now live."
+ },
+ "https://medium.com/@ffroliva/i-made-a-talking-raccoon-film-from-my-terminal-with-meta-muse-5ce866df13f6?source=rss------meta_muse-5": {
+  "zh_title": "我用 Meta Muse 在终端里做了一部会说话的浣熊短片",
+  "zh_oneliner": "作者分享用 Meta Muse 在终端中制作一部浣熊会说话的影片的实际过程。",
+  "en_oneliner": "The author shares how they used Meta Muse in the terminal to make a film featuring a talking raccoon."
+ },
+ "https://qiita.com/metappi/items/42e9efbf2ce95d61d430": {
+  "zh_title": "初次使用 Muse：实际做出的 8 个活用案例与推荐提示词",
+  "zh_oneliner": "作者分享初次使用 Muse 实际完成的 8 个应用案例，并推荐可直接参考的提示词。",
+  "en_oneliner": "The author shares eight practical examples they actually built when first using Muse, along with recommended prompts to try.",
+  "en_title": "Getting Started with Muse: 8 Practical Examples I Actually Built and Recommended Prompts"
  }
 }
