@@ -33997,5 +33997,22 @@
   "zh_title": "Meta Muse 下载量达 5000 万，日活用户不足五分之一",
   "zh_oneliner": "Muse 下载量已达 5000 万，但每天实际使用的人不到五分之一，用户留存仍是挑战。",
   "en_oneliner": "Muse has reached 50 million downloads, but fewer than one in five downloaders use it daily, leaving retention a challenge."
+ },
+ "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRDhaUXJlckkxR1NiYjlDZkI4M0tlcHFoLTlBX1p0MVhZY2I3MGxFcWlwaDcxY1BQY0RkQTF1TjhIb0s1UzRVODRlLVhVX1FhS2thcjhJOW1BQ2M5SXhnRjBzUjV0ZEZoTjcyakh1YU9hZkV1TjZBNTB3WmZFWkJ4U0UzSTBlZ2F5RHVCWTBZT1Z4dDV5dHhTWHhqQUk4MFBOSms5M3B2X3ByMU40SGJCVFFuRzcxRjQ5dVBNYkp1SGtIODdIM19XTXBSdw?oc=5": {
+  "zh_title": "Meta 的 Muse 网络正在 AI 智能体上重演 Facebook 护城河打法，这对 Meta 广告业务是好消息",
+  "zh_oneliner": "文章认为 Meta 正把 Facebook 时代建立护城河的打法用到 Muse 智能体网络上，并看好这对其广告业务的带动。",
+  "en_oneliner": "The article argues Meta is applying its Facebook-era moat playbook to the Muse agent network, a positive for its advertising business."
+ },
+ "https://zenn.dev/nayus/articles/df170723660055": {
+  "zh_title": "思考最强的个人智能体环境【2026年12月最新】",
+  "zh_oneliner": "作者梳理截至 2026 年 12 月的个人智能体环境，探讨怎样的配置才称得上最强。",
+  "en_oneliner": "The author surveys personal agent setups as of December 2026 and considers what configuration counts as the strongest.",
+  "en_title": "Thinking About the Strongest Personal Agent Setup [Latest as of December 2026]"
+ },
+ "https://zenn.dev/musegurashi/articles/echo-spot-muse-install": {
+  "zh_title": "给 2017 款 Echo Spot 装上 Linux，把它变成自己的 Muse 住的设备：安装步骤",
+  "zh_oneliner": "这篇教程介绍如何给 2017 款 Echo Spot 安装 Linux，让它成为运行个人 Muse 的小设备。",
+  "en_oneliner": "This guide shows how to install Linux on a 2017 Echo Spot to turn it into a small device running a personal Muse.",
+  "en_title": "Installing Linux on a 2017 Echo Spot to Make It a Gadget Where Your Muse Lives: Setup Guide"
  }
 }
