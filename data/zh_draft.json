@@ -33955,5 +33955,11 @@
   "zh_oneliner": "Meta的Muse Network与Naver的Bird让AI助理能彼此直接对话协调行程，掀起新一轮助理互联竞争。",
   "en_oneliner": "Meta's Muse Network and Naver's Bird let AI assistants talk directly to each other to coordinate itineraries, sparking a new round of competition in assistant interoperability.",
   "en_title": "AI assistants talk directly to each other as Meta's \"Muse Network\" and Naver's \"Bird\" spark an itinerary-coordination battle"
+ },
+ "https://qiita.com/kazleo/items/7dbe01cfdd3f9434cc2c": {
+  "zh_title": "从 Evernote 迁移到 Obsidian 后，开始让 Muse 读取 Vault",
+  "zh_oneliner": "一位用户分享从 Evernote 转到 Obsidian 后，让 Muse 读取其笔记库的实际用法。",
+  "en_oneliner": "A user shares how, after moving from Evernote to Obsidian, they began having Muse read their notes vault.",
+  "en_title": "After Migrating from Evernote to Obsidian, I Started Having Muse Read My Vault"
  }
 }
