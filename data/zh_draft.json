@@ -33923,5 +33923,21 @@
   "zh_title": "Muse 抢票指南（摘要）：Meta Muse 如何为开售时刻做准备",
   "zh_oneliner": "这篇摘要介绍了 Meta Muse 在门票开售前如何做准备的抢票指南要点。",
   "en_oneliner": "This summary outlines a ticket-sale guide on how Meta Muse prepares ahead of on-sale time."
+ },
+ "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGZfdkxDSnMzeWRPcU84TkdURDc1T2wwWDNQQkU5eWFIdXRlQTRNYndwOE9aWDJoWndfeGxsam0wWWllMnR0Ty1Ya0JabjJQMzRtWDRBcUQzOHhHLWgtRFo1MURfdGJOYkNjaTM2OW02RDlMa1hRTDRjTUg5UGRNOWZWSmRMUGFGS3F0WXk2aDlXQXdYRDlGWHBBcVFGbTRYQTZzN29rR3MxR2FYamdtaEFzSDl1bWVPWmNUOW0xclJ3NkNjVVVv0gHOAUFVX3lxTFBVM0xiX0VqeVlXdmJxNi14a29WaHBoamVhTUJQOERybjByUm5nanlROGxwbE1OQl9ocEVQaWp3ZTBmSnV3REpvbEhLZ3Z0dm5jdGU2M2Y2dHNoN1BSR09ib0xiVTlfQ2MxcGZBTjdtQ3ZZTk90V3VmSWdzQWRuRzJJbXpxVU1XMEhpcGUzQVBJTzBfM1IwMUpPN1g1QjZsMHpDTEtVMGdfRDNfc3o4UXI5cEJ4Q296a1JxTGxEelZzdWVMbjI0S2xIUUtJenFB?oc=5": {
+  "zh_title": "我让 Meta 的 Muse AI 帮我打理部分日常，结果是这样",
+  "zh_oneliner": "作者亲身试用 Muse 安排日常事务，分享它在实际生活中的表现与感受。",
+  "en_oneliner": "The author tried letting Muse handle parts of daily life and shares how it performed in practice."
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PcTBibWc5cFVEV1NxV04tY2twbVo0ZGE2NzZhamFEZXhMLXRTZmNWY3lHcjhVaWlral84ZVR0cVdyQjdpYmdSRlNhanZKYVNPc25zbVphMDBWdHpsQXJxNWZTUlNtMy1sY19ISEJqMHZrQWdHNkE?oc=5": {
+  "zh_title": "AI 助手开始直接互相对话：Meta 的 Muse Network 与 Naver 的 Bird 加入日程协调竞赛",
+  "zh_oneliner": "Meta 与 Naver 先后布局让 AI 助手彼此直接沟通协调日程，竞争焦点转向助手间的协作。",
+  "en_oneliner": "Meta and Naver are both moving toward AI assistants that talk directly to each other to coordinate schedules, shifting competition to assistant-to-assistant collaboration."
+ },
+ "https://zenn.dev/kkc/articles/tk-muse-gadget-tts": {
+  "zh_title": "用 VOICEVOX 朗读 Muse Gadget 的回复",
+  "zh_oneliner": "一位开发者分享把 Muse Gadget 的文字回复用 VOICEVOX 语音合成读出来的做法。",
+  "en_oneliner": "A developer shares how to have Muse Gadget's text replies read aloud using VOICEVOX speech synthesis.",
+  "en_title": "Reading Muse Gadget Replies Aloud with VOICEVOX"
  }
 }
