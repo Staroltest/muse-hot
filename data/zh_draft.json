@@ -33880,5 +33880,17 @@
   "zh_oneliner": "作者用 Muse 借助 Docker 搭建了一个用于 Mercari 商品比较与出品管理的 Web 应用，并分享实际使用中的便利之处。",
   "en_oneliner": "The author used Muse with Docker to build a web app for comparing Mercari products and managing listings, and shares how it helps in practice.",
   "en_title": "What Makes Muse Handy on Mercari? Building a Product Comparison and Listing Management Web App with Docker【r001】"
+ },
+ "https://qiita.com/hisashi-ito/items/e4393674ed06d26883d5": {
+  "zh_title": "能打电话的 AI 助手「Hello」实查：能做什么、与 Muse 的区别与技术渊源",
+  "zh_oneliner": "作者梳理了可拨打电话的 AI 助手 Hello 的功能、与 Muse 的差异及其技术背景。",
+  "en_oneliner": "The author examines Hello, an AI assistant that can make phone calls, its capabilities, how it differs from Muse, and its technical background.",
+  "en_title": "Investigating Hello, the AI Assistant That Can Make Phone Calls — What It Can Do, How It Differs from Muse, and Its Technical Origins"
+ },
+ "https://zenn.dev/fuetas/articles/30dfa928a2d637": {
+  "zh_title": "黑白棋下成平局：疑问连锁，从 CPU 与 GPU 聊到将棋和国际象棋",
+  "zh_oneliner": "作者从一盘平局的黑白棋出发，记录疑问如何连锁延伸到 CPU 与 GPU、将棋和国际象棋。",
+  "en_oneliner": "Starting from a drawn game of Reversi, the author traces how questions chain onward to CPUs and GPUs, shogi, and chess.",
+  "en_title": "Reversi Ended in a Draw: How Questions Chained On to CPUs and GPUs, Shogi, and Chess"
  }
 }
