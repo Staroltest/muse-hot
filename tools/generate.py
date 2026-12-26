@@ -2488,17 +2488,24 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
         hreflang = (f'<link rel="alternate" hreflang="zh-CN" href="{esc(canon_zh)}">\n'
                     f'<link rel="alternate" hreflang="en" href="{esc(en_url)}">\n'
                     f'<link rel="alternate" hreflang="x-default" href="{esc(en_url)}">\n')
-    og = (f'<meta property="og:title" content="{esc(title)}">\n'
+    og_locale = "en_US" if PAGE_LANG == "en" else "zh_CN"
+    og_locale_alt = "zh_CN" if PAGE_LANG == "en" else "en_US"
+    og = (f'<meta property="og:site_name" content="{esc(site["name"])}">\n'
+          f'<meta property="og:locale" content="{og_locale}">\n'
+          f'<meta property="og:locale:alternate" content="{og_locale_alt}">\n'
+          f'<meta property="og:title" content="{esc(title)}">\n'
           f'<meta property="og:description" content="{esc(description)}">\n'
           f'<meta property="og:type" content="{og_type}">\n'
           f'<meta property="og:url" content="{esc(canon)}">\n'
           f'<meta property="og:image" content="{site_url}/assets/og-image.png">\n'
           f'<meta property="og:image:width" content="1200">\n'
           f'<meta property="og:image:height" content="630">\n'
+          f'<meta property="og:image:alt" content="{esc(title)}">\n'
           f'<meta name="twitter:card" content="summary_large_image">\n'
           f'<meta name="twitter:title" content="{esc(title)}">\n'
           f'<meta name="twitter:description" content="{esc(description)}">\n'
-          f'<meta name="twitter:image" content="{site_url}/assets/og-image.png">\n')
+          f'<meta name="twitter:image" content="{site_url}/assets/og-image.png">\n'
+          f'<meta name="twitter:image:alt" content="{esc(title)}">\n')
     ld = {"@context": "https://schema.org", "@type": "WebSite",
           "name": site["name"], "url": site_url,
           "inLanguage": in_lang,
