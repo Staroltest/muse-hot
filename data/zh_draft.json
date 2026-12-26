@@ -33874,5 +33874,11 @@
   "zh_title": "《仲夏夜之梦》：我的 Muse 为我打造的约会应用",
   "zh_oneliner": "一位用户分享用 Muse 亲手打造一款名为《仲夏夜之梦》的约会应用的经历。",
   "en_oneliner": "A user shares how they built a dating app called A Midsummer Night's Dream with Muse."
+ },
+ "https://qiita.com/rino_yume/items/5438e0fd4b6db1b905d4": {
+  "zh_title": "在 Mercari 上用 Muse 有什么便利？用 Docker 做了商品比较与出品管理的 Web 应用【r001】",
+  "zh_oneliner": "作者用 Muse 借助 Docker 搭建了一个用于 Mercari 商品比较与出品管理的 Web 应用，并分享实际使用中的便利之处。",
+  "en_oneliner": "The author used Muse with Docker to build a web app for comparing Mercari products and managing listings, and shares how it helps in practice.",
+  "en_title": "What Makes Muse Handy on Mercari? Building a Product Comparison and Listing Management Web App with Docker【r001】"
  }
 }
