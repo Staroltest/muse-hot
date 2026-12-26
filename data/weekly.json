@@ -5,9 +5,9 @@
  "date": "2026年12月26日",
  "date_iso": "2026-12-26",
  "issue": 7,
- "generated_at": "2026-12-25T22:10:50.463551+00:00",
- "summary": "过去 7 天共收录 995 条动态，精选 10 条（真实用法 6 条、观点与争议 1 条、新闻动态 2 条、教程指南 1 条）。头条：我用 Meta Muse 在终端里做了一部会说话的浣熊短片。",
- "summary_en": "In the past 7 days, 995 items collected, 10 featured (Real-world uses 6, Opinion & controversy 1, News 2, Guides & tutorials 1). Headline: I Made a Talking Raccoon Film From My Terminal With Meta Muse.",
+ "generated_at": "2026-12-25T23:54:38.812869+00:00",
+ "summary": "过去 7 天共收录 985 条动态，精选 10 条（真实用法 6 条、观点与争议 1 条、新闻动态 2 条、教程指南 1 条）。头条：我用 Meta Muse 在终端里做了一部会说话的浣熊短片。",
+ "summary_en": "In the past 7 days, 985 items collected, 10 featured (Real-world uses 6, Opinion & controversy 1, News 2, Guides & tutorials 1). Headline: I Made a Talking Raccoon Film From My Terminal With Meta Muse.",
  "items": [
   {
    "id": "23ab4fffb406531a24e7e785a46ed36bfefad4ad",
@@ -30,10 +30,10 @@
    "reason": "涉及工具 · 24 小时内发布",
    "reason_en": "About Tools · Published within 24 hours",
    "is_new": false,
-   "trend": "new",
-   "hot_score": 67.2,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "trend": "same",
+   "hot_score": 66.1,
+   "prev_rank": 4,
+   "prev_hot_score": 66.2
   },
   {
    "id": "01e022331013550d88323df3bb52344a62326381",
@@ -57,9 +57,9 @@
    "reason_en": "About privacy · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.5,
+   "hot_score": 68.4,
    "prev_rank": 3,
-   "prev_hot_score": 70.4
+   "prev_hot_score": 68.5
   },
   {
    "id": "8ef6e6af18d910d51fde52e5e9e05da6cecf0fe6",
@@ -83,9 +83,33 @@
    "reason_en": "About call · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 70.1,
+   "hot_score": 69.0,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "bbf76e924f4759f2b09b7fa712c3d24baf461947",
+   "title": "Christmas, Muse-style\nMorning: step on the scale.",
+   "link": "https://medium.com/@attorneynnn/christmas-muse-style-morning-step-on-the-scale-a849e13bdc63?source=rss------muse-5",
+   "source": "Medium：Muse 标签",
+   "source_id": "medium-muse",
+   "published": "2026-12-25T23:00:13+00:00",
+   "zh_title": "Muse 式的圣诞节：早晨先上秤",
+   "zh_oneliner": "作者以 Muse 式的方式记录圣诞节，从清晨站上体重秤开启这一天。",
+   "en_title": "",
+   "en_oneliner": "The author records Christmas in Muse style, starting the day by stepping on the scale in the morning.",
+   "category": "usage",
+   "category_label": "真实用法",
+   "tier": "T2",
+   "tags": [],
+   "score": 75,
+   "reason": "6 小时内发布 · 与本主题相关",
+   "reason_en": "Published within 6 hours · Related to this topic",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 74.4,
    "prev_rank": 1,
-   "prev_hot_score": 75.8
+   "prev_hot_score": 74.4
   },
   {
    "id": "575cd3eec728bf3dfbf0469e8a33d6c179e244e8",
@@ -110,45 +134,21 @@
    "reason_en": "About review and prompt · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 50.3,
+   "hot_score": 49.5,
    "prev_rank": null,
    "prev_hot_score": null
   },
   {
-   "id": "2e77b5fa94cd9dc64ac606128d7e7a4b2f534aec",
-   "title": "AIエージェントMuse（みー）が作る「人狼ゲーム」— 今度は無人島を舞台にLLMが殴り込み",
-   "link": "https://qiita.com/mii2026/items/78e1f715c5029b60f15c",
+   "id": "28a4cacf25086b2ed178d62f66fdd56ae144cc66",
+   "title": "Museに導かれてFPGA上のRISC-VでLinuxを動かしてみた(その9：自作ペリフェラル実装編)",
+   "link": "https://qiita.com/iorin/items/7c240acf2ca00a10c385",
    "source": "Qiita：Muse 标签",
    "source_id": "qiita-muse",
-   "published": "2026-12-24T22:29:25+00:00",
-   "zh_title": "AI 智能体 Muse（みー）打造「人狼游戏」：这次以无人岛为舞台，LLM 闯入对局",
-   "zh_oneliner": "作者让 AI 智能体 Muse 制作人狼游戏新作，把对局搬到无人岛，让大语言模型参与其中。",
-   "en_title": "AI Agent Muse (Mii) Builds a \"Werewolf Game\" — This Time LLMs Crash a Deserted-Island Match",
-   "en_oneliner": "The author has AI agent Muse build a new Werewolf game set on a deserted island, with large language models joining the match.",
-   "category": "usage",
-   "category_label": "真实用法",
-   "tier": "T2",
-   "tags": [],
-   "score": 70,
-   "reason": "24 小时内发布 · 与本主题相关",
-   "reason_en": "Published within 24 hours · Related to this topic",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 56.2,
-   "prev_rank": 15,
-   "prev_hot_score": 56.9
-  },
-  {
-   "id": "a26d87b8aab5aa2bb5dc88e740ab51bae5c7b064",
-   "title": "Muse：公式の音声一覧ができた。自作カタログが流行った理由と今後の運用",
-   "link": "https://qiita.com/Kazeneko/items/69c7b9221ec8e0d9930a",
-   "source": "Qiita：Muse 标签",
-   "source_id": "qiita-muse",
-   "published": "2026-12-24T23:48:00.720346+00:00",
-   "zh_title": "Muse 官方语音列表来了：自制目录为何流行，以及今后的运营",
-   "zh_oneliner": "作者回顾 Muse 此前没有官方语音列表、用户自制目录走红的经过，并介绍官方语音列表上线后的情况。",
-   "en_title": "Muse's Official Voice List Is Here: Why Fan-Made Catalogs Took Off",
-   "en_oneliner": "A look back at how fan-made voice catalogs filled the gap before Muse shipped an official voice list, and what changes now.",
+   "published": "2026-12-25T01:25:16+00:00",
+   "zh_title": "在 Muse 指引下在 FPGA 的 RISC-V 上运行 Linux（其九：自制外设实现篇）",
+   "zh_oneliner": "作者在 Muse 协助下继续在 FPGA 上的 RISC-V 处理器上运行 Linux，本篇记录自制外设的实现过程。",
+   "en_title": "Guided by Muse, Running Linux on RISC-V on an FPGA (Part 9: Implementing Custom Peripherals)",
+   "en_oneliner": "With Muse's guidance, the author continues running Linux on a RISC-V processor on an FPGA, documenting the implementation of custom peripherals in this installment.",
    "category": "usage",
    "category_label": "真实用法",
    "tier": "T2",
@@ -159,8 +159,8 @@
    "is_new": false,
    "trend": "same",
    "hot_score": 56.8,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "prev_rank": 15,
+   "prev_hot_score": 56.9
   },
   {
    "id": "93899f79c365f88e607d4dfd815f4f7b13f72c9d",
@@ -182,7 +182,7 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 58.3,
+   "hot_score": 57.4,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -206,9 +206,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 57.0,
-   "prev_rank": 14,
-   "prev_hot_score": 57.7
+   "hot_score": 56.0,
+   "prev_rank": 16,
+   "prev_hot_score": 56.1
   },
   {
    "id": "3d7cfd6c303e4a450c83b16920e8ba2d83ded40e",
@@ -230,9 +230,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 58.3,
-   "prev_rank": 12,
-   "prev_hot_score": 59.0
+   "hot_score": 57.3,
+   "prev_rank": 14,
+   "prev_hot_score": 57.4
   },
   {
    "id": "4376459b4edaa69d727f5cb19c4fba09710eaada",
