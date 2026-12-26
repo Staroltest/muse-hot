@@ -33892,5 +33892,10 @@
   "zh_oneliner": "作者从一盘平局的黑白棋出发，记录疑问如何连锁延伸到 CPU 与 GPU、将棋和国际象棋。",
   "en_oneliner": "Starting from a drawn game of Reversi, the author traces how questions chain onward to CPUs and GPUs, shogi, and chess.",
   "en_title": "Reversi Ended in a Draw: How Questions Chained On to CPUs and GPUs, Shogi, and Chess"
+ },
+ "https://melboucierayane.com/courses/persistent-agents": {
+  "zh_title": "Claude Duet、Dots 或 Muse 这类持久型智能体的架构",
+  "zh_oneliner": "一篇讨论 Claude Duet、Dots 与 Muse 等持久型智能体架构设计的文章，适合关注长期运行智能体如何组织记忆与任务的读者。",
+  "en_oneliner": "A piece on the architecture of persistent agents such as Claude Duet, Dots, and Muse, for readers interested in how long-running agents organize memory and tasks."
  }
 }
