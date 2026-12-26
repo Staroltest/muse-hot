@@ -33897,5 +33897,21 @@
   "zh_title": "Claude Duet、Dots 或 Muse 这类持久型智能体的架构",
   "zh_oneliner": "一篇讨论 Claude Duet、Dots 与 Muse 等持久型智能体架构设计的文章，适合关注长期运行智能体如何组织记忆与任务的读者。",
   "en_oneliner": "A piece on the architecture of persistent agents such as Claude Duet, Dots, and Muse, for readers interested in how long-running agents organize memory and tasks."
+ },
+ "https://www.allthingsmuse.com/articles/amazon-meta-muse-talks-data-commissions-ft": {
+  "zh_title": "亚马逊与 Meta 的 Muse 谈判因数据共享与佣金问题进展缓慢，FT 报道",
+  "zh_oneliner": "据 FT 报道，亚马逊与 Meta 围绕 Muse 的合作谈判因数据共享和佣金分成问题推进缓慢。",
+  "en_oneliner": "Amazon and Meta's talks over Muse are moving slowly over data-sharing and commission issues, FT reports."
+ },
+ "https://www.allthingsmuse.com/articles/mercari-muse-listing-management-japan": {
+  "zh_title": "Mercari 在日本让卖家通过 Muse 上架和管理商品",
+  "zh_oneliner": "Mercari 在日本推出通过 Muse 上架和管理商品的功能，卖家可用 AI 助手处理刊登事务。",
+  "en_oneliner": "Mercari is letting sellers in Japan list and manage items through Muse, using the AI assistant to handle listing tasks."
+ },
+ "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOMHMxMTZ0UlF4WTltaFJSeWRhVnFVS1RaM2JoMno3ZFBZOHpEcVZDd3lsZUdQMDhZV0JqNXBKeFp2eFAySlBQa0MxbU5uWG00ZGphVnBQS2h1S1NZeEFTVTgtU2RNU3FoTXp1M1Z5Q21SSWh3MWYtbHNjc0lGbDdtWnhlQTY3LWdpRGd2djN1ZVdDdG5kOW1UTFEzSmZIQkZ2SHpsTUtKTXhweEloZWtDcDlpWC1mbmgxekJSSW90QWNuNXpicWJqMWozemxsODQyY3FvZW9fOFB3cjFwdWljWWhKUTRrWDJ5MXZjRXVKeEowbklLV21vb0Z3ZTVWa1FobWdqQ2RiRGw5THZ3a0pxSG5zSHRhUjNVeWZrTTllckhwTm9aVm5GTkdQVzFqRk01REZ1cEJnbG9iWHFQT0VTbVpEZE5uOUFjQ3lkclY2bFZrTWJqVWJXbjRldXdWdWtTUFFNdUFB?oc=5": {
+  "zh_title": "未来 WhatsApp 约朋友吃饭也可交给 AI？Meta 推 Muse Network 让 AI Agent 自行沟通约时间",
+  "zh_oneliner": "Meta 推出 Muse Network，让 AI Agent 之间自行沟通协调，未来在 WhatsApp 约朋友吃饭也可交给 AI 安排时间。",
+  "en_oneliner": "Meta's Muse Network lets AI agents communicate and coordinate with each other, so arranging a meal with friends on WhatsApp could be handed to AI in future.",
+  "en_title": "Could arranging meals with friends on WhatsApp be handed to AI in future? Meta launches Muse Network for AI agents to coordinate timing themselves"
  }
 }
