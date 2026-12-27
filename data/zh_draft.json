@@ -34088,5 +34088,11 @@
   "zh_oneliner": "文章拆解 Muse Network 如何通过读写角色分离，保护多个 Muse 智能体之间协调日程时的安全边界。",
   "en_oneliner": "The article explains how Muse Network protects scheduling coordination between multiple Muse agents by separating reading and sending roles.",
   "en_title": "How Meta's Muse Network Works — Splitting Muse-to-Muse Scheduling into Reader and Sender Roles for Safety"
+ },
+ "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQeTdUMDlwaG5BQUp5TjQ0ZDFTRW82LXBKbGVCWWM3QXAyUUw1N3RUWGN6bzZ6bWJPSkh3SzZleDd6UVBaV3EtcEp2QzJZcm5neVJGNkc2d0dFS0hpMTZyd2hsUExqNjhaYlNYTlB1WGk0cFJ5M1FDZ016WTl3OUktTzNHM1ZRSVR6cmV1cF9FMHBHQ0F6YkZkX0p6WGVuVEhNNW9vS2Z6dnBxZWZnRG9pajNKdUhEOWRrOTJtaG5PT0MtQTFicFlrTnpvSHZEb1lkUFhpczMyejR5Z0hhVEFHNi03bUVSU3Q2c1NOdElBWktnOU9KR1RoMml3cFpMM3R4aWlJZ0FiRk5SajQ5Tkl6Tk9FbjZueFhiRFI4dzRVaGR5WWZDQTVUN3JyWmFVVTlIQlhMSklpc1Q1RXVRTEhQTHA5Wkt5QlhzenNQeXdqOVhwNE9HSnNEMVR4dnJVUE9BWTY5WC1qdU5iSFp6Si0tMVl4S0ZCZDVXbTYzWkd3?oc=5": {
+  "zh_title": "Meta Muse AI 必学4招设置防数据外泄，绑主账号恐爆隐私危机",
+  "zh_oneliner": "香港经济日报整理 Muse AI 的四项隐私设置，提醒绑定主账号前先检查数据共享选项以降低外泄风险。",
+  "en_oneliner": "HKET outlines four Muse AI privacy settings, urging users to check data-sharing options before linking a main account to reduce leak risks.",
+  "en_title": "Meta Muse AI: Four settings to prevent data leaks, as linking a main account could spark privacy risks"
  }
 }
