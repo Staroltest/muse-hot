@@ -34208,5 +34208,27 @@
   "zh_oneliner": "一位用户分享注册 Meta Muse 的经验，建议先保护主账号并关闭训练数据选项，再决定愿意交出多少个人资料。",
   "en_oneliner": "A user shares their experience registering for Meta Muse, advising people to protect their main account and turn off training-data options before deciding how much personal information to share.",
   "en_title": "Meta Muse registration tips: protect your main account, turn off training data, then decide how much to share"
+ },
+ "https://trusources.ai/blog/spoofed-water-utility-stripe": {
+  "zh_title": "无需提示注入：绕过 Muse 与 Stripe 支付护栏",
+  "zh_oneliner": "文章演示如何在不使用提示注入的情况下绕过 Muse 与 Stripe 的支付防护，提醒智能体支付场景需核验交易意图与权限边界。",
+  "en_oneliner": "The article shows how Muse and Stripe payment guardrails can be bypassed without prompt injection, warning that agent payments need checks on intent and permission boundaries."
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajNidDB1LVRVNk1hRkNkVkYySVB4b0tnZVBwZzJrdGhOcTFwbzJCbWN2dXNsTGFhYWl3a0tEZENMdndQc1NOVG8ycG1vVm5GNUhKbWRjYmtlMXFfQTNiYnBIdUczWk1fREk3Rkg0eGdQMnRMSmFKaWlTM00zVUVsR0RWYnFUNjBoY2YxMw?oc=5": {
+  "zh_title": "Muse 热度推动 Meta 2026 年上涨 13.3%，Evercore 预计其 2030 年年收入达 450 亿美元",
+  "zh_oneliner": "报道称 Muse 热度带动 Meta 股价在 2026 年上涨 13.3%，Evercore 预计该业务到 2030 年每年可带来 450 亿美元收入。",
+  "en_oneliner": "Muse enthusiasm has lifted Meta shares 13.3% in 2026, and Evercore expects the business to generate $45 billion a year by 2030."
+ },
+ "https://zenn.dev/realbios/books/a6ef7806edb707": {
+  "zh_title": "如何辨别 Muse 技能热潮：区分一手信息与营销漏斗",
+  "zh_oneliner": "文章讨论如何分辨 Muse 技能热潮中的一手信息与营销漏斗，帮助读者判断哪些经验值得参考。",
+  "en_oneliner": "The article discusses how to tell firsthand information from marketing funnels amid the Muse skills boom, helping readers judge which experience is worth following.",
+  "en_title": "How to Read the Muse Skills Boom: Separating Firsthand Information from Marketing Funnels"
+ },
+ "https://zenn.dev/wld_trunk/articles/74f25c0df67a15": {
+  "zh_title": "Muse 与 Tailscale：写好 ACL 并不等于安全，从默认全通陷阱到 1Password 零暴露中继 API",
+  "zh_oneliner": "文章指出 Muse 配合 Tailscale 时仅编写 ACL 仍有隐患，梳理默认全通的陷阱，并介绍用 1Password 构建零暴露中继 API 的做法。",
+  "en_oneliner": "The article warns that writing ACLs is not enough when using Muse with Tailscale, outlining the default allow-all trap and a 1Password-based zero-exposure relay API.",
+  "en_title": "Muse and Tailscale: The Gaps Beyond Writing ACLs, from the Default Allow-All Trap to a 1Password Zero-Exposure Relay API"
  }
 }
