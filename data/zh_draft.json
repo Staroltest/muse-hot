@@ -34230,5 +34230,10 @@
   "zh_oneliner": "文章指出 Muse 配合 Tailscale 时仅编写 ACL 仍有隐患，梳理默认全通的陷阱，并介绍用 1Password 构建零暴露中继 API 的做法。",
   "en_oneliner": "The article warns that writing ACLs is not enough when using Muse with Tailscale, outlining the default allow-all trap and a 1Password-based zero-exposure relay API.",
   "en_title": "Muse and Tailscale: The Gaps Beyond Writing ACLs, from the Default Allow-All Trap to a 1Password Zero-Exposure Relay API"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE91QU13d0NVd1dMMm5pQVI2VGw0NXoxeW5JVG14R0sweDRuM2lfLWtRYW1wUndKZXFMV2VmSDhweW5uQmVZT2wxMnZGYXBKZzlkZFBlcVN3X0ZUVi1uN2NEemVyVXNpZEYtUjVCVnFQOExHQUdEQXc?oc=5": {
+  "zh_title": "Meta 的 AI「Muse」月付 3,499 日元值得吗：主动协助与如何和 Gemini 分工",
+  "zh_oneliner": "文章评估 Muse 每月 3,499 日元方案的价值，重点介绍它的主动协助能力，以及如何与 Gemini 分工使用。",
+  "en_oneliner": "The article assesses whether Muse's ¥3,499 monthly plan is worth it, focusing on its proactive assistance and how to split tasks with Gemini."
  }
 }
