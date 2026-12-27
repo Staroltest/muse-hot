@@ -2507,7 +2507,8 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
           f'<meta name="twitter:image" content="{site_url}/assets/og-image.png">\n'
           f'<meta name="twitter:image:alt" content="{esc(title)}">\n')
     ld = {"@context": "https://schema.org", "@type": "WebSite",
-          "name": site["name"], "url": site_url,
+          "name": site["name"],
+          "url": _en_url(site_url, site_url + "/") if PAGE_LANG == "en" else site_url + "/",
           "inLanguage": in_lang,
           "publisher": {"@type": "Organization", "name": site["name"],
                         "url": site_url,
@@ -2521,7 +2522,8 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
                     "itemListElement": [
                         {"@type": "ListItem", "position": i + 1,
                          "name": disp_title(it),
-                         "url": site_url + "/items/" + it["id"] + ".html"}
+                         "url": _en_url(site_url, site_url + "/items/" + it["id"] + ".html")
+                         if PAGE_LANG == "en" else site_url + "/items/" + it["id"] + ".html"}
                         for i, it in enumerate(ld_items[:10])]}
         ld_parts.append(json.dumps(items_ld, ensure_ascii=False))
     for block in (ld_blocks or []):
@@ -4327,6 +4329,10 @@ def render_item(site, it, related, is_selected, daily_issue):
     mid_name = tr("精选", "Featured") if is_selected else tr("全部动态", "All updates")
     mid_href = "/" if is_selected else "/all.html"
     in_lang = "en" if PAGE_LANG == "en" else "zh-CN"
+    # 结构化数据里的 URL 跟当前语言走：英文页指向 /en/ 对应页，不指中文页
+    canon_lang = _en_url(site_url, canonical) if PAGE_LANG == "en" else canonical
+    home_lang = _en_url(site_url, site_url + "/") if PAGE_LANG == "en" else site_url + "/"
+    mid_lang = _en_url(site_url, site_url + mid_href) if PAGE_LANG == "en" else site_url + mid_href
     ld_blocks = [
         {"@context": "https://schema.org", "@type": "Article",
          "headline": title, "description": desc,
@@ -4340,15 +4346,15 @@ def render_item(site, it, related, is_selected, daily_issue):
                                 "url": site_url + "/apple-touch-icon.png",
                                 "width": 180, "height": 180}},
          "image": site_url + "/assets/og-image.png",
-         "mainEntityOfPage": canonical},
+         "mainEntityOfPage": canon_lang},
         {"@context": "https://schema.org", "@type": "BreadcrumbList",
          "itemListElement": [
              {"@type": "ListItem", "position": 1, "name": tr("首页", "Home"),
-              "item": site_url + "/"},
+              "item": home_lang},
              {"@type": "ListItem", "position": 2, "name": mid_name,
-              "item": site_url + mid_href},
+              "item": mid_lang},
              {"@type": "ListItem", "position": 3, "name": title,
-              "item": canonical}]},
+              "item": canon_lang}]},
     ]
     meta = (f'<span class="src">{esc(disp_source(it))}</span>'
             + (f'<span class="off-tag">{tr("官方", "Official")}</span>' if it.get("tier") == "T1" else "")
