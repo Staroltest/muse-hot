@@ -34082,5 +34082,11 @@
   "zh_title": "Meta Muse AI 日活用户飙升至 900 万：你需要知道的",
   "zh_oneliner": "报道称 Meta Muse AI 的日活跃用户已达到 900 万，文章梳理了这一增长背后的关键信息。",
   "en_oneliner": "A report says Meta Muse AI has reached 9 million daily active users and outlines the key details behind the growth."
+ },
+ "https://qiita.com/sakutto-panda/items/522fb3e913f37d950b6f": {
+  "zh_title": "Meta「Muse Network」机制解析——将 Muse 间的日程协调拆为“读取方”与“发送方”来保障安全",
+  "zh_oneliner": "文章拆解 Muse Network 如何通过读写角色分离，保护多个 Muse 智能体之间协调日程时的安全边界。",
+  "en_oneliner": "The article explains how Muse Network protects scheduling coordination between multiple Muse agents by separating reading and sending roles.",
+  "en_title": "How Meta's Muse Network Works — Splitting Muse-to-Muse Scheduling into Reader and Sender Roles for Safety"
  }
 }
