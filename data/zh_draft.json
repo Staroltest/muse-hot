@@ -34309,5 +34309,23 @@
   "zh_title": "esp32：muse_ui 为副标题标签增加内边距，避免 CJK 最后一行被裁切",
   "zh_oneliner": "Muse gadget SDK 的一次提交为 ESP32 界面的副标题标签增加内边距，修复中日韩文字最后一行被裁切的问题。",
   "en_oneliner": "A Muse gadget SDK commit pads the subtitle label in the ESP32 interface so the last line of CJK text is no longer clipped."
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrNkxNRW9Td2ViZmRWVjJGTmh2UGdMejFOWUFNY1hva19CSG9hcmZvYUFXYmY0MTA4X3IwRzNRODE0M0JpQktWa1pxaS1yeU9IOUNzRFBPT1g?oc=5": {
+  "zh_title": "Muse Video 2 国内哪里用：Meta 新视频模型进入国内平台的进度观察",
+  "zh_oneliner": "文章关注 Meta 的 Muse Video 2 新视频模型何时能在中国国内平台上使用，并梳理其进入国内的进展。",
+  "en_oneliner": "The article looks at when Meta's Muse Video 2 video model may become available on platforms in China and tracks its progress toward a domestic launch.",
+  "en_title": "Where to Use Muse Video 2 in China: Progress of Meta's New Video Model Entering Domestic Platforms"
+ },
+ "https://news.google.com/rss/articles/CBMinAJBVV95cUxON0pUU0N0VlhhM3ZsXzNFVzlVbGZNUGZSU0FUZ1NPWDBMeENGZk9LZExUUF8xaGtOc1NQc25NWWJ1OHBJZlY4SFkzN2NOb19UeElEQy1CN28zbTdOazFwTW1FWTBXaTZZMkdrY0ZHVnlvNEk2dHN4SWhGNkpycHZGc3ZtVkJlWjhXRnhoSzVoT2F2OGZBczFpOUZ3QTNmeUZlMUFtbFVoUTVBV1pCSTJLaUUySGhCajhDMmJyWVVJZ2NxbGhKWE81bkgxZGx6bzJyLUtXNmdvSEN2N2RDTDd4QWxhZXB5cUNHTlprc0lKdkY3UVR1aXI2bEhWOE9LRmRnVzdZeEJxRWpacDMtcWxlZnVjckVLa2Z0VlUyZg?oc=5": {
+  "zh_title": "Meta 推出 Muse Network，让 AI 代理人跨设备协作安排行程",
+  "zh_oneliner": "Meta 推出 Muse Network，让 AI 代理人能跨设备协作，帮助用户安排行程。",
+  "en_oneliner": "Meta has launched Muse Network, allowing AI agents to work across devices to help users plan schedules.",
+  "en_title": "Meta Launches Muse Network to Let AI Agents Coordinate Schedules Across Devices"
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qeTlFcWJpb3pSVlpIeHozNzRRWm8zdnZEZDF3ZzR2cGxwbW5pU2FBN2U3UWE1UWZWeURhekZvaGRUYXBWRkk3T2FuR0FHcmFmekdj?oc=5": {
+  "zh_title": "Meta AI 代理人 Muse 登台！虾皮、momo、PChome 都加入，酷澎为何不跟进？",
+  "zh_oneliner": "Meta 的 AI 代理人 Muse 登陆台湾，虾皮、momo 与 PChome 已加入合作，文章也探讨酷澎未跟进的原因。",
+  "en_oneliner": "Meta's Muse AI agent has arrived in Taiwan with Shopee, momo and PChome joining, while the article explores why Coupang has not followed.",
+  "en_title": "Meta's Muse AI Agent Arrives in Taiwan as Shopee, momo and PChome Join, Why Has Coupang Held Back?"
  }
 }
