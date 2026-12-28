@@ -34423,5 +34423,11 @@
   "zh_title": "从 31 到 200 tok/s：在一块 Intel Arc Pro B70 上跑 Muse Glimmer 1.5（30B，QAT INT4）",
   "zh_oneliner": "一位用户分享了在一块 Intel Arc Pro B70 上运行 Muse Glimmer 1.5（30B，QAT INT4），并把生成速度从每秒 31 个 token 提升到 200 个的实测。",
   "en_oneliner": "A user shares how they ran Muse Glimmer 1.5 (30B, QAT INT4) on a single Intel Arc Pro B70 and raised generation speed from 31 to 200 tokens per second."
+ },
+ "https://zenn.dev/ryonakamae/articles/muse-gis-mcp": {
+  "zh_title": "把 GIS 也交给 Muse 试了试",
+  "zh_oneliner": "作者通过 MCP 把 GIS 工具交给 Muse，尝试让它处理地理信息相关任务。",
+  "en_oneliner": "The author connected GIS tools to Muse via MCP to try having it handle geospatial tasks.",
+  "en_title": "I Also Tried Giving Muse GIS"
  }
 }
