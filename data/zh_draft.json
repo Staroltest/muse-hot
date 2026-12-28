@@ -34327,5 +34327,28 @@
   "zh_oneliner": "Meta 的 AI 代理人 Muse 登陆台湾，虾皮、momo 与 PChome 已加入合作，文章也探讨酷澎未跟进的原因。",
   "en_oneliner": "Meta's Muse AI agent has arrived in Taiwan with Shopee, momo and PChome joining, while the article explores why Coupang has not followed.",
   "en_title": "Meta's Muse AI Agent Arrives in Taiwan as Shopee, momo and PChome Join, Why Has Coupang Held Back?"
+ },
+ "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1URDU3eWpOX2hjakgtUEJoaUh5ZlhoajlyelpLUnRZSUNtTzBla1ZRQnVUZ19JeElldHNVNXdOSVhRYnI1Mi1GY2R3QQ?oc=5": {
+  "zh_title": "Meta 旗下 AI 购物助手 Muse 进军巴西市场；AI 宠物翻译公司 Traini 即将发布新款硬件「Egg Robot」| 品牌方舟早报",
+  "zh_oneliner": "品牌方舟早报提到 Meta 旗下 AI 购物助手 Muse 进入巴西市场，并预告 AI 宠物翻译公司 Traini 的新硬件。",
+  "en_oneliner": "BrandArk's morning brief notes Meta's AI shopping assistant Muse entering the Brazilian market and previews new hardware from AI pet-translation company Traini.",
+  "en_title": "Meta's AI shopping assistant Muse enters the Brazilian market; AI pet-translation company Traini to launch new hardware 'Egg Robot' | BrandArk morning brief"
+ },
+ "https://qiita.com/opuntia/items/59745387826b32bd5488": {
+  "zh_title": "尝试对 Muse AI 进行前沿 AI 知识蒸馏",
+  "zh_oneliner": "Qiita 文章记录了把前沿 AI 的知识蒸馏到 Muse AI 的一次尝试。",
+  "en_oneliner": "A Qiita post documents an attempt to distill frontier AI knowledge into Muse AI.",
+  "en_title": "An attempt to distill frontier AI knowledge into Muse AI"
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/e6435f3c317cf48b4891022acad6ed312723ca45": {
+  "zh_title": "esp32：muse_ui：将通话字幕锚定在头像下方（#973）",
+  "zh_oneliner": "Muse gadget SDK 的一次提交把 esp32 界面中的通话字幕固定显示在头像下方。",
+  "en_oneliner": "A Muse gadget SDK commit anchors call subtitles under the avatar in the esp32 interface."
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5Z2pkUWxkalYtU3NTcXhaOHBhTXU0ZE8yZVBscUEyQVZCZ1pqOG1tSXFFaGp1Mi1xTnZ6MF9hRjh4UHd1MFl2TG5mRWVKa2FYWFpmVkNZOTgwSVZ6VXcwTS1qekVfY3AtaGY4?oc=5": {
+  "zh_title": "Muse Video 2 不能用？地区限制与 7 天上限",
+  "zh_oneliner": "链新闻讨论 Muse Video 2 无法使用的情况，涉及地区限制和 7 天使用上限。",
+  "en_oneliner": "ABMedia discusses Muse Video 2 being unavailable, covering regional restrictions and a 7-day limit.",
+  "en_title": "Muse Video 2 not working? Regional restrictions and the 7-day limit"
  }
 }
