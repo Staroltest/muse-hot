@@ -5,9 +5,9 @@
  "date": "2026年12月29日",
  "date_iso": "2026-12-29",
  "issue": 2,
- "generated_at": "2026-12-28T22:10:55.258174+00:00",
- "summary": "过去 30 天共收录 4225 条动态，精选 10 条（模型与技术 3 条、观点与争议 2 条、教程指南 1 条、新闻动态 4 条）。头条：让 Muse Ember 做多人游玩的 Minecraft 服务器却崩了，换 Gemini 4 Neon 就顺利了。",
- "summary_en": "In the past 30 days, 4225 items collected, 10 featured (Models & tech 3, Opinion & controversy 2, Guides & tutorials 1, News 4). Headline: I Had Muse Ember Build a Minecraft Server for Everyone to Play On and It Fell Apart, While Gemini 4 Neon Worked.",
+ "generated_at": "2026-12-28T23:46:24.529399+00:00",
+ "summary": "过去 30 天共收录 4226 条动态，精选 10 条（模型与技术 4 条、观点与争议 2 条、教程指南 1 条、新闻动态 3 条）。头条：让 Muse Ember 做多人游玩的 Minecraft 服务器却崩了，换 Gemini 4 Neon 就顺利了。",
+ "summary_en": "In the past 30 days, 4226 items collected, 10 featured (Models & tech 4, Opinion & controversy 2, Guides & tutorials 1, News 3). Headline: I Had Muse Ember Build a Minecraft Server for Everyone to Play On and It Fell Apart, While Gemini 4 Neon Worked.",
  "items": [
   {
    "id": "77d2a14ac87b9e7c2f4bafe0a3b6f8d386807e40",
@@ -31,7 +31,7 @@
    "reason_en": "About Performance · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 61.6,
+   "hot_score": 60.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -57,9 +57,9 @@
    "reason_en": "About Security · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.0,
+   "hot_score": 61.1,
    "prev_rank": 18,
-   "prev_hot_score": 62.5
+   "prev_hot_score": 61.1
   },
   {
    "id": "6bc7c056cebad84af58d00480c2ba748da968a60",
@@ -83,9 +83,9 @@
    "reason_en": "About Model · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.5,
+   "hot_score": 61.6,
    "prev_rank": 17,
-   "prev_hot_score": 63.1
+   "prev_hot_score": 61.6
   },
   {
    "id": "f420388d2f81f67d1a4b71cd4ac694991814e874",
@@ -110,9 +110,9 @@
    "reason_en": "About model and call · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 64.2,
+   "hot_score": 63.3,
    "prev_rank": 14,
-   "prev_hot_score": 64.8
+   "prev_hot_score": 63.3
   },
   {
    "id": "3424e5830bbd81efab25ce3540b97b8826cd2cf2",
@@ -136,9 +136,9 @@
    "reason_en": "About Guides · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 64.8,
+   "hot_score": 63.8,
    "prev_rank": 11,
-   "prev_hot_score": 65.4
+   "prev_hot_score": 63.9
   },
   {
    "id": "d1c66c39a7341e8151de15ff2f2a72e69520803a",
@@ -161,58 +161,10 @@
    "reason": "涉及安全 · 24 小时内发布",
    "reason_en": "About Security · Published within 24 hours",
    "is_new": false,
-   "trend": "up",
-   "hot_score": 69.0,
-   "prev_rank": 8,
-   "prev_hot_score": 69.6
-  },
-  {
-   "id": "e6125dd7257a41d07af7bf728966f166747fc746",
-   "title": "The HackerNoon Newsletter: Meta’s Muse Charm Is a $299 Exercise in Redundancy (12/28/2026) - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12SkJGR1luTjJxbTZqS1p6WkYzRVpWSHNHeXpBU2pfQmdmdDhBc0YzS0lzSXY4QUJMYlVZUkRldzBRQzVZVnhoRk5JZDBxVUJlMGV5aTcwZw?oc=5",
-   "source": "Google 新闻：Meta Muse（英文）",
-   "source_id": "googlenews-meta-muse-en",
-   "published": "2026-12-28T16:26:26+00:00",
-   "zh_title": "HackerNoon 通讯：Meta 的 Muse Charm 是 299 美元的多余之作",
-   "zh_oneliner": "HackerNoon 通讯质疑售价 299 美元的 Muse Charm 是否有存在的必要，认为其功能与现有设备重叠。",
-   "en_title": "",
-   "en_oneliner": "HackerNoon's newsletter questions whether the $299 Muse Charm is necessary, arguing its features overlap with existing devices.",
-   "category": "news",
-   "category_label": "新闻动态",
-   "tier": "T2",
-   "tags": [],
-   "score": 75,
-   "reason": "6 小时内发布 · 与本主题相关",
-   "reason_en": "Published within 6 hours · Related to this topic",
-   "is_new": true,
    "trend": "same",
-   "hot_score": 71.1,
-   "prev_rank": 4,
-   "prev_hot_score": 71.7
-  },
-  {
-   "id": "113474337429b553866f4a918f9a30316a7706d2",
-   "title": "Meta AI chief officer impressed by Meta Muse concept video, invites designer Monis for interview - IndulgExpress",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVHZNOUU3eVZiaTMtRFZFOS05a1dSalZINjBQbTJ4TXpHT285TWc3ZlhDVnA5dEhrUnJMbEpXNXR3cDZTQXpBU1VVMUQtZWRkaHJTaktGS1E3WnFWUkhVVC1aUmEtWHExUk9yM012aHhTbzBrT3dGQ3pjb3M0Nk5fV2xhanNXY0ZQRFhvX0t3b0VnUHRlWmR1UF9kbXJVa1FZNVpLb2p4dWZDdDBXYzlIUWRGSkRsVGxuOV9hYjB0bUUwUlc2eFMwZERTc2xDRHIzOFYwSzBSelJBcXlsMEdJ0gHsAUFVX3lxTE43RnRaNUJocWtZX0xLMWcwVUhMS2hSdlk0WFB3dGU5SF9zVWIwYmtmYnA0UkdxTUVxV3pWSDA4VEl6UEctRU9PVkV5a3pjcklCNUxWNnFnbmo2d1lQWS05STA5OHBnWFVmbkJLV3B0dzE2emtKTHBvS1MtZ1hFZndrUmpTNi01VER6M3ZhenVqMkNiR0VIY1VKYldnVnBCd3U3amlmaThyUm45QzBzQkVLT3VNSzlhdkVZSlZvZ3VuYjI4WjItR2xRWU9tRWpVa3NITG9RdnQ4cHlPVnFuYjJSZ3lJUmQ0TVlkYm9H?oc=5",
-   "source": "Google 新闻：Muse Meta AI（英文）",
-   "source_id": "googlenews-muse-meta-en",
-   "published": "2026-12-28T17:22:47+00:00",
-   "zh_title": "Meta AI 首席官对 Meta Muse 概念视频印象深刻，邀请设计师 Monis 面试",
-   "zh_oneliner": "Meta AI 高管被一支 Muse 概念视频打动，已向设计师 Monis 发出面试邀请，展示了社区创意对产品方向的影响。",
-   "en_title": "",
-   "en_oneliner": "A Meta AI executive was impressed by a Muse concept video and invited designer Monis to interview, showing how community creativity can influence product direction.",
-   "category": "news",
-   "category_label": "新闻动态",
-   "tier": "T2",
-   "tags": [],
-   "score": 75,
-   "reason": "6 小时内发布 · 与本主题相关",
-   "reason_en": "Published within 6 hours · Related to this topic",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 71.7,
+   "hot_score": 68.0,
    "prev_rank": 3,
-   "prev_hot_score": 72.4
+   "prev_hot_score": 68.0
   },
   {
    "id": "f4bdc315ca016bdef4260e02ca7d73341beb3a73",
@@ -234,7 +186,7 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 72.1,
+   "hot_score": 71.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -258,7 +210,59 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 0.7,
+   "hot_score": 0.6,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "ac00f59561087b8693c17b90a8011fd7e2b411d8",
+   "title": "Meta Faces Challenge Over Muse AI Agent Terms - KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOXzRQd1pMdHJ6UHBzYWcwMWlXa0YydmJDS19KYmowT3VWbnM4T09jZ0FaeHllUzR6UXdjMXltVnlScWdUWV90bVFiZzVkMUtIYmFFVVFQeDZjNWpOVU1ZT09WZGp4RVZDbTVBU2VxRVpiVXhTSFMxckhsaGN1RG5qdVgwaFpCMTFVYnd6QlUta0xLdzlJWmlxNGYzLXNnNFFncVA5NDlGUC01WTNsWEVCTUZBN0pIakhXSXpmajB3?oc=5",
+   "source": "Google 新闻：Muse AI agent（英文）",
+   "source_id": "googlenews-muse-ai-agent-en",
+   "published": "2026-12-28T18:29:41+00:00",
+   "zh_title": "Meta 因 Muse AI 智能体条款面临挑战",
+   "zh_oneliner": "Meta 的 Muse AI 智能体相关条款正面临挑战，争议焦点集中在其使用条件上。",
+   "en_title": "",
+   "en_oneliner": "Meta is facing a challenge over the terms of its Muse AI agent, with the dispute centered on its conditions of use.",
+   "category": "news",
+   "category_label": "新闻动态",
+   "tier": "T2",
+   "tags": [],
+   "score": 75,
+   "reason": "6 小时内发布 · 与本主题相关",
+   "reason_en": "Published within 6 hours · Related to this topic",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 71.4,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "f12fc2f20c0f07150ec268e9359112018eae8e14",
+   "title": "Muse Code订阅方案全评测：AI编程助手极致性价比与本地模型实测 - CSDN",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzX1hIamdCQVlaTmo0M0tZS2U3QWc2TEdVWWxHT2w0b2tpSTRPUnhoLWk2c2RldWtpcmNkdS1sempyTGIzSGxOTHVUOXNJNkVWaTFOSnhYYUNGZGt0dk53?oc=5",
+   "source": "Google 新闻：Muse 助手（中文）",
+   "source_id": "googlenews-muse-zhushou-zh",
+   "published": "2026-12-15T04:23:21+00:00",
+   "zh_title": "Muse Code 订阅方案全评测：AI 编程助手极致性价比与本地模型实测",
+   "zh_oneliner": "这篇评测比较了 Muse Code 的订阅方案，并实测其作为 AI 编程助手的性价比与本地模型表现。",
+   "en_title": "Muse Code subscription plans reviewed: AI coding assistant value and local model tests",
+   "en_oneliner": "This review compares Muse Code subscription plans and tests its value as an AI coding assistant along with local model performance.",
+   "category": "model",
+   "category_label": "模型与技术",
+   "tier": "T2",
+   "tags": [
+    "评测",
+    "实测",
+    "模型"
+   ],
+   "score": 70,
+   "reason": "涉及评测与实测 · 与本主题相关",
+   "reason_en": "About Reviews and Hands-on tests · Related to this topic",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 70,
    "prev_rank": null,
    "prev_hot_score": null
   }
