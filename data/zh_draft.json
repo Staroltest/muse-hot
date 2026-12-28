@@ -34350,5 +34350,11 @@
   "zh_oneliner": "链新闻讨论 Muse Video 2 无法使用的情况，涉及地区限制和 7 天使用上限。",
   "en_oneliner": "ABMedia discusses Muse Video 2 being unavailable, covering regional restrictions and a 7-day limit.",
   "en_title": "Muse Video 2 not working? Regional restrictions and the 7-day limit"
+ },
+ "https://qiita.com/Doglan/items/4c2c6a4c6e7bdaf31434": {
+  "zh_title": "让 AI 写文章能把 Qiita 账号做大吗？一场只由人类按发布键的实验开始了",
+  "zh_oneliner": "作者启动一项实验：由 AI 撰写 Qiita 文章、人类只负责最后按下发布按钮，观察这种分工能否带来账号增长。",
+  "en_oneliner": "The author is testing whether AI-written Qiita articles can grow an account when a human only presses the final publish button.",
+  "en_title": "Can AI-Written Articles Grow a Qiita Account? An Experiment Where Only a Human Presses Publish"
  }
 }
