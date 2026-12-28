@@ -34484,5 +34484,22 @@
   "zh_title": "Muse Spark 与 Llama 对比：2026 年哪款 Meta AI 模型更强",
   "zh_oneliner": "文章将 Meta 的 Muse Spark 与 Llama 系列放在一起比较，帮助读者判断 2026 年哪款模型更适合自己的使用场景。",
   "en_oneliner": "The article compares Meta's Muse Spark with the Llama family to help readers judge which model fits their use case better in 2026."
+ },
+ "https://briglia.dev/apps": {
+  "zh_title": "Show HN：一键自托管 Muse/Grokbot",
+  "zh_oneliner": "开发者在 Hacker News 分享可一键自托管的 Muse/Grokbot 方案，方便用户在自己的环境里运行智能体。",
+  "en_oneliner": "A developer shared a turnkey self-hosted Muse/Grokbot setup on Hacker News for running agents in your own environment."
+ },
+ "https://zenn.dev/equalmuse/articles/muse-proactive-thinking-protocol": {
+  "zh_title": "别让 AI 智能体的主动预判空转：四点检查与确认制",
+  "zh_oneliner": "Zenn 文章提出四点检查与确认机制，避免 AI 智能体的主动预判变成无用功。",
+  "en_oneliner": "A Zenn post proposes four checks and an approval step to keep an AI agent's proactive guesses from becoming wasted work.",
+  "en_title": "Four Checks and an Approval Step to Keep AI Agents' Proactive Guesses From Going to Waste"
+ },
+ "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XLXJ6M3Zzd0kyU1BuVUIyQUV4c1dwUzd5VkNzSkJIbWxCRUw5RUZONTl3NDRFMGhsUkloWV80SkVfdVJnSGx2T1ZMeEt3QkVjNUlLMEpCWGZNVF9XUGo1RWNXOA?oc=5": {
+  "zh_title": "【盘前题材挖掘】Meta 推出 Muse Charm AI 随身设备，端侧 AI 核心硬件或迈入景气上行期（附股）",
+  "zh_oneliner": "新浪盘前题材文章借 Meta 推出 Muse Charm AI 随身设备，讨论端侧 AI 核心硬件的景气机会并附相关个股。",
+  "en_oneliner": "A Sina pre-market piece uses Meta's Muse Charm AI wearable launch to discuss upside for on-device AI core hardware and lists related stocks.",
+  "en_title": "Pre-Market Theme Dig: Meta Launches Muse Charm AI Wearable, On-Device AI Core Hardware May Enter an Upswing (Stocks Attached)"
  }
 }
