@@ -34412,5 +34412,16 @@
   "zh_oneliner": "一位用户试着把 GIS 交给 Muse，分享这次尝试的做法与体会。",
   "en_oneliner": "A user tried handing GIS work to Muse and shared how the attempt went.",
   "en_title": "I Tried Giving GIS to Muse"
+ },
+ "https://qiita.com/minitomato/items/9c25068f63ce1e3219f6": {
+  "zh_title": "把 Muse 请进自家服务器的故事",
+  "zh_oneliner": "一位用户分享了在自家服务器上部署并使用 Muse 的经历。",
+  "en_oneliner": "A user shares their experience setting up and using Muse on a home server.",
+  "en_title": "Bringing Muse onto My Home Server"
+ },
+ "https://nanowire.sh/logs/muse-glimmer-arc-pro-b70": {
+  "zh_title": "从 31 到 200 tok/s：在一块 Intel Arc Pro B70 上跑 Muse Glimmer 1.5（30B，QAT INT4）",
+  "zh_oneliner": "一位用户分享了在一块 Intel Arc Pro B70 上运行 Muse Glimmer 1.5（30B，QAT INT4），并把生成速度从每秒 31 个 token 提升到 200 个的实测。",
+  "en_oneliner": "A user shares how they ran Muse Glimmer 1.5 (30B, QAT INT4) on a single Intel Arc Pro B70 and raised generation speed from 31 to 200 tokens per second."
  }
 }
