@@ -34304,5 +34304,10 @@
   "zh_oneliner": "作者分享与 Muse 协作清空 87,838 封 Gmail 未读邮件，并持续维持收件箱清零的运营方法。",
   "en_oneliner": "The author shares how they worked with Muse to clear 87,838 unread Gmail messages and keep the inbox at zero.",
   "en_title": "Clearing 87,838 Unread Gmail Messages to Zero with Muse, and Keeping It That Way"
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/b81b8b961859cd80aa467716736e5166d43d6b9a": {
+  "zh_title": "esp32：muse_ui 为副标题标签增加内边距，避免 CJK 最后一行被裁切",
+  "zh_oneliner": "Muse gadget SDK 的一次提交为 ESP32 界面的副标题标签增加内边距，修复中日韩文字最后一行被裁切的问题。",
+  "en_oneliner": "A Muse gadget SDK commit pads the subtitle label in the ESP32 interface so the last line of CJK text is no longer clipped."
  }
 }
