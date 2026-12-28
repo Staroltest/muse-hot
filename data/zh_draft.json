@@ -34292,5 +34292,17 @@
   "zh_oneliner": "一篇 Qiita 文章分享了如何为 Meta Muse 设计更安全的 AI 智能体配置，供想效仿的用户参考。",
   "en_oneliner": "A Qiita post shares how to design a safer AI agent setup for Meta Muse, as a reference for users who want to copy it.",
   "en_title": "A safer AI agent setup for Meta Muse worth copying"
+ },
+ "https://letsgo55.com/line-sticker-diy": {
+  "zh_title": "自己做 LINE 静态贴图：上传一张照片，做 8 张",
+  "zh_oneliner": "介绍如何上传一张照片、自己动手做出 8 张 LINE 静态贴图。",
+  "en_oneliner": "A guide to making eight static LINE stickers yourself from a single uploaded photo.",
+  "en_title": "Make Your Own Static LINE Stickers: Eight from One Photo"
+ },
+ "https://zenn.dev/y24be/articles/gmail-unread-zero-with-muse": {
+  "zh_title": "和 Muse 一起把 Gmail 未读 87,838 封清到 0，之后持续这样运营",
+  "zh_oneliner": "作者分享与 Muse 协作清空 87,838 封 Gmail 未读邮件，并持续维持收件箱清零的运营方法。",
+  "en_oneliner": "The author shares how they worked with Muse to clear 87,838 unread Gmail messages and keep the inbox at zero.",
+  "en_title": "Clearing 87,838 Unread Gmail Messages to Zero with Muse, and Keeping It That Way"
  }
 }
