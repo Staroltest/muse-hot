@@ -34356,5 +34356,16 @@
   "zh_oneliner": "作者启动一项实验：由 AI 撰写 Qiita 文章、人类只负责最后按下发布按钮，观察这种分工能否带来账号增长。",
   "en_oneliner": "The author is testing whether AI-written Qiita articles can grow an account when a human only presses the final publish button.",
   "en_title": "Can AI-Written Articles Grow a Qiita Account? An Experiment Where Only a Human Presses Publish"
+ },
+ "https://softwarebazar.online/blog/run-muse-glimmer-locally": {
+  "zh_title": "在本地运行 Meta 的 Muse Glimmer 1.5：300 亿参数智能体模型",
+  "zh_oneliner": "文章介绍如何在本地部署 Muse Glimmer 1.5 这一 300 亿参数智能体模型，让 Muse 用户可以在自己的设备上运行它。",
+  "en_oneliner": "The article explains how to deploy the 30-billion-parameter Muse Glimmer 1.5 agent model locally so Muse users can run it on their own devices."
+ },
+ "https://qiita.com/keikyufun/items/a4d845d2dae15f3d4f52": {
+  "zh_title": "让 Muse 为自己打造 GA4 连接器的经历",
+  "zh_oneliner": "作者分享让 Muse 为自己开发 Google Analytics 4 连接器的过程，为想扩展 Muse 数据接入能力的用户提供参考。",
+  "en_oneliner": "The author shares the process of having Muse develop a Google Analytics 4 connector for itself, offering a reference for users who want to extend Muse's data access.",
+  "en_title": "Having Muse Build Its Own GA4 Connector"
  }
 }
