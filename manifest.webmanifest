@@ -1,0 +1,40 @@
+{
+  "name": "MuseHOT",
+  "short_name": "MuseHOT",
+  "description": "MuseHOT 每天从一批公开信源里收 Muse 相关动态，按规则打分精选：官方发布、模型更新、真实用法、教程指南、评测与争议。只显示标题、一句简介与原文链接，不转载全文。",
+  "lang": "zh-CN",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#faf9f6",
+  "theme_color": "#faf9f6",
+  "categories": [
+    "news"
+  ],
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

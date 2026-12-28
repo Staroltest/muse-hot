@@ -2544,6 +2544,7 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
             f'<link rel="icon" type="image/svg+xml" href="{ASSET_BASE}favicon.svg">\n'
             f'<link rel="icon" type="image/x-icon" href="{ASSET_BASE}favicon.ico">\n'
             f'<link rel="apple-touch-icon" href="{ASSET_BASE}apple-touch-icon.png">\n'
+            f'<link rel="manifest" href="{ASSET_BASE}manifest.webmanifest">\n'
             f"{og}"
             f'{ld_html}'
             f"{theme_boot(site)}{lang_redirect_script(site, rel_path)}<link rel=\"stylesheet\" href=\"{ASSET_BASE}assets/site.css\"></head>\n<body>"
@@ -4428,6 +4429,7 @@ def render_404(site):
             f'<link rel="icon" type="image/svg+xml" href="{site_url}/favicon.svg">\n'
             f'<link rel="icon" type="image/x-icon" href="{site_url}/favicon.ico">\n'
             f'<link rel="apple-touch-icon" href="{site_url}/apple-touch-icon.png">\n'
+            f'<link rel="manifest" href="{site_url}/manifest.webmanifest">\n'
             f"{theme_boot(site)}<link rel=\"stylesheet\" href=\"{site_url}/assets/site.css\"></head>\n<body>"
             f'<div class="shell"><div class="main"><div class="page page-reading">'
             f'<div class="empty-state" style="margin-top:20vh">'
@@ -4646,6 +4648,39 @@ def build_robots_txt(site):
         lines += [f"User-agent: {bot}", "Disallow: /", ""]
     lines.append(f"Sitemap: {site_url}/sitemap.xml")
     return "\n".join(lines) + "\n"
+
+
+
+def build_manifest(site):
+    """Web app manifest：移动端添加到主屏/安装入口，利于回访。
+
+    路径全部相对 manifest 所在站根，规范域名与 github.io 子路径镜像共用一份；
+    图标 icon-192/512.png 为站根静态文件（与 favicon.svg 同图形）。
+    """
+    name = site.get("name", "")
+    manifest = {
+        "name": name,
+        "short_name": name,
+        "description": site.get("description", ""),
+        "lang": "zh-CN",
+        "start_url": ".",
+        "scope": ".",
+        "display": "standalone",
+        "background_color": "#faf9f6",
+        "theme_color": "#faf9f6",
+        "categories": ["news"],
+        "icons": [
+            {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml",
+             "purpose": "any"},
+            {"src": "apple-touch-icon.png", "sizes": "180x180",
+             "type": "image/png", "purpose": "any"},
+            {"src": "icon-192.png", "sizes": "192x192",
+             "type": "image/png", "purpose": "any"},
+            {"src": "icon-512.png", "sizes": "512x512",
+             "type": "image/png", "purpose": "any"},
+        ],
+    }
+    return json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
 
 
 def build_llms_txt(site, cats, today_iso):
@@ -5431,6 +5466,8 @@ def main():
         f.write(build_robots_txt(site))
     with open(os.path.join(root, "favicon.svg"), "w", encoding="utf-8") as f:
         f.write(LOGO_SVG)
+    with open(os.path.join(root, "manifest.webmanifest"), "w", encoding="utf-8") as f:
+        f.write(build_manifest(site))
     # sitemap.xml：真实 lastmod + 全量页面（历史 + 本轮 live + 磁盘已有详情页/存档页）
     today_iso = now_cst.strftime("%Y-%m-%d")
     sitemap_entries = {}
