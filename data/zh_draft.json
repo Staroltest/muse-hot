@@ -34395,5 +34395,16 @@
   "zh_oneliner": "一场面向有发育特性困扰人群的 Muse 入门研讨会，分享能实际派上用场的用法，并提供上手操作体验。",
   "en_oneliner": "An introductory Muse seminar for people dealing with developmental traits, sharing practical ways to use it along with hands-on experience.",
   "en_title": "Muse Introductory Seminar | Practical Uses and Hands-On Experience for Developmental Traits Challenges"
+ },
+ "https://qiita.com/gotman/items/fdf2eb346f759aae6ef2": {
+  "zh_title": "【Muse + ComfyUI】用 API JSON 与 HTML 运行器加速智能体试错",
+  "zh_oneliner": "作者分享用 JSON 与 HTML 运行器替代不稳定的节点拖拽连线，让 Muse 智能体与 ComfyUI 协作时试错更快。",
+  "en_oneliner": "The author shares how using JSON and an HTML runner instead of unstable drag-and-drop node wiring speeds up trial and error when a Muse agent works with ComfyUI.",
+  "en_title": "[Muse + ComfyUI] Speeding Up Agent Trials with API JSON and an HTML Runner"
+ },
+ "https://www.youtube.com/watch?v=Kx0vn8V6wAU": {
+  "zh_title": "假冒 Muse AI 应用窃取 Facebook 登录信息——检查你的手机",
+  "zh_oneliner": "该视频提醒用户警惕假冒 Muse 的 AI 应用窃取 Facebook 登录信息，并建议检查手机中是否装有此类应用。",
+  "en_oneliner": "The video warns about fake Muse AI apps stealing Facebook logins and suggests checking your phone for such apps."
  }
 }
