@@ -34739,5 +34739,16 @@
   "zh_oneliner": "法媒称 Muse Charm 受欢迎后，Meta 可能正规划更多 AI 产品，显示其硬件布局或将扩大。",
   "en_oneliner": "French media reports Meta may be planning more AI products after the popular Muse Charm, suggesting its hardware lineup could expand.",
   "en_title": "After the popular Muse Charm, Meta is reportedly already considering other AI products"
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/cde47d9336b3b4b55e5ff1426827f4adb14671ab": {
+  "zh_title": "将模拟器测试与继承的 MUSE_SIM_BOARD 隔离（#994）",
+  "zh_oneliner": "Muse gadget SDK 的一次提交将模拟器测试与继承的环境变量 MUSE_SIM_BOARD 隔离开，避免外部设置干扰测试结果",
+  "en_oneliner": "A Muse gadget SDK commit isolates simulator tests from the inherited MUSE_SIM_BOARD environment variable so external settings do not skew test results."
+ },
+ "https://zenn.dev/tokusan/articles/muse-memory-hanseibun": {
+  "zh_title": "Muse 的记忆会因反省文而膨胀：测量常驻文件并为其瘦身的方法",
+  "zh_oneliner": "一位 Zenn 作者分享如何测量 Muse 的常驻记忆文件，并削减因不断追加反省记录而膨胀的内容",
+  "en_oneliner": "A Zenn author shares how to measure Muse's always-loaded memory files and trim content bloated by accumulated reflection notes.",
+  "en_title": "Muse's Memory Bloats With Reflection Notes: How to Measure and Slim Down Always-Loaded Files"
  }
 }
