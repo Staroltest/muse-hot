@@ -34694,5 +34694,16 @@
   "zh_oneliner": "一名日本开发者记录了让 Muse 调用 Claude、由两个 AI 分工协作完成业务应用开发的实践过程。",
   "en_oneliner": "A Japanese developer documents having Muse use Claude, with the two AIs splitting roles to build a business application.",
   "en_title": "Having Muse Use Claude: A Record of AI-Driven Business App Development Through Role Sharing Between AIs"
+ },
+ "https://qiita.com/sakutto-panda/items/a9e5a4dc0d18c4ba1273": {
+  "zh_title": "Meta「Muse」12月更新汇总——日本上线语音模式、Muse Network 与 Glimmer 1.5 发布",
+  "zh_oneliner": "这篇 Qiita 文章汇总了 Muse 在 12 月的更新，包括日本开启语音模式、Muse Network 以及 Glimmer 1.5 的发布。",
+  "en_oneliner": "This Qiita post rounds up Muse's December updates, including voice mode launching in Japan, Muse Network, and the Glimmer 1.5 release.",
+  "en_title": "Meta Muse December Update Roundup — Voice Mode Launches in Japan, Muse Network, Glimmer 1.5 Released"
+ },
+ "https://www.allthingsmuse.com/articles/german-consumer-group-warns-meta-muse-terms": {
+  "zh_title": "德国消费者组织正式警告 Meta 的 Muse 条款，称其把数据责任转嫁给用户",
+  "zh_oneliner": "德国消费者组织就 Muse 的使用条款向 Meta 发出正式警告，认为条款把数据责任转移到了用户身上。",
+  "en_oneliner": "A German consumer group has formally warned Meta over Muse's terms, saying they shift data responsibility onto users."
  }
 }
