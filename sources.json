@@ -462,6 +462,13 @@
       "name": "AI Digested",
       "tier": "T3",
       "url": "https://aidigested.com/rss.xml"
+    },
+    {
+      "category_hint": "guide",
+      "id": "flowlab",
+      "name": "FlowLab：AI 实战知识库",
+      "tier": "T3",
+      "url": "https://www.flowlab.im/rss.xml"
     }
   ]
 }

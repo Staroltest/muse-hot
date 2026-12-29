@@ -5,9 +5,9 @@
  "date": "2026年12月30日",
  "date_iso": "2026-12-30",
  "issue": 2,
- "generated_at": "2026-12-29T22:14:44.239815+00:00",
- "summary": "过去 30 天共收录 4240 条动态，精选 10 条（真实用法 2 条、新闻动态 6 条、教程指南 1 条、模型与技术 1 条）。头条：Muse 视频免费课程第 2 课——一份数据还不够。",
- "summary_en": "In the past 30 days, 4240 items collected, 10 featured (Real-world uses 2, News 6, Guides & tutorials 1, Models & tech 1). Headline: Muse Video 2 free lesson — One Data was not enough.",
+ "generated_at": "2026-12-29T23:45:20.123955+00:00",
+ "summary": "过去 30 天共收录 4245 条动态，精选 10 条（真实用法 3 条、新闻动态 5 条、教程指南 1 条、模型与技术 1 条）。头条：Muse 视频免费课程第 2 课——一份数据还不够。",
+ "summary_en": "In the past 30 days, 4245 items collected, 10 featured (Real-world uses 3, News 5, Guides & tutorials 1, Models & tech 1). Headline: Muse Video 2 free lesson — One Data was not enough.",
  "items": [
   {
    "id": "f9a3c5b813ef4559aec9ed49b1c489c23ce09511",
@@ -31,9 +31,9 @@
    "reason_en": "About Data · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 79.2,
+   "hot_score": 78.1,
    "prev_rank": 1,
-   "prev_hot_score": 79.3
+   "prev_hot_score": 78.9
   },
   {
    "id": "4b452a531e2f83bd95dd88f2823133b9073d04a5",
@@ -83,57 +83,9 @@
    "reason_en": "About Guides · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 67.0,
+   "hot_score": 66.1,
    "prev_rank": null,
    "prev_hot_score": null
-  },
-  {
-   "id": "4a20cf26e8413f8fcf15762486a8398e34d1c42e",
-   "title": "Meta's AI agent Muse imposes 'unfair' terms, German consumer group warns - MLex",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN094cVhhS3ZueFNheXg2N2UwcEdSN01nZFpJc2VWNnJxR0RUaUJfZXE2blQ5TTJZbTh5LWJmcGhWX2M5emVWdUFxR2VycFhaLXdETXpQcWZCVlFxWG9oZkJnb0N3OWtROGVMNzZscE4tamZaMHRmdVVwR05yTzZPV2dBTkpFVURfUG1DR0s3b2ZIX3VKOXozaXhReEdlZzAzRjNHTFBJTlNFZDRiSTBzRVRB0gFaQVVfeXFMUGZ5S3Q0TG9uU2Q0RHV2ZXhHZ2MwWkFydkU3V2Rzb04tclVJRGtqYU5kaHNPSzU3WkQtWEhDT1ZzSFFBVmpiNEZwc3d4OXZjU0w4MnVRY3J5VlBR?oc=5",
-   "source": "Google 新闻：Muse Meta AI（英文）",
-   "source_id": "googlenews-muse-meta-en",
-   "published": "2026-12-29T16:28:52+00:00",
-   "zh_title": "德国消费者团体警告：Meta 的 AI 智能体 Muse 条款“不公平”",
-   "zh_oneliner": "德国消费者团体指出 Muse 的使用条款对用户不公平，提醒关注智能体服务的合同与权益问题。",
-   "en_title": "",
-   "en_oneliner": "A German consumer group says Muse's terms are unfair to users, flagging contract and rights concerns around agent services.",
-   "category": "news",
-   "category_label": "新闻动态",
-   "tier": "T2",
-   "tags": [],
-   "score": 75,
-   "reason": "6 小时内发布 · 与本主题相关",
-   "reason_en": "Published within 6 hours · Related to this topic",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 71.1,
-   "prev_rank": 4,
-   "prev_hot_score": 71.1
-  },
-  {
-   "id": "c51eac4a6c5a16663e0f0d0ceb2ba35250a6c11c",
-   "title": "Muse manages to make Meta's AI bill fade from view - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkxOZ2F5d0FaeTZkSDJLd0dqQjdXYnVfUTh4eklCNmltSXRsYlphNm5mRTlJMnhmNWJUQWdmUl84dW4tQ29Xd0xyWUo0ZjEwOHhjV3dPaVJUdTB0SmlSbGZ3MkNLdDVkazduVW42NUNFZWxwMWV3S0lzN3ROZFlJSW9DQTd3NHNWZkNXUVp0YVlQR21PUEtfdUlWbXczY1dKY2xKb3B3?oc=5",
-   "source": "Google 新闻：Muse Meta AI（英文）",
-   "source_id": "googlenews-muse-meta-en",
-   "published": "2026-12-29T18:58:05+00:00",
-   "zh_title": "Muse 让 Meta 的 AI 账单淡出视野",
-   "zh_oneliner": "报道称 Muse 的表现让市场暂时不再紧盯 Meta 高企的 AI 投入账单。",
-   "en_title": "",
-   "en_oneliner": "Coverage says Muse's performance has eased market focus on Meta's hefty AI spending bill.",
-   "category": "news",
-   "category_label": "新闻动态",
-   "tier": "T2",
-   "tags": [],
-   "score": 75,
-   "reason": "6 小时内发布 · 与本主题相关",
-   "reason_en": "Published within 6 hours · Related to this topic",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 72.7,
-   "prev_rank": 3,
-   "prev_hot_score": 72.8
   },
   {
    "id": "3aea517b00841deb91d8885645e144e18ba2c07b",
@@ -155,9 +107,9 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 74.2,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "hot_score": 73.2,
+   "prev_rank": 2,
+   "prev_hot_score": 73.9
   },
   {
    "id": "f12fc2f20c0f07150ec268e9359112018eae8e14",
@@ -188,6 +140,30 @@
    "prev_hot_score": null
   },
   {
+   "id": "098c1279a764a3a5892e4c6b023c55d11acd8603",
+   "title": "German consumer group warns Meta over Muse fees and consent requirements - Superpower Daily",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeTZablltWl9Ldi1xZU9veG5wLWRIMDU5NkRueC1RdkpfVzJycWZVblY5MUZ5SDZrLVpHMUFKOVAyWV9hWEo5Wm5NOUZTXy1JSkJHYjZFbERWRWtpTlg2SUpZdUVndlRTamhPR3gyOXVvZjljNUNXWExRMXY5Y081bE5CSHhtTkdWakNDRmdpeVpoN1hTZ29EYi1tWjdQNGowemc0M1FWdWJKZw?oc=5",
+   "source": "Google 新闻：Meta Muse（英文）",
+   "source_id": "googlenews-meta-muse-en",
+   "published": "2026-12-29T00:22:00+00:00",
+   "zh_title": "德国消费者团体就 Muse 收费与同意要求警告 Meta",
+   "zh_oneliner": "德国消费者团体警告 Meta，Muse 的收费方式与用户同意要求存在问题，值得关注其后续合规调整。",
+   "en_title": "",
+   "en_oneliner": "A German consumer group has warned Meta over Muse's fees and consent requirements, a compliance issue worth watching for follow-up changes.",
+   "category": "news",
+   "category_label": "新闻动态",
+   "tier": "T2",
+   "tags": [],
+   "score": 70,
+   "reason": "24 小时内发布 · 与本主题相关",
+   "reason_en": "Published within 24 hours · Related to this topic",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 56.3,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
    "id": "713c4f6db2d45cf5d2a12c9dbcb17efb140d7f2f",
    "title": "Muse に頼んで「定期便」の案内を会社サイトに載せる段取り",
    "link": "https://qiita.com/kakusan2022/items/c927fd3545328944ded9",
@@ -207,7 +183,7 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 57.9,
+   "hot_score": 57.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -230,10 +206,10 @@
    "reason": "24 小时内发布 · 与本主题相关",
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 57.1,
-   "prev_rank": 14,
-   "prev_hot_score": 57.1
+   "trend": "up",
+   "hot_score": 56.3,
+   "prev_rank": 15,
+   "prev_hot_score": 56.8
   },
   {
    "id": "513478d93544b2daf841109f39eba843ec8f69bb",
@@ -255,9 +231,33 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.2,
-   "prev_rank": 11,
-   "prev_hot_score": 60.2
+   "hot_score": 59.4,
+   "prev_rank": 12,
+   "prev_hot_score": 59.9
+  },
+  {
+   "id": "d8b89fa12bf5cb55b595015d717f8cae23f34ab5",
+   "title": "Museのメモリは反省文で太る。常駐ファイルを測って痩せさせる方法",
+   "link": "https://zenn.dev/tokusan/articles/muse-memory-hanseibun",
+   "source": "Zenn：Muse 话题",
+   "source_id": "zenn-muse",
+   "published": "2026-12-29T08:30:29+00:00",
+   "zh_title": "Muse 的记忆会因反省文而膨胀：测量常驻文件并为其瘦身的方法",
+   "zh_oneliner": "一位 Zenn 作者分享如何测量 Muse 的常驻记忆文件，并削减因不断追加反省记录而膨胀的内容",
+   "en_title": "Muse's Memory Bloats With Reflection Notes: How to Measure and Slim Down Always-Loaded Files",
+   "en_oneliner": "A Zenn author shares how to measure Muse's always-loaded memory files and trim content bloated by accumulated reflection notes.",
+   "category": "usage",
+   "category_label": "真实用法",
+   "tier": "T2",
+   "tags": [],
+   "score": 70,
+   "reason": "24 小时内发布 · 与本主题相关",
+   "reason_en": "Published within 24 hours · Related to this topic",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 60.7,
+   "prev_rank": 10,
+   "prev_hot_score": 61.3
   }
  ]
 }
