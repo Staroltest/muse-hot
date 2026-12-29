@@ -34808,5 +34808,10 @@
   "zh_oneliner": "教程评估 Muse 免费版是否够用，并讲解 Soul 设置、任务指令与自动化的三招用法。",
   "en_oneliner": "A tutorial assessing whether Muse's free tier is enough, covering Soul settings, task instructions, and three automation tips.",
   "en_title": "Is Meta Muse AI's free tier enough? Soul settings, task instructions, and automation tutorial"
+ },
+ "https://www.youtube.com/shorts/iKEvqWmDiUg": {
+  "zh_title": "Muse AI 能把你一整天读成一份简报吗？——第一部分",
+  "zh_oneliner": "演示如何让 Muse AI 汇总一整天的安排与动态，生成一份简洁的每日简报。",
+  "en_oneliner": "Shows how Muse AI can sum up a full day's schedule and updates into one concise daily briefing."
  }
 }
