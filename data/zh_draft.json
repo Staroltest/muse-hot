@@ -34767,5 +34767,34 @@
   "zh_oneliner": "作者调研百度面向企业的主动型智能体 Xiaoda，分析其以组织为对象主动提供服务的设计思路。",
   "en_oneliner": "The author examines Baidu's enterprise proactive agent Xiaoda, analyzing its design for proactively serving organizations rather than individuals.",
   "en_title": "Investigating Baidu's Enterprise Proactive Agent \"Xiaoda\" — Proactivity Aimed at Organizations, Not Individuals"
+ },
+ "https://medium.com/@mossen/i-rebuilt-the-best-claude-skills-for-muse-then-fixed-the-memory-problem-5669d9fde96f?source=rss------muse-5": {
+  "zh_title": "我为 Muse 重建了最好的 Claude 技能，然后解决了记忆问题",
+  "zh_oneliner": "作者把 Claude 的优质技能迁移重建到 Muse 上，并分享了如何解决智能体记忆不持久的问题。",
+  "en_oneliner": "The author rebuilt top Claude skills for Muse and shares how they fixed the agent's memory problem."
+ },
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3RpUENNc0pzckJvLXE5RUVYa2VTX3FUTFFqY3lNUWxNSmFKRF81X0ZuSDgxdU55c0RfV19LVDNNM3Y2enVpVzc3cHlFZnNTUEpkakwwRFBIRVcxaU5YdUpOQVdwamptc3FGR0NCTFpQRTBTbzd1d2d2eWlmeEU2TlVxa0syakphQ2ttSFZ1VmNzNVhkZlBzVS1PRld0ckVLUXNYaE5Yc3BPYnFxZ0VFc2FlRGdYRjNNd3paZ2hsdzJGNjA?oc=5": {
+  "zh_title": "Meta 推出 Muse：能帮你购物和预约的 AI",
+  "zh_oneliner": "法媒介绍 Meta 的 Muse 智能体，称它可以替用户购物和安排预约。",
+  "en_title": "Meta launches Muse, the AI that does your shopping and books your appointments",
+  "en_oneliner": "French media introduce Meta's Muse agent, saying it can shop and arrange appointments for users."
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OTWtmSlJCclBxYmJPUlRURjhEdHR2cE1QTVZpZTY4LW8xM0ZmRU1oVXQzaWpZdWRyanFDNVpjMXJfMHpfUUwzRDJEWWVUMnB6Qm42NUlyWFhQX2ZkVzRScU1OLVk2U2ZFWEFvNTI5V3d0ODg?oc=5": {
+  "zh_title": "Meta 推出 Muse：这个 AI 智能体能替你预约、购物并追踪机票价格",
+  "zh_oneliner": "报道称 Muse 能代用户预约、购物，还能持续关注航班价格变化。",
+  "en_title": "Meta launches Muse: This AI agent books your appointments, does your shopping and tracks flight prices for you",
+  "en_oneliner": "The report says Muse can book appointments, shop, and keep tracking flight prices on behalf of users."
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1FrNnRlRmlOZm9LTFpOVy16c3BNMFJqY2xqb3o2WVNFaFV4LTZUVVR4Y05RTVY2WXU0TGFtX3RIS0xYajJFZjdRSFhKRkU4d3lVWGxaaVBYYXU5VXpFaUFOaDk3dHdJZ0YxcjdDMjk3emdoSDc3NWU0bEhuVEZQS2ZnUGUzZUhRU1VuVDFLVmlPLXZEaDlYdllrUE5Zdw?oc=5": {
+  "zh_title": "德国：Meta 因 Muse AI 助手的条款被点名",
+  "zh_oneliner": "报道称 Meta 在德国因 Muse 助手的使用条款受到监管方面的质疑。",
+  "en_title": "Germany: Meta called out over the terms of its Muse AI assistant",
+  "en_oneliner": "The report says Meta faces regulatory scrutiny in Germany over the terms of its Muse assistant."
+ },
+ "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5QlJpc2lUTXRmY1AtRDNyQzU3UUUwMThJc0cySFRHLV9wYjJOTnVMLUZHeUhGcnZqVFh5ak1vampuQzJWN1d1X3Y3UzNrYm01Rk1aaV9jOW1ENWlfVThZUTZDaHNFV0dk?oc=5": {
+  "zh_title": "Meta Muse 新增 Adobe、HubSpot 等 7 个连接器，台湾小店怎么查",
+  "zh_oneliner": "文章介绍 Muse 新增的 7 个连接器，并说明台湾小店如何查询和使用。",
+  "en_title": "Meta Muse adds 7 connectors including Adobe and HubSpot; how can Taiwan small shops check them",
+  "en_oneliner": "The article introduces Muse's seven new connectors and explains how small shops in Taiwan can look them up and use them."
  }
 }
