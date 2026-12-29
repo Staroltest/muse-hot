@@ -10,7 +10,7 @@
 
 ## English
 
-MuseHOT tracks what people around the world are doing with Meta's Muse AI assistant: official releases, model updates, real-world usage, tutorials, reviews and controversies. 42 sources, top 10 picks daily, a daily issue at 06:00 Beijing time, in Chinese and English.
+MuseHOT tracks what people around the world are doing with Meta's Muse AI assistant: official releases, model updates, real-world usage, tutorials, reviews and controversies. 66 sources, top 10 picks daily, a daily issue at 06:00 Beijing time, in Chinese and English.
 
 ## 模板里有什么
 
@@ -19,7 +19,7 @@ MuseHOT tracks what people around the world are doing with Meta's Muse AI assist
 | `tools/generate.py` | 生成器：拉 RSS → 去重 → 规则打分 → 生成全站。纯 Python 标准库，零依赖。另加了一项 config 可配的 `required_keywords` 主题过滤：只收标题或摘要里出现 Muse 的条目 |
 | `tools/geo_audit.py` | GEO 自检：独立运行，只读生成物，输出 `geo-audit.html` + `data/geo-audit.json` |
 | `config.json` | 全部可调项：站名、受众、分类与关键词、打分权重、关于页、页脚、赞赏码 |
-| `sources.json` | 信源清单（42 条，2026-11-17 第四轮扩至 42 条，2026-11-19 复核） |
+| `sources.json` | 信源清单（66 条，2026-12-26 扩至 66 条） |
 | `_worker.js` | MCP 端点（Cloudflare Pages Advanced Mode，单文件无依赖） |
 | `_routes.json` | 只把 `/mcp` 交给 worker，其余路径静态托管 |
 | `favicon.svg` | 通用站标 |
