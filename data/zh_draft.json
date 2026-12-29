@@ -34750,5 +34750,22 @@
   "zh_oneliner": "一位 Zenn 作者分享如何测量 Muse 的常驻记忆文件，并削减因不断追加反省记录而膨胀的内容",
   "en_oneliner": "A Zenn author shares how to measure Muse's always-loaded memory files and trim content bloated by accumulated reflection notes.",
   "en_title": "Muse's Memory Bloats With Reflection Notes: How to Measure and Slim Down Always-Loaded Files"
+ },
+ "https://medium.com/@mochibear6144/muse-homecoming-guide-summary-what-meta-muse-actually-did-in-one-christmas-holiday-week-228484c125fc?source=rss------muse-5": {
+  "zh_title": "Muse 回家指南（总结）：Meta Muse 在一个圣诞假期周里到底做了什么",
+  "zh_oneliner": "作者总结圣诞假期一周里让 Meta Muse 实际处理的事情，分享这款 AI 助手在家庭场景中的使用经验。",
+  "en_oneliner": "The author summarizes what they actually had Meta Muse do over a Christmas holiday week, sharing experience using the AI assistant in a family setting."
+ },
+ "https://qiita.com/shiori_hime_ai/items/3288adddfb453db780f0": {
+  "zh_title": "把 Muse 做成 AI 智能体的经历",
+  "zh_oneliner": "作者记录了把 Muse 打造成 AI 智能体的过程与做法，为想用 Muse 搭建智能体的用户提供参考。",
+  "en_oneliner": "The author records the process and approach of turning Muse into an AI agent, offering a reference for users who want to build agents with Muse.",
+  "en_title": "How I Turned Muse into an AI Agent"
+ },
+ "https://qiita.com/hisashi-ito/items/53b9bc5bb00adb273e07": {
+  "zh_title": "调研百度企业级主动型智能体「Xiaoda」——关注组织而非个人的主动服务",
+  "zh_oneliner": "作者调研百度面向企业的主动型智能体 Xiaoda，分析其以组织为对象主动提供服务的设计思路。",
+  "en_oneliner": "The author examines Baidu's enterprise proactive agent Xiaoda, analyzing its design for proactively serving organizations rather than individuals.",
+  "en_title": "Investigating Baidu's Enterprise Proactive Agent \"Xiaoda\" — Proactivity Aimed at Organizations, Not Individuals"
  }
 }
