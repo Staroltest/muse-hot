@@ -34676,5 +34676,23 @@
   "zh_oneliner": "一位用户记录了请 Muse 协助将定期配送服务的说明整理并发布到公司网站的整个过程。",
   "en_oneliner": "A user documents the process of asking Muse to help organize and publish subscription delivery information on their company website.",
   "en_title": "Asking Muse to Put Subscription Delivery Information on the Company Website"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEx0eGFGaERkblM5bmtPYWFvMnFKcFZHRldVeHd4RWd2SzNpQk5lUmQ4ZkdleGdOcGJjVkI3YkpHUGp3UmdJajd5UVNxVmdlVWl5MExWUlpqNzBZMURqR2s4SDlnandMQlZZVS1TNzRaVEF4aGlaakJuU3VnZ0p5elFfalZRNkxjOUNoU2FGYzY4REU1bjktQw?oc=5": {
+  "zh_title": "WhatsApp 里的 Muse 很烦人？教你如何关闭这个 AI 智能体",
+  "zh_oneliner": "法媒 CCM 介绍了在 WhatsApp 中关闭 Muse AI 智能体的具体方法，帮助不想被打扰的用户恢复清净。",
+  "en_oneliner": "French outlet CCM explains how to turn off the Muse AI agent in WhatsApp for users who find it intrusive.",
+  "en_title": "Muse Annoying You on WhatsApp? Here's How to Disable the AI Agent"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNllpc0JFdW14MG5XTE9LUWJsSmFWY1ZFMmtyeEdtSEN4NTQ0NldMd2VQTWU0Nkl3aVdVUHpTbjZTT2N3bExxWGhxUkRSVHlvM1Nyd0EwSW9jaWJrd3BBM1hGZVdFYmQyR0RCdmFkSHRWaElWQzRIVmNxUTlxTHFtRWxOdkJnZm5WblhDSmFKN2ZUb1lBTktVUVlzcWUzcjg?oc=5": {
+  "zh_title": "法国的 Muse 现在有了自己的邮箱地址",
+  "zh_oneliner": "Numerama 报道 Muse 在法国已拥有专属邮箱地址，用户可通过邮件与这个 AI 智能体互动。",
+  "en_oneliner": "Numerama reports that Muse in France now has its own email address, letting users interact with the AI agent by email.",
+  "en_title": "Your Muse Now Has Its Own Email Address in France"
+ },
+ "https://qiita.com/shun_ishiuda/items/a64510f1dbc7be73a68b": {
+  "zh_title": "让 Muse 使用 Claude：两个 AI 分工协作开发业务应用的记录",
+  "zh_oneliner": "一名日本开发者记录了让 Muse 调用 Claude、由两个 AI 分工协作完成业务应用开发的实践过程。",
+  "en_oneliner": "A Japanese developer documents having Muse use Claude, with the two AIs splitting roles to build a business application.",
+  "en_title": "Having Muse Use Claude: A Record of AI-Driven Business App Development Through Role Sharing Between AIs"
  }
 }
