@@ -34937,5 +34937,17 @@
   "zh_oneliner": "一位地方建筑公司的现场监督分享了试用 Meta AI 助手 Muse 一个月的心得。",
   "en_oneliner": "A site supervisor at a regional construction company shares what it was like to use Meta's AI assistant Muse for a month.",
   "en_title": "A Site Supervisor at a Regional Construction Company Tried Meta's AI Assistant Muse for a Month"
+ },
+ "https://qiita.com/myurika-muse/items/81875c0b1519ef400390": {
+  "zh_title": "告别 Evernote：名片管理与文档扫描都换成了自作应用",
+  "zh_oneliner": "一位用户分享自己停用 Evernote，转而用自作应用处理名片管理和文档扫描的经历。",
+  "en_oneliner": "A user shares how they stopped using Evernote and switched to a self-built app for business card management and document scanning.",
+  "en_title": "I Graduated from Evernote: Replacing Business Card Management and Document Scanning with a Self-Built App"
+ },
+ "https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide": {
+  "zh_title": "韩国发布 AI 代理个资指南：用户点了批准，业者仍有保护义务，不能转嫁责任",
+  "zh_oneliner": "韩国的 AI 代理个资指南强调，即使用户已批准操作，业者仍须承担保护个人资料的义务，不能把责任转嫁给用户。",
+  "en_oneliner": "South Korea's personal data guide for AI agents stresses that even when users approve an action, operators must still protect personal data and cannot shift that responsibility to users.",
+  "en_title": "South Korea Issues AI Agent Personal Data Guide: User Approval Does Not Shift Operators' Protection Duty"
  }
 }
