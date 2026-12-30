@@ -35173,5 +35173,16 @@
   "zh_oneliner": "报道介绍 Meta Muse 的使用条款在德国受到质疑的情况，并梳理用户需要注意的要点。",
   "en_oneliner": "The report covers challenges to Meta Muse's terms of use in Germany and outlines what users should know.",
   "en_title": "Meta Muse terms of use challenged in Germany: what users need to know"
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS0g0QnFOU2dEXzROWXZCa2ZTZHVITFdLcWRLZTRQUUo0SzdMQzRCcG12OEZTY1c0WmI3d2FIcU01c241T0x4R3dpU0VGVnBEOWFOaUhudUNUWVI0UXdUVEd0cmVaLXpIM1lnLVZ6MnJ5R3RyUV9ZLTFKODU0Q2VGZHY4dTB4ekdQYzNzNGpRd19jdw?oc=5": {
+  "zh_title": "Muse Glimmer 1.5 新版 GGUF 发布，12GB 显卡该下载哪个",
+  "zh_oneliner": "Muse Glimmer 1.5 的新版 GGUF 量化模型已发布，文章为 12GB 显存用户梳理了各版本的下载选择。",
+  "en_oneliner": "New GGUF quantizations of Muse Glimmer 1.5 are out, with guidance on which version to download for a 12GB graphics card.",
+  "en_title": "New Muse Glimmer 1.5 GGUFs Released: Which One to Download for a 12GB Graphics Card"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEJnRDFVR0FRUzBNZWlfUWtCVFp1bmw0dWtFSHlER2RPX09lU2RxWFpKSkF0Rk5EbS0wRnZwMThGNlhLSG5RNTdyT2dBN05CZUpnQ1VpQzlSbU9lRjh1U21iM2pKU3RYMTBYS3RZX25EV0VaVlM1emhLRVE0VTJXZzVxSmI5Wl8wR0Z0Y21B?oc=5": {
+  "zh_title": "Muse Glimmer 1.5 新版 GGUF 上线，12GB 显存该下载哪个版本",
+  "zh_oneliner": "Muse Glimmer 1.5 的新版 GGUF 文件已经上线，文章对比了适合 12GB 显存显卡的下载选项。",
+  "en_oneliner": "New Muse Glimmer 1.5 GGUF files are available, with a comparison of download options for 12GB graphics cards."
  }
 }
