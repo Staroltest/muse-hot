@@ -35194,5 +35194,16 @@
   "zh_title": "Muse-Glimmer-1.5-30B 在 16GB RTX 显卡上跑出 305 tok/s",
   "zh_oneliner": "用户分享 Muse-Glimmer-1.5-30B 在 16GB RTX 显卡上的运行速度，达到每秒 305 个 token。",
   "en_oneliner": "A user shares Muse-Glimmer-1.5-30B running at 305 tokens per second on a 16GB RTX graphics card."
+ },
+ "https://qiita.com/manatsu/items/6c0233c3a3e7fbb45905": {
+  "zh_title": "非工程师也能自制一个类似 Muse Charm 的东西",
+  "zh_oneliner": "一位非工程师作者分享了自己动手做一个类似 Muse Charm 设备的尝试过程。",
+  "en_oneliner": "A non-engineer author shares their attempt to build a Muse Charm-like device themselves.",
+  "en_title": "Building a Muse Charm-like device yourself, even if you're not an engineer"
+ },
+ "https://www.allthingsmuse.com/articles/building-with-muse-kehaya-train-tickets": {
+  "zh_title": "Corbits 创始人 Kehaya 用 Muse 为全家订了火车票",
+  "zh_oneliner": "Corbits 创始人 Kehaya 分享了用 Muse 为全家人预订火车票的实际用法。",
+  "en_oneliner": "Corbits founder Kehaya shares how he used Muse to book train tickets for his whole family."
  }
 }
