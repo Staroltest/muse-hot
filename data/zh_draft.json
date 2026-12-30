@@ -34892,5 +34892,50 @@
   "zh_oneliner": "一篇中文报道提醒用户，今后与 Meta Muse 聊天时需留意潜在风险。",
   "en_oneliner": "A Chinese report warns users to be mindful of potential risks when chatting with Meta Muse from now on.",
   "en_title": "Be Careful When Chatting With Meta Muse From Now On"
+ },
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pem5JYk8yQ1ViQ2lWZnV3WklaWGxTeG03dVNFU2REZHV2Y3JMcFJpLTctMUVzMnZVM2dqMzlrS0Q4eHVCZkNLQ2ZKaW1HUjR4NUQzOVpQb01NQWhyZmduYlRBX1Q4NXN5cjMzWUM3SQ?oc=5": {
+  "zh_title": "Muse Glimmer 1.5 发布，支持 AMD Ryzen AI Max 与 Radeon GPU",
+  "zh_oneliner": "Muse Glimmer 1.5 新增对 AMD Ryzen AI Max 与 Radeon GPU 的支持，让用户能在 AMD 硬件上运行该模型。",
+  "en_oneliner": "Muse Glimmer 1.5 adds support for AMD Ryzen AI Max and Radeon GPUs, letting users run the model on AMD hardware."
+ },
+ "https://www.flowlab.im/articles/meta-muse-beginner-guide": {
+  "zh_title": "全网最全 Meta Muse 从 0 到 1 使用教程：注册配置、提示词项目、1:1 视频复刻与生图锁人",
+  "zh_oneliner": "这篇教程从注册配置讲起，介绍提示词项目、1:1 视频复刻与生图锁人的完整上手流程。",
+  "en_oneliner": "This tutorial starts with registration and setup, then walks through prompt projects, 1:1 video recreation, and keeping characters consistent in generated images.",
+  "en_title": "The Most Complete Meta Muse Guide from 0 to 1: Registration, Prompt Projects, 1:1 Video Recreation and Character-Locked Image Generation"
+ },
+ "https://www.flowlab.im/articles/muse-agent-spaces-video-guide": {
+  "zh_title": "2026 年 12 月最新版 Muse 保姆级教程：云电脑 Agent + Spaces 工作台 + Muse Video 2，小白也能一次跑通",
+  "zh_oneliner": "这篇 2026 年 12 月版教程手把手演示云电脑 Agent、Spaces 工作台与 Muse Video 2 的搭配用法。",
+  "en_oneliner": "This December 2026 step-by-step guide shows how to combine the cloud-computer Agent, the Spaces workspace, and Muse Video 2.",
+  "en_title": "December 2026 Muse Step-by-Step Guide: Cloud-Computer Agent + Spaces Workspace + Muse Video 2, Runnable on the First Try for Beginners"
+ },
+ "https://www.flowlab.im/articles/muse-video-2-anime-workflow": {
+  "zh_title": "Muse Video 2 动画实操：用免费版把 17 张 Midjourney 分镜做成 45 秒日语动画",
+  "zh_oneliner": "作者用免费版 Muse Video 2 把 17 张 Midjourney 分镜做成了一段 45 秒的日语动画，并分享实操过程。",
+  "en_oneliner": "The author used the free version of Muse Video 2 to turn 17 Midjourney storyboard frames into a 45-second Japanese anime clip and shares the hands-on process.",
+  "en_title": "Muse Video 2 Anime in Practice: Turning 17 Midjourney Storyboard Frames into a 45-Second Japanese Anime with the Free Version"
+ },
+ "https://www.flowlab.im/articles/muse-video-workflow-skills": {
+  "zh_title": "Muse 必装外挂：装 Skill、拼长视频、手机跑 AI 短剧，把 Muse 配成一支视频生产团队",
+  "zh_oneliner": "这篇文章介绍给 Muse 安装 Skill、拼接长视频和在手机上跑 AI 短剧的方法，把它配成一支视频生产团队。",
+  "en_oneliner": "This article covers installing Skills in Muse, stitching long videos, and running AI short dramas on a phone to turn Muse into a video production team.",
+  "en_title": "Essential Muse Add-Ons: Install Skills, Stitch Long Videos, Run AI Short Dramas on Your Phone, and Turn Muse into a Video Production Team"
+ },
+ "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HeUZETzFubUp3Z0VKNC15SFdwdmY0TDVTWGI2aUxHNU03bDF4NUZEdERydFFwLUtpZkMyQXhiN0Y2YXZpSDZSNnRvLWFsX2FIMkZocThQbjhtS2oyMkV1YTdQTTRFTnJTd0Ytd3RR?oc=5": {
+  "zh_title": "Meta AI 负责人因言论与 Muse 招募方式受到审视",
+  "zh_oneliner": "Meta AI 负责人近期的言论及其为 Muse 招募人才的方式引发外界审视与讨论。",
+  "en_oneliner": "The Meta AI chief's recent remarks and approach to recruiting for Muse have drawn scrutiny and discussion."
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE83V1JObkkxZDAtRGJGaEh2OTc2eHZDLXltWGNGWFI3S1RURUxkbjcwcm9QU2xOcGtQZF84RHBDR0l6U0pPZTFjY183SjVpNzJXNWZhb3NzTE1YQ1BBOVFZcEgzZzVPYkdwLVM0?oc=5": {
+  "zh_title": "Muse 视频走红后，Meta AI 负责人向设计师发出邀请",
+  "zh_oneliner": "一段 Muse 相关视频走红后，Meta AI 负责人向视频背后的设计师发出了邀请。",
+  "en_oneliner": "After a Muse-related video went viral, the Meta AI chief extended an invitation to the designer behind it."
+ },
+ "https://qiita.com/myurika-muse/items/5fac054166c2a1db7275": {
+  "zh_title": "地方建筑公司的现场监督试用 Meta AI 助手 Muse 一个月",
+  "zh_oneliner": "一位地方建筑公司的现场监督分享了试用 Meta AI 助手 Muse 一个月的心得。",
+  "en_oneliner": "A site supervisor at a regional construction company shares what it was like to use Meta's AI assistant Muse for a month.",
+  "en_title": "A Site Supervisor at a Regional Construction Company Tried Meta's AI Assistant Muse for a Month"
  }
 }
