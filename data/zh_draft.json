@@ -35079,5 +35079,35 @@
   "zh_oneliner": "德国消费者保护团体警告 Meta，称 Muse AI 代理的相关条款违法且不公平。",
   "en_oneliner": "A German consumer protection group has warned Meta, saying the terms for the Muse AI agent are unlawful and unfair.",
   "en_title": "German consumer group warns Meta, says Muse AI agent terms are unlawful and unfair"
+ },
+ "https://zenn.dev/petittomato/articles/omp-quoted-tool-calls": {
+  "zh_title": "9万美元的 Muse 攻击是何手法——从 omp 的修复代码推测",
+  "zh_oneliner": "作者从 omp 的修复代码反推一起涉及 Muse、金额达 9 万美元的攻击可能采用的手法。",
+  "en_oneliner": "The author works backward from omp's fix code to infer how an attack involving Muse and $90,000 may have been carried out.",
+  "en_title": "What was the technique behind the $90,000 Muse attack — inferred from omp's fix code"
+ },
+ "https://zenn.dev/k_motoki/articles/2f94b1edfa8131": {
+  "zh_title": "用 Raspberry Pi 5 点亮 SK6812 LED 灯带——自制 RP1 PIO 驱动与被线缆颜色误导的经历",
+  "zh_oneliner": "作者用 Raspberry Pi 5 自制 RP1 PIO 驱动点亮 SK6812 LED 灯带，并记录了被线缆颜色误导的排障过程。",
+  "en_oneliner": "The author lit an SK6812 LED strip with a Raspberry Pi 5 using a custom RP1 PIO driver and documented troubleshooting after being misled by cable colors.",
+  "en_title": "Lighting an SK6812 LED strip with a Raspberry Pi 5 — a custom RP1 PIO driver and being misled by cable colors"
+ },
+ "https://zenn.dev/gamimgpudding/articles/842610320411b7": {
+  "zh_title": "用一张 RTX 5060 Ti 16GB 以平均 124 tok/s 运行 Muse Glimmer 1.5 30B 的实测",
+  "zh_oneliner": "作者在一张 RTX 5060 Ti 16GB 显卡上运行 Muse Glimmer 1.5 30B，实测平均速度达到 124 tok/s。",
+  "en_oneliner": "The author ran Muse Glimmer 1.5 30B on a single RTX 5060 Ti 16GB graphics card and measured an average speed of 124 tok/s.",
+  "en_title": "Running Muse Glimmer 1.5 30B at an average of 124 tok/s on a single RTX 5060 Ti 16GB"
+ },
+ "https://zenn.dev/osei/articles/12ced847aff622": {
+  "zh_title": "粗略地让 dot、Claude Duet 与 Muse 做同一件购物任务试试",
+  "zh_oneliner": "作者把同一件购物任务分别交给 dot、Claude Duet 和 Muse，对比它们各自的表现。",
+  "en_oneliner": "The author gave the same shopping task to dot, Claude Duet, and Muse to compare how each of them handled it.",
+  "en_title": "Casually asking dot, Claude Duet, and Muse to do the same shopping task"
+ },
+ "https://qiita.com/ikuoikuo/items/7a2d7fec39098eab0b3e": {
+  "zh_title": "一位总半途而废、囤积 O'Reilly 书的工程师读完《数据密集型应用系统设计》的经历",
+  "zh_oneliner": "一位常半途而废、囤了不少 O'Reilly 书的工程师，分享自己终于读完《数据密集型应用系统设计》的过程。",
+  "en_oneliner": "An engineer who often gives up halfway and stockpiles O'Reilly books shares how they finally finished Designing Data-Intensive Applications.",
+  "en_title": "How an engineer who never finishes books and stockpiles O'Reilly titles finally read Designing Data-Intensive Applications"
  }
 }
