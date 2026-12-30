@@ -4548,9 +4548,14 @@ def build_feed_xml(site, items, lang="zh"):
             title = it.get("zh_title") or it["title"]
             desc = it.get("zh_oneliner") or ""
         pub = _pub_dt(it)
+        # 条目链接指本站详情页（订阅者回站产生页面加载，详情页内有原文链接）；
+        # 原文地址保留在 <source> 与简介末尾，不丢一键直达。
+        detail = site_url + ("/en/items/" if lang == "en" else "/items/") + it["id"] + ".html"
+        orig_label = "Original: " if lang == "en" else "原文："
+        full_desc = (desc + " " if desc else "") + orig_label + it["link"]
         items_xml += ("<item><title>" + esc(title) + "</title>"
-                      "<link>" + esc(it["link"]) + "</link>"
-                      "<description>" + esc(desc) + "</description>"
+                      "<link>" + esc(detail) + "</link>"
+                      "<description>" + esc(full_desc) + "</description>"
                       "<pubDate>" + rss_date(pub) + "</pubDate>"
                       "<guid isPermaLink=\"false\">" + esc(it["id"]) + "</guid>"
                       "<source url=\"" + esc(it["link"]) + "\">" + esc(SOURCE_NAME_EN.get(it.get("source_id", ""), it["source"]) if lang == "en" else it["source"]) + "</source>"
