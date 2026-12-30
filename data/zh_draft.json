@@ -35001,5 +35001,17 @@
   "zh_title": "Meta 被诉称其 Muse AI 智能体未经同意访问私人数据",
   "zh_oneliner": "一起诉讼指控 Meta 的 Muse 智能体在未获用户同意的情况下访问了私人数据，再次引发对智能体权限边界的关注。",
   "en_oneliner": "A lawsuit alleges Meta's Muse agent accessed private data without user consent, renewing scrutiny of agent permission boundaries."
+ },
+ "https://qiita.com/lijun830821/items/93a20e0d777a013d88ec": {
+  "zh_title": "AI 两次无声消失，于是给 Muse 定了 7 条员工规则：每天省 1 小时",
+  "zh_oneliner": "作者因 AI 两次无声中断，为 Muse 制定 7 条工作规则，称每天可节省约 1 小时。",
+  "en_oneliner": "After AI silently stopped twice, the author set seven work rules for Muse, saving about an hour a day.",
+  "en_title": "AI Silently Disappeared Twice, So I Set 7 Employee Rules for Muse: Saving an Hour a Day"
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aYUFILXlMQmJ3SDdYd0s2TUExTnhraXV3TXVQLVZwU2M1UWc3Q1R4c2tOVGV1NVRYMklYSEtXUGNpR0l6a2hjZVZFUHExaFlmOTJaWDJMd3pfdWJUeXdqXw?oc=5": {
+  "zh_title": "Meta Muse 黑五实测：AI 购物代理找得到货，成交仍须零售商放行",
+  "zh_oneliner": "黑五实测显示 Muse 购物代理能找到商品，但最终成交仍需零售商放行。",
+  "en_oneliner": "A Black Friday test found Muse's shopping agent can locate products, but completing a purchase still requires retailer approval.",
+  "en_title": "Meta Muse Black Friday Test: AI Shopping Agent Finds Products, but Purchases Still Need Retailer Approval"
  }
 }
