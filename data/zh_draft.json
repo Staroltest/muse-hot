@@ -35226,5 +35226,23 @@
   "zh_title": "Muse 用户起诉 Meta，指其 AI 未经许可读取 Signal 消息",
   "zh_oneliner": "一名 Muse 用户起诉 Meta，称其 AI 在未经许可的情况下读取了 Signal 消息，隐私争议再添新诉讼。",
   "en_oneliner": "A Muse user is suing Meta, alleging its AI read Signal messages without permission, adding a new lawsuit to the privacy controversy."
+ },
+ "https://zenn.dev/takaki2/articles/d9a90dd3fb1f88": {
+  "zh_title": "把 Muse 连到 PC 上试了试",
+  "zh_oneliner": "一位日本用户记录了把 Muse 接到个人电脑上使用的尝试过程。",
+  "en_oneliner": "A Japanese user documents trying to connect Muse to a personal computer.",
+  "en_title": "I Tried Connecting Muse to My PC"
+ },
+ "https://www.techrabbit.biz/51476": {
+  "zh_title": "Muse 技能怎么用？叫 Meta AI 做报告、PDF 和中文 Podcast 完整实测",
+  "zh_oneliner": "科技兔实测 Muse 技能，演示让它生成报告、PDF 与中文 Podcast，并说明下载、商用与免费额度。",
+  "en_oneliner": "TechRabbit tests Muse skills, showing report, PDF and Chinese podcast generation, plus download, commercial use and free-tier details.",
+  "en_title": "How to Use Muse Skills: Reports, PDFs and Chinese Podcasts Tested"
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQkppRzlyX05zYnBKUkVEME1jcUhYTFN1WGQxZElBVVZrVjdtWjlLVExoTXpXZ05xM3FTTGoxTHlER0UyZmNsb3BLRzI1alhOdEYyQnpOTHcwZzJNbzcyNEVoZFRNS1h3ZEpwcy1Ra3ZEMXYtR0plaUc3VFRtT1hyUHd6M0VLZw?oc=5": {
+  "zh_title": "Meta 因 AI 助手 Muse 在德国面临法律警告",
+  "zh_oneliner": "报道称 Meta 的 AI 助手 Muse 在德国收到法律警告，涉及智能体条款与用户权益。",
+  "en_oneliner": "Meta reportedly faces a legal warning in Germany over its Muse AI assistant, concerning agent terms and user rights.",
+  "en_title": "Meta Faces Legal Warning in Germany Over Muse AI Assistant"
  }
 }
