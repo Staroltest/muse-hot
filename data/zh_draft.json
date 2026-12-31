@@ -35309,5 +35309,11 @@
   "zh_title": "日本用户一夜自制 Muse Charm 花费 8,404 日元，台湾入门约 1,159 新台币",
   "zh_oneliner": "一名日本用户用 8,404 日元在一夜之间自制了 Muse Charm，报道还提到台湾的入门成本约为 1,159 新台币。",
   "en_oneliner": "A Japanese user built a DIY Muse Charm overnight for 8,404 yen, with the report also noting a starting cost of about NT$1,159 in Taiwan."
+ },
+ "https://qiita.com/mayochan32/items/12d91f0cdec101166986": {
+  "zh_title": "用 Muse×ElevenLabs×ESP32 终端打造会说日语的 AI 设备",
+  "zh_oneliner": "作者用 Muse、ElevenLabs 与 ESP32 终端做了一台能用日语对话的 AI 设备，并分享了搭建过程。",
+  "en_oneliner": "The author built a Japanese-speaking AI device using Muse, ElevenLabs, and an ESP32 terminal, and shares how it was put together.",
+  "en_title": "Building a Japanese-Speaking AI Device with Muse, ElevenLabs, and an ESP32 Terminal"
  }
 }
