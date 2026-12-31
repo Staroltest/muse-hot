@@ -35374,5 +35374,16 @@
   "zh_title": "Meta 的 Muse 正在赢得 Claude 重度用户，这对 Anthropic 是坏消息",
   "zh_oneliner": "文章称 Meta 的 Muse 正吸引 Claude 的重度用户转投，这对 Anthropic 构成竞争压力。",
   "en_oneliner": "The article says Meta's Muse is drawing over Claude power users, putting competitive pressure on Anthropic."
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXhQanhjd3hfY1o0QjVnRmlaWGNma0laTHZpRXZ2Wk9iclpfNFg2TTN6UW5ZMWRldVpoOE0yRnVMa3VrdU5BZGFNbEdsTXJYanBCRGFDTlJKRDRNSkkzRkRkay1uLUd3cjNGZGx6N2NxVVlvLW8tbkJlMDlGX3ZtenBuU0hNNlJoMVlkQU5kLW8tNC1OVEdTcmRLajdGZGxpd3UwRE1KV1lLNmVOWFE?oc=5": {
+  "zh_title": "亚马逊与 AI 购物智能体 Instinct 合作：Meta 的 Muse 会是下一个吗？",
+  "zh_oneliner": "文章探讨亚马逊与 AI 购物智能体 Instinct 的合作，并猜测 Meta 的 Muse 是否可能成为下一个合作对象。",
+  "en_oneliner": "The article looks at Amazon's partnership with AI shopping agent Instinct and asks whether Meta's Muse could be next."
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90Q0tHYkRKQ3NZb2F6bG9fUUxRYU1GdDI2ekRvZHRud0N1X0VIWVNGTmREaFJOSTJjNTJXbklBamViaTFqTjlTYkNxSzUycENZSzE0X1NuVjNlVTd5NWVB?oc=5": {
+  "zh_title": "Meta Muse 实时数字人拆解：手持 AI 硬件与低延迟语音链路设计",
+  "zh_oneliner": "文章拆解 Meta Muse 实时数字人的实现，重点分析手持 AI 硬件与低延迟语音链路的设计。",
+  "en_oneliner": "The article breaks down how Meta Muse's real-time digital human works, focusing on its handheld AI hardware and low-latency voice pipeline design.",
+  "en_title": "Breaking Down Meta Muse's Real-Time Digital Human: Handheld AI Hardware and Low-Latency Voice Pipeline Design"
  }
 }
