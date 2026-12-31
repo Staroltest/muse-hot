@@ -35254,5 +35254,11 @@
   "zh_title": "Meta AI 负责人泄露言论与公司对 Muse 的宣传相冲突",
   "zh_oneliner": "有报道称 Meta AI 负责人被泄露的内部言论，与公司对外宣传 Muse 时的说法并不一致，引发外界对 Muse 定位的讨论。",
   "en_oneliner": "A report says leaked internal comments from Meta's AI chief do not match how the company pitches Muse publicly, prompting discussion about Muse's positioning."
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4Wk1RUEU4OEVVNXV4YzlnbWk4TVphSFhGb3plNEx3cXZYSGtUMnliMnMwNXJOem5uSHlxMndSdi1vczk1NWdxandscWdBM1VaNkVxclFidzkwWVQ4R3pn?oc=5": {
+  "zh_title": "Meta Muse、WorkBuddy、豆包工作三款智能体选型对比：任务闭环度与场景适配",
+  "zh_oneliner": "这篇对比从任务闭环程度和场景适配两个角度，帮读者在 Meta Muse、WorkBuddy 与豆包工作三款智能体之间做选型。",
+  "en_oneliner": "This comparison weighs Meta Muse, WorkBuddy, and Doubao Work on task completion and scenario fit to help readers choose among the three agents.",
+  "en_title": "Meta Muse vs WorkBuddy vs Doubao Work: Comparing Three Agents on Task Completion and Scenario Fit"
  }
 }
