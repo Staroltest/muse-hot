@@ -35260,5 +35260,16 @@
   "zh_oneliner": "这篇对比从任务闭环程度和场景适配两个角度，帮读者在 Meta Muse、WorkBuddy 与豆包工作三款智能体之间做选型。",
   "en_oneliner": "This comparison weighs Meta Muse, WorkBuddy, and Doubao Work on task completion and scenario fit to help readers choose among the three agents.",
   "en_title": "Meta Muse vs WorkBuddy vs Doubao Work: Comparing Three Agents on Task Completion and Scenario Fit"
+ },
+ "https://qiita.com/BESTMUSIC/items/4f5b067d7562ecffaa59": {
+  "zh_title": "【2026年回顾】Meta 的这一年：从 Muse Spark 开始的 Muse 系列与个人 AI 智能体 Muse",
+  "zh_oneliner": "作者回顾 Meta 在 2026 年以 Muse Spark 开启的 Muse 系列，以及面向个人的 AI 智能体 Muse 的发展。",
+  "en_oneliner": "The author looks back on Meta's 2026 Muse series, starting with Muse Spark, and the personal AI agent Muse.",
+  "en_title": "[2026 in Review] Meta's Year: The Muse Series That Began with Muse Spark and the Personal AI Agent Muse"
+ },
+ "https://www.youtube.com/shorts/qAlBuarzmTA": {
+  "zh_title": "Muse AI 能记住你告诉它的任何事吗？——第 3 部分",
+  "zh_oneliner": "这条短视频继续探讨 Muse AI 能否记住用户告诉它的信息。",
+  "en_oneliner": "This short video continues exploring whether Muse AI can remember what users tell it."
  }
 }
