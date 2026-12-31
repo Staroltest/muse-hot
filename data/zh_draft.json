@@ -35331,5 +35331,15 @@
   "zh_oneliner": "一位Claude重量级用户转投Muse，显示Meta在AI智能体竞争中正显露赶超Anthropic的势头。",
   "en_oneliner": "A prominent Claude user switching to Muse suggests Meta is gaining ground on Anthropic in the AI agent race.",
   "en_title": "Prominent Claude user switches to Muse as Meta gains on Anthropic"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2xOdlNoN1lFaUFmRzREV3dUMkxCRVQxUU5FdDY5NENseVRFZGE4Vkg4YmlKVzUxaUlHWWhkeEtBUkJ0cmExWlZCaG9ySU8tWHBCSk9yaFFTS25BSXNnUWtnRFRiRnF4UldGbG1TT3liLWpSUVI3bWdSWGFkaTBoQ1c3Nmo2TTY5cW9pOWU4UUt3YVJablpfLTN4b1ZzMFRiRUJSZV9nZw?oc=5": {
+  "zh_title": "从 OpenClaw 到 Muse，2026 年是 AI 智能体之年",
+  "zh_oneliner": "CNET 回顾 2026 年 AI 智能体的发展，指出从 OpenClaw 到 Muse 等产品让智能体成为这一年的主角。",
+  "en_oneliner": "CNET looks back on AI agents in 2026, noting that products from OpenClaw to Muse made agents the stars of the year."
+ },
+ "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels": {
+  "zh_title": "TLX 内核将 Muse Spark Open 在 AMD MI350X 上的解码延迟降低 61%",
+  "zh_oneliner": "PyTorch 博客介绍 TLX 内核优化，使 Muse Spark Open 在 AMD MI350X 上的解码延迟降低 61%。",
+  "en_oneliner": "A PyTorch blog post introduces TLX kernel optimizations that cut Muse Spark Open decode latency by 61% on AMD MI350X."
  }
 }
