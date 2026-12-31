@@ -35351,5 +35351,11 @@
   "zh_title": "超越 AI 资本开支：RGA 指出 Meta Platforms（META）的 Muse 正在显现应用价值",
   "zh_oneliner": "RGA 认为 Meta 的 Muse 正开始体现应用层价值，投资讨论正从 AI 资本开支转向实际应用回报。",
   "en_oneliner": "RGA argues that Meta's Muse is beginning to show application-layer value, as investment discussion shifts from AI capital spending toward real application returns."
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RUHZqZlhwV0txNDBwa3BMcHJSZzRpMnNvaFQyczNrcTNMQ2ZDaHhqXzBSaGkwSzBpdDFEQlhCQW1oSWNaUzc5Z0hlZVVZME5UZXlhU0RwM3BBY2k4M3dv?oc=5": {
+  "zh_title": "从 Muse Spark 1.3 看 AI 智能体效率优化：工程实践与避坑指南",
+  "zh_oneliner": "一篇中文技术博客借 Muse Spark 1.3 讨论 AI 智能体的效率优化，分享工程实践经验与常见坑的规避方法。",
+  "en_oneliner": "A Chinese tech blog uses Muse Spark 1.3 to discuss AI agent efficiency optimization, sharing engineering practices and pitfalls to avoid.",
+  "en_title": "AI Agent Efficiency Optimization Through Muse Spark 1.3: Engineering Practices and Pitfall Guide"
  }
 }
