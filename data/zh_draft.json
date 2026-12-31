@@ -35293,5 +35293,11 @@
   "zh_title": "Muse WhatsApp 指南（摘要）：如何在 WhatsApp 中关闭 Meta Muse",
   "zh_oneliner": "一篇 Medium 指南汇总了在 WhatsApp 里关闭 Meta Muse 的操作步骤，适合不想在聊天中看到 Muse 入口的用户参考。",
   "en_oneliner": "A Medium guide summarizing the steps to turn off Meta Muse in WhatsApp, for users who do not want to see the Muse entry point in their chats."
+ },
+ "https://qiita.com/DaddyDaddy/items/3604e77902c941a6eec0": {
+  "zh_title": "交给 Muse 部署 Power Apps Code Apps 的尝试",
+  "zh_oneliner": "作者把 Power Apps Code Apps 的部署工作交给 Muse 完成，并记录了这次尝试的过程。",
+  "en_oneliner": "The author handed deployment of a Power Apps Code App to Muse and documented how the attempt went.",
+  "en_title": "Letting Muse Deploy a Power Apps Code App"
  }
 }
