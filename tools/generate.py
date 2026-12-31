@@ -4688,7 +4688,7 @@ def build_manifest(site):
     return json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
 
 
-def build_llms_txt(site, cats, today_iso):
+def build_llms_txt(site, cats, today_iso, lang="zh"):
     """llms.txt：站点说明 + 机器可读入口 + 分类（分类取自 config.json）。
 
     介绍段首行取 site.tagline（建站时改成新站自己的一句话）；其余为通用
@@ -4701,20 +4701,25 @@ def build_llms_txt(site, cats, today_iso):
     mirror_url = (site.get("mirror_url") or "").rstrip("/")
     mcp_url = site.get("mcp_url") or ""
     tagline = site.get("tagline") or ""
+    en = lang == "en"
+    prefix = "/en" if en else ""
     intro_lines = []
-    if tagline:
+    if tagline and not en:
         intro_lines.append(f"> {tagline}")
     intro_lines += [
         f"> {name} is a daily curated digest. Every day it collects public news",
         "> from RSS sources, scores them by rules, and publishes the top items",
-        "> in Chinese with a one-line summary and a link to the original article.",
+        ("> in English with a one-line summary and a link to the original article."
+         if en else
+         "> in Chinese with a one-line summary and a link to the original article."),
         "> It does not republish full text.",
-        f"> Site: {site_url}/",
+        f"> Site: {site_url}{prefix}/",
     ]
     if mirror_url:
         intro_lines.append(f"> Mirror: {mirror_url}/")
     intro_lines += [
-        "> Language: Chinese (zh-CN). English version: /en/.",
+        ("> Language: English (en). Chinese version: /."
+         if en else "> Language: Chinese (zh-CN). English version: /en/."),
         f"> Updated: {today_iso}",
     ]
     intro_txt = "\n".join(intro_lines)
@@ -4751,15 +4756,16 @@ def build_llms_txt(site, cats, today_iso):
 
 ## About
 
-- About: {site_url}/about.html
-- English version: {site_url}/en/
-- Topics: {site_url}/topics.html
-- Daily digest: {site_url}/daily.html
-- Hot list: {site_url}/hot.html
-- All items: {site_url}/all.html
+- About: {site_url}{prefix}/about.html
+- {"Chinese" if en else "English"} version: {site_url}{"" if en else "/en"}/
+- Topics: {site_url}{prefix}/topics.html
+- Daily digest: {site_url}{prefix}/daily.html
+- Hot list: {site_url}{prefix}/hot.html
+- All items: {site_url}{prefix}/all.html
 - SEO/GEO self-check: {site_url}/geo-audit.html
-- RSS feed: {site_url}/feed.xml
-- English RSS feed: {site_url}/en/feed.xml
+- RSS feed: {site_url}{prefix}/feed.xml
+- {"Chinese" if en else "English"} RSS feed: {site_url}{"" if en else "/en"}/feed.xml
+- llms.txt ({"Chinese" if en else "English"}): {site_url}{"" if en else "/en"}/llms.txt
 - Sitemap: {site_url}/sitemap.xml
 {mcp_section}
 ## Categories
@@ -5567,6 +5573,9 @@ def main():
     # llms.txt：每轮重写，给 AI 客户端的站点说明 + 机器可读入口
     with open(os.path.join(root, "llms.txt"), "w", encoding="utf-8") as f:
         f.write(build_llms_txt(site, cats, today_iso))
+    os.makedirs(os.path.join(root, "en"), exist_ok=True)
+    with open(os.path.join(root, "en", "llms.txt"), "w", encoding="utf-8") as f:
+        f.write(build_llms_txt(site, cats, today_iso, lang="en"))
     print(f"fetch: {fetched} items parsed from {len(sources) - len(failed)}/{len(sources)} sources"
           + (f"; failed: {failed}" if failed else ""))
     print(f"history: {len(history)} items; 7d: {len(last_7d)}; "
