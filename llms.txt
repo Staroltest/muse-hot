@@ -13,14 +13,15 @@
 ## About
 
 - About: https://muse-hot.pages.dev/about.html
-- English version: https://muse-hot.pages.dev/en/
+- Chinese version: https://muse-hot.pages.dev/
 - Topics: https://muse-hot.pages.dev/topics.html
 - Daily digest: https://muse-hot.pages.dev/daily.html
 - Hot list: https://muse-hot.pages.dev/hot.html
 - All items: https://muse-hot.pages.dev/all.html
 - SEO/GEO self-check: https://muse-hot.pages.dev/geo-audit.html
 - RSS feed: https://muse-hot.pages.dev/feed.xml
-- English RSS feed: https://muse-hot.pages.dev/en/feed.xml
+- Chinese RSS feed: https://muse-hot.pages.dev/feed.xml
+- llms.txt (Chinese): https://muse-hot.pages.dev/llms.txt
 - Sitemap: https://muse-hot.pages.dev/sitemap.xml
 
 ## For AI clients (MCP)

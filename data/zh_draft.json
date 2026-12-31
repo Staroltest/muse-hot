@@ -35357,5 +35357,17 @@
   "zh_oneliner": "一篇中文技术博客借 Muse Spark 1.3 讨论 AI 智能体的效率优化，分享工程实践经验与常见坑的规避方法。",
   "en_oneliner": "A Chinese tech blog uses Muse Spark 1.3 to discuss AI agent efficiency optimization, sharing engineering practices and pitfalls to avoid.",
   "en_title": "AI Agent Efficiency Optimization Through Muse Spark 1.3: Engineering Practices and Pitfall Guide"
+ },
+ "https://qiita.com/myurika-muse/items/35d284591871694b35c5": {
+  "zh_title": "用 Muse 为自己打造 Evernote＋NotebookLM 的故事",
+  "zh_oneliner": "作者讲述如何用 Muse 打造专属于自己的 Evernote 与 NotebookLM 式工具。",
+  "en_oneliner": "The author describes building their own Evernote- and NotebookLM-style tools with Muse.",
+  "en_title": "Building My Own Evernote and NotebookLM with Muse"
+ },
+ "https://friendica.helvetet.eu/display/a7e70941-f40681ac-11220afc3d4b0af1": {
+  "zh_title": "新年到了，我让一位 AI 智能体负责规划",
+  "zh_oneliner": "作者在新年之际把规划工作交给了 AI 智能体。",
+  "en_oneliner": "The author handed their New Year planning over to an AI agent.",
+  "en_title": "New Year, and I Asked an AI Agent to Handle the Planning"
  }
 }
