@@ -35443,5 +35443,11 @@
   "zh_title": "留鲻鱼头的 Meta Muse 表情包人物低声说出刻薄话",
   "zh_oneliner": "一则以留鲻鱼头的 Meta Muse 表情包人物为主角的内容，呈现其低声说出刻薄话的画面。",
   "en_oneliner": "A piece featuring a mulleted Meta Muse meme character muttering a mean message."
+ },
+ "https://liteink.tw/notes/muse-glimmer-local-test": {
+  "zh_title": "16GB 显卡能装 Muse Glimmer 1.5 吗？从下载安装到三张显卡实测，对比 Qwen4",
+  "zh_oneliner": "作者在三张 16GB 与 32GB 显卡上实测本地运行 Muse Glimmer 1.5，记录安装、速度与上下文设置，并与 Qwen4 对比。",
+  "en_title": "Can a 16GB GPU Run Muse Glimmer 1.5? Install and Three-GPU Test vs Qwen4",
+  "en_oneliner": "A hands-on test of running Muse Glimmer 1.5 locally on three GPUs, covering setup, speed and context settings, compared with Qwen4."
  }
 }

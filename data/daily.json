@@ -5,7 +5,7 @@
  "date": "2027年01月01日",
  "date_iso": "2027-01-01",
  "issue": 48,
- "generated_at": "2026-12-31T22:17:20.528867+00:00",
+ "generated_at": "2026-12-31T23:50:01.884175+00:00",
  "summary": "过去 24 小时共收录 28 条动态，精选 10 条（教程指南 1 条、真实用法 5 条、新闻动态 4 条）。头条：Muse WhatsApp 指南（摘要）：如何在 WhatsApp 中关闭 Meta Muse。",
  "summary_en": "In the past 24 hours, 28 items collected, 10 featured (Guides & tutorials 1, Real-world uses 5, News 4). Headline: Muse WhatsApp Guide (Summary): How to Turn Off Meta Muse in WhatsApp.",
  "items": [
@@ -31,9 +31,9 @@
    "reason_en": "About Guides · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 66.6,
+   "hot_score": 65.7,
    "prev_rank": 3,
-   "prev_hot_score": 66.7
+   "prev_hot_score": 65.7
   },
   {
    "id": "d9c2ff5e0ec3e24334f6c45a87dbf0b5bcc33628",
@@ -55,9 +55,9 @@
    "reason_en": "Published within 6 hours · Related to this topic",
    "is_new": true,
    "trend": "same",
-   "hot_score": 72.9,
+   "hot_score": 71.9,
    "prev_rank": 1,
-   "prev_hot_score": 72.9
+   "prev_hot_score": 71.9
   },
   {
    "id": "4fb0476004bdd52d231ebe9437b65aa8b27bd9bc",
@@ -79,9 +79,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 58.7,
-   "prev_rank": 16,
-   "prev_hot_score": 58.7
+   "hot_score": 57.9,
+   "prev_rank": 15,
+   "prev_hot_score": 57.9
   },
   {
    "id": "57eb105245368ad876dffd4ade07f97f0a7285dc",
@@ -103,7 +103,7 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.8,
+   "hot_score": 59.9,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -127,9 +127,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.2,
-   "prev_rank": 15,
-   "prev_hot_score": 60.2
+   "hot_score": 59.3,
+   "prev_rank": 14,
+   "prev_hot_score": 59.3
   },
   {
    "id": "32c89b09831197ffc4e13438e24e78347a5baad6",
@@ -151,9 +151,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.0,
-   "prev_rank": 13,
-   "prev_hot_score": 62.0
+   "hot_score": 61.1,
+   "prev_rank": 12,
+   "prev_hot_score": 61.1
   },
   {
    "id": "e74349d801dcbdb3a5dafecf0a033bd9c81fa43d",
@@ -175,9 +175,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.6,
-   "prev_rank": 12,
-   "prev_hot_score": 62.7
+   "hot_score": 61.7,
+   "prev_rank": 11,
+   "prev_hot_score": 61.8
   },
   {
    "id": "6d3bd074e3e2898c45e9cee939135aef1aa57e9d",
@@ -199,9 +199,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.6,
-   "prev_rank": 11,
-   "prev_hot_score": 63.7
+   "hot_score": 62.7,
+   "prev_rank": 10,
+   "prev_hot_score": 62.8
   },
   {
    "id": "bb766cccba9e3c964dd24d75f301b5641741aec1",
@@ -223,9 +223,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 57.7,
-   "prev_rank": 18,
-   "prev_hot_score": 57.8
+   "hot_score": 56.9,
+   "prev_rank": 17,
+   "prev_hot_score": 57.0
   },
   {
    "id": "4bb1962f90f198495abcc863ce4971c21cabea3f",
@@ -247,9 +247,9 @@
    "reason_en": "Published within 24 hours · Related to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 64.5,
-   "prev_rank": 10,
-   "prev_hot_score": 64.6
+   "hot_score": 63.6,
+   "prev_rank": 9,
+   "prev_hot_score": 63.7
   }
  ]
 }
