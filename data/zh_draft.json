@@ -35449,5 +35449,17 @@
   "zh_oneliner": "作者在三张 16GB 与 32GB 显卡上实测本地运行 Muse Glimmer 1.5，记录安装、速度与上下文设置，并与 Qwen4 对比。",
   "en_title": "Can a 16GB GPU Run Muse Glimmer 1.5? Install and Three-GPU Test vs Qwen4",
   "en_oneliner": "A hands-on test of running Muse Glimmer 1.5 locally on three GPUs, covering setup, speed and context settings, compared with Qwen4."
+ },
+ "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81dXdSSGxwZ1RfWFdkNmxENWFWWVNhN0YyVHpNYXZqS2pKUTlsNC02YjhrWG8wRTdUSDRZanlRQ3p1UTNVYjMwbTFlaGVVMDJVeFE?oc=5": {
+  "zh_title": "扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售，消息称售价 299 美元",
+  "zh_oneliner": "Meta 首席执行官扎克伯格宣布 AI 硬件 Muse Charm 本周发售，消息称其售价为 299 美元。",
+  "en_oneliner": "Meta CEO Mark Zuckerberg announced that the AI hardware Muse Charm will go on sale this week, reportedly priced at $299.",
+  "en_title": "Zuckerberg announces Meta AI hardware Muse Charm goes on sale this week, reportedly priced at $299"
+ },
+ "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01dXkxTG1teXhlUEdNLXNCa3Brd3dsMXJQUl9INldlQ0FONzYxQ3YtOGllOWJlZGNiNWtQaE5ZcTVoaUdBUVhXWUdRcGlnZmViX0t6U21OZ0dWZXA2MVE?oc=5": {
+  "zh_title": "Meta AI 硬件 Muse Charm 本周发售，售价或为 299 美元",
+  "zh_oneliner": "Meta 的 AI 硬件 Muse Charm 本周发售，售价可能为 299 美元。",
+  "en_oneliner": "Meta's AI hardware Muse Charm goes on sale this week, possibly priced at $299.",
+  "en_title": "Meta AI hardware Muse Charm goes on sale this week, possibly priced at $299"
  }
 }
