@@ -35506,5 +35506,16 @@
   "zh_oneliner": "作者记录了用 Muse Gadget SDK 与专用 WSL 配置，让 Windows 桌面吉祥物成为与 Muse 语音对话入口的实现过程。",
   "en_oneliner": "The author documents using the Muse Gadget SDK with a dedicated WSL setup to turn a Windows desktop mascot into a voice-chat entry point for Muse.",
   "en_title": "Talk to a Windows PC desktop mascot to start a voice conversation with Muse — implementation notes on the Muse Gadget SDK with a dedicated WSL setup"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUm5uQWV2d0k0UjRGejkzVklGdGNGaWJNMFMxSUJNY0NNOWUxb3pGcHNxWk9sb3RTZGlPeEN6d2p6dG01ZXEwY0hiSzQ1TndQcWRPNDJWTGJxWXZReUtB?oc=5": {
+  "zh_title": "Muse能带火国内个人AI智能体吗？从搭建到避坑的实战指南",
+  "zh_oneliner": "文章探讨 Muse 能否推动国内个人 AI 智能体走热，并分享从搭建到避坑的实战经验。",
+  "en_oneliner": "The article explores whether Muse can popularize personal AI agents in China and shares practical lessons from setup to avoiding pitfalls.",
+  "en_title": "Can Muse Popularize Personal AI Agents in China? A Practical Guide From Setup to Avoiding Pitfalls"
+ },
+ "https://dev.to/mochibear6144/muse-approval-cards-summary-where-to-find-them-and-how-to-stop-getting-stuck-4b73": {
+  "zh_title": "Muse 审批卡片（总结）：在哪里找，以及如何避免卡住",
+  "zh_oneliner": "文章总结 Muse 审批卡片的查找位置，并说明遇到审批卡住时如何处理。",
+  "en_oneliner": "The article summarizes where to find Muse approval cards and how to get unstuck when approvals block progress."
  }
 }
