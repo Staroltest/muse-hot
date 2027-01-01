@@ -35517,5 +35517,15 @@
   "zh_title": "Muse 审批卡片（总结）：在哪里找，以及如何避免卡住",
   "zh_oneliner": "文章总结 Muse 审批卡片的查找位置，并说明遇到审批卡住时如何处理。",
   "en_oneliner": "The article summarizes where to find Muse approval cards and how to get unstuck when approvals block progress."
+ },
+ "https://www.youtube.com/watch?v=hdbskb25wMI": {
+  "zh_title": "眼镜上的 Muse AI：美国 Beta 版正在推出——你会得到什么、失去什么",
+  "zh_oneliner": "介绍 Muse AI 登陆智能眼镜的美国 Beta 版，梳理新增功能与取舍，帮用户判断是否值得开启。",
+  "en_oneliner": "Introduces the US beta of Muse AI on smart glasses, outlining new features and trade-offs to help users decide whether to enable it."
+ },
+ "https://www.youtube.com/shorts/gT3ysSaJrC0": {
+  "zh_title": "Muse AI 能确保你永不错过生日吗？——第 4 部分",
+  "zh_oneliner": "演示用 Muse AI 设置生日提醒的方法，适合想靠 AI 智能体管好重要日期的用户参考。",
+  "en_oneliner": "Shows how to set up birthday reminders with Muse AI, a handy reference for users who want an AI agent to track important dates."
  }
 }
