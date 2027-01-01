@@ -35461,5 +35461,11 @@
   "zh_oneliner": "Meta 的 AI 硬件 Muse Charm 本周发售，售价可能为 299 美元。",
   "en_oneliner": "Meta's AI hardware Muse Charm goes on sale this week, possibly priced at $299.",
   "en_title": "Meta AI hardware Muse Charm goes on sale this week, possibly priced at $299"
+ },
+ "https://qiita.com/d_yan/items/7585e0dc4556a9c793f8": {
+  "zh_title": "用 Muse 做「Qiita View数推移」空间：把 Qiita 文章浏览量走势画成图表的提示词",
+  "zh_oneliner": "一位作者分享了用 Muse 搭建空间的提示词，可将 Qiita 文章的浏览量变化绘制成趋势图。",
+  "en_oneliner": "An author shares a prompt for building a Muse Space that charts how a Qiita article's view count changes over time.",
+  "en_title": "Prompt to Build a \"Qiita View Count Trend\" Space with Muse That Graphs Qiita Article Views"
  }
 }
