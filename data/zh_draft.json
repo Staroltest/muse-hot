@@ -35478,5 +35478,10 @@
   "zh_oneliner": "一位作者分享只用智能手机、借助 AI 智能体的云虚拟机完成 Android 应用开发并在真机上验证的经历。",
   "en_oneliner": "An author shares how they built an Android app and verified it on a real device using only a smartphone and an AI agent's cloud VM.",
   "en_title": "Building an Android App and Verifying It on a Real Device with Only a Smartphone — Completing Everything on an AI Agent's Cloud VM"
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/1b55003fd1f80c1922100aa2a2cde4b248f2016f": {
+  "zh_title": "musegadgetstest：设备结束音频时重置 txType，避免交错的语音片段串扰",
+  "zh_oneliner": "Muse gadget SDK 的一次提交在设备端音频结束时重置传输类型，以免交错出现的语音片段互相干扰。",
+  "en_oneliner": "A Muse gadget SDK commit resets the transmission type when device-ended audio finishes, so interleaved voice segments do not interfere with each other."
  }
 }
