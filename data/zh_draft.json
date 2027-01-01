@@ -35483,5 +35483,11 @@
   "zh_title": "musegadgetstest：设备结束音频时重置 txType，避免交错的语音片段串扰",
   "zh_oneliner": "Muse gadget SDK 的一次提交在设备端音频结束时重置传输类型，以免交错出现的语音片段互相干扰。",
   "en_oneliner": "A Muse gadget SDK commit resets the transmission type when device-ended audio finishes, so interleaved voice segments do not interfere with each other."
+ },
+ "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnVFB4aW1wT0dZZHFndVF0MmtpVkxiUkIxR3NidFh5TFBQeWNiSGw5STM2OV9FaGhxamF4S1FjR1VIS05NZ29lRVFNajczM2c?oc=5": {
+  "zh_title": "Meta拟2027年上半年推企业版Muse，同步扩大WhatsApp与模型变现",
+  "zh_oneliner": "Meta计划在2027年上半年推出企业版Muse，并同步推进WhatsApp与模型服务的变现。",
+  "en_oneliner": "Meta plans to launch an enterprise edition of Muse in the first half of 2027 while expanding monetization for WhatsApp and its models.",
+  "en_title": "Meta plans enterprise Muse launch in first half of 2027, expanding WhatsApp and model monetization"
  }
 }
