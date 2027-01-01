@@ -35564,5 +35564,10 @@
   "zh_title": "我的 Muse AI 智能体会编辑自己的记忆：我们如何让这件事变得安全",
   "zh_oneliner": "作者用七个 Markdown 文件定义 Muse 智能体的身份、用户画像与记忆，并介绍如何让智能体安全地修改自身记忆。",
   "en_oneliner": "The author uses seven Markdown files to define the Muse agent's identity, the user profile, and its memory, and explains how to let the agent edit its own memory safely."
+ },
+ "https://medium.com/@sj_innovation/when-ai-agents-coordinate-inside-metas-muse-network-sj-innovation-fbb16f94f1fa?source=rss------muse-5": {
+  "zh_title": "当 AI 智能体开始协同：走进 Meta 的 Muse 网络",
+  "zh_oneliner": "文章介绍 Meta 的 Muse 智能体网络如何让多个 AI 智能体协同工作，以及这种协作方式的运作思路。",
+  "en_oneliner": "The article explains how Meta's Muse agent network lets multiple AI agents work together and how that collaboration is designed to operate."
  }
 }
