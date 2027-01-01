@@ -35580,5 +35580,10 @@
   "zh_oneliner": "文章借Meta Muse讨论个人AI代理如何从回答问题走向替用户处理实际事务。",
   "en_oneliner": "The article uses Meta Muse to examine how personal AI agents are moving from answering questions to handling real tasks for users.",
   "en_title": "When AI Starts Getting Things Done for You: Personal AI Agents Through Meta Muse"
+ },
+ "https://www.allthingsmuse.com/articles/muse-japan-connectors-ten-partners": {
+  "zh_title": "Muse 新增七个日本连接器，日本合作伙伴增至十家",
+  "zh_oneliner": "Muse 新增七个面向日本的连接器，使其在日本的合作伙伴总数达到十家，方便用户连接更多本地服务。",
+  "en_oneliner": "Muse has added seven Japan-focused connectors, bringing its total number of Japanese partners to ten and making it easier to connect to more local services."
  }
 }
