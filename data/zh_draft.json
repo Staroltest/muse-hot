@@ -35495,5 +35495,10 @@
   "zh_oneliner": "作者只用 Android 手机配合 Muse，把自己做的儿童学习网站发布到了 Cloudflare Pages。",
   "en_oneliner": "The author used only an Android phone with Muse to publish a children's learning website on Cloudflare Pages.",
   "en_title": "Publishing a Website to Cloudflare Pages with Muse Using Only an Android Phone"
+ },
+ "https://na.social/@csb/117884977056307769": {
+  "zh_title": "用户吐槽 MetaMuse 糟糕又不可靠：称它总说“抱歉，我帮不了你”",
+  "zh_oneliner": "一位 Mastodon 用户发帖批评 MetaMuse 表现糟糕且不可靠，称它经常以无法帮忙为由拒绝请求。",
+  "en_oneliner": "A Mastodon user criticized MetaMuse as poor and unreliable, saying it often refuses requests by claiming it cannot help."
  }
 }
