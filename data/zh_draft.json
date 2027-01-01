@@ -35500,5 +35500,11 @@
   "zh_title": "用户吐槽 MetaMuse 糟糕又不可靠：称它总说“抱歉，我帮不了你”",
   "zh_oneliner": "一位 Mastodon 用户发帖批评 MetaMuse 表现糟糕且不可靠，称它经常以无法帮忙为由拒绝请求。",
   "en_oneliner": "A Mastodon user criticized MetaMuse as poor and unreliable, saying it often refuses requests by claiming it cannot help."
+ },
+ "https://qiita.com/yuji-arakawa/items/84496c12f7109da7649e": {
+  "zh_title": "和 Windows PC 桌面吉祥物说话，开启与 Muse 的语音对话——Muse Gadget SDK × 专用 WSL 配置实现记录",
+  "zh_oneliner": "作者记录了用 Muse Gadget SDK 与专用 WSL 配置，让 Windows 桌面吉祥物成为与 Muse 语音对话入口的实现过程。",
+  "en_oneliner": "The author documents using the Muse Gadget SDK with a dedicated WSL setup to turn a Windows desktop mascot into a voice-chat entry point for Muse.",
+  "en_title": "Talk to a Windows PC desktop mascot to start a voice conversation with Muse — implementation notes on the Muse Gadget SDK with a dedicated WSL setup"
  }
 }
