@@ -35601,5 +35601,10 @@
   "zh_title": "Linux：MuseTurn 中忽略非字符串类型的父级 ID（#1053）（#1054）",
   "zh_oneliner": "Muse gadget SDK 在 Linux 上更新了 MuseTurn 的处理逻辑，遇到非字符串类型的父级 ID 时会直接忽略。",
   "en_oneliner": "The Muse gadget SDK updated MuseTurn handling on Linux to ignore parent IDs that are not strings."
+ },
+ "https://www.allthingsmuse.com/articles/building-a-media-brand-with-muse-14": {
+  "zh_title": "用 Muse 打造媒体品牌：第 14 期",
+  "zh_oneliner": "All Things Muse 第 14 期分享用 Muse 打造媒体品牌的实践，适合关注 AI 智能体做内容与品牌运营的人参考。",
+  "en_oneliner": "Issue #14 of All Things Muse shares practical experience building a media brand with Muse, useful for readers interested in AI agents for content and brand operations."
  }
 }
