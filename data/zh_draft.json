@@ -35596,5 +35596,10 @@
   "zh_title": "视频 | Meta Muse：2026 年最佳 AI 智能体？",
   "zh_oneliner": "Tech360 的视频评测探讨 Meta Muse 是否能成为 2026 年最佳 AI 智能体。",
   "en_oneliner": "A Tech360 video review explores whether Meta Muse could be the best AI agent of 2026."
+ },
+ "https://github.com/meta/muse-gadget-sdk/commit/d2e2127c8eb92a5aeb169a2dac124c916d9f1ab6": {
+  "zh_title": "Linux：MuseTurn 中忽略非字符串类型的父级 ID（#1053）（#1054）",
+  "zh_oneliner": "Muse gadget SDK 在 Linux 上更新了 MuseTurn 的处理逻辑，遇到非字符串类型的父级 ID 时会直接忽略。",
+  "en_oneliner": "The Muse gadget SDK updated MuseTurn handling on Linux to ignore parent IDs that are not strings."
  }
 }
