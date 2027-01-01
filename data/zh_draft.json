@@ -35467,5 +35467,10 @@
   "zh_oneliner": "一位作者分享了用 Muse 搭建空间的提示词，可将 Qiita 文章的浏览量变化绘制成趋势图。",
   "en_oneliner": "An author shares a prompt for building a Muse Space that charts how a Qiita article's view count changes over time.",
   "en_title": "Prompt to Build a \"Qiita View Count Trend\" Space with Muse That Graphs Qiita Article Views"
+ },
+ "https://dev.to/daisuke197533/i-connected-my-discord-server-to-muse-heres-the-setup-that-actually-worked-3mp8": {
+  "zh_title": "我把 Discord 服务器接入了 Muse——这套真正跑通的配置",
+  "zh_oneliner": "作者分享了将 Discord 服务器与 Muse 打通的实际配置方案，记录了最终真正可用的搭建方式。",
+  "en_oneliner": "The author shares the setup that actually worked for connecting a Discord server to Muse."
  }
 }
