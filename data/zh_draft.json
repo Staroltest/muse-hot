@@ -35618,5 +35618,11 @@
   "zh_oneliner": "一位用户分享将个人智能体从 Grok Bot（Muse）迁移到 Rakazo、Fireworks Nexus 与 Tailscale 组合的经历",
   "en_oneliner": "A user shares moving their personal agent from Grok Bot (Muse) to a Rakazo, Fireworks Nexus and Tailscale setup.",
   "en_title": "Migrating from Grok Bot (Muse) to Rakazo + Fireworks Nexus + Tailscale"
+ },
+ "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtV2ZGbVlVMHQwTUJHYXdYamJucWZ2blQzMWp2Yzc5RUc3VkgwTERRNU1jV0tiRFdzRVZ0VS03bEx1ejlkUG5fVUJyRS1tWU5nR2JPMy1vdWw?oc=5": {
+  "zh_title": "Meta 推出升级版 AI 模型 Muse Ember 1.1",
+  "zh_oneliner": "CryptoRank 报道 Meta 推出升级版 AI 模型 Muse Ember 1.1。",
+  "en_oneliner": "CryptoRank reports that Meta has launched the upgraded AI model Muse Ember 1.1.",
+  "en_title": "Meta Launches Upgraded AI Model Muse Ember 1.1"
  }
 }
