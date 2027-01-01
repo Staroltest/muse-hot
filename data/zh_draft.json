@@ -35559,5 +35559,10 @@
   "zh_title": "专家要点：Meta Muse 的背景与前 Meta 人员",
   "zh_oneliner": "文章汇总专家对 Meta Muse 背景的看法，并提及与前 Meta 人员的关联。",
   "en_oneliner": "The article gathers expert views on the background of Meta Muse and its connection to former Meta personnel."
+ },
+ "https://medium.com/@mossen/my-muse-ai-agent-edits-its-own-memory-heres-how-we-made-that-safe-c8a592ee1ec2?source=rss------muse-5": {
+  "zh_title": "我的 Muse AI 智能体会编辑自己的记忆：我们如何让这件事变得安全",
+  "zh_oneliner": "作者用七个 Markdown 文件定义 Muse 智能体的身份、用户画像与记忆，并介绍如何让智能体安全地修改自身记忆。",
+  "en_oneliner": "The author uses seven Markdown files to define the Muse agent's identity, the user profile, and its memory, and explains how to let the agent edit its own memory safely."
  }
 }
