@@ -35489,5 +35489,11 @@
   "zh_oneliner": "Meta计划在2027年上半年推出企业版Muse，并同步推进WhatsApp与模型服务的变现。",
   "en_oneliner": "Meta plans to launch an enterprise edition of Muse in the first half of 2027 while expanding monetization for WhatsApp and its models.",
   "en_title": "Meta plans enterprise Muse launch in first half of 2027, expanding WhatsApp and model monetization"
+ },
+ "https://qiita.com/ushishi_lab/items/7048f7cee193eed2ca92": {
+  "zh_title": "只用 Android 手机，和 Muse 一起把网站发布到 Cloudflare Pages",
+  "zh_oneliner": "作者只用 Android 手机配合 Muse，把自己做的儿童学习网站发布到了 Cloudflare Pages。",
+  "en_oneliner": "The author used only an Android phone with Muse to publish a children's learning website on Cloudflare Pages.",
+  "en_title": "Publishing a Website to Cloudflare Pages with Muse Using Only an Android Phone"
  }
 }
