@@ -35612,5 +35612,11 @@
   "zh_oneliner": "长桥证券汇总专家观点，提到前 Meta 员工称 Muse 的内部跨应用指标已达到 3000 万以上。",
   "en_oneliner": "Longbridge summarized expert views noting a former Meta employee said Muse's internal cross-app metric has exceeded 30 million.",
   "en_title": "Expert points: Meta Muse background, former employee says internal cross-app metric exceeds 30 million"
+ },
+ "https://zenn.dev/ktmage/articles/53ce0467f9e2d7": {
+  "zh_title": "从 Grok Bot（Muse）迁移到 Rakazo＋Fireworks Nexus＋Tailscale",
+  "zh_oneliner": "一位用户分享将个人智能体从 Grok Bot（Muse）迁移到 Rakazo、Fireworks Nexus 与 Tailscale 组合的经历",
+  "en_oneliner": "A user shares moving their personal agent from Grok Bot (Muse) to a Rakazo, Fireworks Nexus and Tailscale setup.",
+  "en_title": "Migrating from Grok Bot (Muse) to Rakazo + Fireworks Nexus + Tailscale"
  }
 }
