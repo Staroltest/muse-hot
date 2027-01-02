@@ -35676,5 +35676,11 @@
   "zh_oneliner": "一位制罐工分享他为 Muse 建立规则笔记本的做法，把与 AI 的约定写下来而非依赖摘要。",
   "en_oneliner": "A can-making worker shares how he built a rule notebook for Muse, writing down his agreements with the AI instead of relying on summaries.",
   "en_title": "Don't Summarize Promises to AI—Write Them in a Notebook: A Can-Making Worker's Rule Notebook for Muse"
+ },
+ "https://muse.ai/join": {
+  "zh_title": "认识 Muse AI——你的个人人工智能智能体",
+  "zh_oneliner": "一篇介绍 Muse AI 的文章，把它定位为能替用户处理日常事务的个人人工智能智能体。",
+  "en_oneliner": "An introduction to Muse AI, presenting it as a personal artificial-intelligence agent that can handle everyday tasks for its user.",
+  "en_title": "Meet Muse AI – Your Personal Artificial Intelligence Agent"
  }
 }
