@@ -35789,5 +35789,11 @@
   "zh_title": "你的邮件就是这样找到 Muse 的",
   "zh_oneliner": "一支短视频演示邮件如何被转交给 Muse 处理，展示邮箱与 AI 助手衔接的实际用法。",
   "en_oneliner": "A short video shows how an email is handed over to Muse for handling, demonstrating email-to-assistant workflow in practice."
+ },
+ "https://zenn.dev/rocomoco1/articles/5d4caa8c2bd8af": {
+  "zh_title": "实测削减 Muse 令牌消耗的记录——最高减少 99%，也有毫无变化的",
+  "zh_oneliner": "作者实测各种削减 Muse 令牌消耗的做法，记录哪些最高能省 99%、哪些完全没效果。",
+  "en_oneliner": "The author measured ways to cut Muse token usage, noting which saved up to 99% and which had no effect.",
+  "en_title": "Cutting Muse Token Usage, Measured — Up to 99% Saved, Some at 0%"
  }
 }
