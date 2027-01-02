@@ -35747,5 +35747,11 @@
   "zh_oneliner": "文章实测用免费 Muse 为店家制作广告影片，探讨成片质量与直接发布的适用性。",
   "en_oneliner": "The article tests using free Muse to make a shop advertisement video and asks whether the result is good enough to publish as is.",
   "en_title": "Can a Free Muse Ad Video for a Shop Be Published As Is?"
+ },
+ "https://zenn.dev/y24be/articles/echo-show-muse-customize": {
+  "zh_title": "把 Echo Show 5 改造成 Muse 搭档，实现语音呼叫、查天气与播放音乐",
+  "zh_oneliner": "作者把 Echo Show 5 改造成 Muse 的语音搭档，可用语音呼叫、查询天气并播放音乐。",
+  "en_oneliner": "The author turned an Echo Show 5 into a voice companion for Muse, enabling voice calls, weather checks, and music playback.",
+  "en_title": "Turning an Echo Show 5 into a Muse companion for voice calls, weather, and music playback"
  }
 }
