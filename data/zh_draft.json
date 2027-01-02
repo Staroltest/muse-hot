@@ -35817,5 +35817,15 @@
   "zh_title": "AI Router Hub：AI 路由中心",
   "zh_oneliner": "一个汇集 AI 路由相关工具与资源的中心页面，便于集中查找和比较。",
   "en_oneliner": "A hub page collecting AI routing tools and resources for easier discovery and comparison."
+ },
+ "https://shipwithmuse.live/builds/purplearmy-a-bts-fan-site-run-by-a-muse-ceo": {
+  "zh_title": "PurpleArmy——由 Muse CEO 运营的 BTS 粉丝站",
+  "zh_oneliner": "一位创作者让 Muse 担任 CEO 来运营 BTS 粉丝站 PurpleArmy，探索粉丝社群的自动化运营。",
+  "en_oneliner": "A creator has Muse serve as CEO to run PurpleArmy, a BTS fan site, exploring automated fan-community operations."
+ },
+ "https://shipwithmuse.live/builds/phone-port": {
+  "zh_title": "Phone Port——让 Muse 在 Windows 电脑上控制 iPhone",
+  "zh_oneliner": "Phone Port 让 Muse 能在 Windows 电脑上控制 iPhone，扩展智能体跨设备操作的能力。",
+  "en_oneliner": "Phone Port lets Muse control an iPhone from a Windows PC, expanding agents' cross-device capabilities."
  }
 }
