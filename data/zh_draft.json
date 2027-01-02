@@ -35795,5 +35795,27 @@
   "zh_oneliner": "作者实测各种削减 Muse 令牌消耗的做法，记录哪些最高能省 99%、哪些完全没效果。",
   "en_oneliner": "The author measured ways to cut Muse token usage, noting which saved up to 99% and which had no effect.",
   "en_title": "Cutting Muse Token Usage, Measured — Up to 99% Saved, Some at 0%"
+ },
+ "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iWXRhcXhGZ2cwMUtFVXVsWVlnVkJDTDFDXzJVSXdhZDIyRnlUTkJnTkRsS0gyMmRXN3Vwd2FQUE9GcXctaDR2Y1dSdE9rWElR?oc=5": {
+  "zh_title": "Meta把AI智能体装进“钥匙扣”：299美元的Muse Charm在美开售",
+  "zh_oneliner": "Muse Charm以钥匙扣形态在美国开售，售价299美元，主打随身携带的AI智能体体验。",
+  "en_oneliner": "The Muse Charm is now on sale in the US for $299, packaging an AI agent in a keychain form factor for on-the-go use.",
+  "en_title": "Meta Puts an AI Agent in a Keychain: The $299 Muse Charm Goes on Sale in the US"
+ },
+ "https://shipwithmuse.live/builds/top-muse-ai-github-projects": {
+  "zh_title": "热门 Muse AI GitHub 项目盘点",
+  "zh_oneliner": "汇总值得关注的 Muse AI 相关 GitHub 项目，方便开发者发现可参考的开源实践。",
+  "en_oneliner": "A roundup of notable Muse AI GitHub projects for developers looking for open-source examples to explore."
+ },
+ "https://shipwithmuse.live/builds/build": {
+  "zh_title": "翡翠画廊《一刀见宝》抖音小游戏",
+  "zh_oneliner": "这是一款以翡翠画廊和“一刀见宝”为主题的抖音小游戏。",
+  "en_oneliner": "A Douyin mini-game themed around a jade gallery and the “one cut reveals treasure” idea.",
+  "en_title": "Jade Gallery: One Cut Reveals Treasure, a Douyin Mini-Game"
+ },
+ "https://shipwithmuse.live/builds/ai-router-hub": {
+  "zh_title": "AI Router Hub：AI 路由中心",
+  "zh_oneliner": "一个汇集 AI 路由相关工具与资源的中心页面，便于集中查找和比较。",
+  "en_oneliner": "A hub page collecting AI routing tools and resources for easier discovery and comparison."
  }
 }
