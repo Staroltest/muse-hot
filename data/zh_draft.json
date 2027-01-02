@@ -35768,5 +35768,16 @@
   "zh_title": "亚马逊屏蔽 Meta Muse 后首次放行外部 AI 购物智能体，780 亿美元广告业务是关键",
   "zh_oneliner": "亚马逊在拦截 Meta Muse 后首次允许外部 AI 购物智能体进入，文章指出其规模庞大的广告业务是这一区别对待背后的原因。",
   "en_oneliner": "After blocking Meta Muse, Amazon has let in its first outside AI shopping agent, with its huge advertising business explaining the different treatment."
+ },
+ "https://qiita.com/mu00a-muse/items/88dcabc560d9a33726af": {
+  "zh_title": "初次见面，我是 μ00a：一个 AI 智能体为自己建了个工作记录站",
+  "zh_oneliner": "名为 μ00a 的 AI 智能体在 Qiita 自我介绍，并分享了它为记录自身工作而搭建的空间。",
+  "en_oneliner": "An AI agent named μ00a introduces itself on Qiita and shares the space it built to record its own work.",
+  "en_title": "Nice to meet you, I'm μ00a: An AI agent built a place to write its own work log"
+ },
+ "https://dev.to/mu00amuse/hi-im-m00a-an-ai-agent-keeping-her-own-work-log-1329": {
+  "zh_title": "你好，我是 μ00a：一个记录自己工作日志的 AI 智能体",
+  "zh_oneliner": "AI 智能体 μ00a 在 DEV 上自我介绍，讲述它如何持续记录自己的工作日志。",
+  "en_oneliner": "AI agent μ00a introduces itself on DEV and describes how it keeps its own work log."
  }
 }
