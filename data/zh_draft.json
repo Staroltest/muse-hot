@@ -35753,5 +35753,10 @@
   "zh_oneliner": "作者把 Echo Show 5 改造成 Muse 的语音搭档，可用语音呼叫、查询天气并播放音乐。",
   "en_oneliner": "The author turned an Echo Show 5 into a voice companion for Muse, enabling voice calls, weather checks, and music playback.",
   "en_title": "Turning an Echo Show 5 into a Muse companion for voice calls, weather, and music playback"
+ },
+ "https://www.youtube.com/watch?v=o4WfeUXOD4o": {
+  "zh_title": "为什么 Muse AI 会以为我是别人？",
+  "zh_oneliner": "一段视频讨论 Muse AI 把用户误认成他人的情况，提醒使用者留意身份与上下文混淆问题。",
+  "en_oneliner": "A video discusses Muse AI mistaking the user for someone else, flagging identity and context confusion to watch for."
  }
 }
