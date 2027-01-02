@@ -35682,5 +35682,36 @@
   "zh_oneliner": "一篇介绍 Muse AI 的文章，把它定位为能替用户处理日常事务的个人人工智能智能体。",
   "en_oneliner": "An introduction to Muse AI, presenting it as a personal artificial-intelligence agent that can handle everyday tasks for its user.",
   "en_title": "Meet Muse AI – Your Personal Artificial Intelligence Agent"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTE9COXRJcXZFTG10UXJnbTBCcHd6MVh5ZFc0TEJGOU82TFM2SVNLNHVJaFprSWtyQUU3dTBKN1Z4MmdNQlZqSkFnTDZCZjNyX2tsMEdXYTNwTFhOT3JPRXR3SFpiZjFrZktCbHR5LTlRWnVqc25vaTkyQVRiTG9HTFpPS2l2N2NfYTVtMVBrdjJDdG5HU0E?oc=5": {
+  "zh_title": "启用 Muse AI 时，你把什么交给了 WhatsApp 的“雪人”？",
+  "zh_oneliner": "法文媒体借 WhatsApp 的“雪人”形象，追问用户启用 Muse AI 后交出的个人信息与隐私边界。",
+  "en_oneliner": "A French outlet uses WhatsApp's \"yeti\" image to ask what personal information and privacy boundaries users give up when they enable Muse AI."
+ },
+ "https://shipwithmuse.live/builds/muchan": {
+  "zh_title": "muchan（Muse 构建作品）",
+  "zh_oneliner": "一位创作者在 Ship with Muse 上展示了用 Muse 构建的 muchan 作品。",
+  "en_oneliner": "A creator showcased muchan, a project built with Muse, on Ship with Muse."
+ },
+ "https://shipwithmuse.live/builds/musexbar": {
+  "zh_title": "musexbar（Muse 构建作品）",
+  "zh_oneliner": "一位创作者在 Ship with Muse 上展示了用 Muse 构建的 musexbar 作品。",
+  "en_oneliner": "A creator showcased musexbar, a project built with Muse, on Ship with Muse."
+ },
+ "https://shipwithmuse.live/builds/gitclank-the-git-history-of-clanker-built-with-muse": {
+  "zh_title": "GitClank——用 Muse 构建的 Clanker Git 历史",
+  "zh_oneliner": "创作者用 Muse 做出了 GitClank，用来呈现 Clanker 的 Git 提交历史。",
+  "en_oneliner": "A creator built GitClank with Muse to present Clanker's Git commit history."
+ },
+ "https://shipwithmuse.live/builds/aiboxiaomi": {
+  "zh_title": "爱播小秘 Aiboxiaomi",
+  "zh_oneliner": "创作者在 Ship with Muse 上展示了名为“爱播小秘 Aiboxiaomi”的 Muse 构建作品。",
+  "en_oneliner": "A creator showcased Aiboxiaomi, a project built with Muse, on Ship with Muse.",
+  "en_title": "Aiboxiaomi"
+ },
+ "https://shipwithmuse.live/builds/tarot-daily-fortune-tw-tarottw-pages-dev": {
+  "zh_title": "Tarot & Daily Fortune TW（台湾每日塔罗运势）",
+  "zh_oneliner": "创作者展示了 Tarot & Daily Fortune TW，一个面向台湾用户的每日塔罗运势网站。",
+  "en_oneliner": "A creator showcased Tarot & Daily Fortune TW, a daily tarot fortune website for users in Taiwan."
  }
 }
